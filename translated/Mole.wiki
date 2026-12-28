@@ -1,0 +1,276 @@
+[[image:t_178.jpg]]
+
+
+=='''Mole'''<br><br>'''몰'''==
+
+
+
+===Introduction===
+
+a coarse looking individual, digging in the dirt with his bare hands.
+
+맨손으로 흙을 파고 있는, 거칠어 보이는 사람이다.
+
+
+
+===대화===
+
+"Hello. If I be speaking with ye, I'd best not be <span style="color:red">dig</span>ging at the same time."
+
+"안녕하슈. 댁하고 말을 하려면 땅 <span style="color:blue">파</span>는 건 같이 안 하는 게 좋겠수."
+
+
+'''If have corpse''' : 
+
+'''시신을 가지고 있다면''' :
+
+"Now, now. You can't be bringing bodies out here without no reservations."
+
+"어허, 이러면 안 되우. 예약도 없이 시신을 여기로 들고 오면 못쓰우."
+
+"Go see me <span style="color:red">mast</span>er <span style="color:red">Glen</span> about having a <span style="color:red">fune</span>ral first."
+
+"먼저 우리 <span style="color:blue">주인</span> <span style="color:blue">글렌</span>한테 가서 <span style="color:blue">장례</span> 얘기부터 하슈."
+
+
+'''Spoke to Glen first''' : 
+
+'''글렌과 먼저 이야기했다면''' :
+
+You tell him what <span style="color:red">Glen</span> said.
+
+당신은 <span style="color:blue">글렌</span>이 한 말을 그에게 전한다.
+
+"Wants 'is <span style="color:red">grav</span>es dug, does he? Well, you can tell old zombie-face I'd do a lot better if I had a <span style="color:red">shov</span>el!"
+
+"<span style="color:blue">무덤</span>을 파 놓으라 그럽디까? 그럼 그 좀비 낯짝 영감한테 전하슈, <span style="color:blue">삽</span>만 있으면 내 훨씬 잘할 거라고!"
+
+
+'''First time speaking to Glen''' : 
+
+'''글렌과 첫 번째로 이야기한 뒤라면''' :
+
+Mole listens, a bit impatiently.
+
+몰은 조금 조급한 기색으로 듣는다.
+
+"He gave me a <span style="color:red">shov</span>el, all right - cheapest <span style="color:red">shov</span>el I ever saw in all my years in the business!"
+
+"<span style="color:blue">삽</span>을 주긴 줬수 - 내 이 일 하면서 평생 본 것 중에 제일 싸구려 <span style="color:blue">삽</span>을 말이우!"
+
+"Tell 'im it broke the third day I tried usin' it."
+
+"쓴 지 사흘째 되던 날 부러졌다고 전하슈."
+
+
+'''Second time speaking to Glen''' : 
+
+'''글렌과 두 번째로 이야기한 뒤라면''' :
+
+"I'd have been glad to get a new <span style="color:red">shov</span>el! Believe me, I knows how to pick out a good one, too."
+
+"새 <span style="color:blue">삽</span>을 구할 수 있었으면 나도 좋았겠수! 내 말 믿으슈, 좋은 놈 고르는 법도 내가 잘 아우."
+
+"But how'm I supposed to pay for it, you just ask him that!"
+
+"한데 그 값을 내가 무슨 수로 치르우, 그걸 좀 물어보슈!"
+
+
+'''Third time speaking to Glen''' : 
+
+'''글렌과 세 번째로 이야기한 뒤라면''' :
+
+"Aye, maybe there'd 'ave been extra for <span style="color:red">shov</span>el and such in my pay, if the old skinflint had ever remembered to pay me!"
+
+"암, 그 구두쇠 영감이 품삯 줄 생각을 한 번이라도 했더라면, 내 품삯에 <span style="color:blue">삽</span> 같은 걸 살 여윳돈도 있었을지 모르우!"
+
+
+'''Fourth time speaking to Glen''' : 
+
+'''글렌과 네 번째로 이야기한 뒤라면''' :
+
+"Old penny pincher says he's going to pay me?"
+
+"그 노랑이 영감이 품삯을 주겠다고 그럽디까?"
+
+"I'll believe it when I have the coins in me hand."
+
+"내 손에 동전이 쥐어져야 믿겠수."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I be Mole."
+
+"난 몰이우."
+
+
+'''dig,fath''' : 
+
+'''파,아버지''' :
+
+"<span style="color:red">Dig</span>ging's been in me family for generations."
+
+"땅 <span style="color:blue">파</span>는 일은 우리 집안 대대로 해 온 일이우."
+
+
+'''grav''' : 
+
+'''무덤''' :
+
+"If you take away enough <span style="color:red">dirt</span>, a <span style="color:red">grav</span>e's what's left."
+
+"<span style="color:blue">흙</span>을 넉넉히 퍼내고 나면 남는 게 <span style="color:blue">무덤</span>이우."
+
+"After they has a <span style="color:red">fune</span>ral, I puts all the <span style="color:red">dirt</span> back again."
+
+"<span style="color:blue">장례</span>를 치르고 나면 내가 그 <span style="color:blue">흙</span>을 도로 다 덮수."
+
+
+'''fune''' : 
+
+'''장례''' :
+
+"<span style="color:red">Fune</span>rals aren't me <span style="color:red">trad</span>e. I know plenty about <span style="color:red">dirt</span>, though."
+
+"<span style="color:blue">장례</span>는 내 <span style="color:blue">일</span>이 아니우. 그래도 <span style="color:blue">흙</span>이라면 훤히 아우."
+
+
+'''dirt''' : 
+
+'''흙''' :
+
+"I knows all the <span style="color:red">diff</span>erent <span style="color:red">kind</span>s of <span style="color:red">dirt</span> by <span style="color:red">hear</span>t."
+
+"<span style="color:blue">흙</span>은 <span style="color:blue">종류</span>마다 뭐가 <span style="color:blue">다르</span>고 어떤지 죄다 <span style="color:blue">외우</span>고 있수."
+
+
+'''diff,kind,hear''' : 
+
+'''다르,종류,외우''' :
+
+"Learned 'em from me <span style="color:red">fath</span>er."
+
+"우리 <span style="color:blue">아버지</span>한테 배웠수."
+
+
+'''trad,job''' : 
+
+'''일,직업''' :
+
+I <span style="color:red">dig</span> <span style="color:red">grav</span>es for me <span style="color:red">mast</span>er, <span style="color:red">Glen</span>."
+
+우리 <span style="color:blue">주인</span> <span style="color:blue">글렌</span> 밑에서 <span style="color:blue">무덤</span>을 <span style="color:blue">파</span>우."
+
+
+'''give''' : 
+
+'''주''' :
+
+"What 'ave you got I could want? All I needs in me life is a good <span style="color:red">shov</span>el."
+
+"댁한테 내가 탐낼 만한 게 뭐가 있겠수? 내 평생 필요한 건 좋은 <span style="color:blue">삽</span> 한 자루뿐이우."
+
+
+'''shov''' : 
+
+'''삽''' :
+
+"'Tis the <span style="color:red">tool</span> of me <span style="color:red">trad</span>e."
+
+"내 <span style="color:blue">일</span>에 쓰는 <span style="color:blue">연장</span>이우."
+
+
+'''tool''' : 
+
+'''연장''' :
+
+"Me <span style="color:red">fath</span>er said a good <span style="color:red">shov</span>el is more important than a good @<span style="color:red">wife</span>."
+
+"우리 <span style="color:blue">아버지</span>가 그럽디다, 좋은 <span style="color:blue">삽</span>이 좋은 @<span style="color:blue">마누라</span>보다 중하다고."
+
+
+'''wife''' : 
+
+'''마누라''' :
+
+That's what you look for after you've got a good <span style="color:red">shov</span>el."
+
+그건 좋은 <span style="color:blue">삽</span>을 구한 다음에나 찾는 거유."
+
+
+'''mast,glen''' : 
+
+'''주인,글렌''' :
+
+"I'll not speak with 'im, the way he treats me."
+
+"나한테 하는 꼴을 봐서는 그 양반하고 말 안 섞을 거유."
+
+"But if you sees him, tell him I could <span style="color:red">dig</span> these <span style="color:red">grav</span>es better if I had a <span style="color:red">shov</span>el!"
+
+"그래도 보거든 전하슈, <span style="color:blue">삽</span>만 있으면 이 <span style="color:blue">무덤</span>들을 더 잘 <span style="color:blue">파</span>겠다고!"
+
+'''If have shovel''' : 
+
+'''삽을 가지고 있다면''' :
+
+"He's a strange one... Nobody knows what he keeps in that back room of 'is."
+
+"별난 양반이우... 그 뒷방에 뭘 두고 사는지 아는 사람이 없수."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+Oh, going away, are ye? Let me know when ye return, so I'll know 'tis time to speak with ye again."
+
+아, 가려우? 다시 오거든 알려 주슈, 댁하고 또 말할 때가 됐다는 걸 내가 알게."
+
+He returns to his <span style="color:red">dig</span>ging.
+
+그는 다시 땅을 <span style="color:blue">파</span>기 시작한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I think ye'd best ask someone smarter than me."
+
+"나보다 똑똑한 사람한테 묻는 게 좋겠수."
+
+
+'''If Avatar has shovel''' : 
+
+'''아바타가 삽을 가지고 있다면''' :
+
+"Oh, ye've brought a <span style="color:red">shov</span>el with ye! Is it for me?"
+
+"아, <span style="color:blue">삽</span>을 가져왔수! 나 주려는 거유?"
+
+'''no'''-"Too bad. I really need one."
+
+'''아니오'''-"아쉽수. 꼭 하나 있어야 하는데."
+
+'''yes'''-"Thank ye very much! And 'tis not even my birthday!"
+
+'''예'''-"참말로 고맙수! 내 생일도 아닌데!"
+
+"Let me tell you this - keep an eye on old <span style="color:red">Glen</span>."
+
+"내 이거 하나 일러 주겠수 - <span style="color:blue">글렌</span> 영감을 잘 지켜보슈."
+
+"They say not all of the bodies end up where they're supposed to..."
+
+"시신이 죄다 가야 할 자리로 가는 건 아니라고들 합디다..."
+
+"You know, 'e was supposed to have paid me for a new <span style="color:red">shov</span>el, and then you wouldn't have 'ad to go to so much trouble."
+
+"원래는 그 양반이 새 <span style="color:blue">삽</span> 값을 나한테 줬어야 하는 거유. 그랬으면 댁이 이런 수고를 할 것도 없었수."
+
+
+[[Category:Ultima6Translation]]

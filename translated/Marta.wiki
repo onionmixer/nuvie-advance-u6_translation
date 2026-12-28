@@ -1,0 +1,187 @@
+[[image:t_85.jpg]]
+
+
+=='''Marta'''<br><br>'''마르타'''==
+
+
+
+===Introduction===
+
+a rather plump woman with darting eyes.
+
+눈을 이리저리 굴리는, 꽤 통통한 여자다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello. How are you this <Time of Day>?"
+
+"안녕하세요. 이 <시간>에 어떻게 지내세요?"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+Hello again. Are you well <Time of Day>?"
+
+또 오셨네요. 이 <시간>에도 잘 지내시죠?"
+
+"What is it you need?"
+
+"무엇이 필요하세요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Mart</span>a."
+
+"<span style="color:blue">마르타</span>예요."
+
+
+'''mart''' : 
+
+'''마르타''' :
+
+"It is a plain name, but I must live with it."
+
+"수수한 이름이지만, 이 이름으로 살아야죠 뭐."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Oh dear, my husband runs the inn. I tend my <span style="color:red">gard</span>en."
+
+"어머나, 여관은 제 남편이 꾸려요. 저는 제 <span style="color:blue">정원</span>을 가꾸고요."
+
+
+'''gard''' : 
+
+'''정원''' :
+
+"You've not seen it? I have the loveliest <span style="color:red">rose</span>s."
+
+"아직 못 보셨어요? 제게는 더없이 고운 <span style="color:blue">장미</span>가 있답니다."
+
+
+'''rose''' : 
+
+'''장미''' :
+
+"Red as the evening sun on the sea."
+
+"바다에 지는 저녁 해처럼 붉지요."
+
+
+'''yorl''' : 
+
+'''요를''' :
+
+"He's a messy person - and smelly too."
+
+"지저분한 사람이에요 - 냄새도 나고요."
+
+
+'''dela,marn''' : 
+
+'''딜랜시,마니''' :
+
+"My dear little one? She is an angel - well minded, kind, thoughtful."
+
+"우리 귀여운 아가 말인가요? 천사 같은 아이예요 - 마음씨 바르고, 상냥하고, 사려 깊고."
+
+"She's a dear."
+
+"정말 사랑스러운 아이예요."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"Nasty creatures, or so I hear. Can stomp a <span style="color:red">gard</span>en to pieces in minutes."
+
+"고약한 것들이에요, 듣기로는요. <span style="color:blue">정원</span>을 몇 분 만에 산산이 짓밟아 놓을 수 있다니까요."
+
+
+'''gide''' : 
+
+'''기드온''' :
+
+"My husband talks a bit too much, but I love him."
+
+"제 남편은 말이 좀 많긴 하지만, 그래도 사랑해요."
+
+
+'''haun''' : 
+
+'''귀신''' :
+
+"I want to move from this house as soon as we can."
+
+"저는 되도록 빨리 이 집에서 이사하고 싶어요."
+
+
+'''deza''' : 
+
+'''데자나''' :
+
+"I cut myself one time in the <span style="color:red">gard</span>en. She healed it."
+
+"한번은 <span style="color:blue">정원</span>에서 베인 적이 있어요. 그분이 낫게 해 줬지요."
+
+
+'''hora''' : 
+
+'''호렌스''' :
+
+"Another strange man. We have so many here."
+
+"그 사람도 참 이상한 사람이에요. 여기엔 그런 사람이 참 많답니다."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+"He never comes into town."
+
+"그 사람은 마을에 통 들어오질 않아요."
+
+
+'''ghos''' : 
+
+'''유령''' :
+
+"It was the scariest thing I ever saw! I'm sure it's still lurking about somewhere..."
+
+"제가 본 것 중에 제일 무서운 것이었어요! 틀림없이 아직도 어딘가에 숨어 돌아다니고 있을 거예요..."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye."
+
+"안녕히 가세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"You will have to ask another that."
+
+"그건 다른 분께 여쭤보셔야겠네요."
+
+
+[[Category:Ultima6Translation]]

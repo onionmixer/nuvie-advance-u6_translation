@@ -1,0 +1,1130 @@
+{
+"page": "Budo",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_115.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Budo'''<br><br>'''부도'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a chubby, jovial merchant.",
+"lang": "en"
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"Good <Time of Day>! I bet you've come back to pick up that orrery you ordered.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "cond_header",
+"raw": "'''If Dupre in party''' : ",
+"lang": "en"
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "dialogue",
+"raw": "\"Don't be ridiculous! This is the first time we've ever been in your shop!\" says Dupre.",
+"lang": "en",
+"speaker": "Dupre"
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"Oh, I'm sorry. I must have thought you were somebody you aren't.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "cond_header",
+"raw": "'''If Dupre not in party''' : ",
+"lang": "en"
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"I'm afraid it still hasn't arrived.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"Do you need to buy some supplies?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "choice",
+"raw": "'''no'''-\"Then it must be Thursday--or possibly Tuesday.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"I never seem to sell anything on Tuesdays.\"°Y\"What can I do you for?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "choice",
+"raw": "'''yes'''-\"Which, torches, oil, lockpicks, gems, backpacks, bags, shovels, or powder kegs?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"Why, it's Budo, I believe. That's what it was last week.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"Some call me 'the Den', but I don't think that's my name.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "kw_header",
+"raw": "'''den''' : ",
+"lang": "en",
+"keywords": [
+"den"
+]
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"I think someone told me that was Nick's name.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "kw_header",
+"raw": "'''nick''' : ",
+"lang": "en",
+"keywords": [
+"nick"
+]
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"I've never met him, myself.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "kw_header",
+"raw": "'''orre''' : ",
+"lang": "en",
+"keywords": [
+"orre"
+]
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"I don't know what it is, but I've got one on order.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "dialogue",
+"raw": "\"Oh, I sell this and that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"I'm not sure what 'this' and 'that' are, but I sell a lot of them!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"People give me money for them, that is.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "kw_header",
+"raw": "'''mone''' : ",
+"lang": "en",
+"keywords": [
+"mone"
+]
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"It's not as sweet as honey, but you can trade one for the other.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "kw_header",
+"raw": "'''swee,hone''' : ",
+"lang": "en",
+"keywords": [
+"swee",
+"hone"
+]
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"I like honey.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "kw_header",
+"raw": "'''thie,guil,belt''' : ",
+"lang": "en",
+"keywords": [
+"thie",
+"guil",
+"belt"
+]
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "cond_header",
+"raw": "'''If joined guild''' : ",
+"lang": "en"
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"To keep the guild safe, each member only knows the names of two others.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"You're safer not knowing more about the guild than you have to, believe me...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "narration",
+"raw": "'''If have belt'''",
+"lang": "en"
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "narration",
+"raw": "He glances about quickly, to make sure nobody else is listening.",
+"lang": "en"
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "In a low voice he says, \"Congratulations, and welcome to the guild.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"I can offer you the standard member's discount on all supplies now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"Just remember, whatever you do, don't tell anyone about our guild!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "cond_header",
+"raw": "'''If not joined guild or have belt''' : ",
+"lang": "en"
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "narration",
+"raw": "A startling change comes over his features.",
+"lang": "en"
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "narration",
+"raw": "Suddenly the good-natured bumbler that stood before you has been transformed into a shrewd, sharp, dangerous looking man.",
+"lang": "en"
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "He leans forward staring straight into your eyes as he asks \"Who sent you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"Uh-huh. Well... Were you hoping to join?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "choice",
+"raw": "'''no'''-\"Then just remember this. I don't take kindly to anyone spreading secrets around.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"If you were to tell anyone I'm involved with the guild, well...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"Let's just say accidents can happen to anyone--even the Avatar.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "dialogue",
+"raw": "\"Now get out of my shop.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "choice",
+"raw": "'''yes'''-\"All right, maybe you've got what it takes. We'll see.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "dialogue",
+"raw": "\"To be a member of the thieves' guild, you have to get your own belt.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "dialogue",
+"raw": "\"Now we have a limited membership, so there's only so many belts in the world.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "dialogue",
+"raw": "\"If you want one of them, you have to 'retire' a member of the guild.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"Lucky for you, it just happens there's a member we'd like to see 'retired' soon.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "dialogue",
+"raw": "\"Her hideout is deep below Britain, in the sewers. You'd best watch out for the rats down there!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "dialogue",
+"raw": "\"One last thing... It would be an embarassment for the guild to have bodies turning up inconveniently.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "dialogue",
+"raw": "\"So don't get too violent unless you have to.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "dialogue",
+"raw": "\"I'll talk to you when you get back.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "kw_header",
+"raw": "'''buy,sell,this,that''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"sell",
+"this",
+"that"
+]
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "dialogue",
+"raw": "\"Which, torches, oil, lockpicks, gems, backpacks, bags, shovels, or powder kegs?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "kw_header",
+"raw": "'''torc,oil,lock,gem,back,bags,shov,powd,keg''' : ",
+"lang": "en",
+"keywords": [
+"torc",
+"oil",
+"lock",
+"gem",
+"back",
+"bags",
+"shov",
+"powd",
+"keg"
+]
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "dialogue",
+"raw": "<NPC Name> looks at <Character Name>, \"It'll cost you # gold for each <Item Name>, how many do you want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "choice",
+"raw": "'''Large number'''-\"Come now, that's a little much don't you think?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "choice",
+"raw": "'''no'''-<NPC Name> frowns at <Character Name>, \"That was a good price.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "choice",
+"raw": "'''Inventory full'''-<NPC Name> looks at <Character Name>. \"You haven't any room in your pack.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "choice",
+"raw": "'''Not enough gold'''-\"I think you have less gold than you thought.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "choice",
+"raw": "'''Bought item'''-He hands <Character Name> # <Item name>",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "dialogue",
+"raw": "\"There you go.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "cond_header",
+"raw": "'''If can't afford full amount''' : ",
+"lang": "en"
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"That's all you can carry.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "cond_header",
+"raw": "'''If can't carry full amount''' : ",
+"lang": "en"
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "dialogue",
+"raw": "\"That's all you can afford.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "narration",
+"raw": "'''bye'''",
+"lang": "en"
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "cond_header",
+"raw": "'''Asked about guild''' : ",
+"lang": "en"
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "dialogue",
+"raw": "He winks at you. \"The guild is behind you, as long as you keep our secret.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "cond_header",
+"raw": "'''Didn't ask about guild''' : ",
+"lang": "en"
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "dialogue",
+"raw": "\"Ta ta for now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "cond_header",
+"raw": "'''Asked about guild''' : ",
+"lang": "en"
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "dialogue",
+"raw": "\"<Last Input>? It seems to me I knew something about that, but I'm having trouble with my remembering.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "cond_header",
+"raw": "'''Didn't ask about guild''' : ",
+"lang": "en"
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "narration",
+"raw": "He leans even closer, transfixing you with his gaze.",
+"lang": "en"
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

@@ -1,0 +1,667 @@
+{
+"page": "Max",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_018.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Max=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a swarthy blacksmith.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Hey, it'sa the Avatar. Hello again.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Hey, and a good <Time of Day> to you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"What'sa you wanta nexta?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "kw_header",
+"raw": "'''buy''' : ",
+"lang": "en",
+"keywords": [
+"buy"
+]
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"Do you wanta weapons or armor?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''weap,armo''' : ",
+"lang": "en",
+"keywords": [
+"weap",
+"armo"
+]
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "cond_header",
+"raw": "'''Shop closed''' : ",
+"lang": "en"
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"You to my shopa when shesa open!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "cond_header",
+"raw": "'''Shop open''' : ",
+"lang": "en"
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"Awhich a you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "dialogue",
+"raw": "\"Awhicha one adese?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"That <Item Name>, she'sa costa # agold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"Interested, <Character Name>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "choice",
+"raw": "'''yes, full'''-\"But she'sa be making thee too heavy, <Character Name>!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "choice",
+"raw": "'''yes'''-\"Hey, at'sa good!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "narration",
+"raw": "After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.",
+"lang": "en"
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "choice",
+"raw": "'''yes, no gold'''-\"But she'sa costing too much for you, <Character Name>!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "choice",
+"raw": "'''no'''-",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "kw_header",
+"raw": "'''sell''' : ",
+"lang": "en",
+"keywords": [
+"sell"
+]
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "cond_header",
+"raw": "'''Shop closed''' : ",
+"lang": "en"
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "dialogue",
+"raw": "\"You to my shopa when shesa open!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "cond_header",
+"raw": "'''Have nothing to sell''' : ",
+"lang": "en"
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"Hey, atsa real shame, but anone of you hasa anything I'ma needing.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "cond_header",
+"raw": "'''Have something to sell''' : ",
+"lang": "en"
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"Aye, <Character Name> has asomething ofa interesta...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"Awhich of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"Awhicha one adese?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"Will you take # gold for that <Item Name>, <Character Name>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "choice",
+"raw": "'''no, Avatar'''-\"Perhapsa some other atime athen.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "choice",
+"raw": "'''no, party member'''-\"Perhaps asomethinga else athen?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "choice",
+"raw": "'''yes'''-\"She'sa done!\" <NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "cond_header",
+"raw": "'''No character/Item selected''' : ",
+"lang": "en"
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"Achanged your aminda, eh?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Whassamattayu, you blind or somethin'?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"I makea de swords and stuff, what's it alook like I'ma doin' here?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "\"You gotta somethin' to sell oda somethin' you wanna buy?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"I'ma nameda Max.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"Goodbyea to you. Come abacka soon, ah?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"Hey, my hearing, she's notsa so good. What you say?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

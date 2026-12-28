@@ -1,0 +1,1248 @@
+{
+"page": "Julia",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_67.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Julia'''<br><br>'''줄리아'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a sturdy woman with calloused hands and a loud manner.",
+"lang": "en"
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "cond_header",
+"raw": "'''In party''' : ",
+"lang": "en"
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"Aye, and wha' can ye be askin' of me?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "dialogue",
+"raw": "\"Sure an' I don't think I can be helpin' ya with this!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "cond_header",
+"raw": "'''If told to leave''' : ",
+"lang": "en"
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"Aye, so the great Avatar deigns to return, does he?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"Well, what does her lady/his lord ship want now?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"Well, then the rumors are true!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"'Tis well and good that ye have returned to our land, Avatar!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"Well met, Avatar. §An' what can I be doin' for ye this <Time of Day>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "cond_header",
+"raw": "'''Subsequent times''' : ",
+"lang": "en"
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"Sure and you're goin' daft, <Gender>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"I be named Julia, same as the last time we met!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "cond_header",
+"raw": "'''Initial time''' : ",
+"lang": "en"
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"Named Julia I am, <Gender>, and pleased to meet ye.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"Instruments I make, the finest in the land.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "cond_header",
+"raw": "'''In party''' : ",
+"lang": "en"
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"For now, though, I'm followin' ye, and glad to do it!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "cond_header",
+"raw": "'''Not in party''' : ",
+"lang": "en"
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"Not to be immodest, but I'm respected by all the Guild!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"Ach, but give it all up I would for a life of adventure like your own...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''guil''' : ",
+"lang": "en",
+"keywords": [
+"guil"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"If ye would like to be a member too, go talk to Selganor.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "kw_header",
+"raw": "'''selg''' : ",
+"lang": "en",
+"keywords": [
+"selg"
+]
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"He's the guildmaster.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "kw_header",
+"raw": "'''pan,pipe''' : ",
+"lang": "en",
+"keywords": [
+"pan",
+"pipe"
+]
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"Sent you to me they did? Aye, I can believe that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"Now the panpipes are a tricky instrument.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"You gotta have the finest wood.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"If you want to learn how to make pipes, you'll need to bring a yew board.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"But it must be freshly cut!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "kw_header",
+"raw": "'''yew,boar''' : ",
+"lang": "en",
+"keywords": [
+"yew",
+"boar"
+]
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Do ye have a fine yew board for me this <Time of Day>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "choice",
+"raw": "'''yes, no board'''-\"Well where is it? I canna see any board on ye!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "choice",
+"raw": "'''yes'''-\"Ach, aye, and good wood it is, too. A fine set of pipes this will make!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "narration",
+"raw": "Julia sets the wood down on a bench and starts carving.",
+"lang": "en"
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "narration",
+"raw": "As you watch, the rough board slowly turns into smooth wood rods.",
+"lang": "en"
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "narration",
+"raw": "Then she hollows out each rod and pegs them all together.",
+"lang": "en"
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "narration",
+"raw": "Lastly, she notches each tube and cuts them all to the proper lengths.",
+"lang": "en"
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"An' there it is, <Gender>, a set of panpipes fit for any bard in the land!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "narration",
+"raw": "She hands you the finished pipes.",
+"lang": "en"
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "choice",
+"raw": "'''no'''-\"No? What are ye, daft? I canna be makin' pipes without wood!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "kw_header",
+"raw": "'''fres,cut''' : ",
+"lang": "en",
+"keywords": [
+"fres",
+"cut"
+]
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "\"Go to Yew where they grow the best wood in Britannia.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"Buy a freshly-cut yew log and take it to a sawmill.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"Have 'em cut it into a board, and bring it back here.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"Then I'll show ye how panpipes are made!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "kw_header",
+"raw": "'''life,adve''' : ",
+"lang": "en",
+"keywords": [
+"life",
+"adve"
+]
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"Aye, I'd join you if ye wish.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "kw_header",
+"raw": "'''join''' : ",
+"lang": "en",
+"keywords": [
+"join"
+]
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"Join ye? Me?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "cond_header",
+"raw": "'''If told to leave''' : ",
+"lang": "en"
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"Aye, and be dumped off in the middle of nowhere again?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"Not likely! Find some other sap to do your bidding!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "cond_header",
+"raw": "'''First time''' : ",
+"lang": "en"
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "dialogue",
+"raw": "\"Aye, gladly! Let's be on our way.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "cond_header",
+"raw": "'''Party full''' : ",
+"lang": "en"
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "dialogue",
+"raw": "\"Ach, I can tell that you say that to everyone ye meet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "dialogue",
+"raw": "\"Ask me again when you haven't as many companions.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "cond_header",
+"raw": "'''In party''' : ",
+"lang": "en"
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "dialogue",
+"raw": "\"What are ye, daft? If I join ye, where are we gonna go?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "cond_header",
+"raw": "'''In boat''' : ",
+"lang": "en"
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "\"Nay, <Gender>. Ask me when we're ashore.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "cond_header",
+"raw": "'''In party''' : ",
+"lang": "en"
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"I'm already in your band!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"Though now I'm not so sure I want to be led by a crazy person...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "narration",
+"raw": "'''leav'''",
+"lang": "en"
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "cond_header",
+"raw": "'''Not in psrty''' : ",
+"lang": "en"
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"Leave! Nay, 'tis my house. You do the leavin'!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "cond_header",
+"raw": "'''In boat''' : ",
+"lang": "en"
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "dialogue",
+"raw": "\"Leave?! And jump overboard?!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "dialogue",
+"raw": "\"Ach, I get it. You're makin' a wee joke!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "cond_header",
+"raw": "'''In party''' : ",
+"lang": "en"
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "dialogue",
+"raw": "\"What? Oh, I suppose a craftsman isn't warrior enough to suit her lady/his lord ship's tastes!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "dialogue",
+"raw": "\"Well, that's fine and dandy with me!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "dialogue",
+"raw": "\"A good <Time of Day> and a good bye to the lot of ye!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"I'm tired of carrying all this junk anyway!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "cond_header",
+"raw": "'''In party''' : ",
+"lang": "en"
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "dialogue",
+"raw": "\"Aye, enough chatting. On with our quest!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "cond_header",
+"raw": "'''Not in party''' : ",
+"lang": "en"
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "dialogue",
+"raw": "\"May fortune follow ye on thy way!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "cond_header",
+"raw": "'''If told to leave''' : ",
+"lang": "en"
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "dialogue",
+"raw": "\"Ach, aye! I wouldna want to hinder her lady/his lord ship's journey!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 199,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 202,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 203,
+"kind": "cond_header",
+"raw": "'''In party''' : ",
+"lang": "en"
+},
+{
+"n": 204,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 205,
+"kind": "dialogue",
+"raw": "\"Are ye daft? Why would I know anything about <Last Input>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 206,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 207,
+"kind": "narration",
+"raw": "''Not in party''' : ",
+"lang": "en"
+},
+{
+"n": 208,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 209,
+"kind": "dialogue",
+"raw": "\"Nay, <Gender>, I know nothing about <Last Input>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 212,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

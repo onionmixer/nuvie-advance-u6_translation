@@ -1,0 +1,295 @@
+[[image:t_140.jpg]]
+
+
+=='''Wanda'''<br><br>'''완다'''==
+
+
+
+===Introduction===
+
+a gypsy wench with a voluptuous figure.
+
+몸매가 풍만한 집시 여인이다.
+
+
+
+===대화===
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"Hello, wench. How goes it?"
+
+"안녕, 아가씨. 어떻게 지내?"
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"Well, hello handsome! Looking for a little... relaxation?"
+
+"어머, 안녕, 미남! 살짝... 쉬어 갈 데를 찾는 거야?"
+
+'''yes'''-"Well this is the place!"
+
+'''예'''-"그럼 제대로 찾아왔어!"
+
+'''no'''-"Ha! You must be afraid of what your mother might think."
+
+'''아니오'''-"하! 엄마가 뭐라고 할까 봐 겁나는 모양이네."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"They call me '@<span style="color:red">Wick</span>ed <span style="color:red">Wand</span>a,' <Character Name>"
+
+"다들 날 '@<span style="color:blue">악녀</span> <span style="color:blue">완다</span>'라고 불러, <Character Name>"
+
+
+'''wick,wand''' : 
+
+'''악녀,완다''' :
+
+"If we can find someplace private, I'll gladly show you how I got my nickname..."
+
+"어디 은밀한 데를 찾으면, 내가 어쩌다 그런 별명을 얻었는지 기꺼이 보여 줄게..."
+
+
+'''plac,rela,find,priv,show,nick,pay,swee,sale'''
+
+'''장소,휴식,찾기,은밀,보여,별명,지불,달콤,판매'''
+
+"Hmm, sounds like I've piqued your interest..."
+
+"흠, 내가 구미를 당기게 한 모양이네..."
+
+"Why madam/sirrah, are you trying to insinuate something?"
+
+"어머, 마님/나리, 지금 뭔가 넌지시 말하려는 거야?"
+
+She breaks into a fit of giggles.
+
+그녀가 까르르 웃음을 터뜨린다.
+
+
+'''sex,screw,boff,suck,head,lay,roll,hay,kink,make''' : 
+
+'''섹스,잠자리''' :
+
+'''If already had sex''' : 
+
+'''이미 잠자리를 가졌다면''' :
+
+"Again, so soon? Nay, come back <span style="color:red">late</span>r, when I've had a little <span style="color:red">time</span> to <span style="color:red">rest</span>."
+
+"벌써 또? 안 돼, <span style="color:blue">나중</span>에 다시 와. 내가 <span style="color:blue">휴식</span>할 <span style="color:blue">시간</span>을 좀 갖고 나서."
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"I don't get many lady customers... but why not? You're sure this is what you want?
+
+"숙녀 손님은 많지 않은데... 뭐, 안 될 거 없지. 정말 이걸 원하는 거 맞아?
+
+'''male/female''' : 
+
+'''남자/여자''' :
+
+"I've a cot in my wagon... 15 gold's the price--and I don't haggle! Interested, <Character Name>?"
+
+"내 마차에 간이침대가 있어... 값은 금화 15냥이고, 흥정은 안 해! 생각 있어, <Character Name>?"
+
+
+'''If in party''' : 
+
+'''일행이 있다면''' :
+
+<Character Name> speaks. "I don't think we have <span style="color:red">time</span> for this..."
+
+<Character Name>가 말한다. "우리에게 이럴 <span style="color:blue">시간</span>은 없는 것 같습니다만..."
+
+'''If solo''' : 
+
+'''혼자라면''' :
+
+A voice in the back of your head asks, "Do you really have <span style="color:red">time</span> for this?"
+
+머릿속 한구석에서 어떤 목소리가 묻는다. "정말 이럴 <span style="color:blue">시간</span>이 있나?"
+
+
+"Come on, <Character Name>. Cross my palm with 15 gold and I'll show you a good <span style="color:red">time</span>. Okay?"
+
+"자, 어서, <Character Name>. 내 손에 금화 15냥만 쥐여 주면 끝내주는 <span style="color:blue">시간</span>을 보내게 해 줄게. 어때?"
+
+'''no'''-"Fine! Come back when you get permission from your mother!"
+
+'''아니오'''-"됐어! 엄마한테 허락받거든 다시 와!"
+
+'''yes, but no gold'''-"Hey, I don't give credit! No pay, no play, capish?"
+
+'''예, 그러나 금화가 없다면'''-"이봐, 난 외상은 안 줘! 돈 없으면 재미도 없어, 알아들어?"
+
+'''yes'''-Taking you by the hand, the gyspy wench leads you off to her wagon.
+
+'''예'''-집시 여인이 당신의 손을 잡고 자기 마차로 데려간다.
+
+After a <span style="color:red">time</span>, you return to your comrades.
+
+얼마간 <span style="color:blue">시간</span>이 지난 뒤, 당신은 동료들에게 돌아온다.
+
+
+'''If in party''' : 
+
+'''일행이 있다면''' :
+
+"That's a fine way to be carrying on when all of Britannia is in danger!"
+
+"온 브리타니아가 위험에 빠진 판에 참 잘하는 짓입니다!"
+
+"When our quest is complete, then there will be <span style="color:red">time</span> enough for wenching!"
+
+"우리 탐험이 끝나면, 그때는 계집질할 <span style="color:blue">시간</span>이 얼마든지 있을 겁니다!"
+
+"Nothing's wrong with a little fun. There's plenty of <span style="color:red">time</span>... as long as there's plenty of gold!"
+
+"재미 좀 보는 게 뭐가 나빠. <span style="color:blue">시간</span>은 넉넉해... 금화만 넉넉하다면!"
+
+'''If solo''' : 
+
+'''혼자라면''' :
+
+You try to ignore the nagging voice in the back of your mind that keeps saying, "You shouldn't have wasted <span style="color:red">time</span> like that."
+
+당신은 "그렇게 <span style="color:blue">시간</span>을 낭비해서는 안 됐어."라고 자꾸만 되뇌는 머릿속 한구석의 끈질긴 목소리를 애써 무시한다.
+
+
+'''map''' : 
+
+'''지도''' :
+
+We don't have... Oh, wait, there was something!"
+
+우린 그런 거 없... 아, 잠깐, 뭔가 있었어!"
+
+"<span style="color:red">Artu</span>ros, he, uh, found a <span style="color:red">map</span> last time we were up at <span style="color:red">Empa</span>th <span style="color:red">Abbe</span>y."
+
+"<span style="color:blue">아르투로스</span>, 그 양반이, 어, 지난번에 우리가 <span style="color:blue">엠퍼스</span> <span style="color:blue">수도원</span>에 올라갔을 때 <span style="color:blue">지도</span>를 하나 찾았어."
+
+
+'''artu''' : 
+
+'''아르투로스''' :
+
+"He'll tell your <span style="color:red">fort</span>une for you, Character Name>. Just ask him!"
+
+"그 양반이 당신 <span style="color:blue">운세</span>를 봐 줄 거야, Character Name>. 그냥 부탁해 봐!"
+
+
+'''fort''' : 
+
+'''운세''' :
+
+"That's right."
+
+"맞아."
+
+
+'''empa,abbe''' : 
+
+'''엠퍼스,수도원''' :
+
+"I don't care much for them. They're all too stuck up."
+
+"난 거기 사람들 별로야. 죄다 너무 콧대가 높거든."
+
+
+'''silv,tabl''' : 
+
+'''은,서판''' :
+
+"<span style="color:red">Andr</span>eas has a <span style="color:red">silv</span>er <span style="color:red">tabl</span>et you could ask him about."
+
+"<span style="color:blue">안드레아스</span>가 <span style="color:blue">은</span> <span style="color:blue">서판</span>을 갖고 있으니까 그 애한테 물어보면 돼."
+
+"But I have something much sweeter for sale..."
+
+"하지만 난 훨씬 더 달콤한 걸 팔고 있는데..."
+
+
+'''andr''' : 
+
+'''안드레아스''' :
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"He could show you a real good <span style="color:red">time</span>, honey!"
+
+"그 애라면 자기한테 아주 끝내주는 <span style="color:blue">시간</span>을 보내게 해 줄 거야!"
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"He's in the same line of work as I am--but I think I'm more your type!"
+
+"그 애도 나랑 같은 일을 해. 하지만 당신 취향은 내 쪽일걸!"
+
+
+'''late,time,rest''' : 
+
+'''나중,시간,휴식''' :
+
+"'Tis tiring work, you know."
+
+"고된 일이거든, 알잖아."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If had sex''' : 
+
+'''잠자리를 가졌다면''' :
+
+"'Twas a business doing pleasure with you... I hope you come again soon!"
+
+"즐거움을 나눈 좋은 거래였어... 조만간 또 오길 바랄게!"
+
+'''If female, no sex''' : 
+
+'''여자이고 잠자리를 갖지 않았다면''' :
+
+"See you around... And if you meet anyone tall, dark and handsome, send 'em my way!"
+
+"또 봐... 그리고 키 크고 까무잡잡한 미남을 만나거든 나한테 보내 줘!"
+
+'''If male, no sex''' : 
+
+'''남자이고 잠자리를 갖지 않았다면''' :
+
+"If you ever decide you need a break from adventuring, come find me again."
+
+"모험하다가 쉬고 싶어지거든, 날 다시 찾아와."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Why concern yourself with that, <Character Name>?"
+
+"그런 건 뭐 하러 신경 써, <Character Name>?"
+
+"Surely you can think of something more pleasant..."
+
+"분명 더 즐거운 얘깃거리가 생각날 텐데..."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,250 @@
+[[image:t_114.jpg]]
+
+
+=='''Leonna'''<br><br>'''레오나'''==
+
+
+
+===Introduction===
+
+a smartly dressed woman. Her smile has a delightful subtlety to it.
+
+맵시 있게 차려입은 여자다. 그 미소에는 사람을 끄는 은근한 멋이 있다.
+
+
+
+===대화===
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"Yes, <Avatar Name>?"
+
+"네, <이름>?"
+
+'''If brawling''' : 
+
+'''난투 중이라면''' :
+
+You fail to get her attention in the midst of the brawl.
+
+난투가 한창이라 당신은 그녀의 주의를 끌지 못한다.
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+Her face lights up as she recognizes you. "Hello again, <Avatar Name>!"
+
+당신을 알아보자 그녀의 얼굴이 환해진다. "또 만났네요, <이름>!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Oh, you must be <Avatar Name>, the famous Avatar! 'Tis an honor to meet thee."
+
+"어머, <이름>, 그 유명한 아바타시군요! 만나 뵙게 되어 영광이에요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Leonna."
+
+"제 이름은 레오나예요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I used to <span style="color:red">capt</span>ain my own <span style="color:red">ship</span>."
+
+"예전에는 제 <span style="color:blue">배</span>의 <span style="color:blue">선장</span>이었어요."
+
+"But I fell on hard times, and now I <span style="color:red">sail</span> with <span style="color:red">Leod</span>on on the <span style="color:red">Hind</span>."
+
+"하지만 형편이 어려워져서, 지금은 <span style="color:blue">레오돈</span>과 함께 <span style="color:blue">암사슴</span> 호를 타고 <span style="color:blue">항해</span>해요."
+
+
+'''hind,ship,sail''' : 
+
+'''암사슴,배,항해''' :
+
+"A fine old vessel, the Golden <span style="color:red">Hind</span>."
+
+"훌륭하고 오래된 배예요, 황금 <span style="color:blue">암사슴</span> 호는."
+
+"Alas, I have <span style="color:red">litt</span>le to do while she's being <span style="color:red">repa</span>ired."
+
+"아쉽게도 배를 <span style="color:blue">수리</span>하는 동안에는 제가 할 일이 <span style="color:blue">거의</span> 없어요."
+
+
+'''litt,repa,join''' : 
+
+'''거의,수리,합류''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"I'd be glad to <span style="color:red">join</span> you--but I have already!"
+
+"기꺼이 <span style="color:blue">합류</span>하고 싶지만--이미 했잖아요!"
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Could I <span style="color:red">join</span> your party, perhaps?"
+
+"혹시 제가 당신 일행에 <span style="color:blue">합류</span>해도 될까요?"
+
+'''no'''-"Okay. I guess I'll just stay here for now."
+
+'''아니오'''-"알겠어요. 그럼 당분간은 그냥 여기 있을게요."
+
+'''yes, in boat'''-"Not while you're in that thing!"
+
+'''예, 배 위라면'''-"그런 걸 타고 있는 동안에는 안 돼요!"
+
+'''yes, party full'''-"You have enough traveling with you already."
+
+'''예, 일행이 다 찼다면'''-"함께 다니는 사람이 이미 충분하잖아요."
+
+"But if you ask one of them to <span style="color:red">leav</span>e first, I'd be happy to <span style="color:red">join</span> you."
+
+"하지만 먼저 그중 한 사람에게 <span style="color:blue">떠나</span> 달라고 하면, 기꺼이 <span style="color:blue">합류</span>할게요."
+
+'''yes'''-"Oh good! I bet we'll meet a lot of interesting men..."
+
+'''예'''-"잘됐네요! 분명 재미있는 남자들을 많이 만나게 되겠지요..."
+
+
+'''leav''' : 
+
+'''방출,떠나''' :
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"I'd have to <span style="color:red">join</span> you before I could <span style="color:red">leav</span>e, silly!"
+
+"먼저 <span style="color:blue">합류</span>를 해야 <span style="color:blue">떠나</span>든 말든 하지요, 엉뚱하기는!"
+
+'''In boat''' : 
+
+'''배 위라면''' :
+
+"Let's get our feet back on solid ground first, okay?"
+
+"우선 단단한 땅에 발부터 디디고요, 알았지요?"
+
+'''Leaves party''' : 
+
+'''일행을 떠난다면''' :
+
+"Okay. I'll go wait back at the Fallen Virgin."
+
+"알겠어요. 타락한 처녀 주점에 돌아가서 기다릴게요."
+
+"You're more likely to need this equipment than I am."
+
+"이 장비는 저보다 당신한테 더 필요할 거예요."
+
+She sets down everything she was carrying before walking off.
+
+그녀는 지니고 있던 것을 모두 내려놓고 걸어간다.
+
+
+'''leod''' : 
+
+'''레오돈''' :
+
+"There's none I'd rather <span style="color:red">ship</span> out with."
+
+"함께 <span style="color:blue">배</span>를 타고 나가고 싶은 사람으로는 그분만 한 이가 없어요."
+
+
+'''capt''' : 
+
+'''선장''' :
+
+'''If not at bar''' : 
+
+'''술집에 있지 않다면''' :
+
+"<span style="color:red">Capt</span>ain who? I know lots of <span style="color:red">Capt</span>ains..."
+
+"어느 <span style="color:blue">선장</span>이요? 제가 아는 <span style="color:blue">선장</span>이 한둘이 아니라서요..."
+
+'''If at bar''' : 
+
+'''술집에 있다면''' :
+
+When you say '<span style="color:red">Capt</span>ain,' all the pirates at the table turn to you expectantly.
+
+당신이 '<span style="color:blue">선장</span>'이라고 말하자, 탁자에 앉은 해적들이 모두 기대에 찬 얼굴로 당신을 돌아본다.
+
+When they realize you weren't talking to them, they return to their business.
+
+자기들에게 한 말이 아님을 알아차리자, 그들은 하던 일로 돌아간다.
+
+
+'''john''' : 
+
+'''존''' :
+
+"<span style="color:red">Capt</span>ain <span style="color:red">John</span> is a madman!"
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span>은 미친 사람이에요!"
+
+"He went down in Hythloth seeking a way to the other side of the world."
+
+"세상 반대편으로 가는 길을 찾겠다고 히슬로스로 내려갔어요."
+
+"Said he was going to kill as many <span style="color:red">garg</span>oyles as he could before they got him."
+
+"놈들한테 당하기 전에 <span style="color:blue">가고일</span>을 죽일 수 있는 만큼 죽이겠다고 했지요."
+
+'''If Captain Fox present''' : 
+
+'''폭스 선장이 곁에 있다면''' :
+
+"That's not true!" says <span style="color:red">Capt</span>ain Fox. "I can tell you what really happened."
+
+"그렇지 않소!" 폭스 <span style="color:blue">선장</span>이 말한다. "실제로 무슨 일이 있었는지는 내가 말해 줄 수 있소."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"Please, let's not talk about them."
+
+"제발, 그들 얘기는 하지 말아요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Talk to you later."
+
+"나중에 또 얘기해요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+I can't help you with that."
+
+그건 도와 드릴 수 없어요."
+
+
+[[Category:Ultima6Translation]]

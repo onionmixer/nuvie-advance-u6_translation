@@ -1,0 +1,327 @@
+[[image:t_113.jpg]]
+
+
+=='''Leodon'''<br><br>'''레오돈'''==
+
+
+
+===Introduction===
+
+a woman with a slightly seaworn look, but delicate hands.
+
+바닷바람에 조금 거칠어진 듯하지만 손은 섬세한 여자다.
+
+
+
+===대화===
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"Yes, <Avatar Name>?"
+
+"무슨 일이오, <이름>?"
+
+'''If brawling''' : 
+
+'''난투 중이라면''' :
+
+"Not now, <Gender>!" She ducks a punch. "I'm busy!"
+
+"지금은 안 되오, <성별>!" 그녀가 몸을 숙여 주먹을 피한다. "바쁘오!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"A good <Time of Day> to you, <Gender>. Come, have a seat and talk with us a while."
+
+"좋은 <시간>이오, <성별>. 자, 앉아서 우리와 잠시 이야기나 나눕시다."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm <span style="color:red">Capt</span>ain Leodon."
+
+"나는 레오돈 <span style="color:blue">선장</span>이오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm <span style="color:red">capt</span>ain of the <span style="color:red">Gold</span>en <span style="color:red">Hind</span>."
+
+"나는 <span style="color:blue">황금</span> <span style="color:blue">암사슴</span> 호의 <span style="color:blue">선장</span>이오."
+
+"She's the <span style="color:red">fine</span>st <span style="color:red">ship</span> I've ever had the <span style="color:red">plea</span>sure of <span style="color:red">sail</span>ing 'cross the <span style="color:red">brin</span>y <span style="color:red">deep</span>."
+
+"<span style="color:blue">소금</span>기 어린 <span style="color:blue">깊</span>은 물을 건너 <span style="color:blue">항해</span>하는 <span style="color:blue">기쁨</span>을 누려 본 <span style="color:blue">배</span> 가운데 가장 <span style="color:blue">훌륭</span>한 배라오."
+
+
+'''fine,ship,sail,brin,deep,gold,hind,plea''' : 
+
+'''훌륭,배,항해,소금,깊,황금,암사슴,기쁨''' :
+
+"<span style="color:red">Life</span> on the <span style="color:red">sea</span> is the only <span style="color:red">life</span> for me."
+
+"<span style="color:blue">바다</span> 위의 <span style="color:blue">삶</span>만이 내게 맞는 <span style="color:blue">삶</span>이오."
+
+"Alas, the <span style="color:red">Hind</span> <span style="color:red">need</span>s <span style="color:red">seri</span>ous <span style="color:red">repa</span>irs just now."
+
+"아쉽게도 <span style="color:blue">암사슴</span> 호는 지금 <span style="color:blue">대대</span>적인 <span style="color:blue">수리</span>가 <span style="color:blue">필요</span>하오."
+
+
+'''need,seri,repa''' : 
+
+'''필요,대대,수리''' :
+
+"Yes, I must keep myself <span style="color:red">occu</span>pied on <span style="color:red">land</span>, meantime."
+
+"그렇소, 그동안 나는 <span style="color:blue">뭍</span>에서 <span style="color:blue">소일</span>거리를 찾아야 하오."
+
+"Perhaps I could <span style="color:red">join</span> thy <span style="color:red">part</span>y for a time."
+
+"한동안 그대의 <span style="color:blue">일행</span>에 <span style="color:blue">합류</span>해도 좋을 듯하오."
+
+
+'''occu,land,join,part''' : 
+
+'''소일,뭍,합류,일행''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"I'd be glad to <span style="color:red">join</span> you--but I have already!"
+
+"기꺼이 <span style="color:blue">합류</span>하겠소--한데 이미 했잖소!"
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"The <span style="color:red">Gold</span>en <span style="color:red">Hind</span> won't be <span style="color:red">repa</span>ired for months, at the soonest."
+
+"<span style="color:blue">황금</span> <span style="color:blue">암사슴</span> 호는 빨라도 몇 달은 지나야 <span style="color:blue">수리</span>가 끝날 것이오."
+
+"Traveling with you would likely prove interesting."
+
+"그대와 함께 다니면 꽤 흥미로울 것 같소."
+
+"Would you like me to come along?"
+
+"내가 따라가기를 바라오?"
+
+'''no'''-"Okay. I'll be here if you change your mind."
+
+'''아니오'''-"알겠소. 마음이 바뀌면 나는 여기 있겠소."
+
+'''yes, in boat'''-"Not while you're in that thing!"
+
+'''예, 배 위라면'''-"그런 걸 타고 있는 동안에는 안 되오!"
+
+'''yes, party full'''-"You have enough travelling with you already."
+
+'''예, 일행이 다 찼다면'''-"함께 다니는 사람이 이미 충분하잖소."
+
+"But if you ask one of them to <span style="color:red">leav</span>e first, I'd be happy to <span style="color:red">join</span> you."
+
+"하지만 그중 한 사람에게 먼저 <span style="color:blue">떠나</span> 달라고 하면, 기꺼이 <span style="color:blue">합류</span>하겠소."
+
+'''yes, joins party'''-"Very well. This should make a nice change from my usual routine."
+
+'''예, 일행에 합류한다면'''-"좋소. 늘 하던 일에서 벗어나 기분 전환이 되겠소."
+
+"You might ask <span style="color:red">Leon</span>na if she would like to <span style="color:red">join</span> us as well."
+
+"<span style="color:blue">레오나</span>에게도 우리와 <span style="color:blue">합류</span>하고 싶은지 물어보면 좋을 것이오."
+
+
+'''leav''' : 
+
+'''방출,떠나''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"I'd have to <span style="color:red">join</span> you before I could <span style="color:red">leav</span>e, silly!"
+
+"먼저 <span style="color:blue">합류</span>를 해야 <span style="color:blue">떠나</span>든 말든 하지 않겠소, 싱겁기는!"
+
+'''If in boat''' : 
+
+'''배 위라면''' :
+
+"Let's get our feet back on solid ground first, okay?"
+
+"우선 단단한 땅에 발부터 디딥시다, 알겠소?"
+
+'''If leaves''' : 
+
+'''떠난다면''' :
+
+"Okay. I think I'll head back to the Fallen Virgin, then."
+
+"알겠소. 그럼 나는 타락한 처녀 주점으로 돌아가겠소."
+
+"Here's all the equipment I was carrying, if you <span style="color:red">need</span> it."
+
+"내가 지니고 있던 장비는 여기 다 있으니, <span style="color:blue">필요</span>하면 쓰시오."
+
+
+'''life,sea''' : 
+
+'''삶,바다''' :
+
+"Ah, the <span style="color:red">sea</span>. 'Tis as <span style="color:red">vast</span> as a <span style="color:red">thou</span>sand <span style="color:red">drea</span>ms."
+
+"아, <span style="color:blue">바다</span>. <span style="color:blue">천</span> 개의 <span style="color:blue">꿈</span>만큼이나 <span style="color:blue">드넓</span>다오."
+
+
+'''vast,thou,drea''' : 
+
+'''드넓,천,꿈''' :
+
+"Indeed."
+
+"그렇소."
+
+
+'''capt''' : 
+
+'''선장''' :
+
+'''If not at bar''' : 
+
+'''술집에 있지 않다면''' :
+
+"You wouldn't be talking about <span style="color:red">Capt</span>ain <span style="color:red">John</span>, would you?"
+
+"설마 <span style="color:blue">존</span> <span style="color:blue">선장</span> 얘기를 하려는 것이오?"
+
+'''If at bar''' : 
+
+'''술집에 있다면''' :
+
+"When you say '<span style="color:red">Capt</span>ain,' all the pirates at the table turn to you expectantly.
+
+"당신이 '<span style="color:blue">선장</span>'이라고 말하자, 탁자에 앉은 해적들이 모두 기대에 찬 얼굴로 당신을 돌아본다.
+
+When they realize you weren't talking to them, they return to their business.
+
+자기들에게 한 말이 아님을 알아차리자, 그들은 하던 일로 돌아간다.
+
+
+'''leon''' : 
+
+'''레오나''' :
+
+"Aye, <span style="color:red">Leon</span>na is the best first mate I've ever had."
+
+"그렇소, <span style="color:blue">레오나</span>는 내가 겪어 본 최고의 일등항해사요."
+
+'''Leonna present''' : 
+
+'''레오나가 곁에 있다면''' :
+
+<span style="color:red">Leon</span>na blushes and looks away, embarassed.
+
+<span style="color:blue">레오나</span>가 얼굴을 붉히며 겸연쩍은 듯 시선을 돌린다.
+
+"Comes from being a <span style="color:red">capt</span>ain once herself, you know."
+
+"한때는 본인도 <span style="color:blue">선장</span>이었던 덕분이라오."
+
+
+'''john''' : 
+
+'''존''' :
+
+"That scallawag?"
+
+"그 불한당 말이오?"
+
+"He went down to the other side of the world to <span style="color:red">join</span> up with the <span style="color:red">garg</span>oyles, the dirty traitor..."
+
+"<span style="color:blue">가고일</span>들에게 <span style="color:blue">합류</span>하겠다고 세상 반대편으로 내려갔소, 그 더러운 배신자가..."
+
+'''If Captain Elad present''' : 
+
+'''엘라드 선장이 곁에 있다면''' :
+
+The tea-drinker interrupts. "No, no, you've got it all wrong!"
+
+차를 마시던 사내가 끼어든다. "아니, 아니야, 전부 잘못 알고 있어!"
+
+"I can tell you the truth about <span style="color:red">Capt</span>ain <span style="color:red">John</span>!"
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span>에 관한 진실은 내가 말해 줄 수 있어!"
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"<span style="color:red">Vile</span> <span style="color:red">crea</span>tures, they are."
+
+"<span style="color:blue">흉악</span>한 <span style="color:blue">생물</span>들이오, 그놈들은."
+
+"One of them attacked  my <span style="color:red">ship</span> once. He flew off with a <span style="color:red">ham</span> before anyone could stop him."
+
+"한번은 그놈들 하나가 내 <span style="color:blue">배</span>를 습격했소. 누가 말릴 새도 없이 <span style="color:blue">햄</span> 하나를 들고 날아가 버렸소."
+
+
+'''vile,crea,ham''' : 
+
+'''흉악,생물,햄''' :
+
+"Yes, he stole my <span style="color:red">ham</span>, and I <span style="color:red">dine</span>d on <span style="color:red">bisc</span>uits that night."
+
+"그렇소, 그놈이 내 <span style="color:blue">햄</span>을 훔쳐 가는 바람에 그날 밤 나는 <span style="color:blue">비스킷</span>으로 <span style="color:blue">저녁</span>을 때웠소."
+
+
+'''dine,bisc''' : 
+
+'''저녁,비스킷''' :
+
+"That's right."
+
+"그렇다오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"Back to our quest, eh <Gender>?"
+
+"다시 우리 탐험으로 돌아가는 것이오, <성별>?"
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Drop by again next time you're in town."
+
+"다음에 이 마을에 오거든 또 들르시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와줄 수 없소."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,1192 @@
+{
+"page": "Bonn",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_142.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Bonn=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a short, barefooted crazy man.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"At last! I knew you'd come to steal my shoes someday! But I was too smart for you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"You see, I HAVE NO SHOES!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"A clever ploy, pretending to be friendly...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"But if I told you my name was Bonn, then you could work foul magic to destroy my mind...\"*",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"I'll not fall for your tricks!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "kw_header",
+"raw": "'''bonn''' : ",
+"lang": "en",
+"keywords": [
+"bonn"
+]
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "dialogue",
+"raw": "\"Who told you that? Alas, I am undone! I must flee!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "kw_header",
+"raw": "'''job,desp''' : ",
+"lang": "en",
+"keywords": [
+"job",
+"desp"
+]
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"I have no job, nor shoes, nor any such thing.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"But I've learned from my misfortune, learned never to trust anyone, let alone to love.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "kw_header",
+"raw": "'''stea,shoe''' : ",
+"lang": "en",
+"keywords": [
+"stea",
+"shoe"
+]
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"I threw my shoes into the sea when I saw you coming!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "kw_header",
+"raw": "'''lear,trus,misf''' : ",
+"lang": "en",
+"keywords": [
+"lear",
+"trus",
+"misf"
+]
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"I trusted Hawkins once, and it led to nothing but despair.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "kw_header",
+"raw": "'''hawk''' : ",
+"lang": "en",
+"keywords": [
+"hawk"
+]
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"Oh how I envy him his peaceful sleep!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "kw_header",
+"raw": "'''live,deat,envy,peac,slee,luck,kill,die''' : ",
+"lang": "en",
+"keywords": [
+"live",
+"deat",
+"envy",
+"peac",
+"slee",
+"luck",
+"kill",
+"die"
+]
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"Death's embrace is the only true comfort a man can find in this world.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "kw_header",
+"raw": "'''embr,comf''' : ",
+"lang": "en",
+"keywords": [
+"embr",
+"comf"
+]
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"A good chair is worth a thousand bumberchutes.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "kw_header",
+"raw": "'''bumb''' : ",
+"lang": "en",
+"keywords": [
+"bumb"
+]
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "dialogue",
+"raw": "\"Who told you about those? It's supposed to be a secret!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "kw_header",
+"raw": "'''worl''' : ",
+"lang": "en",
+"keywords": [
+"worl"
+]
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"Flat as a pancake, and twice as tasty!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "kw_header",
+"raw": "'''love''' : ",
+"lang": "en",
+"keywords": [
+"love"
+]
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"Love is a slippery sled that flips over and pins you to the slope.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "dialogue",
+"raw": "\"And then, at night, the ice weasels come.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "kw_header",
+"raw": "'''nigh,ice,weas''' : ",
+"lang": "en",
+"keywords": [
+"nigh",
+"ice",
+"weas"
+]
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"If you're lucky, they'll kill you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "kw_header",
+"raw": "'''bee,head''' : ",
+"lang": "en",
+"keywords": [
+"bee",
+"head"
+]
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"The buzzing, they're always buzzing in my head.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "kw_header",
+"raw": "'''mad,craz''' : ",
+"lang": "en",
+"keywords": [
+"mad",
+"craz"
+]
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"I can help you! I'm the only sane one left.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "kw_header",
+"raw": "'''only,sane,left''' : ",
+"lang": "en",
+"keywords": [
+"only",
+"sane",
+"left"
+]
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"All the others LOST THEIR SHOES!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "kw_header",
+"raw": "'''help''' : ",
+"lang": "en",
+"keywords": [
+"help"
+]
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"Go to the Shrine of Honesty, and stand just to the east of it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "dialogue",
+"raw": "\"Take 3 steps north, 2 steps west, 5 steps south, and 4 steps east.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"Then eat some grapes, and all will become clear to you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "kw_header",
+"raw": "'''shri,hone,clea,grap''' : ",
+"lang": "en",
+"keywords": [
+"shri",
+"hone",
+"clea",
+"grap"
+]
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "dialogue",
+"raw": "\"Mark my words!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "kw_header",
+"raw": "'''map''' : ",
+"lang": "en",
+"keywords": [
+"map"
+]
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "A strange light comes into his eyes. \"The map? The secret treasure map?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "\"I still have it, right here in my house. Do you want it?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "choice",
+"raw": "'''no'''-\"Good! You can't have it anyway!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "choice",
+"raw": "'''yes'''-\"Too bad! I've hidden it well, and it will go to my grave with me!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"I'll die all the better for still having it!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "kw_header",
+"raw": "'''hous,grav''' : ",
+"lang": "en",
+"keywords": [
+"hous",
+"grav"
+]
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "dialogue",
+"raw": "\"I lived on the sea, and I'll die not far from it. Then my basement can be my tomb.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "kw_header",
+"raw": "'''base,tomb''' : ",
+"lang": "en",
+"keywords": [
+"base",
+"tomb"
+]
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "dialogue",
+"raw": "\"Too well hidden for the likes of you to find!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "kw_header",
+"raw": "'''sea''' : ",
+"lang": "en",
+"keywords": [
+"sea"
+]
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"My shoes will be very happy there, dancing with the fishies!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "kw_header",
+"raw": "'''danc,fish''' : ",
+"lang": "en",
+"keywords": [
+"danc",
+"fish"
+]
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "dialogue",
+"raw": "\"They'll dance a waltz, I doubt it not!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "kw_header",
+"raw": "'''walt''' : ",
+"lang": "en",
+"keywords": [
+"walt"
+]
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"He begins laughing hysterically.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"Farewell, sweet enemy. I love you more than my own death!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "kw_header",
+"raw": "'''secr''' : ",
+"lang": "en",
+"keywords": [
+"secr"
+]
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "dialogue",
+"raw": "\"You're not one of us!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "kw_header",
+"raw": "'''us''' : ",
+"lang": "en",
+"keywords": [
+"us"
+]
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"We know who we are...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "kw_header",
+"raw": "'''we''' : ",
+"lang": "en",
+"keywords": [
+"we"
+]
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "dialogue",
+"raw": "\"Me and the others.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "kw_header",
+"raw": "'''othe''' : ",
+"lang": "en",
+"keywords": [
+"othe"
+]
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "dialogue",
+"raw": "\"By the time you find out, it will be too late!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "kw_header",
+"raw": "'''time,find,out,late''' : ",
+"lang": "en",
+"keywords": [
+"time",
+"find",
+"out",
+"late"
+]
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"I won't tell you because...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "dialogue",
+"raw": "\"Sometimes the bees in my head almost drive me mad!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

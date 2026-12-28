@@ -1,0 +1,398 @@
+[[image:t_64.jpg]]
+
+
+=='''Selganor'''<br><br>'''셀가노르'''==
+
+
+
+===Introduction===
+
+a slender, graceful man tuning a lute.
+
+류트를 조율하고 있는 호리호리하고 우아한 남자다.
+
+
+
+===대화명===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Oh, hello. Maybe you can help me with something."
+
+"아, 안녕하세요. 어쩌면 당신이 뭘 좀 도와줄 수 있겠군요."
+
+"My nephew is studying alchemy, and he needs to know this."
+
+"제 조카가 연금술을 공부하고 있는데, 이걸 알아야 하거든요."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello. There's something I need to ask you, what was it..."
+
+"안녕하세요. 당신에게 물어봐야 할 게 있는데, 뭐였더라..."
+
+"Oh, yes, now I remember!"
+
+"아, 그래요, 이제 생각났어요!"
+
+'''Questions''' : 
+
+'''질문''' :
+
+"What kind of fork should mandrake roots be prepared with?"
+
+"맨드레이크 뿌리는 어떤 포크로 손질해야 하지요?"
+
+"What part of the nightshade mushroom is used in spellcasting?"
+
+"밤그늘 버섯은 어느 부분이 주문 시전에 쓰이지요?"
+
+"Where does sulfurous ash come from?"
+
+"유황 재는 어디에서 나오지요?"
+
+"What are black pearls used for?"
+
+"흑진주는 무엇에 쓰이지요?"
+
+'''Incorrect answer''' : 
+
+'''틀린 답이라면''' :
+
+"No, that doesn't sound right. If only I had a Compendium to look it up in..."
+
+"아니, 그건 맞는 것 같지 않네요. 찾아볼 일람만 있었어도..."
+
+'''Correct answer''' : 
+
+'''맞는 답이라면''' :
+
+"Thanks! Now what can I do for you?"
+
+"고마워요! 자, 그럼 제가 뭘 도와드릴까요?"
+
+'''bye''' : 
+
+'''작별''' :
+
+"Hmmmm... I wish I knew the answer to that question..."
+
+"흐으음... 그 질문의 답을 알면 좋으련만..."
+
+He turns away from you absent-mindedly.
+
+그는 딴생각에 잠긴 채 당신에게서 돌아선다.
+
+
+'''If answer quetion''' : 
+
+'''질문에 답했다면''' :
+
+"Hail and welcome, <Avatar Name>!"
+
+"어서 와요, 환영해요, <이름>!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is <span style="color:red">Selg</span>anor. 'Tis a name with a long <span style="color:red">hist</span>ory..."
+
+"제 이름은 <span style="color:blue">셀가노르</span>예요. 긴 <span style="color:blue">내력</span>이 있는 이름이지요..."
+
+"But you have the look of one with more <span style="color:red">impo</span>rtant <span style="color:red">busi</span>ness."
+
+"하지만 당신은 더 <span style="color:blue">중요</span>한 <span style="color:blue">용무</span>가 있는 얼굴이군요."
+
+
+'''selg,hist''' : 
+
+'''셀가노르,내력''' :
+
+"It means '<span style="color:red">seek</span>er of the <span style="color:red">crys</span>tal'. Perhaps I'll tell you more some other time."
+
+"'<span style="color:blue">수정</span>의 <span style="color:blue">탐색</span>자'라는 뜻이에요. 자세한 건 언제 다음에 이야기해 드리지요."
+
+
+'''seek,crys''' : 
+
+'''탐색,수정''' :
+
+"That's quite a <span style="color:red">tale</span>."
+
+"그건 꽤 긴 <span style="color:blue">이야기</span>랍니다."
+
+
+'''tale''' : 
+
+'''이야기''' :
+
+"Indeed."
+
+"정말이에요."
+
+
+'''impo,busi''' : 
+
+'''중요,용무''' :
+
+"Perhaps you're interested in <span style="color:red">join</span>ing the <span style="color:red">guil</span>d."
+
+"어쩌면 <span style="color:blue">조합</span>에 <span style="color:blue">가입</span>하는 데 관심이 있을지도 모르겠군요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am the <span style="color:red">guil</span>dmaster of <span style="color:red">arti</span>sans."
+
+"저는 <span style="color:blue">장인</span>들의 <span style="color:blue">조합</span>장이에요."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+'''Have rune''' : 
+
+'''룬을 가지고 있다면''' :
+
+"I already <span style="color:red">loan</span>ed you the <span style="color:red">rune</span>."
+
+"<span style="color:blue">룬</span>은 이미 <span style="color:blue">빌려</span> 드렸잖아요."
+
+'''Don't have rune''' : 
+
+'''룬을 가지고 있지 않다면''' :
+
+"I'd be glad to <span style="color:red">loan</span> you the <span style="color:red">rune</span>, but only <span style="color:red">memb</span>ers of the <span style="color:red">guil</span>d are allowed to handle it."
+
+"<span style="color:blue">룬</span>이야 기꺼이 <span style="color:blue">빌려</span> 드리고 싶지만, <span style="color:blue">조합</span> <span style="color:blue">회원</span>만 그것을 다룰 수 있게 되어 있어요."
+
+
+'''loan,memb,guil,arti,join''' : 
+
+'''빌려,회원,조합,장인,가입''' :
+
+'''Already member''' : 
+
+'''이미 회원이라면''' :
+
+"Wait a minute... You're already a <span style="color:red">memb</span>er of the <span style="color:red">guil</span>d!"
+
+"잠깐만요... 당신은 이미 <span style="color:blue">조합</span> <span style="color:blue">회원</span>이잖아요!"
+
+'''Not a member''' : 
+
+'''회원이 아니라면''' :
+
+"If you want to <span style="color:red">join</span> the <span style="color:red">guil</span>d, you need to do two things."
+
+"<span style="color:blue">조합</span>에 <span style="color:blue">가입</span>하고 싶다면 두 가지를 해야 해요."
+
+"First, you need to make a set of <span style="color:red">pan</span>pipes. <span style="color:red">Juli</span>a can teach you how to that."
+
+"먼저, <span style="color:blue">팬파이프</span> 한 벌을 만들어야 해요. 만드는 법은 <span style="color:blue">줄리아</span>가 가르쳐 줄 수 있어요."
+
+"You also need to commit '<span style="color:red">Ston</span>es' to memory. 'Tis a simple tune - ask <span style="color:red">Gwen</span>no to play it for thee."
+
+"그리고 '<span style="color:blue">스톤즈</span>'를 외워야 해요. 간단한 곡이에요 - <span style="color:blue">그웨노</span>에게 연주해 달라고 부탁해 봐요."
+
+
+'''pan,pipe,ston''' : 
+
+'''팬파이프,파이프,스톤즈''' :
+
+'''If joined guild''' : 
+
+'''조합에 가입했다면''' :
+
+"You should play your <span style="color:red">pan</span>pipes often - 'twill lighten your step on the long road ahead."
+
+"<span style="color:blue">팬파이프</span>를 자주 불어요 - 앞으로의 먼 길에 발걸음을 가볍게 해 줄 거예요."
+
+'''If not joined guild''' : 
+
+'''조합에 가입하지 않았다면''' :
+
+"Have you made a set of <span style="color:red">pan</span>pipes?"
+
+"<span style="color:blue">팬파이프</span> 한 벌은 만들었나요?"
+
+'''no'''-"Oh. Well, <span style="color:red">Juli</span>a can show you how if you need help."
+
+'''아니오'''-"아. 그럼, 도움이 필요하면 <span style="color:blue">줄리아</span>가 방법을 보여 줄 수 있어요."
+
+'''yes, no pipes'''-"But I don't see any!"
+
+'''예, 파이프가 없다면'''-"하지만 하나도 안 보이는걸요!"
+
+'''yes, have pipes'''-He inspects the <span style="color:red">pipe</span>s. "Very good, very good indeed."
+
+'''예, 파이프가 있다면'''-그가 <span style="color:blue">파이프</span>를 살펴본다. "아주 좋아요, 정말 아주 좋아요."
+
+"Now tell me the sequence of notes in '<span style="color:red">Ston</span>es' and I'll induct you into the <span style="color:red">guil</span>d."
+
+"자, 이제 '<span style="color:blue">스톤즈</span>'의 음 순서를 말해 봐요. 그러면 <span style="color:blue">조합</span>에 받아들이겠어요."
+
+"Numeric notation will be fine."
+
+"숫자 표기법으로 말하면 돼요."
+
+'''678987,8767653''' : 
+
+'''678987,8767653''' :
+
+"Excellent!" He strums a chord on his <span style="color:red">lute</span>, then taps you lightly once on each shoulder with it.
+
+"훌륭해요!" 그가 <span style="color:blue">류트</span>로 화음을 한 번 퉁기고는, 그것으로 당신의 양어깨를 한 번씩 가볍게 두드린다.
+
+"You are now a full <span style="color:red">memb</span>er of the <span style="color:red">guil</span>d of <span style="color:red">arti</span>sans."
+
+"이제 당신은 <span style="color:blue">장인</span> <span style="color:blue">조합</span>의 정식 <span style="color:blue">회원</span>이에요."
+
+He reaches into a belt-pouch, takes out the <span style="color:red">Rune</span> of Sacrifice, and hands it to you.
+
+그가 허리춤의 주머니에 손을 넣어 희생의 <span style="color:blue">룬</span>을 꺼내 당신에게 건넨다.
+
+"I'm sure you'll be needing this in your travels."
+
+"여행길에 틀림없이 이게 필요할 거예요."
+
+"I know you'll find some solution to this gargoyle problem."
+
+"당신이라면 이 가고일 문제의 해결책을 찾아낼 거라 믿어요."
+
+'''other''' : 
+
+'''그 외''' :
+
+"No, I'm afraid that's not it. <span style="color:red">Gwen</span>no can help you learn the notes."
+
+"아니, 아쉽지만 그게 아니에요. 음을 익히는 건 <span style="color:blue">그웨노</span>가 도와줄 수 있어요."
+
+
+'''juli''' : 
+
+'''줄리아''' :
+
+'''If Julia in party''' : 
+
+'''줄리아가 일행에 있다면''' :
+
+"Yes, ask her about it."
+
+"그래요, 그녀에게 물어봐요."
+
+'''Don't have panpipes''' : 
+
+'''팬파이프가 없다면''' :
+
+"She made my <span style="color:red">lute</span> - and most of our other <span style="color:red">inst</span>ruments as well."
+
+"그녀가 제 <span style="color:blue">류트</span>를 만들었어요 - 우리의 다른 <span style="color:blue">악기</span>도 대부분 만들었고요."
+
+"She lives just across the road, next door to Lady <span style="color:red">Isab</span>ella."
+
+"바로 길 건너편, 레이디 <span style="color:blue">이사벨라</span>의 옆집에 살아요."
+
+
+'''isab''' : 
+
+'''이사벨라''' :
+
+"She's the mayor."
+
+"시장이에요."
+
+
+'''gwen''' : 
+
+'''그웨노''' :
+
+"I know she's around here somewhere..."
+
+"이 근처 어딘가에 있을 텐데..."
+
+'''If Gwenno in party''' : 
+
+'''그웨노가 일행에 있다면''' :
+
+"I'm right here, <span style="color:red">Selg</span>anor!"
+
+"저 바로 여기 있어요, <span style="color:blue">셀가노르</span>!"
+
+"Ah, I knew you'd be somewhere close by."
+
+"아, 가까운 데 있을 줄 알았어요."
+
+
+'''lute,inst''' : 
+
+'''류트,악기''' :
+
+"I prefer stringed <span style="color:red">inst</span>ruments. They make such lovely sounds."
+
+"저는 현<span style="color:blue">악기</span>가 좋아요. 참 아름다운 소리를 내거든요."
+
+
+'''ball''' : 
+
+'''열기구''' :
+
+"Oh, are you looking for the man who invented the <span style="color:red">ball</span>oon?" He stares upward, stroking his chin pensively.
+
+"아, <span style="color:blue">열기구</span>를 발명한 사람을 찾고 있나요?" 그가 생각에 잠겨 턱을 쓰다듬으며 위를 쳐다본다.
+
+"Ah yes, now I remember. He <span style="color:red">flew</span> to <span style="color:red">Sute</span>k's <span style="color:red">cast</span>le."
+
+"아, 그래요, 이제 생각났어요. 그는 <span style="color:blue">수텍</span>의 <span style="color:blue">성</span>으로 <span style="color:blue">날아</span>갔어요."
+
+"Said something about a big job he had to do there."
+
+"거기서 해야 할 큰일이 있다던가 그랬어요."
+
+
+'''sute,cast,flew''' : 
+
+'''수텍,성,날아''' :
+
+"<span style="color:red">Sute</span>k lives on an <span style="color:red">isla</span>nd, far to the south."
+
+"<span style="color:blue">수텍</span>은 남쪽 멀리 있는 <span style="color:blue">섬</span>에 살아요."
+
+
+'''isla''' : 
+
+'''섬''' :
+
+"It's east of Serpent's Hold."
+
+"서펜트 홀드 동쪽에 있어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"It was nice talking to you."
+
+"이야기 나눠서 즐거웠어요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I don't think I can help you there."
+
+"그건 제가 도와드릴 수 없을 것 같네요."
+
+
+[[Category:Ultima6Translation]]

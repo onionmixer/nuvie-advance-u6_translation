@@ -1,0 +1,926 @@
+{
+"page": "Mole",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_178.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Mole=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a coarse looking individual, digging in the dirt with his bare hands.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"Hello. If I be speaking with ye, I'd best not be digging at the same time.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "cond_header",
+"raw": "'''If have corpse''' : ",
+"lang": "en"
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"Now, now. You can't be bringing bodies out here without no reservations.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"Go see me master Glen about having a funeral first.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "cond_header",
+"raw": "'''Spoke to Glen first''' : ",
+"lang": "en"
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "narration",
+"raw": "You tell him what Glen said.",
+"lang": "en"
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "dialogue",
+"raw": "\"Wants 'is graves dug, does he? Well, you can tell old zombie-face I'd do a lot better if I had a shovel!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "cond_header",
+"raw": "'''First time speaking to Glen''' : ",
+"lang": "en"
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "narration",
+"raw": "Mole listens, a bit impatiently.",
+"lang": "en"
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"He gave me a shovel, all right - cheapest shovel I ever saw in all my years in the business!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"Tell 'im it broke the third day I tried usin' it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "cond_header",
+"raw": "'''Second time speaking to Glen''' : ",
+"lang": "en"
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"I'd have been glad to get a new shovel! Believe me, I knows how to pick out a good one, too.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"But how'm I supposed to pay for it, you just ask him that!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "cond_header",
+"raw": "'''Third time speaking to Glen''' : ",
+"lang": "en"
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"Aye, maybe there'd 'ave been extra for shovel and such in my pay, if the old skinflint had ever remembered to pay me!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "cond_header",
+"raw": "'''Fourth time speaking to Glen''' : ",
+"lang": "en"
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"Old penny pincher says he's going to pay me?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"I'll believe it when I have the coins in me hand.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"I be Mole.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''dig,fath''' : ",
+"lang": "en",
+"keywords": [
+"dig",
+"fath"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"Digging's been in me family for generations.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "kw_header",
+"raw": "'''grav''' : ",
+"lang": "en",
+"keywords": [
+"grav"
+]
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"If you take away enough dirt, a grave's what's left.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"After they has a funeral, I puts all the dirt back again.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "kw_header",
+"raw": "'''fune''' : ",
+"lang": "en",
+"keywords": [
+"fune"
+]
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"Funerals aren't me trade. I know plenty about dirt, though.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "kw_header",
+"raw": "'''dirt''' : ",
+"lang": "en",
+"keywords": [
+"dirt"
+]
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"I knows all the different kinds of dirt by heart.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "kw_header",
+"raw": "'''diff,kind,hear''' : ",
+"lang": "en",
+"keywords": [
+"diff",
+"kind",
+"hear"
+]
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "\"Learned 'em from me father.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "kw_header",
+"raw": "'''trad,job''' : ",
+"lang": "en",
+"keywords": [
+"trad",
+"job"
+]
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "I dig graves for me master, Glen.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "kw_header",
+"raw": "'''give''' : ",
+"lang": "en",
+"keywords": [
+"give"
+]
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"What 'ave you got I could want? All I needs in me life is a good shovel.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "kw_header",
+"raw": "'''shov''' : ",
+"lang": "en",
+"keywords": [
+"shov"
+]
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"'Tis the tool of me trade.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "kw_header",
+"raw": "'''tool''' : ",
+"lang": "en",
+"keywords": [
+"tool"
+]
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"Me father said a good shovel is more important than a good @wife.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "kw_header",
+"raw": "'''wife''' : ",
+"lang": "en",
+"keywords": [
+"wife"
+]
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "dialogue",
+"raw": "That's what you look for after you've got a good shovel.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "kw_header",
+"raw": "'''mast,glen''' : ",
+"lang": "en",
+"keywords": [
+"mast",
+"glen"
+]
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"I'll not speak with 'im, the way he treats me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "\"But if you sees him, tell him I could dig these graves better if I had a shovel!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "cond_header",
+"raw": "'''If have shovel''' : ",
+"lang": "en"
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "dialogue",
+"raw": "\"He's a strange one... Nobody knows what he keeps in that back room of 'is.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "dialogue",
+"raw": "Oh, going away, are ye? Let me know when ye return, so I'll know 'tis time to speak with ye again.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "narration",
+"raw": "He returns to his digging.",
+"lang": "en"
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "dialogue",
+"raw": "\"I think ye'd best ask someone smarter than me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "cond_header",
+"raw": "'''If Avatar has shovel''' : ",
+"lang": "en"
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"Oh, ye've brought a shovel with ye! Is it for me?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "choice",
+"raw": "'''no'''-\"Too bad. I really need one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "choice",
+"raw": "'''yes'''-\"Thank ye very much! And 'tis not even my birthday!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "dialogue",
+"raw": "\"Let me tell you this - keep an eye on old Glen.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "dialogue",
+"raw": "\"They say not all of the bodies end up where they're supposed to...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"You know, 'e was supposed to have paid me for a new shovel, and then you wouldn't have 'ad to go to so much trouble.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

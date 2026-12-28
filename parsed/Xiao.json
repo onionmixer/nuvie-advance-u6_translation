@@ -1,0 +1,1163 @@
+{
+"page": "Xiao",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_036.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Xiao=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a wise, scholarly woman.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"Good <Time of Day>, Avatar. For what purpose hast thou come?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "kw_header",
+"raw": "'''buy,reag''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"reag"
+]
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "cond_header",
+"raw": "'''If shop closed''' : ",
+"lang": "en"
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"My shop is closed right now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "cond_header",
+"raw": "'''Shop open''' : ",
+"lang": "en"
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"Which of these?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "<Reagent Name> costs # per portion.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"How many dost thou want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "narration",
+"raw": "Rudyom hands <Character Name> the <Item Name>.",
+"lang": "en"
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "cond_header",
+"raw": "'''Inventory sort of full''' : ",
+"lang": "en"
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"Thou cannot carry that much!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"I'll give thee #; thou dost not need the rest.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "cond_header",
+"raw": "'''Inventory full''' : ",
+"lang": "en"
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"Thou cannot carry any <Item Name>!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "cond_header",
+"raw": "'''Short on gold''' : ",
+"lang": "en"
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"Thou cannot afford that much!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"I'll give thee #; thou cannot have the rest.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "cond_header",
+"raw": "'''No gold''' : ",
+"lang": "en"
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"Thou cannot afford any <Item Name>!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "kw_header",
+"raw": "'''lear,spel''' : ",
+"lang": "en",
+"keywords": [
+"lear",
+"spel"
+]
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "cond_header",
+"raw": "'''Buying spell without spellbook''' : ",
+"lang": "en"
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"But thou hast not a spellbook!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "cond_header",
+"raw": "'''Buying spell and no group member has spellbook''' : ",
+"lang": "en"
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"But none of you has a spellbook!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "cond_header",
+"raw": "'''If have spellbook''' : ",
+"lang": "en"
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"In which Circle does <Character Name> wish to study?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "cond_header",
+"raw": "'''If don't answer 1 - 8''' : ",
+"lang": "en"
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"As everybody knows, there are only eight circles.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "cond_header",
+"raw": "'''If no spell in that circle''' : ",
+"lang": "en"
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"I have no spells of that circle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "cond_header",
+"raw": "'''If character can't cast spell level''' : ",
+"lang": "en"
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"I sense that <Character Name> is only ready for the # Circle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "dialogue",
+"raw": "\"But such matters are not my concern...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Perhaps <Character Name> is not ready for this circle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"That spell costs # gold. Interested?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "choice",
+"raw": "'''yes'''-Rudyom hands <Character Name> a piece of rune-covered parchment.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "choice",
+"raw": "'''yes, no gold'''-<Character Name> lacks the # gold required.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "kw_header",
+"raw": "'''book''' : ",
+"lang": "en",
+"keywords": [
+"book"
+]
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "cond_header",
+"raw": "'''If not in shop''' : ",
+"lang": "en"
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"My shop is closed right now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "cond_header",
+"raw": "'''If shop open''' : ",
+"lang": "en"
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "cond_header",
+"raw": "'''If inventory full''' : ",
+"lang": "en"
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"But thou cannot carry a spellbook!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "cond_header",
+"raw": "'''Buying spellbook''' : ",
+"lang": "en"
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"A spellbook costs 60 gold pieces. Interested?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "choice",
+"raw": "'''no'''-\"Perhaps one of thy friends then.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "choice",
+"raw": "'''ye, no gold'''-\"But thou cannot afford a spellbook!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "dialogue",
+"raw": "\"I am Xiao.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "dialogue",
+"raw": "\"I serve on the Council of Wizards.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "dialogue",
+"raw": "\"I also teach spells and sell magical reagents.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "kw_header",
+"raw": "'''secr,wisp''' : ",
+"lang": "en",
+"keywords": [
+"secr",
+"wisp"
+]
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "dialogue",
+"raw": "\"Their secret is far more powerful than anything I might teach thee.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "kw_header",
+"raw": "'''powe''' : ",
+"lang": "en",
+"keywords": [
+"powe"
+]
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"Truly, it would be terrible if the wrong person were to learn it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"Only we of the Council of Wizards know the secret.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"But, since thou art the Avatar, surely it is safe for thee to learn it as well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "kw_header",
+"raw": "'''avat''' : ",
+"lang": "en",
+"keywords": [
+"avat"
+]
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "dialogue",
+"raw": "\"Your example inspires us all.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "kw_header",
+"raw": "'''serv,coun,wiza''' : ",
+"lang": "en",
+"keywords": [
+"serv",
+"coun",
+"wiza"
+]
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "dialogue",
+"raw": "\"'Tis our task to keep the forces of magic in balance throughout the land.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "dialogue",
+"raw": "\"We also do what we can to promote the eight virtues.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "kw_header",
+"raw": "'''prom,virt''' : ",
+"lang": "en",
+"keywords": [
+"prom",
+"virt"
+]
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "dialogue",
+"raw": "\"We created the shrines, many years ago.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "kw_header",
+"raw": "'''shri''' : ",
+"lang": "en",
+"keywords": [
+"shri"
+]
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "dialogue",
+"raw": "\"Thariand can tell thee more.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "kw_header",
+"raw": "'''thar''' : ",
+"lang": "en",
+"keywords": [
+"thar"
+]
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"He is the librarian at the Lycaeum.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "kw_header",
+"raw": "'''libr,lyca''' : ",
+"lang": "en",
+"keywords": [
+"libr",
+"lyca"
+]
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "dialogue",
+"raw": "\"Surely you know where the Lycaeum is.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "kw_header",
+"raw": "'''forc,magi,bala''' : ",
+"lang": "en",
+"keywords": [
+"forc",
+"magi",
+"bala"
+]
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "dialogue",
+"raw": "\"Not an easy task.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "dialogue",
+"raw": "\"Thou art always welcome here, Avatar.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 195,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

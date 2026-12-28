@@ -1,0 +1,466 @@
+[[image:t_164.jpg]]
+
+
+=='''Beh Lem'''<br><br>'''베 렘'''==
+
+
+
+===Introduction===
+
+a small, light-skinned gargoyle.
+
+몸집이 작고 피부색이 옅은 가고일이다.
+
+
+
+===대화===
+
+'''Subsequent visits, learned Gargish''' : 
+
+'''이후 방문시, 가고일어를 배웠다면''' :
+
+"To ask how I can help, mighty <Avatar Name>," Beh Lem asks.
+
+"어떻게 도울 수 있을지 물음, 위대한 <이름>." 베 렘이 묻는다.
+
+
+'''Initial greeting, not learned Gargish''' : 
+
+'''첫 인사, 가고일어를 배우지 않았다면''' :
+
+The gargoyle greets you enthusiastically, but you can't understand him!
+
+가고일이 열렬히 인사를 건네지만, 당신은 그의 말을 알아들을 수 없다!
+
+Seeing your confusion, he switches to the <span style="color:red">huma</span>n <span style="color:red">lang</span>uage. It's obviously a strain for him.
+
+당신이 어리둥절해하자 그는 <span style="color:blue">인간</span>의 <span style="color:blue">말</span>로 바꿔 말한다. 무척 힘겨워하는 기색이 역력하다.
+
+"Hello. I <span style="color:red">litt</span>le <span style="color:red">huma</span>n <span style="color:red">spea</span>k."
+
+"안녕. 나 <span style="color:blue">인간</span> <span style="color:blue">말</span> <span style="color:blue">조금</span> 함."
+
+<Character Name> speaks. "<Avatar Name>, let's away from here."
+
+<Character Name>가 말한다. "<이름>, 이만 여길 떠납시다."
+
+"There's naught of use this creature can tell us. Agreed?"
+
+"이 녀석한테서 쓸 만한 얘기는 못 들을 겁니다. 그렇지요?"
+
+'''yes'''-The confused gargoyle waves good-bye.
+
+'''예'''-어리둥절한 가고일이 손을 흔들어 작별한다.
+
+'''no'''-"As you wish, <Gender>."
+
+'''아니오'''-"뜻대로 하시지요, <성별>."
+
+
+'''john,capt''' : 
+
+'''존,선장''' :
+
+"<span style="color:red">Capt</span>ain <span style="color:red">John</span> <span style="color:red">frie</span>nd. He come here. I wait here."
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span> <span style="color:blue">친구</span>. 그 여기 옴. 나 여기 기다림."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"No name. I Beh Lem."
+
+"이름 없음. 나 베 렘."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I wait here. <span style="color:red">Capt</span>ain <span style="color:red">John</span> come."
+
+"나 여기 기다림. <span style="color:blue">존</span> <span style="color:blue">선장</span> 옴."
+
+
+'''spea,huma,litt,lang,read''' : 
+
+'''말,인간,조금,읽기''' :
+
+<span style="color:red">Capt</span>ain <span style="color:red">John</span> teach I <span style="color:red">huma</span>n <span style="color:red">spea</span>k," the gargoyle says haltingly.
+
+<span style="color:blue">존</span> <span style="color:blue">선장</span> 나 <span style="color:blue">인간</span> <span style="color:blue">말</span> 가르침," 가고일이 더듬더듬 말한다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+The confused gargoyle waves good-bye.
+
+어리둥절한 가고일이 손을 흔들어 작별한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+The gargoyle shrugs.
+
+가고일이 어깨를 으쓱한다.
+
+
+'''If learned Gargish''' : 
+
+'''가고일어를 배웠다면''' :
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"To greet you, <span style="color:red">huma</span>n. To recognize you as the <span style="color:red">Fals</span>e <span style="color:red">Prop</span>het!"
+
+"<span style="color:blue">인간</span>이여, 인사함. 그대가 <span style="color:blue">거짓</span> <span style="color:blue">예언자</span>임을 알아봄!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Good <Time of Day>, my <span style="color:red">frie</span>nd. 
+
+"좋은 <시간>, 나의 <span style="color:blue">친구</span>.
+
+To have met <span style="color:red">Valk</span>adesh yet?"
+
+<span style="color:blue">발카데시</span>를 이미 만났는지 물음."
+
+'''yes'''-"Good! To know that he very much wanted to <span style="color:red">spea</span>k with you."
+
+'''예'''-"좋음! 그가 그대와 몹시 <span style="color:blue">말</span>을 나누고 싶어 했음을 알아 두기를."
+
+'''no'''-"Oh." The little gargoyle seems saddened.
+
+'''아니오'''-"아." 어린 가고일이 풀이 죽는다.
+
+ 
+'''capt,john,frie''' : 
+
+'''선장,존,친구''' :
+
+"To know <span style="color:red">Capt</span>ain <span style="color:red">John</span>! To help him and <span style="color:red">Valk</span>edesh in their work," the youngster says proudly.
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span>을 앎! 그와 <span style="color:blue">발카데시</span>의 일을 도움." 어린 가고일이 자랑스럽게 말한다.
+
+
+'''true''' : 
+
+'''참된''' :
+
+"To not receive a <span style="color:red">true</span> name until I have <span style="color:red">prov</span>ed myself <span style="color:red">wort</span>hy."
+
+"스스로 <span style="color:blue">자격</span>을 <span style="color:blue">증명</span>하기 전에는 <span style="color:blue">참된</span> 이름을 받지 못함."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be called Beh Lem, which means 'just one.' To have not yet received a <span style="color:red">true</span> name."
+
+"베 렘이라 불림. '오직 하나'라는 뜻임. 아직 <span style="color:blue">참된</span> 이름을 받지 못함."
+
+
+'''wort,prov''' : 
+
+'''자격,증명''' :
+
+"To not deserve a name yet. But to get one someday, just like my <span style="color:red">fath</span>er <span style="color:red">Valk</span>adesh!"
+
+"아직 이름을 받을 자격이 없음. 하지만 언젠가는 받을 것임, 나의 <span style="color:blue">아버지</span> <span style="color:blue">발카데시</span>처럼!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"To be here to help you, noble <Avatar Name>."
+
+"그대를 돕기 위해 여기 있음, 고귀한 <이름>."
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"To be here to wait for <span style="color:red">Capt</span>ain <span style="color:red">John</span>."
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span>을 기다리기 위해 여기 있음."
+
+
+'''fath,scho,valk''' : 
+
+'''아버지,학자,발카데시''' :
+
+"To very much respect <span style="color:red">Valk</span>adesh my <span style="color:red">fath</span>er."
+
+"나의 <span style="color:blue">아버지</span> <span style="color:blue">발카데시</span>를 무척 존경함."
+
+"To want to be a <span style="color:red">scho</span>lar someday just like him!"
+
+"언젠가 그처럼 <span style="color:blue">학자</span>가 되기를 바람!"
+
+
+'''dire''' : 
+
+'''길''' :
+
+"To ask what <span style="color:red">dire</span>ctions were unclear?"
+
+"어느 <span style="color:blue">길</span> 안내가 분명치 않았는지 물음."
+
+
+"To wish to meet <span style="color:red">Valk</span>adesh?"
+
+"<span style="color:blue">발카데시</span>를 만나고 싶은지 물음."
+
+'''If Beh Lem not in party''' : 
+
+'''베 렘이 일행 중에 없다면''' :
+
+"To go with you and <span style="color:red">guid</span>e you there!"
+
+"그대와 함께 가서 그곳까지 <span style="color:blue">안내</span>하겠음!"
+
+
+'''no'''-"Oh." The little gargoyle seems saddened.
+
+'''아니오'''-"아." 어린 가고일이 풀이 죽는다.
+
+'''yes'''-<br>"To wish <span style="color:red">dire</span>ctions to the <span style="color:red">hous</span>e of <span style="color:red">Valk</span>adesh?
+
+'''예'''-"<span style="color:blue">발카데시</span>의 <span style="color:blue">집</span>으로 가는 <span style="color:blue">길</span>을 알고 싶은지 물음.
+
+'''no'''-"Then to not understand you."
+
+'''아니오'''-"그렇다면 그대의 뜻을 이해하지 못함."
+
+"To go from the entrance to Hythloth westward, following the <span style="color:red">moun</span>tains."
+
+"히슬로스 입구에서 <span style="color:blue">산맥</span>을 따라 서쪽으로 감."
+
+"Then to turn north, at the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge."
+
+"그런 다음 <span style="color:blue">지식</span>의 <span style="color:blue">전당</span>에서 북쪽으로 돎."
+
+"To walk east along the <span style="color:red">moun</span>tains until you come to a narrow pass."
+
+"좁은 고갯길이 나올 때까지 <span style="color:blue">산맥</span>을 따라 동쪽으로 걸음."
+
+"To find the <span style="color:red">hous</span>e of <span style="color:red">Valk</span>adesh through the pass!"
+
+"그 고갯길을 지나면 <span style="color:blue">발카데시</span>의 <span style="color:blue">집</span>이 나옴!"
+
+"To see it at 40 degrees south, 65 degrees east by the sextant."
+
+"육분의로 재면 남위 40도, 동경 65도에 있음."
+
+"But to take care! To avoid the <span style="color:red">lava</span> <span style="color:red">pits</span> and the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge!"
+
+"하지만 조심하기를! <span style="color:blue">용암</span> <span style="color:blue">구덩이</span>와 <span style="color:blue">지식</span>의 <span style="color:blue">전당</span>은 피하기를!"
+
+"To understand these <span style="color:red">dire</span>ctions?"
+
+"이 <span style="color:blue">길</span> 안내를 이해했는지 물음."
+
+'''yes'''-"Good!"
+
+'''예'''-"좋음!"
+
+'''no'''-"To ask what was unclear?"
+
+'''아니오'''-"무엇이 분명치 않았는지 물음."
+
+
+'''join''' : 
+
+'''합류''' :
+
+'''If joins group''' : 
+
+'''일행에 합류한다면''' :
+
+The little gargoyle eagerly <span style="color:red">join</span>s your group.
+
+어린 가고일이 신이 나서 당신 일행에 <span style="color:blue">합류</span>한다.
+
+'''If party full''' : 
+
+'''일행이 다 찼다면''' :
+
+"To wish very much to <span style="color:red">join</span> you. But to not have enough room in your party for another."
+
+"그대와 <span style="color:blue">합류</span>하기를 몹시 바람. 하지만 그대의 일행에는 한 명 더 들어갈 자리가 없음."
+
+<Character Name> speaks. "<Avatar Name>, I'll return to the surface and let everyone know of our progress."
+
+<Character Name>가 말한다. "<이름>, 제가 지상으로 돌아가 우리의 진척을 모두에게 알리겠습니다."
+
+During your absence, <Character Name> decided to head for the surface, to inform Lord British of your progress.
+
+당신이 자리를 비운 사이, <Character Name>는 지상으로 올라가 로드 브리티시에게 당신의 진척을 알리기로 했다.
+
+
+'''sacr''' : 
+
+'''희생''' :
+
+"To not know much about that. But to be sure that <span style="color:red">Valk</span>adesh would know!"
+
+"그것에 대해서는 잘 모름. 하지만 <span style="color:blue">발카데시</span>라면 틀림없이 알 것임!"
+
+
+'''cont,dili,pass''' : 
+
+'''통제,근면,열정''' :
+
+"To be one of our <span style="color:red">guid</span>ing <span style="color:red">prin</span>ciples."
+
+"우리의 <span style="color:blue">길잡이</span>가 되는 <span style="color:blue">원리</span> 가운데 하나임."
+
+
+'''prin''' : 
+
+'''원리''' :
+
+"To be surprised that you don't know that!"
+
+"그대가 그것을 모르다니 놀람!"
+
+"To have three <span style="color:red">guid</span>ing <span style="color:red">prin</span>ciples - <span style="color:red">cont</span>rol, <span style="color:red">dili</span>gence, and <span style="color:red">pass</span>ion."
+
+"우리의 <span style="color:blue">길잡이</span>가 되는 <span style="color:blue">원리</span>는 셋임. <span style="color:blue">통제</span>, <span style="color:blue">근면</span>, 그리고 <span style="color:blue">열정</span>."
+
+"To be the basis of all gargoyle beliefs."
+
+"가고일의 모든 믿음의 바탕임."
+
+
+'''fals,prop''' : 
+
+'''거짓,예언자''' :
+
+"To be feared by everybody - everybody except me and <span style="color:red">Valk</span>adesh, my <span style="color:red">fath</span>er!"
+
+"모두가 두려워하는 이임. 나와 나의 <span style="color:blue">아버지</span> <span style="color:blue">발카데시</span>만 빼고 모두가!"
+
+
+'''guid''' : 
+
+'''안내,길잡이''' :
+
+
+'''leav''' : 
+
+'''방출,떠나''' :
+
+"To wish to stay with you!"
+
+"그대 곁에 머물기를 바람!"
+
+"To not <span style="color:red">leav</span>e until there is peace between our races!"
+
+"우리 두 종족 사이에 평화가 올 때까지는 <span style="color:blue">떠나</span>지 않겠음!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May (your/our) persistence and precision lead to success!"
+
+"(그대의/우리의) 끈기와 정밀함이 성공으로 이어지기를!"
+
+
+'''lava,pits''' : 
+
+'''용암,구덩이''' :
+
+"To be in danger from the <span style="color:red">lava</span>! To stay far away!"
+
+"<span style="color:blue">용암</span>은 위험함! 멀리 떨어져 있기를!"
+
+
+'''moun''' : 
+
+'''산맥''' :
+
+"To walk clockwise around the <span style="color:red">moun</span>tains from Hythloth to reach my <span style="color:red">fath</span>er's <span style="color:red">hous</span>e."
+
+"히슬로스에서 <span style="color:blue">산맥</span>을 시계 방향으로 돌아 걸으면 나의 <span style="color:blue">아버지</span>의 <span style="color:blue">집</span>에 닿음."
+
+
+'''hous''' : 
+
+'''집''' :
+
+"To find the <span style="color:red">hous</span>e of <span style="color:red">Valk</span>adesh my <span style="color:red">fath</span>er through the pass east of the @<span style="color:red">Hall</span>."
+
+"@<span style="color:blue">전당</span> 동쪽의 고갯길을 지나면 나의 <span style="color:blue">아버지</span> <span style="color:blue">발카데시</span>의 <span style="color:blue">집</span>이 나옴."
+
+
+'''hall,know''' : 
+
+'''전당,지식''' :
+
+"To find the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge to the south of the city."
+
+"<span style="color:blue">지식</span>의 <span style="color:blue">전당</span>은 도시 남쪽에 있음."
+
+'''If not spoken to Valkadesh''' : 
+
+'''발카데시와 대화하기 전이라면''' :
+
+"To avoid the <span style="color:red">Hall</span>! To talk to <span style="color:red">Valk</span>adesh first!"
+
+"<span style="color:blue">전당</span>은 피하기를! 먼저 <span style="color:blue">발카데시</span>와 이야기하기를!"
+
+
+'''all,ever''' : 
+
+'''모두,전부''' :
+
+'''Repeat directions''' : 
+
+'''길 안내를 반복한다''' :
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"To know nothing about that."
+
+"그것에 대해서는 아무것도 모름."
+
+"To be young. To think you should ask someone older."
+
+"나는 어림. 더 나이 든 이에게 묻는 것이 좋겠다고 생각함."
+
+"To truly wish I could help you with that."
+
+"그 일을 도울 수 있다면 정말 좋겠음."
+
+"To not understand what you mean by <Last Input>."
+
+"<입력>이 무슨 뜻인지 이해하지 못함."
+
+"To not have enough experience to answer that."
+
+"그 물음에 답할 만큼 경험이 많지 않음."
+
+
+[[Category:Ultima6Translation]]

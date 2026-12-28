@@ -1,0 +1,190 @@
+english	korean	note
+Britannia	브리타니아	기존
+Britain	브리튼	기존
+Yew	유	기존
+Minoc	미녹	기존(Iolo). Guard 의 '마이녹' 은 수정안
+Trinsic	트린식	기존
+Jhelom	젤롬	기존
+Moonglow	문글로우	기존
+Skara Brae	스카라브래	기존
+New Magincia	뉴 마진시아	기존
+Cove	코브	기존
+Paws	포즈	신규
+Buccaneer's Den	버커니어스 덴	신규
+Serpent's Hold	서펜트 홀드	신규
+Empath Abbey	엠퍼스 수도원	신규
+Lycaeum	리케움	기존
+Deep Forest	깊은 숲	기존
+Spiritwood	영혼숲	기존
+King's Way	왕의 길	기존
+Blue Boar Tavern	푸른 멧돼지 선술집	기존
+Conservatory	음악원	기존(Tholden). Anya 의 '음악 학교' 는 수정안
+Avatar	아바타	기존
+Lord British	로드 브리티시	기존
+gargoyle	가고일	기존
+Codex	경전	기존(Tholden)
+Compendium	일람	기존
+quest	탐험	기존
+rune	룬	기존
+mantra	만트라	기존
+shrine	성소	기존에 성소/사원 혼용. 표제 4곳과 Lord British 가 성소. 새 번역은 성소, 나머지는 수정안
+Temple of Singularity	단일성의 신전	신규
+virtue	미덕	기존
+Honesty	정직	기존
+Compassion	동정	기존
+Valor	용맹	기존
+Justice	정의	기존
+Sacrifice	희생	기존
+Honor	명예	기존
+Spirituality	영성	기존
+Humility	겸양	기존
+Control	통제	신규(가고일 원리)
+Passion	열정	신규
+Diligence	근면	신규
+Singularity	단일성	신규
+gold	금화	기존. 'N gold' = '금화 N냥'
+crowns	금화	기존(Anya)
+mage	마법사	기존
+bard	음유시인	기존
+jester	광대	기존
+tavern	선술집	기존
+wisp	도깨비불	기존
+Xorinia	조리니아	기존
+moongate	문게이트	신규
+moonstone	월석	신규
+Orb of the Moons	달의 오브	신규
+False Prophet	거짓 예언자	신규
+Gargish	가고일어	신규
+reagent	시약	신규
+spell	주문	기존
+Great Council	마법 평의회	기존(Nystul: council of mages)
+guild	조합	기존
+Artisan's Guild	장인 조합	기존 Iolo 의 '예술인 조합' 은 수정안
+dungeon	던전	기존
+underworld	지하세계	기존
+party	일행	기존
+lute	류트	기존
+harpsichord	하프시코드	기존
+Sir	경	기존(제프리 경)
+milord	나리	기존
+crossbow	십자궁	기존(Iolo). triple crossbow = 삼중 십자궁
+bolt (crossbow)	볼트	묶음 1~3 에서 석궁살·볼트·쇠뇌살로 갈린 것을 통일. 같은 쪽의 arrow(화살)와 구별되는 낱말이어야 함
+fletcher	화살 장인	신규
+Council of Wizards	마법 평의회	Great Council 과 같은 기관
+Codex of Ultimate Wisdom	궁극의 지혜의 경전	신규
+catacombs	지하 묘지	신규
+Vortex	소용돌이	신규
+Castle Britannia	브리타니아 성	신규
+Blue Bottle Tavern	푸른 병 선술집	문글로우
+Frasier's Folly	프레이저의 객기	술 이름
+Sword and Keg	검과 술통	젤롬 선술집. 따옴표 안 가게 이름으로
+Wayfarer's Inn	나그네 여관	브리튼
+Iolo's Bows	이올로의 활	브리튼 가게
+Royal Museum of Oddities	왕립 희귀품 박물관	브리튼
+Royal Orchard	왕실 과수원	브리튼
+Dagger Isle	단검 섬	신규
+Dry Land	메마른 땅	신규
+Bloody Plains	피의 평원	신규
+Brittany Bay	브리타니 만	신규
+Fens of the Dead	망자의 늪	신규
+Loch Lake	로크 호수	신규
+Hythloth	히슬로스	던전
+Hall of Knowledge	지식의 전당	가고일 땅
+Beyvin	베이빈	인명
+Starhelm	스타헬름	Stelnar 의 성
+Freitag	프라이타크	인명
+Zog	조그	인명
+Hawkin(s)	호킨스	해적 선장. Mariah 의 "Hawkin's tablet" 도 같은 사람
+Morpheus	모르페우스	신규
+Felucca	펠루카	달
+Trammel	트라멜	달
+Sosaria	소사리아	신규
+orrery	오러리	천체 모형
+sextant	육분의	신규
+The Book of Prophecies	예언의 책	신규
+silver tablet	은 서판	신규
+The Wizard of Oz	오즈의 마법사	신규
+spellbook	주문서	신규
+Circle (magic)	서클	제N서클
+resurrect	부활	신규
+cure	해독	치료사 메뉴(heal = 치료)
+healer	치료사	신규
+swamp boots	늪 장화	신규
+skiff	쪽배	신규
+deed	증서	신규
+shipwright	배 목수	신규
+mint	조폐소	신규
+gold nugget	금덩이	신규
+ale	맥주	기존(Anya)
+mead	벌꿀술	기존(Anya)
+rations	휴대식량	기존(Anya)
+cyclops	사이클롭스	신규
+headless	머리 없는 괴물	기존(Lord British)
+reaper	리퍼	신규
+ranger	레인저	신규
+his majesty	폐하	신규
+powder keg	화약통	신규
+provisioner	잡화상	신규
+glass sword	유리 검	신규
+ankh	앙크	신규
+daemon	악마	Sin'Vraal 을 가리킬 때
+karma	카르마	신규
+Wrong (dungeon)	롱	던전 이름. 말장난이면 원어 병기
+Old Magincia	옛 마진시아	신규
+Serpent's Spine	뱀의 등뼈	산맥
+Verity Isle	베리티 섬	신규
+Warrior's Stead	전사의 쉼터	젤롬 여관
+Slaughtered Lamb	도살된 어린양	유 선술집
+fighter	전사	신규
+balloon	열기구	balloonist = 열기구 조종사
+Hall of Justice	정의의 전당	유
+jailer	감옥지기	신규
+Woodroffe	우드로프	화가
+guildmaster	조합장	신규
+guild member	조합 회원	키워드 memb/guil 을 따로 표시할 때. 조건 머리말은 조합원
+Stones	스톤즈	노래. 기존(Iolo)
+panpipes	팬파이프	신규
+mandrake root	맨드레이크 뿌리	시약
+nightshade	밤그늘 버섯	시약
+sulfurous ash	유황 재	시약
+black pearl	흑진주	시약
+druid	드루이드	신규
+Enchant (spell)	마법 부여	주문 이름
+Blue Boar	푸른 멧돼지	브리튼 선술집
+armour	갑옷	가게 분류(무기/갑옷)
+Haunting Inn	귀신 들린 여관	스카라브래
+Iver's Rounding	아이버의 굽이	지명
+Tinker's Inn	땜장이 여관	미녹
+Destard	데스타드	던전
+journeyman	직인	신규
+sawmill	제재소	미녹
+yew log	주목 통나무	신규
+force field / energy field	역장 / 에너지 역장	경전 둘레의 보랏빛 장
+Shorty	땅딸보	모튜드의 별명
+bale of wool	양모 한 꾸러미	신규
+flippits	플리핏	놀이
+Cat's Lair	고양이 굴	포즈 선술집
+Starfalcon	스타팰컨	코너의 성
+thieves' guild	도둑 조합	신규
+lockpick	자물쇠 따개	신규
+storm cloak	폭풍 망토	신규
+Shame (dungeon)	셰임	던전
+gorgio	고르지오	집시 말(바깥사람)
+captain of the guard	경비대장	기존(Lord British·Tholden)
+Chancellor	비서관	기존(Lord British·Tholden)
+spidersilk	거미줄	신규
+bolt (of cloth)	필	옷감 단위. 십자궁의 볼트와 다른 낱말
+Bordermarch	보더마치	신규
+first mate	일등항해사	신규
+Truth / Love / Courage	진리 / 사랑 / 용기	세 원리. Courage(원리) 용기 ↔ Valor(미덕) 용맹
+Order of the Silver Serpent	은빛 뱀 기사단	서펜트 홀드. guild 로 불릴 때도 같은 단체
+serpent shield	뱀 방패	신규
+Amulet of Submission	복종의 부적	가고일
+stocks	형틀	신규
+paladin	성기사	신규
+Flame of Courage	용기의 불꽃	신규
+Isle of the Avatar	아바타의 섬	신규
+Vortex Cube	소용돌이 큐브	신규
+mortician	장의사	신규
+enchanter	마법사	사람을 가리킬 때(니코데무스)
+cataclysm	대격변	신규

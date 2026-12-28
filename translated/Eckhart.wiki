@@ -1,0 +1,203 @@
+[[image:t_151.jpg]]
+
+
+=='''Eckhart'''<br><br>'''에크하르트'''==
+
+
+
+===Introduction===
+
+a gnarled man with knobby muscles.
+
+근육이 울퉁불퉁 불거진, 옹이 진 나무 같은 남자다.
+
+
+
+===대화===
+
+"Hullo, <Gender>." He touches his cap respectfully.
+
+"안녕하십니까, <성별>." 그가 공손하게 모자에 손을 댄다.
+
+He has a very sharp knife with which he prunes off less productive branches.
+
+그는 아주 날카로운 칼을 들고 열매가 덜 열리는 가지를 쳐 내고 있다.
+
+"Mind that you stay out of the flight paths of the <span style="color:red">bees</span>, <Gender>."
+
+"<span style="color:blue">벌</span>들이 날아다니는 길목은 피해 다니셔야 합니다, <성별>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Eckhart the <span style="color:red">vine</span>keeper, at your service, ma'am/sir."
+
+"<span style="color:blue">포도나무</span>지기 에크하르트입니다, 마님/나리. 무엇이든 시켜만 주십시오."
+
+
+'''bees,hone,mead''' : 
+
+'''벌,꿀,벌꿀술''' :
+
+You notice the <span style="color:red">bees</span> have regular aerial routes all about the <span style="color:red">vine</span>yard.
+
+당신은 <span style="color:blue">벌</span>들이 <span style="color:blue">포도밭</span> 곳곳에 일정한 비행 경로를 두고 다닌다는 것을 알아챈다.
+
+"Zeke keeps <span style="color:red">bees</span> on the other side of the abbey, <Gender>."
+
+"수도원 반대편에서 지크가 <span style="color:blue">벌</span>을 칩니다, <성별>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">care</span> for the <span style="color:red">gard</span>en and <span style="color:red">tend</span> the <span style="color:red">vine</span>s."
+
+"<span style="color:blue">정원</span> <span style="color:blue">관리</span>와 <span style="color:blue">포도나무</span> <span style="color:blue">손질</span>을 맡고 있습니다."
+
+
+'''gard,care''' : 
+
+'''정원,관리''' :
+
+"Some of our rosebushes were planted by druids hundreds of years ago."
+
+"저희 장미 덤불 가운데 몇몇은 수백 년 전에 드루이드들이 심은 것입니다."
+
+"Eventually, we became the Brotherhood of the Rose."
+
+"그러다 마침내 저희는 장미 형제단이 되었지요."
+
+
+'''vine,tend''' : 
+
+'''포도나무,포도밭,손질''' :
+
+'''If in garden''' : 
+
+'''정원에 있다면''' :
+
+"These rows," he gestures, "are <span style="color:red">seed</span>less <span style="color:red">grap</span>es."
+
+"이 줄들은," 그가 손짓한다. "<span style="color:blue">씨</span> <span style="color:blue">없</span>는 <span style="color:blue">포도</span>입니다."
+
+'''If not in garden''' : 
+
+'''정원에 있지 않다면''' :
+
+"Here at the abbey we grow <span style="color:red">seed</span>less <span style="color:red">grap</span>es."
+
+"이곳 수도원에서는 <span style="color:blue">씨</span> <span style="color:blue">없</span>는 <span style="color:blue">포도</span>를 기릅니다."
+
+
+'''seed,less''' : 
+
+'''씨,없''' :
+
+"Amazing, ain't it, <Gender>. The <span style="color:red">ench</span>anter made them for us."
+
+"신기하지 않습니까, <성별>. 그 <span style="color:blue">마법사</span>님이 저희에게 만들어 주셨지요."
+
+"Now I grow new <span style="color:red">vine</span>s by grafting <span style="color:red">seed</span>less <span style="color:red">grap</span>evines onto regular rootstocks."
+
+"이제는 <span style="color:blue">씨</span> <span style="color:blue">없</span>는 <span style="color:blue">포도</span> 덩굴을 보통 대목에 접붙여서 새 <span style="color:blue">포도나무</span>를 키워 냅니다."
+
+
+'''nico,ench''' : 
+
+'''니코데무스,마법사''' :
+
+"Yes, <Gender>. He lives east of here, between two rivers."
+
+"예, <성별>. 그분은 여기서 동쪽, 두 강 사이에 사십니다."
+
+"His hut be due north of Britain, or so they tell me."
+
+"그분 오두막은 브리튼 정북쪽에 있다고들 하더군요."
+
+
+'''grap''' : 
+
+'''포도''' :
+
+'''If not it garden''' : 
+
+'''정원에 있지 않다면''' :
+
+"Visit me in the fields some time and I'll give you some!"
+
+"언제 밭으로 찾아오시면 좀 드리겠습니다!"
+
+'''If in garden''' : 
+
+'''정원에 있다면''' :
+
+"Now those <span style="color:red">grap</span>es there are for making <span style="color:red">wine</span>."
+
+"자, 저쪽 <span style="color:blue">포도</span>는 <span style="color:blue">포도주</span>를 담그는 것입니다."
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+Dupre says "I cannot say which I like better: <span style="color:red">wine</span> from <span style="color:red">grap</span>es or <span style="color:red">mead</span> from <span style="color:red">hone</span>y!"
+
+듀프레가 말한다. "<span style="color:blue">포도</span>로 빚은 <span style="color:blue">포도주</span>와 <span style="color:blue">꿀</span>로 빚은 <span style="color:blue">벌꿀술</span>, 어느 쪽이 더 좋은지 나는 말할 수가 없구먼!"
+
+"And these over here are for eating."
+
+"그리고 이쪽 것은 먹는 것입니다."
+
+He gives you a plump little bunch of sweet table <span style="color:red">grap</span>es.
+
+그가 당신에게 알이 통통하고 달콤한 식용 <span style="color:blue">포도</span> 작은 송이 하나를 건넨다.
+
+
+'''wine''' : 
+
+'''포도주''' :
+
+"Ask <span style="color:red">Fare</span>n of that."
+
+"그건 <span style="color:blue">패런</span>에게 물어보십시오."
+
+
+'''fare''' : 
+
+'''패런''' :
+
+"Yes, <span style="color:red">Fare</span>n--the local <span style="color:red">wine</span>maker."
+
+"예, <span style="color:blue">패런</span>--이 고장에서 <span style="color:blue">포도주</span>를 빚는 사람입니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+He waves and turns back to work.
+
+그가 손을 흔들고는 다시 일로 돌아간다.
+
+'''-or-''' : 
+
+'''혹은''' :
+
+Eckhart waves goodbye.
+
+에크하르트가 손을 흔들어 작별한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon, <Gender>?"
+
+"뭐라고 하셨습니까, <성별>?"
+
+
+[[Category:Ultima6Translation]]

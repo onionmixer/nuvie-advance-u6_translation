@@ -1,0 +1,1121 @@
+{
+"page": "Taynith",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_136.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Taynith=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a mysterious gypsy woman wearing an ankh pendant.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''If at the Cat's Lair''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"My chances to visit Dr. Cat come all too seldom.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "dialogue",
+"raw": "\"Seek me out later and I will speak with you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "cond_header",
+"raw": "'''If didn't tip Kador''' : ",
+"lang": "en"
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"I have no time for those who are cruel to animals.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "cond_header",
+"raw": "'''All other visits''' :",
+"lang": "en"
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"Welcome back, Avatar.\"£\"You are the Avatar. I had a vision that you would come to seek aid from me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Some know me as Taynith. That is what you may call me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "kw_header",
+"raw": "'''tayn,know,call,pati''' : ",
+"lang": "en",
+"keywords": [
+"tayn",
+"know",
+"call",
+"pati"
+]
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"Seek not my true name. Let 'Taynith' suffice.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "kw_header",
+"raw": "'''true''' : ",
+"lang": "en",
+"keywords": [
+"true"
+]
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"You try my patience.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "kw_header",
+"raw": "'''job,aid''' : ",
+"lang": "en",
+"keywords": [
+"job",
+"aid"
+]
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"I tell fortunes - for a price.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "kw_header",
+"raw": "'''tell,fort,sell,buy,pric,cons,tile,futu''' : ",
+"lang": "en",
+"keywords": [
+"tell",
+"fort",
+"sell",
+"buy",
+"pric",
+"cons",
+"tile",
+"futu"
+]
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"I charge six gold to cast my tiles. Are you interested?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "choice",
+"raw": "'''no'''-\"Very well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "choice",
+"raw": "'''yes, no gold'''-\"Best check your purse.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "choice",
+"raw": "'''yes'''-From the folds of her cloak, she withdraws a velvet pouch.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "narration",
+"raw": "After shaking it gently, she casts forth three small squares of ivory, each with an image etched into its surface and a title at the bottom.",
+"lang": "en"
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "narration",
+"raw": "The tiles are:",
+"lang": "en"
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "cond_header",
+"raw": "'''Random tiles''' : ",
+"lang": "en"
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"If you consult the tiles another time, perhaps they will have more to say of your future.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "narration",
+"raw": "'Panda', 'Coin', and 'Bead of Glass'.",
+"lang": "en"
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "Taynith says: \"There is something made of glass that plays a very important role in your future, but the signs are unclear.\"",
+"lang": "en",
+"speaker": "Taynith"
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"Seek out Penumbra. Her crystal ball should hold more of an affinity for this item.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"If you pay her enough, she can tell you more than I.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "narration",
+"raw": "'Abyss', 'Mountains', and 'Maelstrom'.",
+"lang": "en"
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "dialogue",
+"raw": "Taynith says: \"This is strange.\"",
+"lang": "en",
+"speaker": "Taynith"
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"The tiles show that to accomplish your ends, you must go down very far, then up very far, but you will not end up back where you started.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"The 'Maelstrom' indicates something important as well, but I cannot determine what it means.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "narration",
+"raw": "'Path', 'War', and 'Rogue'.",
+"lang": "en"
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "narration",
+"raw": "The 'War' tile is particularly striking. It depicts a dragon and a tiger, each about to bite the others tail.",
+"lang": "en"
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "Taynith says: \"Britannia is on a path towards all out war, that is plain enough.\"",
+"lang": "en",
+"speaker": "Taynith"
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"The 'Rogue' is one who would go against the wishes of his Lord to find another path.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "narration",
+"raw": "'Bead of Glass', 'Maelstrom', and 'Clever Fish'.",
+"lang": "en"
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "Taynith frowns. \"I cannot interpret this pattern. I'm afraid you'll have to seek its meaning on your own.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "narration",
+"raw": "'Shaman', 'Blademaster', and 'Clever Fish'.",
+"lang": "en"
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "Taynith says: \"All of these things and more must you be to find success in your quest.\"",
+"lang": "en",
+"speaker": "Taynith"
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "kw_header",
+"raw": "'''advi''' : ",
+"lang": "en",
+"keywords": [
+"advi"
+]
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"My advice will cost you two gold. Do you still want it?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "choice",
+"raw": "'''no'''-\"Very well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "choice",
+"raw": "'''yes, no gold'''-\"Best check your purse.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "choice",
+"raw": "'''yes'''-\"Look through the books at the Lycaeum. You might learn something useful there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "kw_header",
+"raw": "'''gorg''' : ",
+"lang": "en",
+"keywords": [
+"gorg"
+]
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"A gorgio - that's almost as good as being a gypsy!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"Our paths will cross again. I have foreseen it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "kw_header",
+"raw": "'''capt,john''' : ",
+"lang": "en",
+"keywords": [
+"capt",
+"john"
+]
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"Captain John? Yes, he brought us a silver tablet some time ago, to deliver to the Lycaeum.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"Zoltan took care of the deal, so he could tell you more than I.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "kw_header",
+"raw": "'''silv,tabl,lyca''' : ",
+"lang": "en",
+"keywords": [
+"silv",
+"tabl",
+"lyca"
+]
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "dialogue",
+"raw": "\"Ask Zoltan about it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "kw_header",
+"raw": "'''zolt''' : ",
+"lang": "en",
+"keywords": [
+"zolt"
+]
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "dialogue",
+"raw": "\"King of the gypsies, sure as my name's Taynith.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "kw_header",
+"raw": "'''path''' : ",
+"lang": "en",
+"keywords": [
+"path"
+]
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"My path leads to Paws, as soon as I have time to visit there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "kw_header",
+"raw": "'''paw''' : ",
+"lang": "en",
+"keywords": [
+"paw"
+]
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "dialogue",
+"raw": "\"My good friend Dr. Cat lives there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "kw_header",
+"raw": "'''frie,dr,cat''' : ",
+"lang": "en",
+"keywords": [
+"frie",
+"dr",
+"cat"
+]
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "dialogue",
+"raw": "\"Ask him about the duck sometime.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "kw_header",
+"raw": "'''ask,duck''' : ",
+"lang": "en",
+"keywords": [
+"ask",
+"duck"
+]
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "dialogue",
+"raw": "\"Yes, ask him!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "kw_header",
+"raw": "'''lyca''' : ",
+"lang": "en",
+"keywords": [
+"lyca"
+]
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"Zoltan can tell you where it is.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "kw_header",
+"raw": "'''penu''' : ",
+"lang": "en",
+"keywords": [
+"penu"
+]
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "cond_header",
+"raw": "'''If met Penumbra''' : ",
+"lang": "en"
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"I sense that you have met her already.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "cond_header",
+"raw": "'''If not met Penumbra''' : ",
+"lang": "en"
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "dialogue",
+"raw": "\"There is no need for me to direct you there. You are destined to meet her.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"No doubt.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

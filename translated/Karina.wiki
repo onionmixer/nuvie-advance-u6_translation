@@ -1,0 +1,215 @@
+[[image:t_134.jpg]]
+
+
+=='''Karina'''<br><br>'''카리나'''==
+
+
+
+===Introduction===
+
+a gypsy girl poised on the verge of womanhood.
+
+이제 막 여인이 되려는 집시 소녀다.
+
+
+
+===대화===
+
+'''If mean to Kador''' : 
+
+'''케이도에게 못되게 굴었다면''' :
+
+"How could you be so mean to <span style="color:red">Kado</span>r! You go and apologize to my poor little <span style="color:red">dog</span> this instant!"
+
+"어떻게 <span style="color:blue">케이도</span>한테 그렇게 못되게 굴 수 있어요! 당장 가서 가엾은 우리 <span style="color:blue">강아지</span>한테 사과하세요!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Karina." she says, looking shyly at the ground. "Do you think it's a pretty name?"
+
+"제 이름은 카리나예요." 그녀가 수줍게 땅을 내려다보며 말한다. "예쁜 이름 같나요?"
+
+'''yes'''-"Thank you."
+
+'''예'''-"고마워요."
+
+'''no'''-"Oh."
+
+'''아니오'''-"아."
+
+
+'''advi''' : 
+
+'''조언''' :
+
+"I have to ask you for a gold piece for my <span style="color:red">advi</span>ce. Is that okay?"
+
+"<span style="color:blue">조언</span>을 해 드리려면 금화 한 냥을 받아야 해요. 괜찮으세요?"
+
+'''no'''-"It was my <span style="color:red">fath</span>er's idea!"
+
+'''아니오'''-"<span style="color:blue">아버지</span> 생각이었어요!"
+
+'''yes, no gold'''-"I'm sorry. I'm not supposed to help you unless you pay."
+
+'''예, 금화가 없다면'''-"미안해요. 돈을 내지 않으면 도와드리면 안 되거든요."
+
+'''yes, have gold'''-"Ask our <span style="color:red">dog</span>, <span style="color:red">Kado</span>r, to do some tricks for you. He knows lots of them!"
+
+'''예, 금화가 있다면'''-"우리 <span style="color:blue">개</span> <span style="color:blue">케이도</span>한테 재주를 부려 보라고 해 보세요. 재주를 아주 많이 알아요!"
+
+
+'''buy,sell''' : 
+
+'''구입,판매''' :
+
+"I have nothing to <span style="color:red">sell</span> you. Talk to my <span style="color:red">fath</span>er."
+
+"저는 <span style="color:blue">판매</span>할 것이 없어요. <span style="color:blue">아버지</span>께 말씀해 보세요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"<span style="color:red">Fath</span>er says I'm supposed to <span style="color:red">danc</span>e for <span style="color:red">gorg</span>ios."
+
+"<span style="color:blue">아버지</span>가 저더러 <span style="color:blue">고르지오</span>들 앞에서 <span style="color:blue">춤</span>을 춰야 한대요."
+
+
+'''gorg''' : 
+
+'''고르지오''' :
+
+"That's what we call anyone who isn't a <span style="color:red">gyps</span>y."
+
+"<span style="color:blue">집시</span>가 아닌 사람은 누구든 그렇게 불러요."
+
+
+'''gyps''' : 
+
+'''집시''' :
+
+"It's a nice life, but it gets lonely. I miss my <span style="color:red">sist</span>er."
+
+"좋은 삶이지만 외로워질 때가 있어요. <span style="color:blue">언니</span>가 보고 싶어요."
+
+
+'''sist, penu''' : 
+
+'''언니,페넘브라''' :
+
+"Her name is <span style="color:red">Penu</span>mbra. Have you any news of her?"
+
+"언니 이름은 <span style="color:blue">페넘브라</span>예요. 혹시 언니 소식 아세요?"
+
+'''no'''-"If you do, please come tell me. I miss her so much..."
+
+'''아니오'''-"소식을 듣거든 꼭 와서 알려 주세요. 언니가 너무 보고 싶어요..."
+
+'''yes'''-"Oh! I'm so glad to hear she's okay!" She throws her arms around you and kisses you on the cheek.
+
+'''예'''-"아! 언니가 잘 지낸다니 정말 기뻐요!" 그녀가 당신을 와락 껴안고 뺨에 입을 맞춘다.
+
+
+'''fath,zolt''' : 
+
+'''아버지,졸탄''' :
+
+"He is <span style="color:red">Zolt</span>an, <span style="color:red">king</span> of the <span style="color:red">gyps</span>ies!"
+
+"<span style="color:blue">졸탄</span>이에요, <span style="color:blue">집시</span>들의 <span style="color:blue">왕</span>이죠!"
+
+
+'''king''' : 
+
+'''왕''' :
+
+"Well, that's what he says."
+
+"뭐, 아버지 말로는 그래요."
+
+
+'''capt,john,silv,tabl,lyca''' : 
+
+'''선장,존,은,서판,리케움''' :
+
+"Ask my <span style="color:red">fath</span>er."
+
+"<span style="color:blue">아버지</span>께 여쭤보세요."
+
+
+'''danc''' : 
+
+'''춤''' :
+
+"Oh, I just <span style="color:red">coul</span>dn't, not in <span style="color:red">fron</span>t of so <span style="color:red">many</span> <span style="color:red">peop</span>le."
+
+"아, 전 도저히 <span style="color:blue">못</span> 해요, 이렇게 <span style="color:blue">많</span>은 <span style="color:blue">사람</span> <span style="color:blue">앞</span>에서는요."
+
+
+'''coul,fron,many,peop''' : 
+
+'''못,앞,많,사람''' :
+
+"I'd be too <span style="color:red">emba</span>rassed!"
+
+"너무 <span style="color:blue">부끄러</span>울 거예요!"
+
+
+'''emba''' : 
+
+'''부끄러''' :
+
+"Well... Do you promise not to make fun of me?"
+
+"음... 놀리지 않겠다고 약속하실 거예요?"
+
+'''no'''-She turns away from you.
+
+'''아니오'''-그녀가 당신에게서 돌아선다.
+
+'''yes'''-Suddenly she starts <span style="color:red">danc</span>ing a <span style="color:red">danc</span>e of haunting beauty, to the sound of music that seems to emanate from nowhere.
+
+'''예'''-갑자기 그녀가 어디선지 모르게 흘러나오는 듯한 음악 소리에 맞춰, 잊히지 않을 만큼 아름다운 <span style="color:blue">춤</span>을 추기 시작한다.
+
+It's one of the most wondrous sights you've ever seen.
+
+당신이 여태 본 가장 경이로운 광경 가운데 하나다.
+
+After a timeless time, the music ceases, and she turns and runs away.
+
+시간이 멎은 듯한 한때가 지나고 음악이 그치자, 그녀는 돌아서서 달아난다.
+
+
+'''dog,kado''' : 
+
+'''개,강아지,케이도''' :
+
+"He's such a sweet little <span style="color:red">dog</span>gie..."
+
+"정말 사랑스러운 <span style="color:blue">강아지</span>예요..."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good bye, and sweet dreams to you."
+
+"안녕히 가세요, 좋은 꿈 꾸시고요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와드릴 수 없어요."
+
+
+[[Category:Ultima6Translation]]

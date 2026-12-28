@@ -1,0 +1,208 @@
+[[image:t_147.jpg]]
+
+
+=='''Sylaina'''<br><br>'''실레이나'''==
+
+
+
+===Introduction===
+
+a voluptuous woman dressed in dark blue velvet over white cloth.
+
+흰 천 위에 짙은 파란색 벨벳을 걸친 풍만한 여인이다.
+
+
+
+===대화===
+
+'''If karma low''' : 
+
+'''카르마가 낮다면''' :
+
+"Have you nothing better to do?" she asks pointedly. "Please excuse us."
+
+"달리 할 일이 없나요?" 그녀가 쏘아붙이듯 묻는다. "우리는 이만 실례할게요."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello there, stranger. Can I help you?"
+
+"안녕하세요, 낯선 분. 도와줄 일이 있나요?"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello, <Gender>."
+
+"안녕하세요, <성별>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Sylaina <span style="color:red">Moor</span>ehead."
+
+"실레이나 <span style="color:blue">무어헤드</span>예요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"When I need some money for food and such, I work as a <span style="color:red">seam</span>stress."
+
+"먹을거리 같은 걸 살 돈이 필요할 때는 <span style="color:blue">재봉사</span> 일을 해요."
+
+"Most of the time, however, I live off the <span style="color:red">seas</span>hore."
+
+"하지만 대개는 <span style="color:blue">바닷가</span>에서 나는 것으로 먹고살아요."
+
+
+'''seam,sew,embr,clot''' : 
+
+'''재봉사,바느질,자수,옷''' :
+
+"Yes. I used to make such fine <span style="color:red">clot</span>hes for my <span style="color:red">Nath</span>aniel..."
+
+"네. 우리 <span style="color:blue">너새니얼</span>에게 참 고운 <span style="color:blue">옷</span>을 지어 주곤 했는데..."
+
+
+'''nath''' : 
+
+'''너새니얼''' :
+
+"Though he was not a bad husband, I'll always remember him as something of a scoundrel."
+
+"나쁜 남편은 아니었지만, 내 기억 속의 그이는 언제까지나 건달 같은 사람일 거예요."
+
+She smiles and her lovely eyes sparkle with memories.
+
+그녀가 미소 짓고, 사랑스러운 눈이 추억으로 반짝인다.
+
+"They say he went down in a storm. He was a <span style="color:red">pira</span>te."
+
+"폭풍 속에서 배와 함께 가라앉았다고들 해요. 그이는 <span style="color:blue">해적</span>이었어요."
+
+
+'''moor''' : 
+
+'''무어헤드''' :
+
+"I'm a <span style="color:red">wido</span>w now. I live in a cottage on the <span style="color:red">beac</span>h."
+
+"이제 나는 <span style="color:blue">과부</span>예요. <span style="color:blue">해변</span>의 오두막에서 살아요."
+
+
+'''sea,surf,ocea,beac,seas''' : 
+
+'''바다,파도,해변,바닷가''' :
+
+"There's always a bit of fish or gull's eggs to eat, with lobster once in a while."
+
+"생선이나 갈매기 알은 늘 조금씩 먹을 게 있고, 가끔은 바닷가재도 있어요."
+
+"I'm as carefree as a <span style="color:red">gyps</span>y."
+
+"나는 <span style="color:blue">집시</span>처럼 걱정 없이 살아요."
+
+
+'''wido''' : 
+
+'''과부''' :
+
+"My husband left me a little money, to support myself for a time, but I still like to <span style="color:red">sew</span> fine <span style="color:red">clot</span>hing."
+
+"남편이 한동안 먹고살 만큼 돈을 조금 남겨 주었지만, 그래도 나는 고운 <span style="color:blue">옷</span>을 <span style="color:blue">바느질</span>하는 게 좋아요."
+
+"There are few things as relaxing as <span style="color:red">embr</span>oidering and sitting by the <span style="color:red">ocea</span>n, listening to the <span style="color:red">surf</span>."
+
+"<span style="color:blue">바다</span> 곁에 앉아 <span style="color:blue">자수</span>를 놓으며 <span style="color:blue">파도</span> 소리를 듣는 것만큼 마음 편한 일도 드물어요."
+
+
+'''gyps''' : 
+
+'''집시''' :
+
+"They travel the road between Britain and Trinsic."
+
+"그들은 브리튼과 트린식 사이의 길을 오가요."
+
+"Normally I like them. They're a merry lot."
+
+"평소에는 그들을 좋아해요. 유쾌한 사람들이거든요."
+
+"But one time a group of <span style="color:red">gyps</span>ies <span style="color:red">stol</span>e my prized <span style="color:red">lock</span>et!"
+
+"하지만 한번은 <span style="color:blue">집시</span> 한 무리에게 내가 아끼는 <span style="color:blue">로켓</span>을 <span style="color:blue">도둑</span>맞았어요!"
+
+
+'''lock''' : 
+
+'''로켓''' :
+
+"My husband left me a gold <span style="color:red">lock</span>et."
+
+"남편이 금 <span style="color:blue">로켓</span>을 남겨 주었어요."
+
+"It contained a piece of an old ship's chart. He said that chart would make me rich."
+
+"그 안에는 낡은 해도 조각이 하나 들어 있었어요. 그이는 그 해도가 나를 부자로 만들어 줄 거라고 했지요."
+
+"I didn't really care about the chart. But the <span style="color:red">lock</span>et..."
+
+"해도는 아무래도 좋았어요. 하지만 그 <span style="color:blue">로켓</span>은..."
+
+"That <span style="color:red">lock</span>et was all I had to remember <span style="color:red">Nath</span>aniel by."
+
+"<span style="color:blue">너새니얼</span>을 추억할 물건이라곤 그 <span style="color:blue">로켓</span>뿐이었어요."
+
+She sighs and looks away for a moment.
+
+그녀가 한숨을 쉬며 잠시 시선을 돌린다.
+
+
+'''pira,map''' : 
+
+'''해적,지도''' :
+
+"My husband left me a gold <span style="color:red">lock</span>et wrapped in a piece of an old ship's chart. Maybe that's what you seek."
+
+"남편이 낡은 해도 조각에 싼 금 <span style="color:blue">로켓</span>을 남겨 주었어요. 어쩌면 그게 찾는 물건일지도 모르겠네요."
+
+"I don't have the <span style="color:red">lock</span>et or the <span style="color:red">map</span> anymore. The <span style="color:red">gyps</span>ies came by one day and <span style="color:red">stol</span>e them."
+
+"이제는 <span style="color:blue">로켓</span>도 <span style="color:blue">지도</span>도 없어요. 어느 날 <span style="color:blue">집시</span>들이 들렀다가 <span style="color:blue">도둑</span>질해 갔거든요."
+
+
+'''stol''' : 
+
+'''도둑''' :
+
+"Yes--some <span style="color:red">gyps</span>ies are trustworthy, but others are scoundrels!"
+
+"네--믿을 만한 <span style="color:blue">집시</span>도 있지만, 건달 같은 자들도 있어요!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Bye-bye."
+
+"잘 가요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry, I cannot help you with that."
+
+"미안해요, 그건 도와줄 수가 없네요."
+
+
+[[Category:Ultima6Translation]]

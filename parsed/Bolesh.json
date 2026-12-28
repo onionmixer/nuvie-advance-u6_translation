@@ -1,0 +1,642 @@
+{
+"page": "Bolesh",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_165.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Bolesh=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a strong, winged gargoyle warrior. He is sorely wounded.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Not learned Gargish, not submitted''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "narration",
+"raw": "The gargoyle struggles to sit up.",
+"lang": "en"
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "dialogue",
+"raw": "He shouts, \"An-bal-sil-fer! Agra-lem! Agra-lem!\"",
+"lang": "en",
+"speaker": "He"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "narration",
+"raw": "The gargoyle collapses, exhausted.",
+"lang": "en"
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "cond_header",
+"raw": "'''Learned Gargish, not submitted''' : ",
+"lang": "en"
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "narration",
+"raw": "The gargoyle struggles to sit up.",
+"lang": "en"
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "He shouts, \"The False Prophet! Guards! Guards!\"",
+"lang": "en",
+"speaker": "He"
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "narration",
+"raw": "The gargoyle collapses, outraged but exhausted.",
+"lang": "en"
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "cond_header",
+"raw": "'''Learned Gargish, submitted''' : ",
+"lang": "en"
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "narration",
+"raw": "The gargoyle struggles to sit up.",
+"lang": "en"
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"The False Prophet!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"But to wear the Amulet of Submission?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"Then to express awe at your honor and courage.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"Greetings again, honored one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "To be named Bolesh Us-agra-lem, Bolesh the Troop-Leader.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "kw_header",
+"raw": "'''job,lead''' : ",
+"lang": "en",
+"keywords": [
+"job",
+"lead"
+]
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"To lead what remains of our forces into battle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"To have recently returned from a mission to your side of the world.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"To have tried to reach the Codex.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "kw_header",
+"raw": "'''code''' : ",
+"lang": "en",
+"keywords": [
+"code"
+]
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"To have had victory between our claws, but to have been thwarted on the verge of success!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"To have encountered an impervious force field around the Codex.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''forc,fiel''' : ",
+"lang": "en",
+"keywords": [
+"forc",
+"fiel"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"To know that such a field surrounded the Codex when my people possessed it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"To remember that only those on sacred quests for wisdom could pass.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "kw_header",
+"raw": "'''sacr,ques''' : ",
+"lang": "en",
+"keywords": [
+"sacr",
+"ques"
+]
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"To receive a sacred quest at the Temple of Singularity.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "dialogue",
+"raw": "\"But to be uncertain whether a human's request would be answered there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "kw_header",
+"raw": "'''temp,sing''' : ",
+"lang": "en",
+"keywords": [
+"temp",
+"sing"
+]
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"To find the temple in the mountains to the north.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"To need to fly to get there, though!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "kw_header",
+"raw": "'''fly''' : ",
+"lang": "en",
+"keywords": [
+"fly"
+]
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "dialogue",
+"raw": "\"Yes, to be accessible only to the superior winged gargoyles.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"To be totally unreachable by land-bound worker gargoyles!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"To suppose that it is totally unreachable by land-bound humans as well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"Farewell, False Prophet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"To honor my people with your sacrifice.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "Weakly, the gargoyle says, \"What?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

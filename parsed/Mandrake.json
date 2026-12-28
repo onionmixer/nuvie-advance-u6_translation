@@ -1,0 +1,1729 @@
+{
+"page": "Mandrake",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_180.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Mandrake=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a charming fellow with a peacock feather in his cap.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "kw_header",
+"raw": "'''initial visit''' : ",
+"lang": "en",
+"keywords": [
+"initial visit"
+]
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Welcome, welcome! 'Tis always a pleasure to see a new face.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "dialogue",
+"raw": "\"My name is Mandrake. And what may I call thee?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"A pleasure, to be sure, <Given Name>. I hope I'll be seeing a lot more of you.\" He gives you a sly wink.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"Well met, sirrah!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"You look like the sort who knows how to enjoy a good story.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "kw_header",
+"raw": "'''subsequent visits''' : ",
+"lang": "en",
+"keywords": [
+"subsequent visits"
+]
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "dialogue",
+"raw": "\"<Avatar Name>! It's been too long. What brings you to this part of the realm?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "dialogue",
+"raw": "\"Well, never mind that for the moment. Let me sing thee a song!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"Mandrake, my friend, Mandrake. Like the root, but taller, handsomer, and louder.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "kw_header",
+"raw": "'''root''' : ",
+"lang": "en",
+"keywords": [
+"root"
+]
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"It grows in swamps, but I'm found mostly in taverns.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "kw_header",
+"raw": "'''tall,hand,loud''' : ",
+"lang": "en",
+"keywords": [
+"tall",
+"hand",
+"loud"
+]
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"So I've heard.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "kw_header",
+"raw": "'''tave''' : ",
+"lang": "en",
+"keywords": [
+"tave"
+]
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"I visit them all.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"The Fallen Virgin and the Sword and Keg are rowdy and rough.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"The Blue Bottle serves Frasier's Folly - the finest ale in all Britannia.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"But the Cat's Lair is still my favorite.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "kw_header",
+"raw": "'''fras,foll''' : ",
+"lang": "en",
+"keywords": [
+"fras",
+"foll"
+]
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"You should try some! 'Twill do thee a world of good.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''fall,virg''' : ",
+"lang": "en",
+"keywords": [
+"fall",
+"virg"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"'Tis in Buccaneer's Den - no place for the timid.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "kw_header",
+"raw": "'''bucc,den''' : ",
+"lang": "en",
+"keywords": [
+"bucc",
+"den"
+]
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"If thou knowest not where it is, I'll not be the one to say.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "kw_header",
+"raw": "'''swor,keg''' : ",
+"lang": "en",
+"keywords": [
+"swor",
+"keg"
+]
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"Over in Jhelom, it is. They always love a good brawl.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "kw_header",
+"raw": "'''braw,jhel''' : ",
+"lang": "en",
+"keywords": [
+"braw",
+"jhel"
+]
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"Lots of warriors there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"They fight just about every night, but they don't mean anything by it. 'Tis all in fun.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "kw_header",
+"raw": "'''blue,bott''' : ",
+"lang": "en",
+"keywords": [
+"blue",
+"bott"
+]
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "\"'Tis in Moonglow.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "\"Derydlus often drinks there - the man can put away more ale than any other I've met.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"Many's the time he's drunk me under the table.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "kw_header",
+"raw": "'''moon''' : ",
+"lang": "en",
+"keywords": [
+"moon"
+]
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "\"Too honest a town to be much fun, but some fine people live there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"You should have Penumbra tell your fortune sometime.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "kw_header",
+"raw": "'''dery''' : ",
+"lang": "en",
+"keywords": [
+"dery"
+]
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"Give him my regards if you see him.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "kw_header",
+"raw": "'''penu''' : ",
+"lang": "en",
+"keywords": [
+"penu"
+]
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"I hear she has strange powers.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "kw_header",
+"raw": "'''stra,powe''' : ",
+"lang": "en",
+"keywords": [
+"stra",
+"powe"
+]
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"Yes, the gift of prophecy.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "kw_header",
+"raw": "'''gift,prop''' : ",
+"lang": "en",
+"keywords": [
+"gift",
+"prop"
+]
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "dialogue",
+"raw": "\"So I hear.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "kw_header",
+"raw": "'''cat,lair''' : ",
+"lang": "en",
+"keywords": [
+"cat",
+"lair"
+]
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "dialogue",
+"raw": "\"A wonderful place! Dr. Cat gives me free drinks just for singing.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"He loves games of all kinds too. Mention my name to him and he'll be sure to treat thee well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "dialogue",
+"raw": "\"I travel all over to spread important @news throughout the realm - and tales and songs as well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"If you have time enough, I'll favor you with all three.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "kw_header",
+"raw": "'''trav,impo,news''' : ",
+"lang": "en",
+"keywords": [
+"trav",
+"impo",
+"news"
+]
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "dialogue",
+"raw": "\"My travels were interrupted recently in a most fearsome manner.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "dialogue",
+"raw": "\"I was captured by the gargoyles, and taken down to the other side of the world, where they held me prisoner.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "dialogue",
+"raw": "\"But such was my good fortune that one of them helped me to escape.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "dialogue",
+"raw": "\"He spoke but little of our tongue, but I believe he said his name was 'Beh Lem.'\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "kw_header",
+"raw": "'''garg''' : ",
+"lang": "en",
+"keywords": [
+"garg"
+]
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "dialogue",
+"raw": "\"I've seen their handiwork many a time in my travels.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"I believe they have taken over all of the shrines of the eight virtues.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "kw_header",
+"raw": "'''eigh,virt''' : ",
+"lang": "en",
+"keywords": [
+"eigh",
+"virt"
+]
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"Oh, you know: honesty, compassion, valour, justice, sacrifice, honor, spirituality, and humility.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"That's what you get for choosing such stuffy principles as a basis.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "kw_header",
+"raw": "'''stuf,prin''' : ",
+"lang": "en",
+"keywords": [
+"stuf",
+"prin"
+]
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "dialogue",
+"raw": "\"Truth, love and courage... hah!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"If it had been up to me, I'd have chosen wine, women and song instead.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "dialogue",
+"raw": "\"Think of the virtues those would lead to!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "kw_header",
+"raw": "'''wine,wome,lead,thin''' : ",
+"lang": "en",
+"keywords": [
+"wine",
+"wome",
+"lead",
+"thin"
+]
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"I've thought it over...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "dialogue",
+"raw": "\"The principles of wine, women and song would lead to the eight virtues of",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "dialogue",
+"raw": "drunkenness, sensuality, harmony, lust, laziness, dance, indulgence, and happiness.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "dialogue",
+"raw": "\"Now there would be the foundation for a fine world to live in!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "kw_header",
+"raw": "'''sing,song''' : ",
+"lang": "en",
+"keywords": [
+"sing",
+"song"
+]
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "dialogue",
+"raw": "\"Would you care to donate a coin or two?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "choice",
+"raw": "'''no'''-\"As you wish.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "choice",
+"raw": "'''yes'''-How much do you give him?",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "choice",
+"raw": "'''Too much'''-You don't have that much.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 192,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 193,
+"kind": "choice",
+"raw": "'''Have enough'''-\"Thank you kindly.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 194,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 195,
+"kind": "dialogue",
+"raw": "\"Ok, here we go!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "dialogue",
+"raw": "\"The dragon is a scaly sort",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "narration",
+"raw": "Who spouts flame when he sneezes.",
+"lang": "en"
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "narration",
+"raw": "Many a bold knight has he fought,",
+"lang": "en"
+},
+{
+"n": 202,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 203,
+"kind": "dialogue",
+"raw": "For he goes where e'er he pleases.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 204,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "dialogue",
+"raw": "\"Mister Porcupine's naught but spines,",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "narration",
+"raw": "To the dismay of him and his missus.",
+"lang": "en"
+},
+{
+"n": 209,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 210,
+"kind": "narration",
+"raw": "For that for which he truly pines",
+"lang": "en"
+},
+{
+"n": 211,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 212,
+"kind": "dialogue",
+"raw": "Is one of her sweet kisses.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 213,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 214,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 215,
+"kind": "dialogue",
+"raw": "\"A gypsy girl and a butterfly",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 216,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 217,
+"kind": "narration",
+"raw": "Were out in the woods at play",
+"lang": "en"
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "narration",
+"raw": "And when I saw them I said 'Oh my!",
+"lang": "en"
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "dialogue",
+"raw": "What a perfect sunny day!'\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 224,
+"kind": "kw_header",
+"raw": "'''tale,stor''' : ",
+"lang": "en",
+"keywords": [
+"tale",
+"stor"
+]
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "dialogue",
+"raw": "\"Perhaps my stories would be worth a few coins?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "choice",
+"raw": "'''no'''-\"As you wish.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 229,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 230,
+"kind": "choice",
+"raw": "'''yes'''-How much do you give him?",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 231,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 232,
+"kind": "choice",
+"raw": "'''Not Enough'''-You don't have that much.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 233,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 234,
+"kind": "choice",
+"raw": "'''Have enough'''-\"You're too kind.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 235,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 236,
+"kind": "narration",
+"raw": "Mandrake tells you tales for quite a while, yet listening to them you lose track of time.",
+"lang": "en"
+},
+{
+"n": 237,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 238,
+"kind": "narration",
+"raw": "He tells you of ships sailing off the edge of the world, of earthquakes, and mad wizards, and fierce battles.",
+"lang": "en"
+},
+{
+"n": 239,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 240,
+"kind": "narration",
+"raw": "He speaks of spells that halt the flow of time, a man who found a way to fly, and the strange secret of the wisps.",
+"lang": "en"
+},
+{
+"n": 241,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 242,
+"kind": "narration",
+"raw": "He tells you that there are two bands of gypsies who travel the King's Way, who are often mistaken for each other.",
+"lang": "en"
+},
+{
+"n": 243,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 244,
+"kind": "narration",
+"raw": "He speaks of the pirate ship Empire, which was much dreaded in its day, and of the giant ants that can be found in the Dry Land.",
+"lang": "en"
+},
+{
+"n": 245,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 246,
+"kind": "narration",
+"raw": "Your head is filled with wondrous visions.",
+"lang": "en"
+},
+{
+"n": 247,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 248,
+"kind": "narration",
+"raw": "But finally",
+"lang": "en"
+},
+{
+"n": 249,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 250,
+"kind": "cond_header",
+"raw": "'''If Dupre in party''' : ",
+"lang": "en"
+},
+{
+"n": 251,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 252,
+"kind": "narration",
+"raw": "he notices that Dupre has begun to doze off, and decides to bring his tales to an end.",
+"lang": "en"
+},
+{
+"n": 253,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 254,
+"kind": "cond_header",
+"raw": "'''If Dupre not in party''' : ",
+"lang": "en"
+},
+{
+"n": 255,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 256,
+"kind": "narration",
+"raw": "his tales come to an end.",
+"lang": "en"
+},
+{
+"n": 257,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 258,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 259,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 260,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 261,
+"kind": "dialogue",
+"raw": "\"Leaving so soon, <Given Name>? And I was enjoying your company so.\" He bows and kisses your hand.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 262,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 263,
+"kind": "dialogue",
+"raw": "\"Well, <Avatar Name>, I'm glad you stopped by to chat with me. We must do it again sometime.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 264,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 265,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 266,
+"kind": "dialogue",
+"raw": "\"I'll be glad to play another song for you when next we meet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 267,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 268,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 269,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 270,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 271,
+"kind": "dialogue",
+"raw": "\"I'll tell you of that later, perhaps.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 272,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 273,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en"
+},
+{
+"n": 274,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 275,
+"kind": "dialogue",
+"raw": "\"Oh, why bother with such a boring subject? How about a song instead?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 276,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 277,
+"kind": "dialogue",
+"raw": "\"I sing better if I keep my belly full, and my wineskin as well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 278,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 279,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 280,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 281,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 282,
+"kind": "dialogue",
+"raw": "\"Maybe I can talk to you about that after I get out of these stocks.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 283,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 284,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 285,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

@@ -1,0 +1,205 @@
+[[image:t_117.jpg]]
+
+
+=='''Johann'''<br><br>'''요한'''==
+
+
+
+===Introduction===
+
+an uneasy looking bard.
+
+불안해 보이는 음유시인이다.
+
+
+
+===대화===
+
+"Oh, hello. Can I help you with something?"
+
+"아, 안녕하세요. 뭐 도와 드릴 일이라도 있나요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"They call me '<span style="color:red">Yode</span>ling Johann.'"
+
+"사람들은 저를 '<span style="color:blue">요들</span> 부르는 요한'이라고 해요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sing <span style="color:red">song</span>s for the <span style="color:red">pira</span> - for the <span style="color:red">sail</span>ors here."
+
+"여기 <span style="color:blue">해적</span>들- 아니, <span style="color:blue">뱃사람</span>들 앞에서 <span style="color:blue">노래</span>를 불러요."
+
+"But I'm looking for a chance to <span style="color:red">move</span> to another town."
+
+"하지만 다른 마을로 <span style="color:blue">이사</span>할 기회를 찾고 있어요."
+
+
+'''sail''' : 
+
+'''뱃사람''' :
+
+"They're fine, hearty fellows, one and all."
+
+"하나같이 훌륭하고 씩씩한 친구들이에요."
+
+
+'''yode''' : 
+
+'''요들''' :
+
+"I'd better not..."
+
+"안 하는 게 좋겠어요..."
+
+"I've still got bruises from the last time I tried <span style="color:red">yode</span>ling around here."
+
+"지난번에 이 근처에서 <span style="color:blue">요들</span>을 불러 보려다 생긴 멍이 아직도 남아 있거든요."
+
+
+'''move''' : 
+
+'''이사''' :
+
+"Not that there are <span style="color:red">pira</span>tes around here or anything..."
+
+"이 근처에 <span style="color:blue">해적</span>이 있다거나 해서 그러는 건 아니고요..."
+
+"The salty air just doesn't agree with me."
+
+"그냥 짭짤한 바닷바람이 저랑 안 맞아서요."
+
+
+'''pira''' : 
+
+'''해적''' :
+
+"Did I say <span style="color:red">pira</span>tes? I didn't say that." He looks around nervously.
+
+"제가 <span style="color:blue">해적</span>이라고 했나요? 그런 말 안 했어요." 그가 불안한 듯 주위를 둘러본다.
+
+"Nobody but fine honest <span style="color:red">sail</span>ors around here."
+
+"이 근처에는 훌륭하고 정직한 <span style="color:blue">뱃사람</span>들밖에 없어요."
+
+He lowers his voice. "By the way..."
+
+그가 목소리를 낮춘다. "그건 그렇고..."
+
+"If you should happen to run across <span style="color:red">Bonn</span>, or <span style="color:red">Ybar</span>ra, or <span style="color:red">Hawk</span>ins, don't tell them I'm here."
+
+"혹시 <span style="color:blue">본</span>이나 <span style="color:blue">이바라</span>, 아니면 <span style="color:blue">호킨스</span>를 마주치게 되면, 제가 여기 있다는 말은 하지 말아 주세요."
+
+
+'''bonn,ybar,hawk''' : 
+
+'''본,이바라,호킨스''' :
+
+"Who's he? Never 'eard of 'im."
+
+"그게 누군데요? 그런 사람 들어 본 적도 없어요."
+
+
+'''empi''' : 
+
+'''엠파이어''' :
+
+He spits on the ground and then says, "What?"
+
+그가 땅바닥에 침을 뱉고는 말한다. "뭐라고요?"
+
+
+'''song''' : 
+
+'''노래''' :
+
+"Oh, a loon with a spoon
+
+"오, 숟가락 든 얼간이가
+
+Sang a <span style="color:red">song</span> of <span style="color:red">ball</span>ooning.
+
+<span style="color:blue">열기구</span> 타는 <span style="color:blue">노래</span> 불렀네.
+
+And the man in the moon
+
+그러자 달나라 사람이
+
+Said it was quite a tune."
+
+참 멋진 가락이라 했다네."
+
+
+"Now one fine day in June
+
+"유월 어느 화창한 날에
+
+A young man went <span style="color:red">ball</span>ooning.
+
+한 젊은이가 <span style="color:blue">열기구</span> 탔네.
+
+Did he rise up to glory
+
+영광으로 솟아올랐을까
+
+Or fall to his doom?"
+
+파멸로 떨어졌을까?"
+
+
+"Just one thing will I say
+
+"딱 한마디만 해 두겠네
+
+Of the sport of <span style="color:red">ball</span>ooning:
+
+<span style="color:blue">열기구</span> 타는 놀이라면:
+
+On the ground will I stay
+
+나는 땅 위에 머물겠네
+
+While the ground still has room!"
+
+땅에 자리가 남은 동안은!"
+
+
+'''ball''' : 
+
+'''열기구''' :
+
+"Oh, that's just some nonsense that gave me an idea for a <span style="color:red">song</span>..."
+
+"아, 그건 <span style="color:blue">노래</span>를 하나 떠올리게 해 준 허튼소리일 뿐이에요..."
+
+"I read about it in a <span style="color:red">book</span> at the <span style="color:red">Lyca</span>eum."
+
+"<span style="color:blue">리케움</span>에 있는 <span style="color:blue">책</span>에서 읽었어요."
+
+
+'''lyca,book''' : 
+
+'''리케움,책''' :
+
+"Ask the librarian there for help."
+
+"거기 사서한테 도와 달라고 하세요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good day."
+
+"좋은 하루 보내세요."
+
+
+[[Category:Ultima6Translation]]

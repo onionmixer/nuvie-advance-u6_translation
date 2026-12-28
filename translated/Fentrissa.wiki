@@ -1,0 +1,281 @@
+[[image:t_121.jpg]]
+
+
+=='''Fentrissa'''<br><br>'''펜트리사'''==
+
+
+
+===Introduction===
+
+a strong, sinewy woman with a hard look about her.
+
+인상이 억세어 보이는, 튼튼하고 근육이 탄탄한 여자다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Smell that salt air, friend. Brings a tear to me eye..."
+
+"저 짠 바닷바람 냄새 좀 맡아 봐, 친구. 내 눈에 눈물이 다 난다니까..."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Welcome, welcome!" She slaps you heartily on the back.
+
+"어서 와, 어서 와!" 그녀가 당신의 등을 호탕하게 철썩 친다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Fent</span>rissa."
+
+"<span style="color:blue">펜트리사</span>."
+
+
+'''fent''' : 
+
+'''펜트리사''' :
+
+"A strong name, as strong as the <span style="color:red">sea</span>." She looks into the distance.
+
+"억센 이름이지, <span style="color:blue">바다</span>만큼이나 억센." 그녀가 먼 곳을 바라본다.
+
+
+'''sea''' : 
+
+'''바다''' :
+
+"Beautiful thing, but a <span style="color:red">jeal</span>ous <span style="color:red">man</span> he is."
+
+"아름다운 것이지만, <span style="color:blue">질투</span> 많은 <span style="color:blue">사내</span>야, 그놈은."
+
+
+'''jeal,man''' : 
+
+'''질투,사내''' :
+
+"Many call her a female."
+
+"바다를 여자라고 부르는 사람이 많지."
+
+"If ya ask me, men are much more unpredictable."
+
+"나한테 묻는다면, 남자들이 훨씬 더 종잡을 수 없어."
+
+
+'''buy,deed''' : 
+
+'''구입,증서''' :
+
+'''If bought all ships/skiffs''' :
+
+'''배와 쪽배를 모두 샀다면''' :
+
+"You bought my last craft."
+
+"내 마지막 배는 네가 사 갔잖아."
+
+'''If not bought ship''' : 
+
+'''배를 사지 않았다면''' :
+
+"I sell <span style="color:red">ship</span>s and <span style="color:red">skif</span>fs."
+
+"<span style="color:blue">배</span>하고 <span style="color:blue">쪽배</span>를 팔아."
+
+
+'''ship''' : 
+
+'''배''' :
+
+'''If bought all ships''' : 
+
+'''배를 모두 샀다면''' :
+
+"Sorry, I sold you my last one."
+
+"미안, 마지막 한 척은 너한테 팔았어."
+
+'''If not bought all ships''' : 
+
+'''배를 모두 산 것이 아니라면''' :
+
+"Which of you?"
+
+"누가 살 거야?"
+
+<NPC Name> turns to <Character Name>, "It'll cost you # gold for the <span style="color:red">deed</span>. Interested?"
+
+<NPC Name>가 <Character Name>를 돌아본다. "<span style="color:blue">증서</span> 값은 금화 #냥이야. 살 거야?"
+
+'''yes, inventory full'''-<NPC Name> looks at <Character Name>. "You look pretty full to me."
+
+'''예, 소지품 여유가 없다면'''-<NPC Name>가 <Character Name>를 바라본다. "내가 보기엔 짐이 꽉 찼는데."
+
+'''yes, have gold'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the <span style="color:red">deed</span>.
+
+'''예, 금화가 있다면'''-"아주 좋아!" 금화를 받은 뒤, <NPC Name>가 <Character Name>에게 <span style="color:blue">증서</span>를 건넨다.
+
+"Sail her straight."
+
+"똑바로 몰아 줘."
+
+"You'll ne'er find a better craft."
+
+"이보다 좋은 배는 어디서도 못 구할 거야."
+
+'''yes, not enough gold''' : 
+
+'''예, 금화가 부족하다면''' :
+
+"Your party hasn't enough money."
+
+"너희 일행은 돈이 모자라."
+
+"It looks like you're # gold piece\s short."
+
+"금화 #냥이 모자란 것 같은데."
+
+"Sorry."
+
+"미안."
+
+'''If party works together''' : 
+
+'''일행이 힘을 모은다면''' :
+
+Your party takes up a collection for the <span style="color:red">deed</span>.
+
+일행이 <span style="color:blue">증서</span> 값을 치르려고 돈을 모은다.
+
+
+'''skif''' : 
+
+'''쪽배''' :
+
+'''If bought all skiffs''' : 
+
+'''쪽배를 모두 샀다면''' :
+
+"Sorry, I sold you my last one."
+
+"미안, 마지막 한 척은 너한테 팔았어."
+
+'''If not bought all skiffs''' : 
+
+'''쪽배를 모두 산 것이 아니라면''' :
+
+"Which of you?"
+
+"누가 살 거야?"
+
+<NPC Name> turns to <Character Name>, "It'll cost you # gold for the <span style="color:red">deed</span>. Interested?"
+
+<NPC Name>가 <Character Name>를 돌아본다. "<span style="color:blue">증서</span> 값은 금화 #냥이야. 살 거야?"
+
+'''yes, inventory full'''-<NPC Name> looks at <Character Name>. "You look pretty full to me."
+
+'''예, 소지품 여유가 없다면'''-<NPC Name>가 <Character Name>를 바라본다. "내가 보기엔 짐이 꽉 찼는데."
+
+'''yes, have gold'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the <span style="color:red">deed</span>.
+
+'''예, 금화가 있다면'''-"아주 좋아!" 금화를 받은 뒤, <NPC Name>가 <Character Name>에게 <span style="color:blue">증서</span>를 건넨다.
+
+"Sail her straight."
+
+"똑바로 몰아 줘."
+
+"You'll ne'er find a better craft."
+
+"이보다 좋은 배는 어디서도 못 구할 거야."
+
+'''yes, not enough gold''' : 
+
+'''예, 금화가 부족하다면''' :
+
+"Your party hasn't enough money."
+
+"너희 일행은 돈이 모자라."
+
+"It looks like you're # gold piece\s short."
+
+"금화 #냥이 모자란 것 같은데."
+
+"Sorry."
+
+"미안."
+
+'''If party works together''' :
+
+'''일행이 힘을 모은다면''' :
+
+Your party takes up a collection for the <span style="color:red">deed</span>.
+
+일행이 <span style="color:blue">증서</span> 값을 치르려고 돈을 모은다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+'''If bought all ships/skiffs''' : 
+
+'''배와 쪽배를 모두 샀다면''' :
+
+"I'm out of work after selling you all my <span style="color:red">ship</span>s and <span style="color:red">skif</span>fs."
+
+"너한테 <span style="color:blue">배</span>하고 <span style="color:blue">쪽배</span>를 몽땅 팔아 버려서 이제 일거리가 없어."
+
+'''If bought all skiffs''' : 
+
+'''쪽배를 모두 샀다면''' :
+
+"I have @<span style="color:red">ship</span>s for sale, but I sold you my last <span style="color:red">skif</span>f."
+
+"팔 @<span style="color:blue">배</span>는 있지만, 마지막 <span style="color:blue">쪽배</span>는 너한테 팔았어."
+
+'''If bought all ships''' : 
+
+'''배를 모두 샀다면''' :
+
+"I sold you my last <span style="color:red">ship</span>, but I still have some <span style="color:red">skif</span>fs left."
+
+"마지막 <span style="color:blue">배</span>는 너한테 팔았지만, <span style="color:blue">쪽배</span>는 아직 몇 척 남아 있어."
+
+'''If not purchased vessels''' : 
+
+'''배를 산 적이 없다면''' :
+
+"I sell <span style="color:red">ship</span>s and <span style="color:red">skif</span>fs."
+
+"<span style="color:blue">배</span>하고 <span style="color:blue">쪽배</span>를 팔아."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Have a good one." She bows, hands on her hips.
+
+"잘 지내." 그녀가 두 손을 허리에 짚은 채 고개 숙여 인사한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Ask around."
+
+"여기저기 물어봐."
+
+
+[[Category:Ultima6Translation]]

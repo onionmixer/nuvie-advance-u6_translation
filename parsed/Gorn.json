@@ -1,0 +1,743 @@
+{
+"page": "Gorn",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_131.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Gorn=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a burly barbarian warrior.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Vy talk ven dere's fighting to do?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Ho, Avatar, thou hast returned!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"Hail, <Avatar Name>! I haf heard of thy deeds, Avatar!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"I be named Gorn, <Gender>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"I follow thee, <Gender>. I haf no other job now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"I be a fighter, a homeless vanderer.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"Here I vait until I find somevun else to trafel mit.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "kw_header",
+"raw": "'''traf,trav''' : ",
+"lang": "en",
+"keywords": [
+"traf",
+"trav"
+]
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"Ya, I like to trafel!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"Much vould I like to vander again, but I haf no vun to trafel mit now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"Somevun vill ask me to join mit them zooner or later.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "kw_header",
+"raw": "'''join''' : ",
+"lang": "en",
+"keywords": [
+"join"
+]
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"I don't understand, <Gender>. Vat do you mean, <Last Input>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"I vould be much happy to join mit thee, <Gender>",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "cond_header",
+"raw": "'''If on boat''' : ",
+"lang": "en"
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"but ve are at sea!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "cond_header",
+"raw": "'''If party full''' : ",
+"lang": "en"
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"but I dislike such large groups.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "cond_header",
+"raw": "'''If already in party''' : ",
+"lang": "en"
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"und I already haf!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "kw_header",
+"raw": "'''leav''' : ",
+"lang": "en",
+"keywords": [
+"leav"
+]
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"But I vas here first, ya?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "cond_header",
+"raw": "'''If on boat''' : ",
+"lang": "en"
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Ask ven ve land, okay?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "cond_header",
+"raw": "'''If in party, not on boat''' : ",
+"lang": "en"
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "\"Ok, if that's vat you vant. Maybe I'll zee you later.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"You keep all zis stuff meanwhile, ya?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"It is alvays a pleasure to talk mit thee, <Gender>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "kw_header",
+"raw": "'''sute''' : ",
+"lang": "en",
+"keywords": [
+"sute"
+]
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"Sutek is mad.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"He is very dangerous.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"I vould avoid him if I vere thee.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"But he does know many tings, und is sometimes helpful.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"I am just a simple varrior, <Gender>, and know nothing about <Last Input>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "dialogue",
+"raw": "\"Surely zere are others who vould know more about <Last Input> than I, <Gender>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

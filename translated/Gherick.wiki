@@ -1,0 +1,347 @@
+[[image:t_152.jpg]]
+
+
+=='''Gherick'''<br><br>'''게릭'''==
+
+
+
+===Introduction===
+
+a tall man, covered with scars and drooling uncontrollably.
+
+온몸이 흉터투성이에 침을 주체하지 못하고 흘리는 키 큰 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Back again?"
+
+"또 왔어?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"What do you want?"
+
+"뭘 원해?"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"I's a great craftsman, I is. Me shop is 'uge!"
+
+"난 대단한 장인이야, 그렇고말고. 내 가게는 엄청 크다고!"
+
+"You'll hafta be more specific: <span style="color:red">arms</span> or <span style="color:red">armo</span>r?"
+
+"더 똑바로 말해야지. <span style="color:blue">무기</span>야, <span style="color:blue">갑옷</span>이야?"
+
+
+'''weap,arms''' : 
+
+'''무기''' :
+
+'''If store closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 열었을 때 오라고!"
+
+'''If store open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"너희 중 누구?"
+
+"Which item?"
+
+"어느 물건이야?"
+
+"That <Item Name> costs # gold."
+
+"그 <Item Name>, 금화 #냥이야."
+
+"Interested, <Character Name>?"
+
+"살 거야, <Character Name>?"
+
+'''yes, inventory full'''-"What's this? You can't carry no <Item Name>, <Character Name>"
+
+'''예, 소지품 여유가 없다면'''-"이건 또 뭐야? <Item Name> 더는 못 들잖아, <Character Name>"
+
+'''yes'''-"Great!"
+
+'''예'''-"좋았어!"
+
+After accepting <Character Name>'s gold, <NPC's Name> hands over the <Item Name>.
+
+<Character Name>의 금화를 받고 나서 <NPC's Name>가 <Item Name>를 건넨다.
+
+'''yes, not enough gold''' : "What's this? You can't afford no <Item Name>, <Character Name>!"
+
+'''예, 금화가 부족하다면''' : "이건 또 뭐야? <Item Name> 살 돈도 없잖아, <Character Name>!"
+
+
+'''Halberd,Hammer,Morning Star,Throwing Axe,2-Handed Axe''' : 
+
+'''미늘창,망치,모닝스타,투척 도끼,양손 도끼''' :
+
+
+'''armo''' : 
+
+'''갑옷''' :
+
+'''Black Shield,Door Shield,Scale Mail,Spiked Collar,Spiked Helm,Spiked Shield''' : 
+
+'''검은 방패,문짝 방패,비늘 갑옷,가시 목걸이,가시 투구,가시 방패''' :
+
+
+'''sell''' : 
+
+'''판매''' :
+
+'''If not in shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 열었을 때 오라고!"
+
+'''If have nothing of value''' : 
+
+'''값나가는 물건이 없다면''' :
+
+"You ain't got nothing I wants."
+
+"넌 내가 원하는 게 하나도 없어."
+
+'''If have something of value''' : 
+
+'''값나가는 물건이 있다면''' :
+
+"Aye, <Character Name> got somethin' interestin'..."
+
+"그래, <Character Name>가 쓸 만한 걸 갖고 있군..."
+
+"Which of you?"
+
+"너희 중 누구?"
+
+"Which item?"
+
+"어느 물건이야?"
+
+"I'll give ya # gold for that <Item Name>, <Character Name>. Whaddya say?"
+
+"그 <Item Name>, 금화 #냥 쳐 줄게, <Character Name>. 어때?"
+
+'''no'''-"I don't bargain, mate. # and not a copper."
+
+'''아니오'''-"난 흥정 안 해, 친구. #냥이고 동전 한 닢도 더는 없어."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Well, how 'bout somethin' else?"
+
+"그럼 다른 건 어때?"
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Changed your mind, eh?"
+
+"마음이 바뀌었어, 응?"
+
+'''yes'''-"Done!" <NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>.
+
+'''예'''-"됐어!" <NPC Name>가 <Character Name>에게 금화 #냥을 건네고 <Item Name>를 받는다.
+
+
+'''magi,shie,orde,serp''' : 
+
+'''마법,방패,기사단,뱀''' :
+
+'''If already made shield''' : 
+
+'''이미 방패를 만들어 주었다면''' :
+
+"What, you gone daft?"
+
+"뭐야, 정신이 나갔어?"
+
+"I already made ya one!"
+
+"벌써 하나 만들어 줬잖아!"
+
+'''If not talked to Koranada''' : 
+
+'''코라나다와 이야기하지 않았다면''' :
+
+"Go talk ta Koranada about that first."
+
+"그건 먼저 코라나다한테 가서 얘기해."
+
+'''If not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 열었을 때 오라고!"
+
+
+'''If talked to Koranada, not made shield''' : 
+
+'''코라나다와 이야기했고 방패를 아직 만들지 않았다면''' :
+
+"Huh? Oh, yeah, da <span style="color:red">serp</span>ent <span style="color:red">shie</span>ld."
+
+"어? 아, 그래, 그 <span style="color:blue">뱀</span> <span style="color:blue">방패</span>."
+
+He looks around and then at the ceiling.
+
+그가 주위를 둘러보다가 천장을 올려다본다.
+
+"I needs a snake <span style="color:red">shie</span>ld, a chunk o' gold, and a <span style="color:red">magi</span>c gem."
+
+"뱀 문양 <span style="color:blue">방패</span> 하나, 금덩이 하나, 그리고 <span style="color:blue">마법</span> 보석 하나가 필요해."
+
+"Have ya got dese tings?"
+
+"그것들 다 갖고 있어?"
+
+'''yes, and have items'''-He holds up a beautiful golden <span style="color:red">shie</span>ld that glows softly.
+
+'''예, 물건들이 있다면'''-그가 은은하게 빛나는 아름다운 황금빛 <span style="color:blue">방패</span>를 들어 보인다.
+
+"Here ya go. Just as promised."
+
+"자, 여기. 약속한 대로야."
+
+'''yes, but don't have items'''-"You ain't got all that I asked for."
+
+'''예, 그러나 물건들이 없다면'''-"내가 말한 걸 다 갖고 있지 않잖아."
+
+"Come back when ya do!"
+
+"다 갖추면 다시 와!"
+
+'''no'''-"What else can I get ya?"
+
+'''아니오'''-"다른 건 뭘 갖다줄까?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Gher</span>ick."
+
+"<span style="color:blue">게릭</span>."
+
+
+'''gher''' : 
+
+'''게릭''' :
+
+"Are ya learnin' how ta speak or do ya need somethin'?"
+
+"말하는 법을 배우는 중이야, 아니면 뭐가 필요한 거야?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I makes the most <span style="color:red">hide</span>ous <span style="color:red">weap</span>ons!"
+
+"난 제일 <span style="color:blue">끔찍</span>한 <span style="color:blue">무기</span>를 만들어!"
+
+
+'''hide''' : 
+
+'''끔찍''' :
+
+'''If karma high''' : 
+
+'''카르마가 높다면''' :
+
+"You ain't the sort what'd be interested."
+
+"넌 그런 데 관심 가질 부류가 아니야."
+
+'''If karma low''' : 
+
+'''카르마가 낮다면''' :
+
+"I ain't gonna tell you, you'd steal me brilliant ideas!"
+
+"너한텐 말 안 해. 내 기막힌 아이디어를 훔쳐 갈 거잖아!"
+
+
+"I got some other stuff you could <span style="color:red">buy</span>, though."
+
+"그래도 네가 <span style="color:blue">구입</span>할 만한 다른 물건은 좀 있어."
+
+
+'''aman''' : 
+
+'''어맨다''' :
+
+"She's got the best food in the land. Go see for yerself."
+
+"이 땅에서 제일 맛있는 음식을 내놓지. 가서 직접 봐."
+
+
+'''segg''' : 
+
+'''세갈리온''' :
+
+"A fine warrior. New to this area."
+
+"훌륭한 전사야. 이 근방엔 새로 온 사람이지."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Shut the door on yer way out," he snarls.
+
+"나갈 때 문 닫고 가." 그가 으르렁거린다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+He doesn't hear you.
+
+그는 당신의 말을 듣지 못한다.
+
+'''-or-''' : 
+
+'''혹은''' :
+
+He hears you but doesn't respond.
+
+그는 당신의 말을 듣지만 대꾸하지 않는다.
+
+
+[[Category:Ultima6Translation]]

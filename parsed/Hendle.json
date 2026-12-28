@@ -1,0 +1,681 @@
+{
+"page": "Hendle",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_107.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Hendle=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a man whose pungent smell greets you before he can.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"Well, hello there, friend/stranger",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "dialogue",
+"raw": "\"Back for more meat?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"Come for some meat?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"Hendle the Slaughterman.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "kw_header",
+"raw": "'''hend,slau''' : ",
+"lang": "en",
+"keywords": [
+"hend",
+"slau"
+]
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "dialogue",
+"raw": "\"Yep.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "cond_header",
+"raw": "'''If at work''' : ",
+"lang": "en"
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "dialogue",
+"raw": "\"As ya can see, I slaughter the beef and pork which you can then buy.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "cond_header",
+"raw": "'''If in pub''' : ",
+"lang": "en"
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"I slaughter beef and pork.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"Makes me a bit unpopular 'ere in the pub!\" he laughs.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "kw_header",
+"raw": "'''buy,meat''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"meat"
+]
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "cond_header",
+"raw": "'''If at pub''' : ",
+"lang": "en"
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"Strewth! If I carried it around with me, I'd be even more unpopular!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "He laughs, then continues, \"Nay, friend, come to my shop later.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"I'll fix ya up then.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "cond_header",
+"raw": "'''If at work''' : ",
+"lang": "en"
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "cond_header",
+"raw": "'''None selected''' : ",
+"lang": "en"
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"Whatever.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "cond_header",
+"raw": "'''Character selected''' : ",
+"lang": "en"
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "narration",
+"raw": "1. Ham",
+"lang": "en"
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "narration",
+"raw": "2. Bacon",
+"lang": "en"
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "narration",
+"raw": "3. Pork Chops",
+"lang": "en"
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "narration",
+"raw": "4. Brisket",
+"lang": "en"
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "narration",
+"raw": "5. Steak",
+"lang": "en"
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "narration",
+"raw": "6. Ribs",
+"lang": "en"
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"Which item?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "cond_header",
+"raw": "'''None selected''' : ",
+"lang": "en"
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"Whatever.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "cond_header",
+"raw": "'''Item selected''' : ",
+"lang": "en"
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "Hendle smiles at <Character Name>, \"That will cost you # gold. Interested?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "choice",
+"raw": "'''no'''-\"Whatever.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "choice",
+"raw": "'''yes, but full'''-\"You look pretty full to me, <Character Name>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "choice",
+"raw": "'''yes'''-\"Excellent!\" After accepting <Character Name>'s gold, <NPC Name> hands over the food.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "choice",
+"raw": "'''yes, not enough gold'''-\"You don't have enough gold, <Character Name>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"Be careful out there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "cond_header",
+"raw": "'''If at work''' : ",
+"lang": "en"
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "He stops chopping and scratches his chin. \"Say what?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "cond_header",
+"raw": "'''If at pub''' : ",
+"lang": "en"
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "He takes a swig from his mug and asks, \"What d'ya mean?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

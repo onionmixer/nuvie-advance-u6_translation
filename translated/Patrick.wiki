@@ -1,0 +1,269 @@
+[[image:t_99.jpg]]
+
+
+=='''Patrick'''<br><br>'''패트릭'''==
+
+
+
+===Introduction===
+
+a colorfully garbed bard.
+
+알록달록한 옷을 차려입은 음유시인이다.
+
+
+
+===대화===
+
+"Good <Time of Day>, ma'am/sirrah."
+
+"좋은 <시간>이에요, 부인/나리."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Patrick's the name. What's yours?"
+
+"패트릭이라고 해요. 그쪽은요?"
+
+"A pleasure."
+
+"반가워요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Same as any <span style="color:red">bard</span> - telling <span style="color:red">stor</span>ies, singing <span style="color:red">song</span>s, that sort of thing."
+
+"여느 <span style="color:blue">음유시인</span>과 같지요. <span style="color:blue">이야기</span>를 들려주고, <span style="color:blue">노래</span>를 부르고, 뭐 그런 거요."
+
+
+'''bard''' : 
+
+'''음유시인''' :
+
+"I was trained in the <span style="color:red">cons</span>ervatory, like most of us."
+
+"저도 우리 대부분처럼 <span style="color:blue">음악원</span>에서 수련했어요."
+
+
+'''cons''' : 
+
+'''음악원''' :
+
+"<span style="color:red">Joha</span>nn, <span style="color:red">Laze</span>ena, <span style="color:red">Sion</span>nach--they all studied there."
+
+"<span style="color:blue">요한</span>, <span style="color:blue">라지나</span>, <span style="color:blue">쇼나크</span>--다들 거기서 공부했지요."
+
+"Of course, there are always oddballs like <span style="color:red">Mand</span>rake."
+
+"물론 <span style="color:blue">맨드레이크</span> 같은 괴짜도 꼭 있기 마련이지만요."
+
+
+'''joha,laze,sion''' : 
+
+'''요한,라지나,쇼나크''' :
+
+"A fine <span style="color:red">bard</span> indeed."
+
+"정말 훌륭한 <span style="color:blue">음유시인</span>이지요."
+
+
+'''mand''' : 
+
+'''맨드레이크''' :
+
+"Completely self taught, he is. Got some odd ideas about the <span style="color:red">eigh</span>t <span style="color:red">virt</span>ues."
+
+"완전히 독학이에요, 그 친구는. <span style="color:blue">여덟</span> 가지 <span style="color:blue">미덕</span>에 대해 좀 별난 생각을 갖고 있고요."
+
+"I have to give him credit, though..."
+
+"그래도 인정할 건 인정해야지요..."
+
+"Last time we gathered together for a <span style="color:red">song</span>writing competition, he won first prize easily."
+
+"지난번에 다 같이 모여 <span style="color:blue">노래</span> 짓기 대회를 했을 때, 그 친구가 가볍게 일등상을 탔거든요."
+
+
+'''virt,eigh''' : 
+
+'''미덕,여덟''' :
+
+"Ask him yourself."
+
+"본인한테 직접 물어보세요."
+
+
+'''stor''' : 
+
+'''이야기''' :
+
+Ok, here's one..."
+
+좋아요, 하나 해 드리지요..."
+
+
+"The owl and the pussycat sailed to sea
+
+"올빼미와 야옹이가 바다로 나갔네
+
+In a beautiful pea green boat.
+
+아름다운 연두색 배를 타고.
+
+Along came a spider and sat down beside them,
+
+거미 한 마리 다가와 그 곁에 앉았더니,
+
+And the <span style="color:red">cat</span> said 'Whose been sleeping in my bed!'
+
+<span style="color:blue">고양이</span>가 말했네 '누가 내 침대에서 잤지!'
+
+The clock struck one, the owl fell down,
+
+시계가 한 시를 치자 올빼미는 굴러떨어지고,
+
+And three little piggies went 'Wee wee wee wee wee' all the way home."
+
+아기 돼지 세 마리는 집에 가는 내내 '꿀 꿀 꿀 꿀 꿀' 울었다네."
+
+
+"I don't understand it at all, but Dr. <span style="color:red">Cat</span> says that's his favorite <span style="color:red">stor</span>y."
+
+"저는 도무지 무슨 소린지 모르겠는데, 닥터 <span style="color:blue">캣</span>은 이게 제일 좋아하는 <span style="color:blue">이야기</span>래요."
+
+
+'''cat''' : 
+
+'''캣,고양이''' :
+
+"He's a decent guy, and he doesn't water his <span style="color:red">drin</span>ks either."
+
+"괜찮은 사람이에요. <span style="color:blue">술</span>에 물도 안 타고요."
+
+"He told me I should learn a <span style="color:red">stor</span>y with some <span style="color:red">duck</span>s in it, though."
+
+"그런데 저더러 <span style="color:blue">오리</span>가 나오는 <span style="color:blue">이야기</span>를 하나 배워 두라고 하더군요."
+
+
+'''drin''' : 
+
+'''술''' :
+
+"Being a <span style="color:red">bard</span> can be <span style="color:red">thir</span>sty work."
+
+"<span style="color:blue">음유시인</span> 노릇을 하다 보면 <span style="color:blue">갈증</span>이 나기 마련이거든요."
+
+
+'''thir''' : 
+
+'''갈증''' :
+
+"A warrior mustn't let his blade grow dull, right?"
+
+"전사는 칼날이 무뎌지게 두면 안 되잖아요, 그렇지요?"
+
+"Well, so also must a <span style="color:red">bard</span> keep his throat from getting too dry!"
+
+"마찬가지로 <span style="color:blue">음유시인</span>도 목이 너무 마르지 않게 해야 하는 법이에요!"
+
+
+'''duck''' : 
+
+'''오리''' :
+
+"Don't ask me. If he likes <span style="color:red">duck</span>s that's his business."
+
+"저한테 묻지 마세요. 그 사람이 <span style="color:blue">오리</span>를 좋아한다면 그건 그 사람 사정이지요."
+
+
+'''song''' : 
+
+'''노래''' :
+
+He clears his throat...
+
+그가 목을 가다듬는다...
+
+"A lusty young smith at his feist stood a-firing,
+
+"혈기 왕성한 젊은 대장장이 일터에 서서 불을 지피는데,
+
+His hammer lay by but his forge still aglow,
+
+망치는 내려놓았어도 화덕은 아직 달아 있었네,
+
+When to him a buxom young damsel came smiling,
+
+그때 풍만한 젊은 아가씨 웃으며 다가와,
+
+And asked if to work at her forge he would go."
+
+자기 화덕에서도 일해 주지 않겠느냐 물었네."
+
+
+"With a jingle vang jingle vang jingle vang jingle,
+
+"징글 뱅 징글 뱅 징글 뱅 징글,
+
+With a jingle vang jingle vang jingle hi ho."
+
+징글 뱅 징글 뱅 징글 하이 호."
+
+
+"'I will' said the smith and they went off together,
+
+"'그러지요' 대장장이 대답하고 둘은 함께 떠나,
+
+
+"Unto the young damsel's forge they did go.
+
+"젊은 아가씨의 화덕으로 찾아갔네.
+
+They stripped to go to it--'twas hot work and hot weather,
+
+둘은 옷을 벗고 일에 달려들었네--일도 뜨겁고 날도 뜨거웠으니,
+
+She kindled the fire and she soon made him glow."
+
+아가씨가 불을 지피자 대장장이도 금세 달아올랐네."
+
+
+"With a jingle vang jingle vang jingle vang jingle,
+
+"징글 뱅 징글 뱅 징글 뱅 징글,
+
+With a jingle vang jingle vang jingle hi ho!"
+
+징글 뱅 징글 뱅 징글 하이 호!"
+
+
+"I hope you enjoyed the <span style="color:red">song</span>!"
+
+"<span style="color:blue">노래</span>가 즐거우셨길 바라요!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Fare thee well."
+
+"안녕히 가세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That's an excellent question. Ask me another one!"
+
+"아주 좋은 질문이에요. 다른 걸 물어보세요!"
+
+
+[[Category:Ultima6Translation]]

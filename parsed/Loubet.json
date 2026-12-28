@@ -1,0 +1,721 @@
+{
+"page": "Loubet",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_158.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Loubet'''<br><br>'''루베'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a tall and dashing gentleman.",
+"lang": "en"
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "He greets you with an elaborate bow and flourish. \"Good <Time of Day>, mon ami\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"'Ave you come to moi for instruction?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "choice",
+"raw": "'''no'''-\"You 'ave but to ask, mah friend.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "choice",
+"raw": "'''yes'''-Loubet hands you a foil and a mask of golden mesh.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "narration",
+"raw": "He shows you the correct stance, then you spar for a bit.",
+"lang": "en"
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"Now ze off hand, <Gender>... Mon dieu, you are (how you say it?) ambidextrous! Very good, mah friend.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "narration",
+"raw": "M'sieur Loubet is a skilled teacher, and you feel like you've really learned something.",
+"lang": "en"
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''prac,ask,less''' : ",
+"lang": "en",
+"keywords": [
+"prac",
+"ask",
+"less"
+]
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "cond_header",
+"raw": "'''If already sparred''' : ",
+"lang": "en"
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"But no! You are too skilled, I 'ave nothing more to teach you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "kw_header",
+"raw": "'''if not at training hall''' : ",
+"lang": "en",
+"keywords": [
+"if not at training hall"
+]
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"Practice? Here? Surely you jest!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "dialogue",
+"raw": "\"No, come to ma salle sometime, zen we will spar, yes?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "kw_header",
+"raw": "'''fenc,inst''' : ",
+"lang": "en",
+"keywords": [
+"fenc",
+"inst"
+]
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"Oui, I teach ze fencing here in my salle, my school.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"Is very difficult sometimes. Most fighters, zey have no subtlety, no finesse.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "narration",
+"raw": "He turns up his nose and sniffs aristocratically.",
+"lang": "en"
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "cond_header",
+"raw": "'''If sparred''' : ",
+"lang": "en"
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"Zey are not like you, mah friend! You are most talented!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "cond_header",
+"raw": "'''If not sparred''' : ",
+"lang": "en"
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"But you, you look much better than that, my friend.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "dialogue",
+"raw": "\"(Just ask/Come to ma salle sometime) and I'll give you a lesson!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "dialogue",
+"raw": "\"I am M'sieur Loubet\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"Touche!\" He wields his foil casually, lunging at an imaginary target.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "cond_header",
+"raw": "'''If previously asked name''' : ",
+"lang": "en"
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"But you already know who I am, silly person!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "cond_header",
+"raw": "'''If not previously asked name''' : ",
+"lang": "en"
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"Much pleased to meet you, madame/m'sieur\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "kw_header",
+"raw": "'''touc''' : ",
+"lang": "en",
+"keywords": [
+"touc"
+]
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"Zat simply means 'touch.' In fencing we score by touching ze opponent with ze foil tip.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "kw_header",
+"raw": "'''foil,tip,scor''' : ",
+"lang": "en",
+"keywords": [
+"foil",
+"tip",
+"scor"
+]
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"Zey are blunt on ze end, see?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"Ze first third of ze blade (near ze 'andle) is 'forte'--strong. It is good to parry with zis part of ze sword.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "dialogue",
+"raw": "\"Ze rest of ze blade is 'foible'--weak and flexible.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Ze foil, she is a very delicate thing. There must be much skill, yes?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"You must 'old ze sword like a living bird:\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "\"Too loose and she flies away. Too tight and she smothers. Just right, and...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"She sings very sweet!\" He strikes metal and the foil makes a pleasant ringing noise.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "kw_header",
+"raw": "'''nois,plea,ring,hear''' : ",
+"lang": "en",
+"keywords": [
+"nois",
+"plea",
+"ring",
+"hear"
+]
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"SHINGGG!°\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"I am ze fencing instructor.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "kw_header",
+"raw": "'''bye,au r''' : ",
+"lang": "en",
+"keywords": [
+"bye",
+"au r"
+]
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "dialogue",
+"raw": "\"Au revoir!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"I cannot 'elp you with zat.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

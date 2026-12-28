@@ -1,0 +1,692 @@
+{
+"page": "Amanda",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_154.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Amanda=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a large black woman with a loud laugh.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Hello, hello!\" she cries, clapping her hands together.*",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"You're here again! Good.\" She smiles widely. \"What can I get ya?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"Amanda, but you can call me 'Miss Mandy'.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "kw_header",
+"raw": "'''buy''' : ",
+"lang": "en",
+"keywords": [
+"buy"
+]
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "dialogue",
+"raw": "\"Which, ale, mead, wine, rations or Waybread?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "kw_header",
+"raw": "'''ale, mead, wine''' : ",
+"lang": "en",
+"keywords": [
+"ale",
+"mead",
+"wine"
+]
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"That'll be #1 crowns, okay sugar?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "cond_header",
+"raw": "'''If not enough gold''' : ",
+"lang": "en"
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"Come back when you have some gold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "cond_header",
+"raw": "'''If inventory full''' : ",
+"lang": "en"
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"You don't have room to carry it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "cond_header",
+"raw": "'''If purchased''' : ",
+"lang": "en"
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"Here you are.\" Amanda gives <Character Name> the <Item Name>.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"Y'all enjoy it, now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "kw_header",
+"raw": "'''wayb''' : ",
+"lang": "en",
+"keywords": [
+"wayb"
+]
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"Some say I make the best Waybread in these parts. It costs just 2 gold. You want to try some?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "choice",
+"raw": "'''no'''-\"Come back when you have some gold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "choice",
+"raw": "'''yes, but inventory full'''-\"You don't have room to carry it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "choice",
+"raw": "'''yes'''-Amanda gives <Character Name> some Waybread.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "dialogue",
+"raw": "\"That'll put some meat on your bones.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "kw_header",
+"raw": "'''rati''' : ",
+"lang": "en",
+"keywords": [
+"rati"
+]
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"Rations are 4 gold apiece. How many do you want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "cond_header",
+"raw": "'''If inventory full''' : ",
+"lang": "en"
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "Amanda looks at <Character Name>. \"You haven't got room to carry any!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "cond_header",
+"raw": "'''If not enough gold''' : ",
+"lang": "en"
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"Come back when you have some gold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "cond_header",
+"raw": "'''If purchased''' : ",
+"lang": "en"
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "narration",
+"raw": "Amanda hands the rations to <Character Name>",
+"lang": "en"
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "cond_header",
+"raw": "'''If inventory kind of full''' : ",
+"lang": "en"
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "narration",
+"raw": "She hands <Character Name> # mutton ration/s.",
+"lang": "en"
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "\"That's all you can carry.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en"
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"That's all you can afford.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "kw_header",
+"raw": "'''miss,mand''' : ",
+"lang": "en",
+"keywords": [
+"miss",
+"mand"
+]
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "\"There, that's much better.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "kw_header",
+"raw": "'''segg''' : ",
+"lang": "en",
+"keywords": [
+"segg"
+]
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"He's been in here a few times. He has a homesick look, he does.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"Remember to tell your friends 'bout Miss Mandy.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "\"That's one on me. 'Tain't never heard o' that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

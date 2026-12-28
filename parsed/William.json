@@ -1,0 +1,488 @@
+{
+"page": "William",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_93.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==William=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "an old farmer who looks to have has made his peace with life.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"Howdy, stranger.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"M'name is William.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"I'm a farmer.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''rune''' : ",
+"lang": "en",
+"keywords": [
+"rune"
+]
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"Ask Antonio.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "kw_header",
+"raw": "'''anto''' : ",
+"lang": "en",
+"keywords": [
+"anto"
+]
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"The lord of New Magincia.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "kw_header",
+"raw": "'''new,magi''' : ",
+"lang": "en",
+"keywords": [
+"new",
+"magi"
+]
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "dialogue",
+"raw": "\"That's where ya are now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "kw_header",
+"raw": "'''humi,humb,farm''' : ",
+"lang": "en",
+"keywords": [
+"humi",
+"humb",
+"farm"
+]
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"Working the earth is the lowest form 'o labor.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"But it provides food for them as writes books, plays music, and other such things.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"Surely 'tis a humble living, to devote yer life to farmin'.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"It's about all I do with meself, 'cept when I find time for carvin' hippos.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "kw_header",
+"raw": "'''carv,hipp''' : ",
+"lang": "en",
+"keywords": [
+"carv",
+"hipp"
+]
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"I'll show ya one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "narration",
+"raw": "The old man gets a fiendish gleam in his eyes as he reaches into his pouch and takes out a small wooden hippo.",
+"lang": "en"
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"Aint she purty?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"If I don't make the purtiest gol' danged hippos you ever did see, you can call me Mortimer.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''mort''' : ",
+"lang": "en",
+"keywords": [
+"mort"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"He's a mighty foolish fellow.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"See ya.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"Can't help you there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

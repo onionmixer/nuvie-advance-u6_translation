@@ -1,0 +1,987 @@
+{
+"page": "Maldric",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_032.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Maldric=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a bare chested, muscular man, his body gleaming with sweat.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Excuse me a moment.\" He pulls a napkin from his belt and mops at his brow. \"Now, what were you saying?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "dialogue",
+"raw": "\"Wait a minute,\" he interrupts, \"I recognize you... You're the Avatar! I've always wanted to meet you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "kw_header",
+"raw": "'''female''' :",
+"lang": "en",
+"keywords": [
+"female"
+]
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "From the day I first saw your portrait, I knew you must be the most beautiful woman in all Britannia.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "kw_header",
+"raw": "'''male''' : ",
+"lang": "en",
+"keywords": [
+"male"
+]
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "You're the greatest hero in all the land.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "kw_header",
+"raw": "'''female''' : ",
+"lang": "en",
+"keywords": [
+"female"
+]
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"Oh, <Gender> Avatar, 'tis an unexpected pleasure to see you again!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "kw_header",
+"raw": "'''male''' : ",
+"lang": "en",
+"keywords": [
+"male"
+]
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"Hey, my old buddy <Avatar Name>! Good to see you again.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"Maldric, I am. Once Maldric the boar hunter, now Maldric the cook.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "kw_header",
+"raw": "'''once,boar,hunt''' : ",
+"lang": "en",
+"keywords": [
+"once",
+"boar",
+"hunt"
+]
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"Aye, I used to live in the forest and hunt wild boars.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"But one day I presented a roast boar as a gift to his majesty, and he liked it so much he hired me as his cook.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "kw_header",
+"raw": "'''maje''' : ",
+"lang": "en",
+"keywords": [
+"maje"
+]
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"Yes, Lord British himself.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "kw_header",
+"raw": "'''fore''' : ",
+"lang": "en",
+"keywords": [
+"fore"
+]
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"Those were good times. But I'm happy here.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "kw_header",
+"raw": "'''pres,gift,roas,like''' : ",
+"lang": "en",
+"keywords": [
+"pres",
+"gift",
+"roas",
+"like"
+]
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"The secret is in the spices. It's an old family recipe.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "kw_header",
+"raw": "'''secr,fami,reci''' : ",
+"lang": "en",
+"keywords": [
+"secr",
+"fami",
+"reci"
+]
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"I'll never tell.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "narration",
+"raw": "'''female'''",
+"lang": "en"
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "Though for one so sweet, I must say I'm tempted.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"I cook for all those who live in the castle, and for any guests who dine with Lord British as well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"'Tis sastisfying work, yet at times I wish I could travel with one such as you...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "kw_header",
+"raw": "'''gues,dine''' : ",
+"lang": "en",
+"keywords": [
+"gues",
+"dine"
+]
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"Lord British has many friends.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "kw_header",
+"raw": "'''cast''' : ",
+"lang": "en",
+"keywords": [
+"cast"
+]
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "\"A fancier home than any of my family ever lived in. Yet I still miss my simple hut in the forest.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "cond_header",
+"raw": "'''If female''' : ",
+"lang": "en"
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"I wish it were still there, so I could invite you to come spend an evening by the fireplace with me...",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "kw_header",
+"raw": "'''spen,even,fire,invi''' : ",
+"lang": "en",
+"keywords": [
+"spen",
+"even",
+"fire",
+"invi"
+]
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"There's fire enough in my kitchen, but 'tis no place for romance.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "kw_header",
+"raw": "'''kitc,plac,roma,trav,wish,join,warr''' : ",
+"lang": "en",
+"keywords": [
+"kitc",
+"plac",
+"roma",
+"trav",
+"wish",
+"join",
+"warr"
+]
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"I shouldn't even speak of such things.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "dialogue",
+"raw": "\"After all, you are the Avatar, and I but a lowly cook. Please forgive me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "kw_header",
+"raw": "'''lord,brit''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit"
+]
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"He's a good man. Likes plenty of pepper in his stew.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "kw_header",
+"raw": "'''pepp,stew''' : ",
+"lang": "en",
+"keywords": [
+"pepp",
+"stew"
+]
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"Spice puts some variety in life, is what I always say.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "kw_header",
+"raw": "'''spic''' : ",
+"lang": "en",
+"keywords": [
+"spic"
+]
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "cond_header",
+"raw": "'''If female''' : ",
+"lang": "en"
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"You're a pretty spicy little number yourself!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "kw_header",
+"raw": "'''spic,vari,life,frie,hear,adve,peop,happ''' : ",
+"lang": "en",
+"keywords": [
+"spic",
+"vari",
+"life",
+"frie",
+"hear",
+"adve",
+"peop",
+"happ"
+]
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"Yes indeed.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "kw_header",
+"raw": "'''avat''' : ",
+"lang": "en",
+"keywords": [
+"avat"
+]
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"I've heard about all of your adventures. I wish I were a warrior too, and not just a cook!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "kw_header",
+"raw": "'''cook''' : ",
+"lang": "en",
+"keywords": [
+"cook"
+]
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "dialogue",
+"raw": "\"I like having a job where I can make people happy.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"See you later. And next time you dine with his majesty, I'll cook you something special.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "cond_header",
+"raw": "'''If female''' : ",
+"lang": "en"
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "narration",
+"raw": "He seems about to say more, with a hopeful look in his eyes.",
+"lang": "en"
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "narration",
+"raw": "But then he turns away without speaking.",
+"lang": "en"
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "dialogue",
+"raw": "\"Funny you should mention that... It reminds me of my secret recipe for roast boar.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

@@ -1,0 +1,398 @@
+[[image:t_67.jpg]]
+
+=='''Julia'''<br><br>'''줄리아'''==
+
+
+
+===Introduction===
+
+a sturdy woman with calloused hands and a loud manner.
+
+손에 굳은살이 박이고 목소리가 큰, 다부진 여자다.
+
+
+
+===대화===
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"Aye, and wha' can ye be askin' of me?"
+
+"그려, 나한테 뭣을 물어볼라고 그라요?"
+
+"Sure an' I don't think I can be helpin' ya with this!"
+
+"아이고, 이건 내가 도와줄 수 있는 일이 아닌 것 같은디!"
+
+'''If told to leave''' : 
+
+'''전에 떠나라고 했다면''' :
+
+"Aye, so the great Avatar deigns to return, does he?"
+
+"그려, 위대하신 아바타께서 몸소 돌아와 주셨다, 이 말이요?"
+
+"Well, what does her lady/his lord ship want now?"
+
+"그래, 우리 마님/나리께서 이번엔 또 뭣을 바라신다요?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Well, then the rumors are true!"
+
+"아따, 그럼 소문이 참말이었구만!"
+
+"'Tis well and good that ye have returned to our land, Avatar!"
+
+"당신이 우리 땅에 돌아와 줘서 참말로 잘됐소, 아바타!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Well met, Avatar. §An' what can I be doin' for ye this <Time of Day>?"
+
+"반갑소, 아바타. §이 <시간>에 내가 뭣을 해 주면 되겄소?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+'''Subsequent times''' : 
+
+'''처음이 아니라면''' :
+
+"Sure and you're goin' daft, <Gender>."
+
+"아따, 정신이 나가는갑소, <성별>."
+
+"I be named Julia, same as the last time we met!"
+
+"내 이름은 줄리아랑께, 저번에 만났을 때랑 똑같이!"
+
+'''Initial time''' : 
+
+'''첫 번째라면''' :
+
+"Named Julia I am, <Gender>, and pleased to meet ye."
+
+"줄리아라고 하요, <성별>. 만나서 반갑소잉."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Instruments I make, the finest in the land."
+
+"악기를 만드요, 이 나라에서 제일가는 놈으로."
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"For now, though, I'm followin' ye, and glad to do it!"
+
+"그래도 지금은 당신을 따라댕기고 있고, 그게 참말로 좋소!"
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Not to be immodest, but I'm respected by all the <span style="color:red">Guil</span>d!"
+
+"내 자랑 같아서 뭣허지만, <span style="color:blue">조합</span> 사람들이 죄다 나를 알아준당께!"
+
+"Ach, but give it all up I would for a <span style="color:red">life</span> of <span style="color:red">adve</span>nture like your own..."
+
+"아이고, 그래도 당신맨치로 <span style="color:blue">모험</span>하는 <span style="color:blue">삶</span>을 살 수만 있다면 그까짓 거 다 내던져 불 것인디..."
+
+
+'''guil''' : 
+
+'''조합''' :
+
+"If ye would like to be a member too, go talk to <span style="color:red">Selg</span>anor."
+
+"당신도 조합원이 되고 싶으면 <span style="color:blue">셀가노르</span>한테 가서 얘기해 보쇼."
+
+
+'''selg''' : 
+
+'''셀가노르''' :
+
+"He's the <span style="color:red">guil</span>dmaster."
+
+"그 양반이 <span style="color:blue">조합</span>장이요."
+
+
+'''pan,pipe''' : 
+
+'''팬파이프,파이프''' :
+
+"Sent you to me they did? Aye, I can believe that."
+
+"나한테 가 보라고 했다고라? 그려, 그럴 만도 하제."
+
+"Now the <span style="color:red">pan</span>pipes are a tricky instrument."
+
+"근디 <span style="color:blue">팬파이프</span>는 여간 까다로운 악기가 아니요."
+
+"You gotta have the finest wood."
+
+"제일 좋은 나무가 있어야 쓰요."
+
+"If you want to learn how to make <span style="color:red">pipe</span>s, you'll need to bring a <span style="color:red">yew</span> <span style="color:red">boar</span>d."
+
+"<span style="color:blue">파이프</span> 만드는 법을 배우고 싶으면 <span style="color:blue">주목</span> <span style="color:blue">판자</span>를 하나 갖고 와야 쓰겄소."
+
+"But it must be <span style="color:red">fres</span>hly <span style="color:red">cut</span>!"
+
+"근디 꼭 <span style="color:blue">갓</span> <span style="color:blue">벤</span> 놈이어야 하요!"
+
+
+'''yew,boar''' : 
+
+'''주목,유,판자''' :
+
+"Do ye have a fine <span style="color:red">yew</span> <span style="color:red">boar</span>d for me this <Time of Day>?"
+
+"이 <시간>에 나 줄 좋은 <span style="color:blue">주목</span> <span style="color:blue">판자</span>는 갖고 왔소?"
+
+'''yes, no board'''-"Well where is it? I canna see any <span style="color:red">boar</span>d on ye!"
+
+'''예, 판자가 없다면'''-"아니 어디 있단 말이요? 당신한테 <span style="color:blue">판자</span>라곤 뵈지도 않는디!"
+
+'''yes'''-"Ach, aye, and good wood it is, too. A fine set of <span style="color:red">pipe</span>s this will make!"
+
+'''예'''-"아따, 그려, 나무도 참 좋구만. 이걸로 근사한 <span style="color:blue">파이프</span> 한 벌이 나오겄소!"
+
+Julia sets the wood down on a bench and starts carving.
+
+줄리아가 나무를 작업대에 내려놓고 깎기 시작한다.
+
+As you watch, the rough <span style="color:red">boar</span>d slowly turns into smooth wood rods.
+
+당신이 지켜보는 동안, 거친 <span style="color:blue">판자</span>가 서서히 매끈한 나무 막대들로 바뀐다.
+
+Then she hollows out each rod and pegs them all together.
+
+이어서 그녀는 막대마다 속을 파내고 나무못으로 모두 한데 잇는다.
+
+Lastly, she notches each tube and <span style="color:red">cut</span>s them all to the proper lengths.
+
+마지막으로 대롱마다 홈을 내고 모두 알맞은 길이로 <span style="color:blue">잘라</span> 낸다.
+
+"An' there it is, <Gender>, a set of <span style="color:red">pan</span>pipes fit for any bard in the land!"
+
+"자, 다 됐소, <성별>. 이 나라 어느 음유시인이 불어도 손색없을 <span style="color:blue">팬파이프</span> 한 벌이요!"
+
+She hands you the finished <span style="color:red">pipe</span>s.
+
+그녀가 완성된 <span style="color:blue">파이프</span>를 당신에게 건넨다.
+
+'''no'''-"No? What are ye, daft? I canna be makin' <span style="color:red">pipe</span>s without wood!"
+
+'''아니오'''-"없다고라? 뭣이여, 정신 나갔소? 나무도 없이 <span style="color:blue">파이프</span>를 어찌 만든다요!"
+
+
+'''fres,cut''' : 
+
+'''갓,벤,잘라''' :
+
+"Go to <span style="color:red">Yew</span> where they grow the best wood in Britannia."
+
+"브리타니아에서 제일 좋은 나무를 키우는 <span style="color:blue">유</span>로 가 보쇼."
+
+"Buy a <span style="color:red">fres</span>hly-<span style="color:red">cut</span> <span style="color:red">yew</span> log and take it to a sawmill."
+
+"<span style="color:blue">갓</span> <span style="color:blue">벤</span> <span style="color:blue">주목</span> 통나무를 사 갖고 제재소로 가져가쇼."
+
+"Have 'em <span style="color:red">cut</span> it into a <span style="color:red">boar</span>d, and bring it back here."
+
+"거기서 <span style="color:blue">판자</span>로 <span style="color:blue">잘라</span> 달라고 해서 여기로 도로 갖고 오쇼."
+
+"Then I'll show ye how <span style="color:red">pan</span>pipes are made!"
+
+"그라믄 <span style="color:blue">팬파이프</span>를 어찌 만드는지 내가 보여 주겄소!"
+
+
+'''life,adve''' : 
+
+'''삶,모험''' :
+
+"Aye, I'd <span style="color:red">join</span> you if ye wish."
+
+"그려, 당신이 원한다면 나도 <span style="color:blue">합류</span>하겄소."
+
+
+'''join''' : 
+
+'''합류''' :
+
+"<span style="color:red">Join</span> ye? Me?"
+
+"<span style="color:blue">합류</span>하라고라? 내가?"
+
+'''If told to leave''' : 
+
+'''전에 떠나라고 했다면''' :
+
+"Aye, and be dumped off in the middle of nowhere again?"
+
+"그려, 그래 갖고 또 허허벌판 한가운데다 내버려지라고?"
+
+"Not likely! Find some other sap to do your bidding!"
+
+"어림도 없제! 시키는 대로 할 다른 얼간이나 찾아보쇼!"
+
+'''First time''' : 
+
+'''첫 방문이라면''' :
+
+"Aye, gladly! Let's be on our way."
+
+"그려, 기꺼이! 얼른 길을 나서 봅시다."
+
+'''Party full''' : 
+
+'''일행이 다 찼다면''' :
+
+"Ach, I can tell that you say that to everyone ye meet."
+
+"아이고, 만나는 사람마다 그 소리 하고 댕기는 거 내 다 아요."
+
+"Ask me again when you haven't as many companions."
+
+"동료가 이렇게 많지 않을 때 다시 물어보쇼."
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"What are ye, daft? If I <span style="color:red">join</span> ye, where are we gonna go?"
+
+"뭣이여, 정신 나갔소? 내가 <span style="color:blue">합류</span>하면 우리가 어디로 간단 말이요?"
+
+'''In boat''' : 
+
+'''배 위라면''' :
+
+"Nay, <Gender>. Ask me when we're ashore."
+
+"안 되겄소, <성별>. 뭍에 올라가거든 물어보쇼."
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"I'm already in your band!"
+
+"난 진작에 당신 일행이랑께!"
+
+"Though now I'm not so sure I want to be led by a crazy person..."
+
+"근디 인자 보니 정신 나간 사람을 따라댕기고 싶은가 모르겄네..."
+
+
+'''leav'''
+
+'''방출'''
+
+'''Not in psrty''' : 
+
+'''일행 중에 없다면''' :
+
+"Leave! Nay, 'tis my house. You do the leavin'!"
+
+"나가라고! 아니제, 여긴 내 집이요. 나갈 사람은 당신이랑께!"
+
+'''In boat''' : 
+
+'''배 위라면''' :
+
+"Leave?! And jump overboard?!"
+
+"떠나라고?! 그래 갖고 물에 뛰어들라고?!"
+
+"Ach, I get it. You're makin' a wee joke!"
+
+"아따, 알겄소. 쬐깐한 농담 한번 해 본 것이구만!"
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"What? Oh, I suppose a craftsman isn't warrior enough to suit her lady/his lord ship's tastes!"
+
+"뭣이라고? 아, 장인 나부랭이는 우리 마님/나리 성에 찰 만한 전사가 못 된다, 이 말이구만!"
+
+"Well, that's fine and dandy with me!"
+
+"그려, 나도 그게 속 편하고 좋소!"
+
+"A good <Time of Day> and a good bye to the lot of ye!"
+
+"좋은 <시간> 보내고, 다들 잘들 있으쇼잉!"
+
+"I'm tired of carrying all this junk anyway!"
+
+"안 그래도 이 잡동사니 죄다 짊어지고 댕기는 것도 신물이 났응께!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"Aye, enough chatting. On with our quest!"
+
+"그려, 수다는 그만하면 됐소. 우리 탐험이나 계속합시다!"
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"May fortune follow ye on thy way!"
+
+"가는 길에 행운이 따르기를 빌겄소!"
+
+'''If told to leave''' : 
+
+'''전에 떠나라고 했다면''' :
+
+"Ach, aye! I wouldna want to hinder her lady/his lord ship's journey!"
+
+"아이고, 그라제! 우리 마님/나리 가시는 길을 내가 막아서야 쓰겄소!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"Are ye daft? Why would I know anything about <Last Input>?"
+
+"정신 나갔소? 내가 <입력>에 대해 뭣을 안다고 그라요?"
+
+''Not in party''' : 
+
+''일행 중에 없다면''' :
+
+"Nay, <Gender>, I know nothing about <Last Input>."
+
+"아니요, <성별>. <입력>에 대해선 내가 아는 게 없소."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,354 @@
+[[image:t_035.jpg]]
+
+
+=='''Ephemerides'''<br><br>'''에페메리데스'''==
+
+
+
+===Introduction===
+
+a solemn man, constantly dusting and polishing the items in his shop.
+
+가게의 물건들을 끊임없이 털고 닦는 근엄한 남자다.
+
+
+
+===대화===
+
+'''At night''' : 
+
+'''밤이라면''' :
+
+The old man never turns away from his telescope. "Shhh! Can't you see I'm busy?!"
+
+노인은 망원경에서 눈을 떼지 않는다. "쉿! 바쁜 게 안 보입니까?!"
+
+"Whoever you are, come back in the morning."
+
+"누구신지 몰라도, 아침에 다시 오십시오."
+
+The old man adjusts the telescope, exclaims "Aha!" and starts scribbling on a scroll.
+
+노인이 망원경을 조정하더니 "아하!" 하고 외치고는 두루마리에 무언가를 휘갈겨 쓰기 시작한다.
+
+'''During day''' : 
+
+'''낮이라면''' :
+
+"Ahem. Yes, what can I help you with, madam/sir?"
+
+"어흠. 네, 무엇을 도와 드릴까요, 부인/선생?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Ephemerides."
+
+"에페메리데스라고 합니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am an astronomer. More precisely, I calculate movements of the stars, phases of the <span style="color:red">moon</span>s..."
+
+"천문학자입니다. 더 정확히 말하면, 별의 움직임과 <span style="color:blue">달</span>의 위상을 계산하지요..."
+
+"My <span style="color:red">fiel</span>d of specialization is <span style="color:red">tida</span>l <span style="color:red">pred</span>ictions."
+
+"제 전문 <span style="color:blue">분야</span>는 <span style="color:blue">조수</span> <span style="color:blue">예측</span>입니다."
+
+"I also make various <span style="color:red">glas</span>swares and <span style="color:red">inst</span>ruments."
+
+"여러 가지 <span style="color:blue">유리</span> 제품과 <span style="color:blue">기구</span>도 만듭니다."
+
+
+'''inst''' : 
+
+'''기구''' :
+
+"Yes, <span style="color:red">sex</span>tants mostly."
+
+"네, 주로 <span style="color:blue">육분의</span>입니다."
+
+
+'''glas''' : 
+
+'''유리''' :
+
+"<span style="color:red">Lens</span>es and the like."
+
+"<span style="color:blue">렌즈</span> 같은 것들입니다."
+
+
+'''buy,sex''' : 
+
+'''구입,육분의''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+'''full'''-<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+'''소지품 여유가 없다면'''-<NPC Name>가 <Character Name>를 바라본다. "짐에 빈자리가 없군요."
+
+'''no gold'''-<NPC Name> looks at <Character Name>. "<Item Name>s cost more gold than you have."
+
+'''금화가 없다면'''-<NPC Name>가 <Character Name>를 바라본다. "<Item Name>는 가지신 금화보다 값이 더 나갑니다."
+
+'''Have gold/room'''-<NPC Name> looks at <Character Name>. "It'll cost you # gold for a <Item Name>. Do you want one?"
+
+'''금화와 여유가 있다면'''-<NPC Name>가 <Character Name>를 바라본다. "<Item Name> 하나에 금화 #냥입니다. 하나 드릴까요?"
+
+'''no'''-<NPC Name> frowns at <Character Name>, "That was a good price."
+
+'''아니오'''-<NPC Name>가 <Character Name>를 보며 얼굴을 찌푸린다. "좋은 값이었는데요."
+
+'''yes'''-He hands <Character Name> a <Item Name>.
+
+'''예'''-남자가 <Character Name>에게 <Item Name>를 건넨다.
+
+
+'''tida,pred,fiel''' : 
+
+'''조수,예측,분야''' :
+
+"Lord British has requested the publication of an almanac for use by the general populace."
+
+"로드 브리티시께서 일반 백성이 쓸 수 있는 연감을 펴내 달라고 요청하셨습니다."
+
+"It will contain high <span style="color:red">tide</span>s, low <span style="color:red">tide</span>s, ebb <span style="color:red">tide</span>s, flood <span style="color:red">tide</span>s, <span style="color:red">spri</span>ng <span style="color:red">tide</span>s, and <span style="color:red">neap</span> <span style="color:red">tide</span>s."
+
+"거기에는 만조와 간조, 썰물과 밀물, <span style="color:blue">사리</span>와 <span style="color:blue">조금</span>까지 온갖 <span style="color:blue">조수</span>가 실릴 겁니다."
+
+
+'''tide''' : 
+
+'''조수''' :
+
+"Britannia's <span style="color:red">tide</span>s are a function of the two <span style="color:red">moon</span>s, <span style="color:red">Felu</span>cca and <span style="color:red">Tram</span>mel, interacting with our world, <span style="color:red">Sosa</span>ria."
+
+"브리타니아의 <span style="color:blue">조수</span>는 두 <span style="color:blue">달</span>, <span style="color:blue">펠루카</span>와 <span style="color:blue">트라멜</span>이 우리 세계 <span style="color:blue">소사리아</span>와 서로 작용한 결과입니다."
+
+
+'''sosa,felu,tram,moon,sosa''' : 
+
+'''소사리아,펠루카,트라멜,달''' :
+
+"I plan to publish a paper about how the world is flat, to dispel all this foolish talk to the contrary."
+
+"저는 세상이 평평하다는 논문을 발표해서, 그와 반대되는 온갖 어리석은 소리를 잠재울 생각입니다."
+
+"Afterwards, I will construct a model of how it all works: an <span style="color:red">orre</span>ry."
+
+"그런 다음에는 이 모든 것이 어떻게 돌아가는지 보여 주는 모형, 곧 <span style="color:blue">오러리</span>를 만들 겁니다."
+
+
+'''orre''' : 
+
+'''오러리''' :
+
+leased with your interest, Ephemerides shows you papers with plans for a clockwork model of the <span style="color:red">Sosa</span>rian system.
+
+당신이 관심을 보이자 흡족해진 에페메리데스가 <span style="color:blue">소사리아</span> 계의 태엽 장치 모형 설계도가 그려진 종이들을 보여 준다.
+
+"This, ahem, flat piece is Britannia. Each <span style="color:red">moon</span> would exert a pull on the oceans thus, resulting in the <span style="color:red">tide</span>s."
+
+"이, 어흠, 평평한 조각이 브리타니아입니다. 각각의 <span style="color:blue">달</span>이 이렇게 바다를 끌어당기고, 그 결과 <span style="color:blue">조수</span>가 생기는 겁니다."
+
+"You turn that little handle there to get it to go!"*
+
+"저기 저 작은 손잡이를 돌리면 움직인답니다!"*
+
+The normally staid Ephemerides is practically giggling with glee.
+
+평소에는 점잖은 에페메리데스가 신이 나서 거의 키득거리다시피 한다.
+
+
+'''roun''' : 
+
+'''둥근''' :
+
+"Absurd!"
+
+"터무니없는 소리!"
+
+
+'''neap''' : 
+
+'''조금''' :
+
+"Low and high <span style="color:red">tide</span> marks are close together. The planets are in <span style="color:red">quad</span>rature."
+
+"<span style="color:blue">조수</span>의 간조선과 만조선이 서로 가깝습니다. 행성들이 <span style="color:blue">직각</span>을 이루고 있지요."
+
+
+'''quad''' : 
+
+'''직각''' :
+
+"Angular separation of two celestial bodies (as measured from a third) being ninety degrees, of course. A very safe <span style="color:red">tide</span>."
+
+"물론, 두 천체 사이의 각거리가 (제3의 천체에서 쟀을 때) 90도라는 뜻입니다. 아주 안전한 <span style="color:blue">조수</span>지요."
+
+
+'''spri''' : 
+
+'''사리''' :
+
+"The opposite of a <span style="color:red">neap</span> <span style="color:red">tide</span>; the sun, earth and <span style="color:red">moon</span>s are all aligned."
+
+"<span style="color:blue">조금</span>과 반대되는 <span style="color:blue">조수</span>입니다. 해와 우리 세상, 두 <span style="color:blue">달</span>이 모두 일직선에 놓이지요."
+
+"Thus, lines of low and high <span style="color:red">tide</span> are far apart."
+
+"그래서 <span style="color:blue">조수</span>의 간조선과 만조선이 멀리 떨어집니다."
+
+"Once I construct my <span style="color:red">orre</span>ry, I'd be able to demonstrate the principles involved."
+
+"제 <span style="color:blue">오러리</span>를 완성하고 나면, 거기에 작용하는 원리를 직접 보여 드릴 수 있을 겁니다."
+
+
+'''vort,lens,conc''' : 
+
+'''소용돌이,렌즈,오목''' :
+
+'''Made lens''' : 
+
+'''렌즈를 만들어 주었다면''' :
+
+"I hope the <span style="color:red">lens</span> I made you will prove suitable."
+
+"만들어 드린 <span style="color:blue">렌즈</span>가 쓸 만하면 좋겠습니다."
+
+'''Don't have Gargoyle lens''' : 
+
+'''가고일 렌즈가 없다면''' :
+
+"What sort of <span style="color:red">lens</span> do you want?"
+
+"어떤 <span style="color:blue">렌즈</span>를 원하십니까?"
+
+'''Ephimerdes has Gargoyle lens''' :
+
+'''에페메리데스가 가고일 렌즈를 가지고 있다면''' :
+
+"When you bring me a <span style="color:red">glas</span>s <span style="color:red">swor</span>d, I should be able to duplicate your <span style="color:red">lens</span> for you."
+
+"<span style="color:blue">유리</span> <span style="color:blue">검</span>을 가져오시면, 그 <span style="color:blue">렌즈</span>를 복제해 드릴 수 있을 겁니다."
+
+'''Avatar has Gargoyle lens''' : 
+
+'''아바타가 가고일 렌즈를 가지고 있다면''' :
+
+"Ooooh, let me see it... That's a very interesting <span style="color:red">lens</span>."
+
+"오오, 어디 좀 봅시다... 아주 흥미로운 <span style="color:blue">렌즈</span>군요."
+
+"You need a <span style="color:red">conc</span>ave copy of it? Let me think..."
+
+"이것의 <span style="color:blue">오목</span> 복제품이 필요하시다고요? 어디 보자..."
+
+"It would be very tricky to duplicate, being magical in nature, but I believe I might be able to do it."
+
+"마법적인 물건이라 복제하기가 몹시 까다롭겠지만, 해낼 수 있을 것도 같습니다."
+
+"The material and the nature of the enchantment appear similar to those involved in the making of <span style="color:red">glas</span>s <span style="color:red">swor</span>ds."
+
+"재질과 걸린 마법의 성질이 <span style="color:blue">유리</span> <span style="color:blue">검</span>을 만드는 데 쓰이는 것과 비슷해 보이는군요."
+
+"If I could keep this to analyze while you go get me a <span style="color:red">glas</span>s <span style="color:red">swor</span>d, I'll try and make a copy for you."
+
+"<span style="color:blue">유리</span> <span style="color:blue">검</span>을 구해 오시는 동안 제가 이걸 맡아 두고 분석할 수 있다면, 복제품을 한번 만들어 보겠습니다."
+
+Before you can protest, he pockets the <span style="color:red">lens</span>. "Let me know when you have the <span style="color:red">glas</span>s <span style="color:red">swor</span>d."
+
+당신이 항의할 틈도 없이 그는 <span style="color:blue">렌즈</span>를 주머니에 넣는다. "<span style="color:blue">유리</span> <span style="color:blue">검</span>이 생기면 알려 주십시오."
+
+'''Avatar has sword, Epimerdes has lens''' : 
+
+'''아바타에게 검이, 에페메리데스에게 렌즈가 있다면''' :
+
+"Ah, you've brought me a <span style="color:red">glas</span>s <span style="color:red">swor</span>d! Let me just get your <span style="color:red">lens</span>..."
+
+"아, <span style="color:blue">유리</span> <span style="color:blue">검</span>을 가져오셨군요! 그럼 맡아 둔 <span style="color:blue">렌즈</span>를 꺼내서..."
+
+He fumbles through his pockets.
+
+그가 주머니를 뒤적거린다.
+
+"Oh no! I seem to have lost the <span style="color:red">lens</span>!"
+
+"이런! <span style="color:blue">렌즈</span>를 잃어버린 모양입니다!"
+
+"Just kidding... Here it is. Now I'll melt down the <span style="color:red">glas</span>s <span style="color:red">swor</span>d and try to cast a <span style="color:red">lens</span> for you."
+
+"농담입니다... 여기 있습니다. 이제 <span style="color:blue">유리</span> <span style="color:blue">검</span>을 녹여서 <span style="color:blue">렌즈</span>를 주조해 보겠습니다."
+
+You watch as he works, intently focused on his task. Finally he pronounces the job a success.
+
+당신은 그가 온 정신을 쏟아 일하는 모습을 지켜본다. 마침내 그가 작업이 성공했다고 선언한다.
+
+"Here's your <span style="color:red">lens</span> back, and the duplicate. There's no charge - the challenge of the task was reward enough."
+
+"여기 원래 <span style="color:blue">렌즈</span>와 복제품입니다. 값은 받지 않겠습니다. 어려운 과제 자체가 충분한 보상이었으니까요."
+
+"I don't know what you need these <span style="color:red">lens</span>es for, but I wish you luck!"
+
+"이 <span style="color:blue">렌즈</span>들이 무엇에 필요하신지는 모르겠지만, 행운을 빕니다!"
+
+
+'''swor''' : 
+
+'''검''' :
+
+"I once heard of a <span style="color:red">mast</span>er <span style="color:red">glas</span>sblower who could make <span style="color:red">glas</span>s <span style="color:red">swor</span>ds..."
+
+"<span style="color:blue">유리</span> <span style="color:blue">검</span>을 만들 줄 아는 <span style="color:blue">유리</span> 공예 <span style="color:blue">명인</span>의 이야기를 들은 적이 있습니다만..."
+
+
+'''mast''' : 
+
+'''명인''' :
+
+"Minoc is the logical place to look. That town is filled with <span style="color:red">mast</span>er craftsmen."
+
+"미녹에서 찾아보는 것이 이치에 맞겠지요. 그 마을은 <span style="color:blue">명인</span> 장인들로 가득하니까요."
+
+"Why, I once heard of a man from Minoc who built a <span style="color:red">fly</span>ing <span style="color:red">mach</span>ine!"
+
+"허, 미녹의 어떤 사람이 <span style="color:blue">비행</span> <span style="color:blue">기계</span>를 만들었다는 이야기까지 들은 적이 있습니다!"
+
+
+'''fly,mach''' : 
+
+'''비행,기계''' :
+
+"Must have been a fairy tale, of course."
+
+"물론 지어낸 동화였겠지요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye, <Gender>. It was nice talking with you."
+
+"안녕히 가십시오, <성별>. 이야기 나눠서 즐거웠습니다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That I cannot help you with."
+
+"그건 제가 도와 드릴 수 없습니다."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,586 @@
+{
+"page": "Linda",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_187.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Linda=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a rugged looking lady farmer.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Welcome, friend.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"My name is Linda.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"I raise crops. If you'd like to buy some grain, just say the word.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''rais,crop''' : ",
+"lang": "en",
+"keywords": [
+"rais",
+"crop"
+]
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Bread, cakes, pies, pastries... They all have their roots here.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "kw_header",
+"raw": "'''brea,cake,pie,past''' : ",
+"lang": "en",
+"keywords": [
+"brea",
+"cake",
+"pie",
+"past"
+]
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"Woman does not live on meat alone.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "kw_header",
+"raw": "'''meat''' : ",
+"lang": "en",
+"keywords": [
+"meat"
+]
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"Cows and sheep are much more trouble to raise than wheat.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "kw_header",
+"raw": "'''cow,shee''' : ",
+"lang": "en",
+"keywords": [
+"cow",
+"shee"
+]
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"They have their place. But not on my farm.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "kw_header",
+"raw": "'''root,rais,whea,farm''' : ",
+"lang": "en",
+"keywords": [
+"root",
+"rais",
+"whea",
+"farm"
+]
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"I was born to work the earth. It was either this, or be a gravedigger...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "kw_header",
+"raw": "'''grav''' : ",
+"lang": "en",
+"keywords": [
+"grav"
+]
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"That's not my kind of work.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "kw_header",
+"raw": "'''woma''' : ",
+"lang": "en",
+"keywords": [
+"woma"
+]
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"Yes, men need to eat too, I suppose.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''word''' : ",
+"lang": "en",
+"keywords": [
+"word"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"The word 'grain,' silly!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "kw_header",
+"raw": "'''buy,grai''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"grai"
+]
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"It'll cost you 2 gold for a sack of grain. Interested?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "choice",
+"raw": "'''yes'''-\"Here you go.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "choice",
+"raw": "'''yes, but full'''-\"You look pretty full to me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "choice",
+"raw": "'''yes, but no gold'''-\"Best check your coinpouch again.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "choice",
+"raw": "'''no'''-\"Okay.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"May the sun shine on you, and the rain bring you nourishment.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"I don't know. I guess so.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

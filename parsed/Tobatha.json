@@ -1,0 +1,1116 @@
+{
+"page": "Tobatha",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_81.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Tobatha=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a doddering old woman.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"Who are you and what d'ye want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "cond_header",
+"raw": "'''Randomly throughout conversation''' : ",
+"lang": "en"
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"Eh? Speak up!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "kw_header",
+"raw": "'''heal''' : ",
+"lang": "en",
+"keywords": [
+"heal"
+]
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "cond_header",
+"raw": "'''Avatar solo, uninjured''' : ",
+"lang": "en"
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"What do you mean, heal? Thou art not wounded!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "cond_header",
+"raw": "'''Avatar in party, uninjured''' : ",
+"lang": "en"
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "dialogue",
+"raw": "\"What do you mean, heal? None of you are wounded!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "cond_header",
+"raw": "'''Injured''' : ",
+"lang": "en"
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"Aye, I see thy wound, <Character Name>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"Wilt thou make an offering of 30 gold?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "choice",
+"raw": "'''yes'''-Laying hands upon <Character Name>, Tobatha mends the wounds.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "choice",
+"raw": "'''no'''-\"Well, if thou wilt not pay, why should I heal thee?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "choice",
+"raw": "'''yes, no gold, low karma'''-\"You youngsters think everything should be free!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "choice",
+"raw": "'''yes, no gold, high karma'''-\"Thou art not too bad, for a youngster.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"All right, I'll heal ye.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "narration",
+"raw": "Laying hands upon <Character Name>, Tobatha mends the wounds.",
+"lang": "en"
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"What else ya want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "kw_header",
+"raw": "'''cure''' : ",
+"lang": "en",
+"keywords": [
+"cure"
+]
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "cond_header",
+"raw": "'''Avatar solo, not poisoned''' : ",
+"lang": "en"
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"What do you mean, cure? Thou art not poisoned!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "cond_header",
+"raw": "'''Avatar in party, not poisoned''' : ",
+"lang": "en"
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "dialogue",
+"raw": "\"What do you mean, cure? None of you are poisoned!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "cond_header",
+"raw": "'''Poisoned''' : ",
+"lang": "en"
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"Aye, <Character Name>, I can tell that thou art poisoned.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"Wilt thou make an offering of 10 gold?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "choice",
+"raw": "'''yes'''-Laying hands upon <Character Name>, Tobatha removes the poison.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "choice",
+"raw": "'''no'''-\"Well if thou won't pay, thou won't get cured!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "choice",
+"raw": "'''yes, no gold, low karma'''-\"You youngsters think everything should be free!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "choice",
+"raw": "'''yes, no gold, high karma'''-\"Thou art not too bad, for a youngster.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"All right, I'll cure ye.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "narration",
+"raw": "Laying hands upon <Character Name>, Tobatha removes the poison.",
+"lang": "en"
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "kw_header",
+"raw": "'''resu''' : ",
+"lang": "en",
+"keywords": [
+"resu"
+]
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "cond_header",
+"raw": "'''No corpse''' : ",
+"lang": "en"
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "\"Eh? What foolishness is this?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"There ain't no dead person here!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "cond_header",
+"raw": "'''Have corpse''' : ",
+"lang": "en"
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"Well, ain't that just like youngsters?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"Makin' mistakes and expecting their elders to bail them out.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"Well, today's your lucky day.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"Wilt thou make an offering of 400 gold?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "choice",
+"raw": "'''no'''-\"Then go see a gravedigger. I'll reckon his price'll be lower.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "kw_header",
+"raw": "'''yes, not enough gold''' : ",
+"lang": "en",
+"keywords": [
+"yes",
+"not enough gold"
+]
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"That ain't enough money.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "dialogue",
+"raw": "\"Thou art # gold piece(s) short.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "\"Go see a gravedigger. I'll reckon his price'll be lower.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "choice",
+"raw": "'''yes'''-Your party takes up a collection for their fallen comrade.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "narration",
+"raw": "Tobatha lays hands upon the corpse...",
+"lang": "en"
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"Doman...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "\"thixus...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "dialogue",
+"raw": "\"anretu!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "narration",
+"raw": "And the dead live again!",
+"lang": "en"
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "cond_header",
+"raw": "'''If have another corpse''' : ",
+"lang": "en"
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"I see that <Character Name>'s got another one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"My name's Tobatha.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "dialogue",
+"raw": "\"But you can call me maam, youngster.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "kw_header",
+"raw": "'''toba''' : ",
+"lang": "en",
+"keywords": [
+"toba"
+]
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "dialogue",
+"raw": "\"That's maam to you, youngster. Respect your elders!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "kw_header",
+"raw": "'''maam,ma'a''' : ",
+"lang": "en",
+"keywords": [
+"maam",
+"ma'a"
+]
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"That's better. Now, what did you want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "dialogue",
+"raw": "\"Job? I'm a mender of the inflicted!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "\"If I weren't, why would you be here?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "dialogue",
+"raw": "\"Now stop this foolishness and tell me what you want, youngster.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "kw_header",
+"raw": "'''infl''' : ",
+"lang": "en",
+"keywords": [
+"infl"
+]
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "dialogue",
+"raw": "\"I can heal, cure, and even raise dead!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "kw_header",
+"raw": "'''than''' : ",
+"lang": "en",
+"keywords": [
+"than"
+]
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "dialogue",
+"raw": "\"Oh, sure! Thou art just trying to get on my good side.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"Well, it won't work!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "kw_header",
+"raw": "'''bye,no''' : ",
+"lang": "en",
+"keywords": [
+"bye",
+"no"
+]
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "dialogue",
+"raw": "\"Hmph! And not so much as a thank-you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "dialogue",
+"raw": "\"Well, that's kids today for ye! No manners, the lot of 'em!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "narration",
+"raw": "'''yes'''",
+"lang": "en"
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "dialogue",
+"raw": "\"Well, what can I do for thee?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "dialogue",
+"raw": "\"Don't bother me with that!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

@@ -1,0 +1,193 @@
+[[image:t_94.jpg]]
+
+
+=='''Conor'''<br><br>'''코너'''==
+
+
+
+===Introduction===
+
+a stalwart fellow, with a look of placid concentration.
+
+차분히 집중한 표정을 한 듬직한 사내다.
+
+
+
+===대화===
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+You think you see a brief flicker of recognition pass between <span style="color:red">Iolo</span> and the <span style="color:red">fish</span>erman.
+
+<span style="color:blue">이올로</span>와 <span style="color:blue">어부</span> 사이에 서로를 알아보는 기색이 잠깐 스친 것 같다.
+
+But <span style="color:red">befo</span>re you can be certain, he turns to address you.
+
+하지만 확신하기도 <span style="color:blue">전</span>에 그는 당신 쪽으로 돌아서서 말을 건다.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Good <Time of Day>. Is there anything I can do for you?"
+
+"좋은 <시간>이오. 내가 도울 일이 있소?"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello, <Avatar Name>. It's good to see you again."
+
+"어서 오시오, <이름>. 다시 보니 반갑소."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Oh, forgive me for not introducing myself. I am Conor Starfalcon. And what is your name?"
+
+"아, 내 소개를 하지 않았구려, 용서하시오. 나는 코너 스타팰컨이오. 당신의 이름은 무엇이오?"
+
+"Well <span style="color:red">met</span>, <Gender>!"
+
+"<span style="color:blue">만나</span>서 반갑소, <성별>!"
+
+
+'''iolo''' : 
+
+'''이올로''' :
+
+"We've <span style="color:red">met</span> <span style="color:red">befo</span>re. But that was <span style="color:red">many</span> <span style="color:red">year</span>s <span style="color:red">ago</span>."
+
+"우리는 <span style="color:blue">전</span>에도 <span style="color:blue">만나</span> 보았소. 하지만 그건 <span style="color:blue">여러</span> <span style="color:blue">해</span> <span style="color:blue">전</span>의 일이오."
+
+
+'''met,befo,many,year,ago''' : 
+
+'''만나,전,여러,해''' :
+
+"Yes, long <span style="color:red">ago</span>."
+
+"그렇소, 오래 <span style="color:blue">전</span> 일이오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am a <span style="color:red">fish</span>erman. In <span style="color:red">catc</span>hing <span style="color:red">fish</span>, as in all of <span style="color:red">life</span>, there is something to be <span style="color:red">lear</span>ned."
+
+"나는 <span style="color:blue">어부</span>요. <span style="color:blue">삶</span>의 모든 일이 그렇듯 <span style="color:blue">물고기</span>를 <span style="color:blue">잡</span>는 데에도 <span style="color:blue">배움</span>이 있소."
+
+
+'''fish,catc,life,lear''' : 
+
+'''어부,물고기,잡,삶,배움''' :
+
+"I still have not <span style="color:red">mast</span>ered the <span style="color:red">way</span> of the <span style="color:red">fish</span>erman."
+
+"나는 아직 <span style="color:blue">어부</span>의 <span style="color:blue">길</span>을 <span style="color:blue">터득</span>하지 못했소."
+
+"But I think perhaps the key to <span style="color:red">enli</span>ghtenment lies not so much in the <span style="color:red">dest</span>ination as in the <span style="color:red">road</span> one <span style="color:red">trav</span>els."
+
+"하지만 <span style="color:blue">깨달음</span>의 열쇠는 <span style="color:blue">목적지</span>보다는 <span style="color:blue">여행</span>하는 <span style="color:blue">길</span> 쪽에 있지 않나 싶소."
+
+
+'''mast,way,road,enli,dest,trav''' : 
+
+'''터득,길,깨달음,목적지,여행''' :
+
+"I am satisfied to live here and <span style="color:red">lear</span>n what I can from the <span style="color:red">fish</span>."
+
+"나는 여기 살면서 <span style="color:blue">물고기</span>에게서 <span style="color:blue">배움</span>을 얻는 것으로 만족하오."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"The <span style="color:red">Shri</span>ne of <span style="color:red">Humi</span>lity is far to the southeast."
+
+"<span style="color:blue">겸양</span>의 <span style="color:blue">성소</span>는 남동쪽 멀리 있소."
+
+"I'd be glad to take you there in my <span style="color:red">boat</span>, but I'm afraid it is too small to weather the high seas."
+
+"내 <span style="color:blue">배</span>로 기꺼이 데려다 주고 싶지만, 아쉽게도 너무 작아서 먼바다의 풍랑을 견디지 못하오."
+
+
+'''boat''' : 
+
+'''배''' :
+
+"It's down at the beach. Feel free to borrow it if you have need."
+
+"저 아래 해변에 있소. 필요하면 얼마든지 빌려 쓰시오."
+
+
+'''humb,humi''' : 
+
+'''겸손,겸양''' :
+
+"You seek to find the <span style="color:red">humb</span>lest in New Magincia? That's a difficult task."
+
+"뉴 마진시아에서 가장 <span style="color:blue">겸손</span>한 사람을 찾는 것이오? 그건 어려운 일이구려."
+
+"I'd hate to commend one of my neighbors to you and fail to do justice to the others."
+
+"이웃 한 사람을 추천했다가 다른 이웃들에게 공평하지 못한 꼴이 되는 건 원치 않소."
+
+"The one thing I can tell you for certain is that it isn't me you're looking for."
+
+"분명히 말할 수 있는 한 가지는, 당신이 찾는 사람이 나는 아니라는 것이오."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"The <span style="color:red">Mant</span>ra of <span style="color:red">Humi</span>lity is 'lum'. If you seek the <span style="color:red">shri</span>ne, I hope you find it."
+
+"<span style="color:blue">겸양</span>의 <span style="color:blue">만트라</span>는 'lum'이오. <span style="color:blue">성소</span>를 찾고 있다면, 꼭 찾아내기를 바라오."
+
+
+'''guil,kora''' : 
+
+'''조합,코라나다''' :
+
+"I used to be a <span style="color:red">guil</span>dmaster. But that was long <span style="color:red">ago</span>."
+
+"나는 한때 <span style="color:blue">조합</span>장이었소. 하지만 그건 오래 <span style="color:blue">전</span> 일이오."
+
+
+'''shie,war''' : 
+
+'''방패,전사''' :
+
+"I no longer follow the <span style="color:red">way</span> of the <span style="color:red">war</span>rior."
+
+"나는 더 이상 <span style="color:blue">전사</span>의 <span style="color:blue">길</span>을 걷지 않소."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"If I can help you with anything else, let me know."
+
+"달리 도울 일이 있으면 말해 주시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와줄 수가 없구려."
+
+
+[[Category:Ultima6Translation]]

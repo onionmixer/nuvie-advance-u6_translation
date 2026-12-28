@@ -1,0 +1,327 @@
+[[image:t_95.jpg]]
+
+
+=='''Charlotte'''<br><br>'''샬럿'''==
+
+
+
+===Introduction===
+
+a pretty young woman with downcast eyes.
+
+눈을 내리깐 어여쁜 젊은 여자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, <Gender>."
+
+"또 뵙습니다, <성별>."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Good <Time of Day>, <Gender>."
+
+"좋은 <시간>입니다, <성별>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am called Charlotte <span style="color:red">Weav</span>er, <Gender>."
+
+"샬럿 <span style="color:blue">위버</span>라고 합니다, <성별>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am but a <span style="color:red">humb</span>le <span style="color:red">weav</span>er, <Gender>."
+
+"저는 그저 <span style="color:blue">겸손</span>한 <span style="color:blue">직조</span>공일 뿐입니다, <성별>."
+
+
+'''weav''' : 
+
+'''직조,위버''' :
+
+"I turn <span style="color:red">wool</span> into <span style="color:red">clot</span>h."
+
+"<span style="color:blue">양모</span>로 <span style="color:blue">천</span>을 만듭니다."
+
+"I am not very good, but some people take pity on me and <span style="color:red">buy</span> my <span style="color:red">clot</span>h anyway."
+
+"솜씨는 썩 좋지 못하지만, 저를 딱하게 여겨 그래도 제 <span style="color:blue">천</span>을 <span style="color:blue">구입</span>해 주시는 분들이 계십니다."
+
+
+'''buy,clot''' : 
+
+'''구입,천''' :
+
+'''Not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게를 열었을 때 와 주십시오!"
+
+'''At shop''' : 
+
+'''가게에 있다면''' :
+
+"Wouldst thou like some <span style="color:red">clot</span>h?"
+
+"<span style="color:blue">천</span>이 필요하십니까?"
+
+'''no'''-"As you wish, <Gender>."
+
+'''아니오'''-"뜻대로 하십시오, <성별>."
+
+'''yes'''-"Which of you?"
+
+'''예'''-"어느 분이십니까?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"As you wish, <Gender>."
+
+"뜻대로 하십시오, <성별>."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"My <span style="color:red">clot</span>h costs 25 gold. Interested, <Character Name>?"
+
+"제 <span style="color:blue">천</span>은 금화 25냥입니다. 사시겠습니까, <Character Name>?"
+
+'''no'''-"Thou knowest best, <Character Name>."
+
+'''아니오'''-"가장 잘 아시겠지요, <Character Name>."
+
+'''yes, full'''-"But 'twould make thee o'erburdened, <Character Name>!"
+
+'''예, 소지품 여유가 없다면'''-"하지만 그러면 짐이 너무 무거워지십니다, <Character Name>!"
+
+'''yes'''-"Many thanks!"
+
+'''예'''-"정말 고맙습니다!"
+
+After accepting <Character Name>'s gold, <NPC Name> hands over the <span style="color:red">clot</span>h.
+
+<Character Name>의 금화를 받은 뒤, <NPC Name>가 <span style="color:blue">천</span>을 건넨다.
+
+'''yes, no gold'''-"But thou hast not enough gold, <Character Name>!"
+
+'''예, 금화가 없다면'''-"하지만 금화가 모자라십니다, <Character Name>!"
+
+
+'''sell,wool''' : 
+
+'''판매,양모''' :
+
+'''Not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게를 열었을 때 와 주십시오!"
+
+'''At shop''' : 
+
+'''가게에 있다면''' :
+
+"Hast thou some <span style="color:red">wool</span> to <span style="color:red">sell</span>?"
+
+"<span style="color:blue">판매</span>하실 <span style="color:blue">양모</span>가 있으십니까?"
+
+'''no'''-"As you wish, milord/milady."
+
+'''아니오'''-"뜻대로 하십시오, 나리/마님."
+
+'''yes, no wool'''-"Begging thy pardon, but I see no <span style="color:red">wool</span>!"
+
+'''예, 양모가 없다면'''-"죄송합니다만 <span style="color:blue">양모</span>가 보이지 않습니다!"
+
+'''yes, have wool'''-"Aye, <Character Name>, I will <span style="color:red">buy</span> <span style="color:red">wool</span> from thee..."
+
+'''예, 양모가 있다면'''-"네, <Character Name>, 제가 <span style="color:blue">양모</span>를 <span style="color:blue">구입</span>하겠습니다..."
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"As you wish..."
+
+"뜻대로 하십시오..."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"Will you take 10 gold crowns for a bale of <span style="color:red">wool</span>, <Character Name>?"
+
+"<span style="color:blue">양모</span> 한 꾸러미에 금화 10냥이면 되겠습니까, <Character Name>?"
+
+'''no'''-"Perhaps some other time, then."
+
+'''아니오'''-"그럼 다음 기회에 뵙겠습니다."
+
+'''yes'''-"Done!" <NPC Name> hands <Character Name> 10 gold pieces and takes the <span style="color:red">wool</span>.
+
+'''예'''-"좋습니다!" <NPC Name>가 <Character Name>에게 금화 10냥을 건네고 <span style="color:blue">양모</span>를 받는다.
+
+
+'''silk''' : 
+
+'''비단''' :
+
+'''Not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게를 열었을 때 와 주십시오!"
+
+'''If don't have silk''' : 
+
+'''비단이 없다면''' :
+
+"Begging thy pardon, <Gender>, but I see no <span style="color:red">silk</span>!"
+
+"죄송합니다만 <성별>, <span style="color:blue">비단</span>이 보이지 않습니다!"
+
+'''If have silk''' : 
+
+'''비단이 있다면''' :
+
+"Aye, <Character Name>, I can <span style="color:red">weav</span>e thy <span style="color:red">silk</span> thread into <span style="color:red">clot</span>h."
+
+"네, <Character Name>, 그 <span style="color:blue">비단</span>실을 <span style="color:blue">천</span>으로 <span style="color:blue">직조</span>해 드릴 수 있습니다."
+
+"It will cost thee 10 gold. Interested?"
+
+"금화 10냥이 듭니다. 하시겠습니까?"
+
+'''no'''-"Thou knowest best, <Character Name>."
+
+'''아니오'''-"가장 잘 아시겠지요, <Character Name>."
+
+'''yes, no gold'''-"Begging thy pardon, <Character Name>, but thou dost not have 10 gold!"
+
+'''예, 금화가 없다면'''-"죄송합니다만 <Character Name>, 금화 10냥이 없으십니다!"
+
+'''yes'''-Turning to her loom, Charlotte soon <span style="color:red">weav</span>es the thread into fine <span style="color:red">silk</span> <span style="color:red">clot</span>h.
+
+'''예'''-샬럿은 베틀로 돌아앉아 곧 그 실을 고운 <span style="color:blue">비단</span> <span style="color:blue">천</span>으로 <span style="color:blue">직조</span>해 낸다.
+
+"Finished!" She takes <Character Name>'s gold and hands over the <span style="color:red">clot</span>h.
+
+"다 됐습니다!" 그녀가 <Character Name>의 금화를 받고 <span style="color:blue">천</span>을 건넨다.
+
+
+'''plan,ball,bag''' : 
+
+'''설계도,열기구,자루''' :
+
+'''If don't have plans''' : 
+
+'''설계도가 없다면''' :
+
+"I'm not sure what you mean."
+
+"무슨 말씀이신지 잘 모르겠습니다."
+
+'''If have plans/silk cloth''' : 
+
+'''설계도와 비단 천이 있다면''' :
+
+"Take the <span style="color:red">clot</span>h to <span style="color:red">Mari</span>ssa. Mayhap she can sew it into a <span style="color:red">bag</span> for thee."
+
+"그 <span style="color:blue">천</span>을 <span style="color:blue">마리사</span>에게 가져가십시오. 어쩌면 그분이 그것을 <span style="color:blue">자루</span>로 지어 드릴 수 있을 겁니다."
+
+'''If have plans/silk thread''' :
+
+'''설계도와 비단실이 있다면''' :
+
+"I can <span style="color:red">weav</span>e that <span style="color:red">silk</span> for thee... Then thou should speak with <span style="color:red">Mari</span>ssa."
+
+"그 <span style="color:blue">비단</span>은 제가 <span style="color:blue">직조</span>해 드릴 수 있습니다... 그런 다음 <span style="color:blue">마리사</span>와 이야기해 보십시오."
+
+'''If have plans''' :
+
+'''설계도가 있다면''' :
+
+"If you had some <span style="color:red">silk</span> thread, I could help thee. Go ask <span style="color:red">Arbe</span>th if he has any to spare."
+
+"<span style="color:blue">비단</span>실이 있으시다면 제가 도와 드릴 수 있을 텐데요. <span style="color:blue">아르베스</span>에게 가서 남는 것이 있는지 물어보십시오."
+
+
+'''mari''' : 
+
+'''마리사''' :
+
+"She lives in Paws."
+
+"포즈에 삽니다."
+
+
+'''arbe''' : 
+
+'''아르베스''' :
+
+"He lives in Paws."
+
+"포즈에 삽니다."
+
+
+'''humb''' : 
+
+'''겸손''' :
+
+"'Tis really not my place to speak of that, <Gender>."
+
+"그건 정말이지 제가 말씀드릴 처지가 아닙니다, <성별>."
+
+"But honesty is a virtue too, and honesty forces me to admit that I am the <span style="color:red">humb</span>lest person in New Magencia."
+
+"하지만 정직 또한 미덕이고, 정직하자면 제가 뉴 마진시아에서 가장 <span style="color:blue">겸손</span>한 사람이라고 인정할 수밖에 없습니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, <Gender>!"
+
+"안녕히 가십시오, <성별>!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"'Tis really not my place to speak of that, <Gender>."
+
+"그건 정말이지 제가 말씀드릴 처지가 아닙니다, <성별>."
+
+
+[[Category:Ultima6Translation]]

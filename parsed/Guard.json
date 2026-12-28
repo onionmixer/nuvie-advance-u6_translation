@@ -1,0 +1,785 @@
+{
+"page": "Guard",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_193.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Guard'''<br><br>'''경비병'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "A muscular, well armored guard.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "갑옷을 잘 차려 입은 억센 경비병이다.<br><br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"Hello. Can I help you with something?\"",
+"lang": "en",
+"speaker": null,
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"예, 도움이 필요하십니까?\"",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "choice",
+"raw": "''yes''-\"Well, what can I help you with?\"",
+"lang": "en",
+"speaker": null,
+"pair": 22
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "choice",
+"raw": "'''예'''-\"무엇을 도와 드릴까요?\"",
+"lang": "ko",
+"pair_of": 20
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 27
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 25
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"I'm not allowed to give out that information.\"",
+"lang": "en",
+"speaker": null,
+"pair": 31
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"그건 알려드릴 수 없는 정보입니다.\"",
+"lang": "ko",
+"pair_of": 29
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 36
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "ko_header",
+"raw": "'''직업,직무''' :",
+"lang": "ko",
+"pair_of": 34
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"I am one of <span style=\"color:red\">Lord Brit</span>ish's <span style=\"color:red\">elit</span>e <span style=\"color:red\">guar</span>ds. We <span style=\"color:red\">keep orde</span>r throughout <span style=\"color:red\">Brit</span>annia.\"",
+"lang": "en",
+"speaker": null,
+"pair": 40
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">로드 브리티시</span>의 <span style=\"color:blue\">정예 경비병</span>입니다. <span style=\"color:blue\">브리타니아</span> 전역의 <span style=\"color:blue\">질서</span>를 <span style=\"color:blue\">수호</span>합니다.\"",
+"lang": "ko",
+"pair_of": 38
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "kw_header",
+"raw": "'''lord,brit''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit"
+],
+"pair": 45
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "ko_header",
+"raw": "'''로드,브리티시,브리타니아''' :",
+"lang": "ko",
+"pair_of": 43
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"Hail <span style=\"color:red\">Lord Brit</span>ish! Hail <span style=\"color:red\">Brit</span>annia! Hail the glorious Avatar!\"",
+"lang": "en",
+"speaker": null,
+"pair": 49
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">로드 브리티시</span> 만세! <span style=\"color:blue\">브리타니아</span> 만세! 영예로운 아바타 만세!\"",
+"lang": "ko",
+"pair_of": 47
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "kw_header",
+"raw": "'''elit,guar,keep,orde''' : ",
+"lang": "en",
+"keywords": [
+"elit",
+"guar",
+"keep",
+"orde"
+],
+"pair": 54
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "ko_header",
+"raw": "'''정예,경비병,질서,수호''' :",
+"lang": "ko",
+"pair_of": 52
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"Lately our <span style=\"color:red\">rank</span>s have <span style=\"color:red\">thin</span>ned. <span style=\"color:red\">Many</span> have been <span style=\"color:red\">lost</span> in the war against the <span style=\"color:red\">garg</span>oyles.\"",
+"lang": "en",
+"speaker": null,
+"pair": 58
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"최근 들어 <span style=\"color:blue\">대원</span>의 수가 <span style=\"color:blue\">감소</span>했습니다. <span style=\"color:blue\">가고일</span>과의 <span style=\"color:blue\">전쟁</span>으로 많은 이들이 <span style=\"color:blue\">목숨</span>을 잃었습니다.\"",
+"lang": "ko",
+"pair_of": 56
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "kw_header",
+"raw": "'''rank,thin,many,lost,garg''' : ",
+"lang": "en",
+"keywords": [
+"rank",
+"thin",
+"many",
+"lost",
+"garg"
+],
+"pair": 63
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "ko_header",
+"raw": "'''대원,감소,가고일,전쟁,목숨''' :",
+"lang": "ko",
+"pair_of": 61
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "dialogue",
+"raw": "\"Few of us are left to <span style=\"color:red\">patr</span>ol the <span style=\"color:red\">citi</span>es, and those may be <span style=\"color:red\">sent</span> to the <span style=\"color:red\">shri</span>nes soon.\"<br> \"I <span style=\"color:red\">fear</span> we may <span style=\"color:red\">lose</span> this war.\"",
+"lang": "en",
+"speaker": null,
+"pair": 67
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">도시</span>를 <span style=\"color:blue\">순찰</span>할 이들이 거의 남지 않았습니다. 그들마저도 조만간 <span style=\"color:blue\">사원</span>으로 <span style=\"color:blue\">파병</span>될 지 모릅니다.\"<br> \"이 <span style=\"color:blue\">전쟁</span>에서 <span style=\"color:blue\">패배</span>할까 두렵습니다.\"",
+"lang": "ko",
+"pair_of": 65
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "kw_header",
+"raw": "'''shri,lose,fear,sent''' : ",
+"lang": "en",
+"keywords": [
+"shri",
+"lose",
+"fear",
+"sent"
+],
+"pair": 72
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "ko_header",
+"raw": "'''사원,파병,패배''' :",
+"lang": "ko",
+"pair_of": 70
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"Not a single <span style=\"color:red\">shri</span>ne have we liberated. The gargoyles fight like <span style=\"color:red\">daem</span>ons!\"",
+"lang": "en",
+"speaker": null,
+"pair": 76
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"우리는 단 하나의 <span style=\"color:blue\">사원</span>도 해방시키지 못했습니다. 전장의 <span style=\"color:blue\">가고일</span>은 <span style=\"color:blue\">악마</span> 그 자체입니다!\"",
+"lang": "ko",
+"pair_of": 74
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "kw_header",
+"raw": "'''demo,daem''' : ",
+"lang": "en",
+"keywords": [
+"demo",
+"daem"
+],
+"pair": 81
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "ko_header",
+"raw": "'''악마''' :",
+"lang": "ko",
+"pair_of": 79
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"I have noticed a certain resemblance...\"",
+"lang": "en",
+"speaker": null,
+"pair": 85
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"모습이 상당히 닮았습니다...\"",
+"lang": "ko",
+"pair_of": 83
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "kw_header",
+"raw": "'''patr,citi''' : ",
+"lang": "en",
+"keywords": [
+"patr",
+"citi"
+],
+"pair": 90
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "ko_header",
+"raw": "'''도시,순찰''' :",
+"lang": "ko",
+"pair_of": 88
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "\"That is our only <span style=\"color:red\">job</span>, in <span style=\"color:red\">time</span>s of <span style=\"color:red\">peac</span>e.\"",
+"lang": "en",
+"speaker": null,
+"pair": 94
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">평화</span>롭던 <span style=\"color:blue\">시절</span>에는 그게 우리의 유일한 <span style=\"color:blue\">직무</span>였습니다.\"",
+"lang": "ko",
+"pair_of": 92
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "kw_header",
+"raw": "'''time,peac''' : ",
+"lang": "en",
+"keywords": [
+"time",
+"peac"
+],
+"pair": 99
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "ko_header",
+"raw": "'''평화,시절''' :",
+"lang": "ko",
+"pair_of": 97
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"May we see such <span style=\"color:red\">time</span>s again!\"",
+"lang": "en",
+"speaker": null,
+"pair": 103
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"그런 날이 다시 오게 된다면 좋으련만!\"",
+"lang": "ko",
+"pair_of": 101
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 108
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 106
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"If that is all, then I'll be back about my duties.\"",
+"lang": "en",
+"speaker": null,
+"pair": 112
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "dialogue",
+"raw": "\"하실 이야기가 끝나셨다면, 이제 돌아가서 제 할 일을 하겠습니다.\"",
+"lang": "ko",
+"pair_of": 110
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 117
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 115
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "dialogue",
+"raw": "\"Perhaps you should ask somebody else.\"",
+"lang": "en",
+"speaker": null,
+"pair": 121
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "dialogue",
+"raw": "\"아무래도 다른 사람에게 물어보셔야겠습니다.\"<br><br>",
+"lang": "ko",
+"pair_of": 119
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

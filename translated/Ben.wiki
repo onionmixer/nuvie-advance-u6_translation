@@ -1,0 +1,282 @@
+[[image:t_054.jpg]]
+
+
+=='''Ben'''<br><br>'''벤'''==
+
+
+
+===Introduction===
+
+a man as large as the trees that surround his cottage.
+
+자기 오두막을 둘러싼 나무들만큼이나 덩치가 큰 남자다.
+
+
+
+===대화===
+
+'''In home, friend''' : 
+
+'''집 안, 친구라면''' :
+
+"You're welcome here."
+
+"니는 여 와도 된다."
+
+'''In home, not friend''' : 
+
+'''집 안, 친구가 아니라면''' :
+
+"Why you bargin' inta my house?" he shouts.
+
+"와 남의 집에 함부로 쳐들어오노?" 그가 소리친다.
+
+Hefting his large axe, he prepares to defend his home.
+
+그는 커다란 도끼를 치켜들고 집을 지킬 태세를 갖춘다.
+
+'''In forest, not friend, subsequent times''' : 
+
+'''숲속, 친구가 아니고 처음이 아니라면''' :
+
+"Hah, sneakin' around in my <span style="color:red">fore</span>st, huh?"
+
+"하, 내 <span style="color:blue">숲</span>에서 살금살금 돌아다니고 있었나, 어?"
+
+"I told ya once already that I want to be left <span style="color:red">alon</span>e!"
+
+"<span style="color:blue">혼자</span> 있고 싶다고 내 벌써 한 번 말했다 아이가!"
+
+'''In forest, not friend, initial time''' : 
+
+'''숲속, 친구가 아니고 첫 번째라면''' :
+
+"I told the last one of ya that came by that I'll have nothin' t'do with yer <span style="color:red">war</span>s, so shove off!"
+
+"저번에 왔던 느그 편 놈한테도 말했다. 느그 <span style="color:blue">전쟁</span>하고는 아무 상관도 안 할 끼니까 썩 꺼지라!"
+
+'''In forest, friend''' : 
+
+'''숲속, 친구라면''' :
+
+"Hullo again, <span style="color:red">frie</span>nd."
+
+"또 왔나, <span style="color:blue">친구</span>야."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Ben</span>. My <span style="color:red">frie</span>nds call me <span style="color:red">Big</span> <span style="color:red">Ben</span>."
+
+"<span style="color:blue">벤</span>이다. 내 <span style="color:blue">친구</span>들은 <span style="color:blue">빅</span> <span style="color:blue">벤</span>이라 부른다."
+
+'''Friend''' : 
+
+'''친구라면''' :
+
+"But you ain't one of my <span style="color:red">frie</span>nds."
+
+"근데 니는 내 <span style="color:blue">친구</span>가 아이다."
+
+'''Not friend''' : 
+
+'''친구가 아니라면''' :
+
+"I guess you can call me '<span style="color:red">Big</span> <span style="color:red">Ben</span>'." He smiles broadly.
+
+"니도 '<span style="color:blue">빅</span> <span style="color:blue">벤</span>'이라 불러도 되겠제." 그가 활짝 웃는다.
+
+
+'''big''' : 
+
+'''빅''' :
+
+'''Friend''' : 
+
+'''친구라면''' :
+
+He fires a look at you. "I said only my <span style="color:red">frie</span>nds call me that."
+
+그가 당신을 쏘아본다. "그래 부르는 건 내 <span style="color:blue">친구</span>들뿐이라 캤다."
+
+'''Not friend''' : 
+
+'''친구가 아니라면''' :
+
+"'Tis my name. Don't wear it out." He laughs resoundingly at his wit.
+
+"내 이름 맞다. 닳도록 불러 쌓지는 마라." 그는 자기 재담에 쩌렁쩌렁 웃는다.
+
+
+'''ben''' : 
+
+'''벤''' :
+
+"'Tis my name. Don't wear it out." He laughs resoundingly at his wit.
+
+"내 이름 맞다. 닳도록 불러 쌓지는 마라." 그는 자기 재담에 쩌렁쩌렁 웃는다.
+
+
+'''frie''' : 
+
+'''친구,친근''' :
+
+"It surprises you that I would have some."
+
+"내한테 그런 기 있다 카이 놀랍나."
+
+"Sometimes it surprises me too." He laughs.
+
+"가끔은 내도 놀랍다." 그가 웃는다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Have ya never seen a lumberman before?"
+
+"니는 나무꾼 처음 보나?"
+
+"Look around. Those stacks o' <span style="color:red">wood</span> don't cut themselves."
+
+"함 둘러봐라. 저 <span style="color:blue">나무</span> 더미가 지 혼자 베어지는 기 아이다."
+
+
+'''fore''' : 
+
+'''숲''' :
+
+"Aye, this is where I cut trees, and I don't like strangers wanderin' through!"
+
+"그래, 여가 내가 나무 베는 데다. 낯선 놈들이 어슬렁거리는 건 딱 질색이다!"
+
+'''Friend''' : 
+
+'''친구라면''' :
+
+"You're welcome here, though."
+
+"그래도 니는 여 와도 된다."
+
+
+'''war,alon''' : 
+
+'''전쟁,혼자''' :
+
+"Ever since I won that choppin' contest, the <span style="color:red">king</span>'s had a notion I'd be good at wittlin' on men the same way."
+
+"내가 그 장작 패기 대회에서 우승한 뒤로, <span style="color:blue">왕</span>은 내가 사람도 그래 잘 베어 넘길 끼라 생각하는 모양이다."
+
+"Well, you can tell him I'm not interested."
+
+"내는 관심 없다고 가서 전해라."
+
+
+'''king''' : 
+
+'''왕''' :
+
+"You are from the <span style="color:red">king</span>, ain't ya?"
+
+"니 <span style="color:blue">왕</span>이 보내서 왔제, 맞제?"
+
+'''yes'''-"I knew it!"
+
+'''예'''-"그럴 줄 알았다!"
+
+'''no'''-"Oh." He seems <span style="color:red">frie</span>ndlier now.
+
+'''아니오'''-"아." 그가 한결 <span style="color:blue">친근</span>해진 듯하다.
+
+
+'''buy,wood,log,yew''' : 
+
+'''구입,사,나무,숲,통나무,주목''' :
+
+Aye, are ya here to <span style="color:red">buy</span> a <span style="color:red">log</span>?"
+
+그래, <span style="color:blue">통나무</span> <span style="color:blue">사</span>러 왔나?"
+
+'''no, friend'''-"Well, what do ya want then?"
+
+'''아니오, 친구라면'''-"그라모 뭐 하러 왔노?"
+
+'''no, not friend'''-"Well, come back sometime and I'll cut one for ya."
+
+'''아니오, 친구가 아니라면'''-"그라모 언제 다시 온나. 하나 베어 주꾸마."
+
+'''yes'''-"Who wants it?"
+
+'''예'''-"누가 가져갈 끼고?"
+
+'''no character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Well, why'd ya say you wanted one?"
+
+"그라모 와 하나 달라 캤노?"
+
+'''Character Full''' : 
+
+'''인물의 소지품 여유가 없다면''' :
+
+"But <Character Name> can't carry a <span style="color:red">log</span>!"
+
+"근데 <Character Name>는 <span style="color:blue">통나무</span>를 못 든다 아이가!"
+
+'''No gold'''-"But <Character Name> don't have 5 gold!"
+
+'''금화가 없다면'''-"근데 <Character Name>한테는 금화 5냥이 없다 아이가!"
+
+'''Else'''-"<span style="color:red">Log</span>s is 5 gold apiece. Ya still want one?"
+
+'''그 밖의 경우'''-"<span style="color:blue">통나무</span>는 하나에 금화 5냥이다. 그래도 살 끼가?"
+
+'''yes'''-<NPC Name> takes <Character Name>'s gold and hands over a fine <span style="color:red">yew</span> <span style="color:red">log</span>.
+
+'''예'''-<NPC Name>가 <Character Name>의 금화를 받고 좋은 <span style="color:blue">주목</span> <span style="color:blue">통나무</span>를 건넨다.
+
+<span style="color:red">Ben</span> seems <span style="color:red">frie</span>ndlier now.
+
+<span style="color:blue">벤</span>이 한결 <span style="color:blue">친근</span>해진 듯하다.
+
+'''no'''-"Too pricey for ya, eh?"
+
+'''아니오'''-"니한테는 너무 비싸나, 어?"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''Not friend''' : 
+
+'''친구가 아니라면''' :
+
+"Careful in those <span style="color:red">wood</span>s now. Accidents happen...."
+
+"그 <span style="color:blue">숲</span>에서는 조심해라. 사고는 나는 법이니까...."
+
+'''Friend''' : 
+
+'''친구라면''' :
+
+"Careful in those <span style="color:red">wood</span>s now."
+
+"그 <span style="color:blue">숲</span>에서는 조심해라."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I spend too much time in these <span style="color:red">wood</span>s. Ask someone else."
+
+"내는 이 <span style="color:blue">숲</span>에 너무 오래 틀어박혀 있다. 딴 사람한테 물어봐라."
+
+
+[[Category:Ultima6Translation]]

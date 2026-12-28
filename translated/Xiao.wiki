@@ -1,0 +1,355 @@
+[[image:t_036.jpg]]
+
+
+=='''Xiao'''<br><br>'''샤오'''==
+
+
+
+===Introduction===
+
+a wise, scholarly woman.
+
+현명하고 학구적인 여성이다.
+
+
+
+===대화===
+
+"Good <Time of Day>, <span style="color:red">Avat</span>ar. For what purpose hast thou come?"
+
+"좋은 <시간>이에요, <span style="color:blue">아바타</span>. 무슨 일로 오셨나요?"
+
+
+'''buy,reag''' : 
+
+'''구입,시약''' :
+
+'''If shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"My shop is closed right now."
+
+"지금은 가게를 닫았어요."
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분인가요?"
+
+"Which of these?"
+
+"어느 것으로 할까요?"
+
+<Reagent Name> costs # per portion."
+
+<Reagent Name>, 1회분에 금화 #냥이에요."
+
+"How many dost thou want?"
+
+"얼마나 필요한가요?"
+
+Rudyom hands <Character Name> the <Item Name>.
+
+루디엄이 <Character Name>에게 <Item Name>를 건넨다.
+
+
+'''Inventory sort of full''' : 
+
+'''소지품 여유가 조금밖에 없다면''' :
+
+"Thou cannot carry that much!"
+
+"그렇게 많이는 들 수 없어요!"
+
+"I'll give thee #; thou dost not need the rest."
+
+"#개를 드릴게요. 나머지는 그대에게 필요 없어요."
+
+'''Inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+"Thou cannot carry any <Item Name>!"
+
+"<Item Name>는 하나도 들 수 없어요!"
+
+
+'''Short on gold''' : 
+
+'''금화가 부족하다면''' :
+
+"Thou cannot afford that much!"
+
+"그렇게 많이 살 돈은 없군요!"
+
+"I'll give thee #; thou cannot have the rest."
+
+"#개를 드릴게요. 나머지는 드릴 수 없어요."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"Thou cannot afford any <Item Name>!"
+
+"<Item Name>는 하나도 살 수 없군요!"
+
+
+'''lear,spel''' : 
+
+'''배우,주문''' :
+
+'''Buying spell without spellbook''' : 
+
+'''주문서 없이 주문을 사려 한다면''' :
+
+"But thou hast not a <span style="color:red">spel</span>lbook!"
+
+"하지만 그대에게는 <span style="color:blue">주문</span>서가 없잖아요!"
+
+'''Buying spell and no group member has spellbook''' : 
+
+'''주문을 사려는데 일행 누구에게도 주문서가 없다면''' :
+
+"But none of you has a <span style="color:red">spel</span>lbook!"
+
+"하지만 여러분 중 누구에게도 <span style="color:blue">주문</span>서가 없잖아요!"
+
+
+'''If have spellbook''' : 
+
+'''주문서가 있다면''' :
+
+"Which of you?"
+
+"어느 분인가요?"
+
+"In which Circle does <Character Name> wish to study?"
+
+"<Character Name>는 몇 번째 서클을 공부하고 싶은가요?"
+
+'''If don't answer 1 - 8''' : 
+
+'''1 - 8 로 답하지 않았다면''' :
+
+"As everybody knows, there are only eight circles."
+
+"누구나 알다시피 서클은 여덟 개뿐이에요."
+
+'''If no spell in that circle''' : 
+
+'''그 서클의 주문이 없다면''' :
+
+"I have no <span style="color:red">spel</span>ls of that circle."
+
+"그 서클의 <span style="color:blue">주문</span>은 가진 것이 없어요."
+
+'''If character can't cast spell level''' : 
+
+'''인물이 그 단계의 주문을 쓸 수 없다면''' :
+
+"I sense that <Character Name> is only ready for the # Circle."
+
+"제가 느끼기에 <Character Name>는 제#서클까지만 준비가 되어 있어요."
+
+"But such matters are not my concern..."
+
+"하지만 그런 일은 제가 상관할 바가 아니지요..."
+
+"Perhaps <Character Name> is not ready for this circle."
+
+"어쩌면 <Character Name>는 이 서클을 배울 준비가 안 되었는지도 모르겠네요."
+
+
+"That <span style="color:red">spel</span>l costs # gold. Interested?"
+
+"그 <span style="color:blue">주문</span>은 금화 #냥이에요. 관심 있나요?"
+
+'''yes'''-Rudyom hands <Character Name> a piece of rune-covered parchment.
+
+'''예'''-루디엄이 <Character Name>에게 룬 문자로 뒤덮인 양피지 한 장을 건넨다.
+
+'''yes, no gold'''-<Character Name> lacks the # gold required."
+
+'''예, 금화가 없다면'''-<Character Name>에게는 필요한 금화 #냥이 없다."
+
+
+'''book''' : 
+
+'''주문서''' :
+
+'''If not in shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"My shop is closed right now."
+
+"지금은 가게를 닫았어요."
+
+'''If shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분인가요?"
+
+'''If inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+"But thou cannot carry a <span style="color:red">spel</span>lbook!"
+
+"하지만 그대는 <span style="color:blue">주문</span>서를 들 수 없잖아요!"
+
+'''Buying spellbook''' : 
+
+'''주문서를 산다면''' :
+
+"A <span style="color:red">spel</span>lbook costs 60 gold pieces. Interested?"
+
+"<span style="color:blue">주문</span>서는 금화 60냥이에요. 관심 있나요?"
+
+'''no'''-"Perhaps one of thy friends then."
+
+'''아니오'''-"그렇다면 그대의 벗 가운데 한 분은 어떨까요."
+
+'''ye, no gold'''-"But thou cannot afford a <span style="color:red">spel</span>lbook!"
+
+'''예, 금화가 없다면'''-"하지만 그대는 <span style="color:blue">주문</span>서를 살 돈이 없잖아요!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Xiao."
+
+"저는 샤오예요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">serv</span>e on the <span style="color:red">Coun</span>cil of <span style="color:red">Wiza</span>rds."
+
+"<span style="color:blue">마법</span> <span style="color:blue">평의회</span>에 <span style="color:blue">몸담</span>고 있어요."
+
+"I also teach <span style="color:red">spel</span>ls and sell <span style="color:red">magi</span>cal <span style="color:red">reag</span>ents."
+
+"<span style="color:blue">주문</span>도 가르치고 <span style="color:blue">마법</span> <span style="color:blue">시약</span>도 판답니다."
+
+
+'''secr,wisp''' : 
+
+'''비밀,도깨비불''' :
+
+"Their <span style="color:red">secr</span>et is far more <span style="color:red">powe</span>rful than anything I might teach thee."
+
+"그들의 <span style="color:blue">비밀</span>은 제가 그대에게 가르칠 수 있는 그 무엇보다도 훨씬 <span style="color:blue">강력</span>해요."
+
+
+'''powe''' : 
+
+'''강력''' :
+
+"Truly, it would be terrible if the wrong person were to <span style="color:red">lear</span>n it."
+
+"참으로, 그릇된 사람이 그것을 <span style="color:blue">배우</span>게 된다면 끔찍한 일이겠지요."
+
+"Only we of the <span style="color:red">Coun</span>cil of <span style="color:red">Wiza</span>rds know the <span style="color:red">secr</span>et."
+
+"그 <span style="color:blue">비밀</span>은 우리 <span style="color:blue">마법</span> <span style="color:blue">평의회</span> 사람들만 알고 있어요."
+
+"But, since thou art the <span style="color:red">Avat</span>ar, surely it is safe for thee to <span style="color:red">lear</span>n it as well."
+
+"하지만 그대는 <span style="color:blue">아바타</span>이니, 그대가 <span style="color:blue">배우</span>는 것 또한 틀림없이 안전하겠지요."
+
+
+'''avat''' : 
+
+'''아바타''' :
+
+"Your example inspires us all."
+
+"그대가 보여 준 모범은 우리 모두를 북돋워 준답니다."
+
+
+'''serv,coun,wiza''' : 
+
+'''몸담,평의회,마법''' :
+
+"'Tis our task to keep the <span style="color:red">forc</span>es of <span style="color:red">magi</span>c in <span style="color:red">bala</span>nce throughout the land."
+
+"온 나라에 걸쳐 <span style="color:blue">마법</span>의 <span style="color:blue">힘</span>이 <span style="color:blue">균형</span>을 잃지 않도록 지키는 것이 우리의 임무예요."
+
+"We also do what we can to <span style="color:red">prom</span>ote the eight <span style="color:red">virt</span>ues."
+
+"또 여덟 <span style="color:blue">미덕</span>을 <span style="color:blue">장려</span>하는 일에도 할 수 있는 한 애쓰고 있지요."
+
+
+'''prom,virt''' : 
+
+'''장려,미덕''' :
+
+"We created the <span style="color:red">shri</span>nes, many years ago."
+
+"오래전에 우리가 <span style="color:blue">성소</span>들을 세웠어요."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"<span style="color:red">Thar</span>iand can tell thee more."
+
+"<span style="color:blue">타리안드</span>가 더 자세히 알려 줄 거예요."
+
+
+'''thar''' : 
+
+'''타리안드''' :
+
+"He is the <span style="color:red">libr</span>arian at the <span style="color:red">Lyca</span>eum."
+
+"그는 <span style="color:blue">리케움</span>의 <span style="color:blue">사서</span>예요."
+
+
+'''libr,lyca''' : 
+
+'''사서,리케움''' :
+
+"Surely you know where the <span style="color:red">Lyca</span>eum is."
+
+"<span style="color:blue">리케움</span>이 어디 있는지는 물론 알고 있겠지요."
+
+
+'''forc,magi,bala''' : 
+
+'''힘,마법,균형''' :
+
+"Not an easy task."
+
+"쉬운 일은 아니에요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Thou art always welcome here, <span style="color:red">Avat</span>ar."
+
+"그대는 언제든 환영이에요, <span style="color:blue">아바타</span>."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+
+[[Category:Ultima6Translation]]

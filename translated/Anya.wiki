@@ -1,0 +1,393 @@
+[[image:t_015.jpg]]
+
+=='''Anya'''<br><br>'''앤야'''==
+
+===Introduction===
+
+a buxom woman who looks hard working, yet contented.
+
+건강미 넘치는 여자는 고된 일 가운데 만족스러운 표정이다.<br><br>
+
+===대화===
+
+'''Not working''' : 
+
+'''업무 시간이 아니라면''' :
+
+"I'm sorry, <Gender>, but I've just an hour to myself today."
+
+"죄송합니다, <성별>. 오늘은 제 시간이 딱 한 시간뿐이라서요."
+
+"I'll gladly talk with thee later."
+
+"나중에 기꺼이 말상대가 되어 드리지요."
+
+'''Working''' : 
+
+'''업무 시간이라면''' :
+
+"Good [Time of Day], <Gender>, and welcome to the Blue Boar Tavern. Art thou here for business or pleasure?"
+
+"상쾌한 [시간]이군요, <성별>. 푸른 멧돼지 선술집에 잘 오셨습니다. 용무가 있으신가요? 아니면 즐기러 오셨나요?"
+
+'''Previous purchase''' : 
+
+'''물건을 구입했다면''' :
+
+"Anything else I can do for thee?"
+
+"다른 필요한 건 없으시고요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Anya."
+
+"앤야라고 합니다."
+
+
+'''gyps''' : 
+
+'''집시''' :
+
+"They pass by Britain occasionally. I believe they travel on the <span style="color:red">King</span>'s <span style="color:red">Way</span>."
+
+"때때로 브리튼에 들르지요. <span style="color:blue">왕의 길</span>을 따라 여행한다고 알고 있습니다."
+
+
+'''king,way''' : 
+
+'''왕의,길''' :
+
+"The <span style="color:red">King</span>'s <span style="color:red">Way</span> is the oldest road in Britain."
+
+"왕의 길은 브리튼에서 가장 유서 깊은 도로랍니다."
+
+
+'''job,work''' : 
+
+'''직업,일터''' :
+
+"I run this tavern to <span style="color:red">supp</span>ort my <span style="color:red">fami</span>ly. The hours are long, but my <span style="color:red">husb</span>and offers what help he can."
+
+"이 선술집으로 저희 <span style="color:blue">가족</span>을 <span style="color:blue">부양</span>합니다. 일하는 시간이 길지만 <span style="color:blue">남편</span>이 열심히 도와 주니까요."
+
+"We make enough to pay for my <span style="color:red">daug</span>hter's schooling, so 'tis all worthwhile."
+
+"<span style="color:blue">딸</span>의 학비를 조달하기에는 충분한 벌이가 되니까 나름 괜찮습니다."
+
+
+'''fami,supp''' : 
+
+'''가족,부양''' :
+
+"My <span style="color:red">husb</span>and <span style="color:red">Matt</span>, and my <span style="color:red">daug</span>hter <span style="color:red">Aria</span>na."
+
+"<span style="color:blue">남편 매트</span>와 <span style="color:blue">딸 아리아나</span>가 있습니다."
+
+
+'''husb,matt''' : 
+
+'''남편,매트''' :
+
+"He had an <span style="color:red">acci</span>dent as a child which left him <span style="color:red">deaf</span> and <span style="color:red">dumb</span>, but I love him all the same."
+
+"<span style="color:blue">남편</span>은 어릴 때 <span style="color:blue">사고</span>를 당해 <span style="color:blue">농아</span>가 되었지만, <span style="color:blue">남편</span>에 대한 제 사랑은 한결같답니다."
+
+"I only <span style="color:red">wish</span> he could hear our <span style="color:red">daug</span>hter play, just once."
+
+"다만, <span style="color:blue">딸</span>의 연주를 한 번만이라도 들을 수 있다면 하는 <span style="color:blue">바람</span> 뿐입니다."
+
+"But 'twill ne'er come to pass. He lives in a world of eternal <span style="color:red">sile</span>nce."
+
+"하지만 그런 일은 절대 일어나지 않겠지요. <span style="color:blue">남편</span>은 영원한 <span style="color:blue">침묵</span>의 세계에 살고 있으니까요."
+
+
+'''acci,deaf,dumb,wish,sile''' :
+
+'''사고,농아,바람,침묵''' :
+
+Her face brightens suddenly. "You have the look of one who practices the art of magic."
+
+여자의 얼굴이 순간 밝아진다. "당신 모습을 보니 마법을 부리시는 것 같군요."
+
+"Perhaps thou couldst find some spell that might restore my <span style="color:red">husb</span>and's hearing!"
+
+"어쩌면 제 <span style="color:blue">남편</span>의 청력을 회복시키는 주문을 찾으실 수 있을 지도 모르겠네요!"
+
+"I know 'tis a lot to ask, but wilt thou try?"
+
+"힘든 부탁이란 건 알지만, 노력해 주시겠어요?"
+
+'''yes'''-"Oh, thank you, <Gender>."
+
+'''예'''-"아아, 감사합니다, <성별>."
+
+'''no'''-Her look of hope changes to one of sorrow as she looks down at the floor to hide her embarrassment.
+
+'''아니오'''-여자의 표정에서 희망이 슬픔으로 바뀐다. 당황한 기색을 감추느라 여자는 고개를 숙인다.
+
+"I'm sorry to have bothered thee," she says. "I'm sure thou hast more important things to do."
+
+"번거롭게 해드려서 죄송합니다. 분명 당신에게는 더 중요한 일들이 많으시겠지요."
+
+
+'''daug,aria''' : 
+
+'''딸,아리아나''' :
+
+"<span style="color:red">Aria</span>na is the light of my life. Seems she had scarce learned to walk when she first showed a gift for <span style="color:red">musi</span>c."
+
+"<span style="color:blue">아리아나</span>는 제 삶의 빛입니다. 걸음마를 갓 뗐을 무렵부터 <span style="color:blue">음악</span>에 대한 재능을 보였지요."
+
+"She studies now with the <span style="color:red">bard</span>s at the <span style="color:red">Cons</span>ervatory."
+
+"지금은 <span style="color:blue">음악 학교</span>에서 <span style="color:blue">음유시인</span>들과 함께 공부하고 있습니다."
+
+
+'''musi,bard,cons''' : 
+
+'''음악,음유시인,학교''' :
+
+"Bless their hearts for teaching her well. She'll be no tavern wench when she grows older."
+
+"제 딸이 좋은 교육을 받게 된 걸 고맙게 생각해요. 커서 술집 여급이 되는 일은 없겠지요."
+
+"Perhaps she'll even be court <span style="color:red">musi</span>cian to Lord British some day..."
+
+"어쩌면 나중에 로드 브리티시의 궁정 음악가가 될 지도 모르고요..."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Thou shouldst ask my <span style="color:red">daug</span>hter of that. Methinks the <span style="color:red">bard</span>s have taught her of it."
+
+"<span style="color:blue">딸</span>에게 물어 보세요. 분명 <span style="color:blue">음유시인</span>들이 가르쳐 주었을 거에요."
+
+
+'''rune,comp,perm,borr''' : 
+
+'''동정,룬,허락''' :
+
+'''Already have permission''' : 
+
+'''이미 허락을 받았다면''' :
+
+"I already gave thee my <span style="color:red">perm</span>ission to <span style="color:red">borr</span>ow the <span style="color:red">rune</span>!"
+
+"<span style="color:blue">룬</span>을 빌려도 좋다고 이미 <span style="color:blue">허락</span>해 드렸는데요!"
+
+"Do thou be careful not to lose the stone or let any harm befall it. <span style="color:red">Aria</span>na would never forgive herself."
+
+"잃어버리거나 손상이 가지 않도록 각별히 조심하세요. 그랬다가는 <span style="color:blue">아리아나</span>가 심하게 자신을 책망할 테니까요."
+
+'''No permission''' : 
+
+'''허락을 받지 않았다면''' :
+
+'''If haven't asked Ariana for rune''' : 
+
+'''아직 아리아나에게 룬을 요청하지 않았다면''' :
+
+"Ah, twas the proudest moment of my life when they awarded my dear little <span style="color:red">Aria</span>na the <span style="color:red">Rune</span> of <span style="color:red">Comp</span>assion."
+
+"아, 제 어린 <span style="color:blue">딸</span>에게 <span style="color:blue">동정</span>의 <span style="color:blue">룬</span>이 수여되었을 때가 제 생애에서 가장 자랑스러웠던 순간이었지요."
+
+"They said she was the most promising student they'd ever had at the <span style="color:red">Cons</span>ervatory."
+
+"지금껏 <span style="color:blue">음악 학교</span>를 다녔던 학생들 가운데 제 딸이 가장 장래가 촉망된다 하더군요."
+
+"I'm sure she would show thee the <span style="color:red">rune</span>, if thou wouldst care to see it."
+
+"당신께서 원하신다면 분명 <span style="color:blue">아리아나</span>가 <span style="color:blue">룬</span>을 보여줄 겁니다."
+
+'''If asked Ariana for rune''' :
+
+'''아리아나에게 룬을 요청했다면''' :
+
+"Thou dost wish to <span style="color:red">borr</span>ow the <span style="color:red">Rune</span> of <span style="color:red">Comp</span>assion from my <span style="color:red">daug</span>hter?"
+
+"<span style="color:blue">딸</span>이 가진 <span style="color:blue">동정</span>의 <span style="color:blue">룬</span>을 빌리고 싶으시다고요?"
+
+She pauses a while in thought.
+
+여자는 잠시 생각에 잠긴다.
+
+"Very well--thou dost have an honest face. I grant thee my <span style="color:red">perm</span>ission."
+
+"좋습니다. 당신은 정직한 얼굴을 하고 있군요. <span style="color:blue">허락</span>해 드리지요."
+
+
+'''plea''' : 
+
+'''즐기러''' :
+
+'''First time''' : 
+
+'''첫 방문이라면''' :
+
+"Good! Perhaps thou might stay and talk with me a while, before I'm back about my <span style="color:red">work</span>."
+
+"좋아요! 그럼 제가 <span style="color:blue">일터</span>로 돌아가기 전까지 잠시 이야기나 나누어 보실까요."
+
+'''Subsequent times''' :
+
+'''처음이 아니라면''' :
+
+"'Tis good to talk with thee again. Things have been slow around here since the <span style="color:red">gyps</span>ies left."
+
+"다시 이야기하게 되어 반갑네요. 여기는 <span style="color:blue">집시</span>들이 떠난 이후로 한산했답니다."
+
+
+'''cake''' : 
+
+'''케이크''' :
+
+"Which of you?"
+
+"어느 분께요?"
+
+<NPC Name> asks <Character Name>, "It'll be 8 gold for the cake. Is that alright?"
+
+<NPC Name>가 <Character Name>에게 묻는다. "케이크 하나에 금화 8냥입니다. 괜찮으신가요?"
+
+'''yes, no gold'''-"I'm sorry, but you don't have enough gold."
+
+'''예, 돈이 없다면'''-"유감스럽지만 돈이 부족하시군요."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''예, 공간이 없다면'''-"케이크를 넣을 공간이 없으시군요."
+
+'''yes'''-<NPC Name> gives <Character Name> the cake.
+
+'''예'''-<NPC Name>가 <Character Name>에게 케이크를 건네 준다.
+
+"I hope thou dost enjoy it!"
+
+"맛있게 드세요!"
+
+'''no'''-'''mead,ale,wine''' : "Which of you?"
+
+'''아니오'''-'''벌꿀술,맥주,포도주''' : "어느 분께요?"
+
+"That'll be # crowns, <Character Name>. Wouldst thou like some?"
+
+"금화 #냥 되겠습니다, <Character Name>. 드릴까요?"
+
+'''yes, no gold'''-"I'm sorry, but you don't have enough gold."
+
+'''예, 돈이 없다면'''-"유감스럽지만 돈이 부족하시군요."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''예, 공간이 없다면'''-"물건을 넣을 공간이 없으시군요."
+
+'''yes'''-"Fine!" After accepting <Character Name>'s gold, <NPC Name> hands over the purchase.
+
+'''예'''-"좋아요!" <Character Name>의 돈을 받은 <NPC Name>가 물건을 건네 준다.
+
+"Enjoy your <Item Name>."
+
+"<Item Name>입니다. 맛있게 드세요."
+
+
+'''rati''' : 
+
+'''휴대식량''' :
+
+"Which of you?"
+
+"어느 분께요?"
+
+"My price is 4 gold for each ration. How many do you want, <Character Name>?"
+
+"휴대식량 하나에 금화 4냥입니다. 얼마나 필요하신가요, <Character Name>?"
+
+'''No room''' : 
+
+'''공간이 없다면''' :
+
+"You haven't any room in your pack."
+
+"배낭이 꽉 찼군요."
+
+'''No gold''' : 
+
+'''돈이 없다면''' :
+
+"I'm sorry, but you don't have enough gold."
+
+"유감스럽지만 돈이 부족하시군요."
+
+'''Can afford/carry some''' : 
+
+'''돈과 공간이 충분하다면''' :
+
+<NPC Name> hands the rations to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 휴대식량을 건넨다.
+
+She hands <Character Name> # mutton ration(s).
+
+여자는 <Character Name>에게 #인분의 양고기 휴대식량을 건넨다.
+
+'''Can only carry some''' : 
+
+'''공간이 부족하다면''' :
+
+"That's all you can carry."
+
+"그만큼밖에 못 가져가시겠네요."
+
+'''Can only afford some''' : 
+
+'''돈이 부족하다면''' :
+
+"That's all you can afford."
+
+"그만큼밖에 못 사시겠네요."
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back any time."
+
+"언제든지 또 오세요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Well, 'tis time I was back about my <span style="color:red">work</span>. Dishes to wash, food to cook, drinks to serve..."
+
+"이런, 이제 <span style="color:blue">일터</span>로 돌아가야 할 시간이네요. 설거지하랴 요리하랴 술 나르랴..."
+
+"I thank thee for stopping by to brighten my day with thy conversation. Do thou come again."
+
+"여기 들러 이야기를 나눠 주시니 제 하루가 환해졌군요. 또 들러 주세요."
+
+
+'''buy,sell,busi''' : 
+
+'''구입,판매,거래''' :
+
+"Wouldst thou like ale, mead, wine, rations, or perhaps a cake?"
+
+"맥주나 벌꿀술, 포도주 좋아하세요? 아니면 휴대식량이나 케이크를 드릴까요?"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"무슨 말씀이신지 모르겠네요."<br><br>
+
+[[Category:Ultima6Translation]]

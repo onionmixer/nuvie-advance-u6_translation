@@ -1,0 +1,177 @@
+[[image:t_050.jpg]]
+
+
+=='''Jerris'''<br><br>'''제리스'''==
+
+
+
+===Introduction===
+
+a slender man with boots that come up to his thighs.
+
+허벅지까지 올라오는 장화를 신은 호리호리한 남자다.
+
+
+
+===대화===
+
+'''brawling''' : 
+
+'''난투''' :
+
+"Don't you know it's rude to interrupt a man when he's <span style="color:red">brawling</span>?"
+
+"사내가 한창 <span style="color:blue">난투</span> 중일 때 끼어드는 건 실례라는 걸 모릅니까?"
+
+'''Not brawling''' : 
+
+'''난투 중이 아니라면''' :
+
+"Hello there, <Gender>."
+
+"안녕하십니까, <성별>."
+
+"Care to join me in a drink?"
+
+"같이 한잔하시겠습니까?"
+
+'''no'''-"Not a <span style="color:red">mead</span> drinker, I guess." He shrugs.
+
+'''아니오'''-"<span style="color:blue">벌꿀술</span>은 즐기지 않으시나 보군요." 그가 어깨를 으쓱한다.
+
+'''yes'''-He hands you a <span style="color:red">mug</span> for a swallow.
+
+'''예'''-그가 한 모금 마셔 보라며 <span style="color:blue">잔</span>을 건넨다.
+
+It is warmed <span style="color:red">mead</span>, sweet and bubbly, with a cinnamon stick in it.
+
+데운 <span style="color:blue">벌꿀술</span>이다. 달콤하고 거품이 일며, 계피 막대가 하나 꽂혀 있다.
+
+"Comes from <span style="color:red">Veri</span>ty <span style="color:red">Isle</span>," he says.
+
+"<span style="color:blue">베리티</span> <span style="color:blue">섬</span>에서 온 겁니다." 그가 말한다.
+
+
+'''veri,mead,isle,mug''' : 
+
+'''베리티,벌꿀술,섬,잔''' :
+
+"It's mostly made of honey. Ask a brewer."
+
+"대부분 꿀로 만든 겁니다. 양조업자에게 물어보십시오."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Jerris is my name. And yourself?"
+
+"제 이름은 제리스입니다. 그쪽은요?"
+
+"Pleased to make your acquaintance."
+
+"만나서 반갑습니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Some day I hope to join <span style="color:red">Zell</span>ivan's <span style="color:red">Stal</span>warts and be a <span style="color:red">guar</span>d."
+
+"언젠가 <span style="color:blue">젤리번</span>의 <span style="color:blue">용사</span>단에 들어가 <span style="color:blue">경비병</span>이 되는 게 제 바람입니다."
+
+
+'''zell,stal,guar''' : 
+
+'''젤리번,용사,경비병''' :
+
+"When that last earthquake struck, I was pinned 'neath a great tree branch."
+
+"지난번 지진이 났을 때, 저는 커다란 나뭇가지 밑에 깔려 있었습니다."
+
+"Lord <span style="color:red">Zell</span>ivan himself hoisted it up while a <span style="color:red">guar</span>d pulled me clear."
+
+"<span style="color:blue">젤리번</span> 영주님께서 몸소 그걸 들어 올리셨고, 그사이 <span style="color:blue">경비병</span> 한 명이 저를 끌어냈지요."
+
+
+'''mous,rat''' : 
+
+'''생쥐,쥐''' :
+
+"It was a <span style="color:red">rat</span>, as sure as the world is flat."
+
+"그건 <span style="color:blue">쥐</span>였습니다. 세상이 평평한 것만큼이나 확실하지요."
+
+"Darndest thing, too."
+
+"참 별일도 다 있지요."
+
+"Nomaan dropped the <span style="color:red">rune</span> and the <span style="color:red">rat</span> took it into a little <span style="color:red">hole</span>."
+
+"노만이 <span style="color:blue">룬</span>을 떨어뜨렸는데 그 <span style="color:blue">쥐</span>가 조그만 <span style="color:blue">구멍</span>으로 가지고 들어갔습니다."
+
+
+'''hole,rune''' : 
+
+'''구멍,룬''' :
+
+"It's right there. On the north wall. See it?"
+
+"바로 저기 있습니다. 북쪽 벽에요. 보입니까?"
+
+'''no'''-"Look carefully, <Gender>. Ye will see it if ye keep on looking."
+
+'''아니오'''-"잘 보십시오, <성별>. 계속 보다 보면 보일 겁니다."
+
+Shamino points to a spot west of the bar where the wall meets the ground. "There it is."
+
+샤미노가 술청 서쪽, 벽과 바닥이 만나는 곳을 가리킨다. "저기 있어."
+
+'''yes''' : 
+
+'''예''' :
+
+Obviously a <span style="color:red">rat</span> <span style="color:red">hole</span>."
+
+보나 마나 <span style="color:blue">쥐</span> <span style="color:blue">구멍</span>이지요."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"It's in the <span style="color:red">refr</span>ain of the <span style="color:red">song</span>."
+
+"그 <span style="color:blue">노래</span>의 <span style="color:blue">후렴</span>에 들어 있습니다."
+
+
+'''sing,song,refr''' : 
+
+'''노래,후렴''' :
+
+"Well, I'd rather not <span style="color:red">sing</span> alone. Get Culham to play it."
+
+"글쎄요, 혼자서는 <span style="color:blue">노래</span>하고 싶지 않군요. 컬럼에게 연주해 달라고 하십시오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye."
+
+"안녕히 가십시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry, <Gender>.  I can't help ye with that."
+
+"미안합니다, <성별>. 그건 도와 드릴 수 없군요."
+
+
+[[Category:Ultima6Translation]]

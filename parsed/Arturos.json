@@ -1,0 +1,1210 @@
+{
+"page": "Arturos",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_138.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Arturos=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a colorfully clad, bemused looking gypsy.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"Hey, paisan! If you were looking to geta your fortune told, you came to the right place.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"I'ma called Arturos. That meansa either 'foolish monkey' or 'he who sells cheese', depending on howa you translate it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "kw_header",
+"raw": "'''fool,monk,chee,tran''' : ",
+"lang": "en",
+"keywords": [
+"fool",
+"monk",
+"chee",
+"tran"
+]
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"Yeah, go figure, huh?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''map''' : ",
+"lang": "en",
+"keywords": [
+"map"
+]
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "cond_header",
+"raw": "'''If purchased map''' : ",
+"lang": "en"
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Yeah, I used to have a map like that. Can't remember what I did with it, though...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "cond_header",
+"raw": "'''If didn't purchase map''' : ",
+"lang": "en"
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"Map. Hmm, map... Oh yeah, thata old thing. Sure, I got that, but she'sa not very interesting.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"Say--do you want to buy it?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "choice",
+"raw": "'''no'''-\"Nah, I didn't think so. What for would anybody want to buy it, ah?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "choice",
+"raw": "'''yes'''-\"Oh! Well, sure you do, she's a very important map!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "He leads you away from the rest of the group. \"Don't want no spyin' ears, ah?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"Yeah, this map, she'sa leading to the treasure of - oh, who was it, Yellowbeard or somebody.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"Well, I forget, but the point is it leads to a big, huge treasure!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"So if you want this map you're agonna have to pay - 100 gold! Okay?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "choice",
+"raw": "'''yes'''-\"Okay, here's the map, and may fortune bring you lotsa gold!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "choice",
+"raw": "'''no'''-\"Well, I hate to see anybody pass up good fortune, so I tell you what I do.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"I sell you this map, this key to infinite wealth, for just 75 gold. Okay?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "choice",
+"raw": "'''yes'''-\"Okay, here's the map, and may fortune bring you lotsa gold!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "choice",
+"raw": "'''no'''-\"What, are you nuts? But okay, how'sabout just 50 gold?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "choice",
+"raw": "'''yes'''-\"Okay, here's the map, and may fortune bring you lotsa gold!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "choice",
+"raw": "'''no'''-\"Thank you! You have asaved me from amaking a big mistake!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"You're right, I better hold on to this valuable map myself. No way is it worth less than 100 gold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "choice",
+"raw": "'''yes, but not enough gold'''-\"Hey, what are you, a deadbeat? Come back when you can afford the map!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "choice",
+"raw": "'''yes, but inventory full'''-\"Yeah, well, you've got a lot to carry right now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"I do you a favor and just hold on to the map for you until you got room for it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"I do you another favor and hold on to the money, too.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "dialogue",
+"raw": "\"Ima the king of all the gypsies.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"Of course, thatsa what you call more of an 'honorary' title, so I tell fortunes on the side.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "kw_header",
+"raw": "'''hono,titl,king,gyps,artu''' : ",
+"lang": "en",
+"keywords": [
+"hono",
+"titl",
+"king",
+"gyps",
+"artu"
+]
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"You cana just call me 'Uncle Arthur' if you like.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "kw_header",
+"raw": "'''zolt''' : ",
+"lang": "en",
+"keywords": [
+"zolt"
+]
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"He's a whadda you call, an impostor. You shouldn'ta listen to him.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "narration",
+"raw": "'''tell,fort,card'''",
+"lang": "en"
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "-\"I gota this fine set of fortune telling cards. These werea hand painted by Musgrave himself.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"For justa two gold,",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "cond_header",
+"raw": "'''If not asked about tablet''' :",
+"lang": "en"
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"I'll tella you your future. Whadda you say?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "cond_header",
+"raw": "'''If asked about tablet''' : ",
+"lang": "en"
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "dialogue",
+"raw": "\"maybe I can help you finda this silver tablet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"And I'll tell you the rest of your future as well. What a bargain! Whadda you say?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "choice",
+"raw": "'''no'''-\"Ok, have it your way.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "\"But ifa some maniac with an axe catches you in a dark alley somewhere, don'ta blame me for not warning you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "choice",
+"raw": "'''yes, but no gold'''-\"Come back whena you have the money.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "choice",
+"raw": "'''yes, have gold'''-He takes out a deck of cards, shuffles it, and has you pick one.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"Okay, thisa card, she'sa the Tower. That means you'rea going to go into a real big building soon, like maybe a castle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "\"Pretty good, huh? Maybe you want a better card, though. Do you want to pick again?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "choice",
+"raw": "'''no'''-\"Okay.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "choice",
+"raw": "'''yes'''-You pick another card. \"This here isa the Wheel of Fortune.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"Wheels, they go 'round and 'round, so that means you'rea gonna have some good luck, and some bad luck.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"That doesn't tell you so much. Try for another card?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "choice",
+"raw": "'''no'''-\"Okay.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "choice",
+"raw": "'''yes'''-\"Oh, hey, you picked the Lovers this time. I thinka maybe you should go talk to Andreas/Wanda, you know what I mean?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"That'sa pretty good card. How about another one?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "choice",
+"raw": "'''no'''-\"Okay.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "choice",
+"raw": "'''yes'''-\"This here's Temperance. Thata means that you shouldn't lose your temper.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "dialogue",
+"raw": "\"I cana find you a better card than that, here, wait a minute.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "dialogue",
+"raw": "He picks out a card. \"This is Justice, that'sa one of what they call the 'court cards.' Let me try again.\" He picks another.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "dialogue",
+"raw": "\"Okay, this isa better. This is the Hierophant. That'sa like an elephant, but taller and without the trunk.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "dialogue",
+"raw": "\"That means you'rea gonna see one of them someday. Pretty interesting, huh? Another card?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "choice",
+"raw": "'''no'''-\"Okay.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "choice",
+"raw": "'''yes'''-\"Uh-oh, you justa drew the Death card. That means eithera you're going to kill somebody soon, ora somebody's gonna kill you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "\"I can never geta that part straight. One more card?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "choice",
+"raw": "'''no'''-\"Okay.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "choice",
+"raw": "'''yes'''-\"Allaright, now we're talking. You pickeda the Crow card. That'sa telling you adventuring isa for the birds.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"You should open a little shop somewhere and settle down, you know?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "dialogue",
+"raw": "\"The cards didn't say nothin' about the silver tablet. Guess that means you're not gonna find it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "dialogue",
+"raw": "\"Okay, that'sa # extra cards at 5 gold apiece. That makes # total.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "cond_header",
+"raw": "'''If not enough gold''' : ",
+"lang": "en"
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"Since you don'ta have that much, I'll just settle for what you've got.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "\"That's life, you know?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "cond_header",
+"raw": "'''If have enough gold''' : ",
+"lang": "en"
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"It was a pleasure doinga business with you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "kw_header",
+"raw": "'''uncl,arth''' : ",
+"lang": "en",
+"keywords": [
+"uncl",
+"arth"
+]
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "dialogue",
+"raw": "\"That'sa nice and friendly. I like you too.\" He comes over and gives you a big hug.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "dialogue",
+"raw": "\"Hey, you come again soon, okay?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "dialogue",
+"raw": "Shamino whispers to you, \"Best check your coinpouch. I think I saw something when that gypsy hugged you.\"",
+"lang": "en",
+"speaker": "Shamino"
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "kw_header",
+"raw": "'''silv,tabl''' : ",
+"lang": "en",
+"keywords": [
+"silv",
+"tabl"
+]
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "dialogue",
+"raw": "\"The silver tablet? I don't know anything about that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "dialogue",
+"raw": "\"But hey, maybe there's something in the cards about it, ah?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "dialogue",
+"raw": "\"Can'ta you think of something more interesting to talk about?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

@@ -1,0 +1,622 @@
+{
+"page": "Sacrifice",
+"lines": [
+{
+"n": 1,
+"kind": "title",
+"raw": "=='''Shrine of Sacrifice'''<br><br>'''희생의 사원'''=="
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "narration",
+"raw": "the altar of Sacrifice.",
+"lang": "en",
+"pair": 9
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "희생의 제단이다.<br>",
+"lang": "ko",
+"pair_of": 7
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "narration",
+"raw": "As you kneel before the altar, a mystical voice sounds in your head.",
+"lang": "en",
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "narration",
+"raw": "제단 앞에 무릎을 꿇자 신비로운 목소리가 당신의 머릿속에 울린다.",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "cond_header",
+"raw": "'''If karma low''' :",
+"lang": "en"
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"Thou hast much to learn about sacrifice.\"",
+"lang": "en",
+"speaker": null,
+"pair": 23
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"당신은 헌신이 무엇인지 한참 더 배워야 합니다.\"",
+"lang": "ko",
+"pair_of": 21
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "cond_header",
+"raw": "'''If karma OK''' : ",
+"lang": "en"
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"Thy deeds have shown admirable sacrifice.\"",
+"lang": "en",
+"speaker": null,
+"pair": 29
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"당신의 행동은 희생이 무엇인지 여실히 보여줍니다.\"",
+"lang": "ko",
+"pair_of": 27
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en"
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Thy deeds serve as an example to all.\"",
+"lang": "en",
+"speaker": null,
+"pair": 35
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"당신의 행동은 모든 이에게 귀감이 됩니다.\"",
+"lang": "ko",
+"pair_of": 33
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "narration",
+"raw": "Do you wish to meditate at this altar?",
+"lang": "en",
+"pair": 40
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "narration",
+"raw": "이 제단에서 명상을 하겠습니까(y/n)?",
+"lang": "ko",
+"pair_of": 38
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "choice",
+"raw": "'''no'''-end conversation",
+"lang": "en",
+"speaker": null,
+"pair": 44
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "choice",
+"raw": "'''no'''-대화 종료",
+"lang": "ko",
+"pair_of": 42
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "choice",
+"raw": "'''yes'''-\"Who will meditate?\"",
+"lang": "en",
+"speaker": null,
+"pair": 48
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "choice",
+"raw": "'''yes'''-\"누가 명상합니까?\"",
+"lang": "ko",
+"pair_of": 46
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"Speak the Mantra of Sacrifice.\"",
+"lang": "en",
+"speaker": null,
+"pair": 52
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"희생의 만트라를 말하세요.\"",
+"lang": "ko",
+"pair_of": 50
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"<Mantra>... <Mantra>...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"<Mantra>... <Mantra>...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"<Mantra>... <Mantra>...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "kw_header",
+"raw": "'''cah''' : ",
+"lang": "en",
+"keywords": [
+"cah"
+]
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "dialogue",
+"raw": "\"The universe is so vast and so ageless",
+"lang": "en",
+"speaker": null,
+"pair": 64
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"우주는 매우 광대하고 영원하기 때문에",
+"lang": "ko",
+"pair_of": 62
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "narration",
+"raw": "that the life of one man can only be justified",
+"lang": "en",
+"pair": 68
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "narration",
+"raw": "어떤 사람의 생애가 옳았는지는",
+"lang": "ko",
+"pair_of": 66
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "by the measure of his sacrifice.\"",
+"lang": "en",
+"speaker": null,
+"pair": 72
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "오로지 그가 행한 희생의 양으로 결정된다.\"",
+"lang": "ko",
+"pair_of": 70
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "cond_header",
+"raw": "'''If not ready to gain a level''' : ",
+"lang": "en"
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "narration",
+"raw": "You receive no enlightenment.",
+"lang": "en",
+"pair": 79
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "narration",
+"raw": "당신은 깨달음을 얻지 못하였다",
+"lang": "ko",
+"pair_of": 77
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "cond_header",
+"raw": "'''If ready to gain a level''' : ",
+"lang": "en"
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "narration",
+"raw": "<Player Name> has gained a level...",
+"lang": "en",
+"pair": 85
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "narration",
+"raw": "<Player Name>의 레벨과...",
+"lang": "ko",
+"pair_of": 83
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "narration",
+"raw": "strength...",
+"lang": "en",
+"pair": 89
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "narration",
+"raw": "체력...",
+"lang": "ko",
+"pair_of": 87
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "narration",
+"raw": "and dexterity!",
+"lang": "en",
+"pair": 93
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "narration",
+"raw": "그리고 민첩이 상승하였다!",
+"lang": "ko",
+"pair_of": 91
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "\"There is naught else for you to learn here and now.\"",
+"lang": "en",
+"speaker": null,
+"pair": 97
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"지금 여기서 당신이 배울 것은 아무것도 없습니다.\"",
+"lang": "ko",
+"pair_of": 95
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "\"Return when thy journey has progressed further.\"",
+"lang": "en",
+"speaker": null,
+"pair": 101
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"여정이 더 진척된 후에 돌아오십시오.\"<br><br>",
+"lang": "ko",
+"pair_of": 99
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

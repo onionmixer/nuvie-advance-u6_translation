@@ -1,0 +1,220 @@
+[[image:t_90.jpg]]
+
+
+=='''Michael'''<br><br>'''마이클'''==
+
+
+
+===Introduction===
+
+a tall man with muscles looking like huge snakes.
+
+근육이 커다란 뱀처럼 불거진 키 큰 남자다.
+
+
+
+===대화===
+
+"Speak," he growls at you, his voice as rough and cold as stone.
+
+"말해라." 그가 당신에게 으르렁거린다. 돌처럼 거칠고 차가운 목소리다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Are you taking a <span style="color:red">cens</span>us?" His powerful gaze is fixed on you.
+
+"<span style="color:blue">호구조사</span>라도 하나?" 그의 강렬한 시선이 당신에게 꽂혀 있다.
+
+
+'''cens''' : 
+
+'''호구조사''' :
+
+"Yes, you know, counting people, taking down names..."
+
+"그래, 왜 있잖나, 사람 머릿수를 세고, 이름을 받아 적고..."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+"That name is given to friends so that they may feel they are close to me."
+
+"그 이름은 친구들에게 주는 것이다. 나와 가깝다고 느낄 수 있게."
+
+"Since I have none, refrain from its use."
+
+"내게는 친구가 없으니, 그 이름은 쓰지 마라."
+
+
+'''ghos''' : 
+
+'''유령''' :
+
+"That is a concern of the town, not mine."
+
+"그건 마을이 신경 쓸 일이지, 내 일이 아니다."
+
+
+'''quen''' : 
+
+'''쿠엔튼''' :
+
+"He was not fortunate. It is written that it is better to be fortunate than skilled."
+
+"운이 없는 자였지. 재주가 좋은 것보다 운이 좋은 편이 낫다고 적혀 있다."
+
+"He, I'm sure, would agree." His face betrays a slight grin.
+
+"그자도 틀림없이 동의할 거다." 그의 얼굴에 엷은 웃음이 내비친다.
+
+
+'''murd,kill''' : 
+
+'''살인,살해''' :
+
+"All men have enemies. A <span style="color:red">debt</span> needed to be <span style="color:red">sett</span>led."
+
+"사람은 누구나 적이 있다. <span style="color:blue">청산</span>해야 할 <span style="color:blue">빚</span>이 있었지."
+
+"He hadn't the strength to <span style="color:red">sett</span>le it, so someone decided to take the initiative."
+
+"그자에겐 그걸 <span style="color:blue">청산</span>할 힘이 없었고, 그래서 누군가 먼저 나서기로 한 거다."
+
+He pulls out a knife and begins to pick at his nails.
+
+그가 칼을 꺼내 손톱을 후비기 시작한다.
+
+
+'''debt,sett''' : 
+
+'''빚,청산''' :
+
+"Surely you don't buy the fable of the <span style="color:red">garg</span>oyle."
+
+"설마 <span style="color:blue">가고일</span> 짓이라는 꾸며 낸 이야기를 믿는 건 아니겠지."
+
+"There wouldn't be enough left to bury if this were the case."
+
+"정말 그랬다면 묻을 만큼도 남아 있지 않았을 거다."
+
+"This was no monster who <span style="color:red">sett</span>led the <span style="color:red">debt</span>, it was the work of man's hands."
+
+"그 <span style="color:blue">빚</span>을 <span style="color:blue">청산</span>한 건 괴물이 아니다. 사람의 손이 한 짓이지."
+
+He brings the knife to his teeth and delicately works it between them.
+
+그가 칼을 이로 가져가 이 사이를 섬세하게 쑤신다.
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"Have you ever seen one?"
+
+"한 마리라도 본 적 있나?"
+
+"If you had you would not believe the fairy tales "being told by that <span style="color:red">inco</span>mpetent <span style="color:red">mayo</span>r."
+
+"봤다면 저 <span style="color:blue">무능</span>한 <span style="color:blue">시장</span>이 떠들고 다니는 동화 따위는 믿지 않을 거다."
+
+He grabs the knife and holds it aloft. "See this blade?"
+
+그가 칼을 움켜쥐고 높이 쳐든다. "이 칼날 보이나?"
+
+"Their fangs are twice as long and thrice as sharp."
+
+"놈들의 송곳니는 이보다 두 배는 길고 세 배는 날카롭다."
+
+
+'''tren,bell,inco,mayo''' : 
+
+'''트렌턴,벨,무능,시장''' :
+
+"He is a fool. The perfect man for his job."
+
+"멍청이다. 그 자리에 딱 맞는 사내지."
+
+
+'''yorl''' : 
+
+'''요를''' :
+
+"I don't know him."
+
+"모르는 자다."
+
+
+'''gide''' : 
+
+'''기드온''' :
+
+"Too kind for his own good."
+
+"제 손해가 될 만큼 사람이 좋다."
+
+
+'''stiv''' : 
+
+'''스티비우스''' :
+
+"An annoying little man. Makes good wine though."
+
+"성가신 조그만 사내다. 포도주는 잘 빚지만."
+
+
+'''marn''' : 
+
+'''마니''' :
+
+"She is kind to me, and yet I believe this is genuine."
+
+"그 아이는 내게 친절하다. 그런데도 나는 그게 진심이라고 믿는다."
+
+
+'''hora''' : 
+
+'''호렌스''' :
+
+"Perhaps the wisest of us all."
+
+"어쩌면 우리 모두 가운데 가장 지혜로운 자일지도."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"He is one to be respected. I have seen him fight, firsthand."
+
+"존경받아 마땅한 자다. 그가 싸우는 걸 내 눈으로 직접 봤지."
+
+"He is a mighty warrior, as well as a just opponent."
+
+"강대한 전사이자, 공정한 적수다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+He resumes cleaning his nails with his knife.
+
+그가 다시 칼로 손톱을 다듬는다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+He ignores the question and you think it wise not to ask again.
+
+그는 질문을 무시하고, 당신은 다시 묻지 않는 편이 현명하겠다고 생각한다.
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,854 @@
+{
+"page": "Aurendir",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_98.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Aurendir=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a short man dressed in shepherds clothing.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"Hi there!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Is there anything I can do for you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"Once I was Aurendir the mighty - now I live a more modest life.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "kw_header",
+"raw": "'''job,life,shep''' : ",
+"lang": "en",
+"keywords": [
+"job",
+"life",
+"shep"
+]
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"I came here to meditate, tend sheep and sell wool.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''tend,shee''' : ",
+"lang": "en",
+"keywords": [
+"tend",
+"shee"
+]
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"So they can be shorn.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "kw_header",
+"raw": "'''shor''' : ",
+"lang": "en",
+"keywords": [
+"shor"
+]
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"To make wool. People buy it from me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "kw_header",
+"raw": "'''wool''' : ",
+"lang": "en",
+"keywords": [
+"wool"
+]
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"It's used to make thread.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "kw_header",
+"raw": "'''buy''' : ",
+"lang": "en",
+"keywords": [
+"buy"
+]
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "Would you like some wool?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "choice",
+"raw": "'''no'''-",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "choice",
+"raw": "'''yes'''-\"Okay.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"I charge 5 gold for a bale of wool. Would you like some?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "choice",
+"raw": "'''yes, but full'''-\"You look pretty full to me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "choice",
+"raw": "'''yes'''-\"Very good.\" After accepting <Character Name>'s gold, <NPC Name> hands over the wool.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "choice",
+"raw": "'''yes, but no gold'''-\"I'm sorry, but you don't seem to have enough money.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "choice",
+"raw": "'''no'''-",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"It was a pleasure doing business with you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "kw_header",
+"raw": "'''thre''' : ",
+"lang": "en",
+"keywords": [
+"thre"
+]
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"To be woven into cloth.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "kw_header",
+"raw": "'''wove,clot''' : ",
+"lang": "en",
+"keywords": [
+"wove",
+"clot"
+]
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"You can make robes from it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "kw_header",
+"raw": "'''robe''' : ",
+"lang": "en",
+"keywords": [
+"robe"
+]
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "dialogue",
+"raw": "\"I wear a robe while I tend sheep. It's all part of life's great circle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "kw_header",
+"raw": "'''life,circ''' : ",
+"lang": "en",
+"keywords": [
+"life",
+"circ"
+]
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"From earth, to grass, to sheep, to me... when I die, I'll return to the earth.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "kw_header",
+"raw": "'''die,buri,back,eart,gras''' : ",
+"lang": "en",
+"keywords": [
+"die",
+"buri",
+"back",
+"eart",
+"gras"
+]
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"That's right.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "kw_header",
+"raw": "'''once,migh,mode,humi,humb''' : ",
+"lang": "en",
+"keywords": [
+"once",
+"migh",
+"mode",
+"humi",
+"humb"
+]
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"I used to be a powerful and wealthy mage. I wore silk robes, and fine jewelry.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"In fact, I even had my own castle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"But one day in my travels I visited the Shrine of Humility.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"Meditating there, I had an idea.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"I would give up all my earthly possessions and quit the practice of magic.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"I would live as a shepherd!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "dialogue",
+"raw": "\"Surely this would be the greatest act of humility a man could perform.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"And so you see me here today.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "kw_header",
+"raw": "'''powe,weal,mage,silk,jewe,cast,magi''' : ",
+"lang": "en",
+"keywords": [
+"powe",
+"weal",
+"mage",
+"silk",
+"jewe",
+"cast",
+"magi"
+]
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "dialogue",
+"raw": "\"Those days are no more.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "kw_header",
+"raw": "'''shri''' : ",
+"lang": "en",
+"keywords": [
+"shri"
+]
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"I should go there again soon... It changed my life.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "kw_header",
+"raw": "'''medi,mant''' : ",
+"lang": "en",
+"keywords": [
+"medi",
+"mant"
+]
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"You should go meditate at the shrine yourself. I find 'lum' a most effective mantra.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"See you later.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"Beats me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

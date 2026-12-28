@@ -1,0 +1,1081 @@
+{
+"page": "Leodon",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_113.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Leodon=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a woman with a slightly seaworn look, but delicate hands.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Yes, <Avatar Name>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''If brawling''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Not now, <Gender>!\" She ducks a punch. \"I'm busy!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"A good <Time of Day> to you, <Gender>. Come, have a seat and talk with us a while.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"I'm Captain Leodon.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"I'm captain of the Golden Hind.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"She's the finest ship I've ever had the pleasure of sailing 'cross the briny deep.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "kw_header",
+"raw": "'''fine,ship,sail,brin,deep,gold,hind,plea''' : ",
+"lang": "en",
+"keywords": [
+"fine",
+"ship",
+"sail",
+"brin",
+"deep",
+"gold",
+"hind",
+"plea"
+]
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"Life on the sea is the only life for me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"Alas, the Hind needs serious repairs just now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "kw_header",
+"raw": "'''need,seri,repa''' : ",
+"lang": "en",
+"keywords": [
+"need",
+"seri",
+"repa"
+]
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"Yes, I must keep myself occupied on land, meantime.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"Perhaps I could join thy party for a time.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "kw_header",
+"raw": "'''occu,land,join,part''' : ",
+"lang": "en",
+"keywords": [
+"occu",
+"land",
+"join",
+"part"
+]
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"I'd be glad to join you--but I have already!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"The Golden Hind won't be repaired for months, at the soonest.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "dialogue",
+"raw": "\"Traveling with you would likely prove interesting.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"Would you like me to come along?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "choice",
+"raw": "'''no'''-\"Okay. I'll be here if you change your mind.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "choice",
+"raw": "'''yes, in boat'''-\"Not while you're in that thing!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "choice",
+"raw": "'''yes, party full'''-\"You have enough travelling with you already.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"But if you ask one of them to leave first, I'd be happy to join you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "choice",
+"raw": "'''yes, joins party'''-\"Very well. This should make a nice change from my usual routine.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"You might ask Leonna if she would like to join us as well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "kw_header",
+"raw": "'''leav''' : ",
+"lang": "en",
+"keywords": [
+"leav"
+]
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"I'd have to join you before I could leave, silly!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "cond_header",
+"raw": "'''If in boat''' : ",
+"lang": "en"
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "\"Let's get our feet back on solid ground first, okay?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "cond_header",
+"raw": "'''If leaves''' : ",
+"lang": "en"
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"Okay. I think I'll head back to the Fallen Virgin, then.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"Here's all the equipment I was carrying, if you need it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "kw_header",
+"raw": "'''life,sea''' : ",
+"lang": "en",
+"keywords": [
+"life",
+"sea"
+]
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"Ah, the sea. 'Tis as vast as a thousand dreams.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "kw_header",
+"raw": "'''vast,thou,drea''' : ",
+"lang": "en",
+"keywords": [
+"vast",
+"thou",
+"drea"
+]
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"Indeed.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "kw_header",
+"raw": "'''capt''' : ",
+"lang": "en",
+"keywords": [
+"capt"
+]
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "cond_header",
+"raw": "'''If not at bar''' : ",
+"lang": "en"
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"You wouldn't be talking about Captain John, would you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "cond_header",
+"raw": "'''If at bar''' : ",
+"lang": "en"
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"When you say 'Captain,' all the pirates at the table turn to you expectantly.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "narration",
+"raw": "When they realize you weren't talking to them, they return to their business.",
+"lang": "en"
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "kw_header",
+"raw": "'''leon''' : ",
+"lang": "en",
+"keywords": [
+"leon"
+]
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "dialogue",
+"raw": "\"Aye, Leonna is the best first mate I've ever had.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "cond_header",
+"raw": "'''Leonna present''' : ",
+"lang": "en"
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "narration",
+"raw": "Leonna blushes and looks away, embarassed.",
+"lang": "en"
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"Comes from being a captain once herself, you know.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "kw_header",
+"raw": "'''john''' : ",
+"lang": "en",
+"keywords": [
+"john"
+]
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"That scallawag?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "dialogue",
+"raw": "\"He went down to the other side of the world to join up with the gargoyles, the dirty traitor...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "cond_header",
+"raw": "'''If Captain Elad present''' : ",
+"lang": "en"
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "The tea-drinker interrupts. \"No, no, you've got it all wrong!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"I can tell you the truth about Captain John!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "kw_header",
+"raw": "'''garg''' : ",
+"lang": "en",
+"keywords": [
+"garg"
+]
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "dialogue",
+"raw": "\"Vile creatures, they are.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "dialogue",
+"raw": "\"One of them attacked  my ship once. He flew off with a ham before anyone could stop him.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "kw_header",
+"raw": "'''vile,crea,ham''' : ",
+"lang": "en",
+"keywords": [
+"vile",
+"crea",
+"ham"
+]
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "dialogue",
+"raw": "\"Yes, he stole my ham, and I dined on biscuits that night.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "kw_header",
+"raw": "'''dine,bisc''' : ",
+"lang": "en",
+"keywords": [
+"dine",
+"bisc"
+]
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"That's right.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"Back to our quest, eh <Gender>?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "dialogue",
+"raw": "\"Drop by again next time you're in town.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "dialogue",
+"raw": "\"I can't help you with that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

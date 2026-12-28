@@ -1,0 +1,153 @@
+[[image:t_155.jpg]]
+
+
+=='''Caradon'''<br><br>'''캐러던'''==
+
+
+
+===Introduction===
+
+a paladin with a longsword on his back.
+
+등에 장검을 멘 성기사다.
+
+
+
+===대화===
+
+"<span style="color:red">Good</span> <Time of Day>, <Gender>. How art thou?"
+
+"<span style="color:blue">좋은</span> <시간>입니다, <성별>. 어떻게 지내십니까?"
+
+
+'''fine,well,good,okay,ok''' : 
+
+'''좋아,잘,좋은,괜찮아''' :
+
+"I am pleased to hear that. I wish I were <span style="color:red">heal</span>thy again.
+
+"그 말씀을 들으니 기쁩니다. 저도 다시 <span style="color:blue">건강</span>해지면 좋으련만.
+
+'''other''' : 
+
+'''그 외''' :
+
+"I see. I would that I were <span style="color:red">heal</span>thy again, too. But please, <Gender>. Let me tell you of my <span style="color:red">adve</span>nture."
+
+"그렇군요. 저 역시 다시 <span style="color:blue">건강</span>해지면 좋겠습니다. 하지만 부디, <성별>. 제 <span style="color:blue">모험</span> 이야기를 들려 드리게 해 주십시오."
+
+
+'''name,knig''' : 
+
+'''이름,기사''' :
+
+"Sir Caradon of Trinsic, at thy <span style="color:red">serv</span>ice."
+
+"트린식의 캐러던 경입니다. 기꺼이 <span style="color:blue">봉사</span>하겠습니다."
+
+
+'''job,serv''' : 
+
+'''직업,봉사''' :
+
+"I am a <span style="color:red">knig</span>ht. Currently, though, I am recovering from a <span style="color:red">batt</span>le."
+
+"저는 <span style="color:blue">기사</span>입니다. 다만 지금은 <span style="color:blue">전투</span>에서 입은 상처를 회복하는 중입니다."
+
+
+'''adve,heal,batt''' : 
+
+'''모험,건강,전투''' :
+
+"I've just come home from <span style="color:red">figh</span>ting in <span style="color:red">Yew</span>. I fought <span style="color:red">garg</span>oyles near the <span style="color:red">shri</span>ne."
+
+"<span style="color:blue">유</span>에서의 <span style="color:blue">싸움</span>을 마치고 막 돌아온 참입니다. <span style="color:blue">성소</span> 근처에서 <span style="color:blue">가고일</span>들과 싸웠습니다."
+
+
+'''shri,yew,figh''' : 
+
+'''성소,유,싸움''' :
+
+"There I was, with ten companions. Outside the <span style="color:red">Shri</span>ne of Honesty stood two <span style="color:red">garg</span>oyles."
+
+"저는 전우 열 명과 함께 그곳에 있었습니다. 정직의 <span style="color:blue">성소</span> 밖에 <span style="color:blue">가고일</span> 둘이 서 있었지요."
+
+"I saw them drink from little vials right before they charged us."
+
+"놈들이 저희에게 달려들기 직전에 작은 약병에 든 것을 마시는 모습을 보았습니다."
+
+"Large, clumsy brutes they were. They should have been easy to dispatch..."
+
+"덩치만 크고 굼뜬 놈들이었습니다. 쉽게 해치울 수 있었을 텐데..."
+
+"But they fought like cyclones!"
+
+"하지만 놈들은 회오리바람처럼 싸웠습니다!"
+
+"My captain ordered me to go to town for help when only we two and the <span style="color:red">garg</span>oyles were left standing."
+
+"저희 둘과 <span style="color:blue">가고일</span>들만 서 있게 되었을 때, 대장님께서 제게 마을로 가서 도움을 청하라고 명하셨습니다."
+
+"Just as I was returning with some guards, I saw the monsters throwing my friends' <span style="color:red">dead</span> bodies onto a fire."
+
+"제가 경비병 몇을 데리고 막 돌아왔을 때, 그 괴물들이 제 벗들의 <span style="color:blue">죽은</span> 몸을 불 속에 던져 넣는 것을 보았습니다."
+
+"Then the <span style="color:red">garg</span>oyles looked up at us and fell over, both <span style="color:red">dead</span>."
+
+"그러더니 <span style="color:blue">가고일</span>들이 저희를 올려다보고는 쓰러졌습니다. 둘 다 <span style="color:blue">죽은</span> 채로 말입니다."
+
+
+'''dead''' : 
+
+'''죽은''' :
+
+"Yes, just like that: all of a sudden!"
+
+"예, 그냥 그렇게 말입니다. 느닷없이!"
+
+"I only wish I could have killed them myself, for <span style="color:red">veng</span>eance!"
+
+"<span style="color:blue">복수</span>를 위해 제 손으로 놈들을 죽일 수 있었다면 얼마나 좋았겠습니까!"
+
+
+'''veng''' : 
+
+'''복수''' :
+
+"If they had not burned his body, my captain might have been resurrected."
+
+"놈들이 시신을 불태우지만 않았어도, 대장님은 부활하실 수 있었을지 모릅니다."
+
+For a moment, Caradon looks ready to weep. "The <span style="color:red">beas</span>ts!"
+
+잠시 캐러던은 금방이라도 울 것 같은 얼굴이 된다. "그 <span style="color:blue">짐승</span> 같은 놈들!"
+
+
+'''beas,garg''' : 
+
+'''짐승,가고일''' :
+
+"Monsters with eyes like coals and skin like rock."
+
+"숯불 같은 눈에 바위 같은 살갗을 한 괴물들입니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, <Gender>."
+
+"안녕히 가십시오, <성별>."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"그 일은 도와 드릴 수 없습니다."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,137 @@
+[[image:t_93.jpg]]
+
+
+=='''William'''<br><br>'''윌리엄'''==
+
+
+
+===Introduction===
+
+an old farmer who looks to have has made his peace with life.
+
+삶과 화해한 듯 보이는 늙은 농부다.
+
+
+
+===대화===
+
+"Howdy, stranger."
+
+"어서 와유, 낯선 양반."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"M'name is William."
+
+"내 이름은 윌리엄이유."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm a <span style="color:red">farm</span>er."
+
+"<span style="color:blue">농사</span>꾼이유."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"Ask <span style="color:red">Anto</span>nio."
+
+"<span style="color:blue">안토니오</span>헌티 물어봐유."
+
+
+'''anto''' : 
+
+'''안토니오''' :
+
+"The lord of <span style="color:red">New</span> <span style="color:red">Magi</span>ncia."
+
+"<span style="color:blue">뉴</span> <span style="color:blue">마진시아</span> 영주님이유."
+
+
+'''new,magi''' : 
+
+'''뉴,마진시아''' :
+
+"That's where ya are now."
+
+"시방 댁이 있는 디가 거기유."
+
+
+'''humi,humb,farm''' : 
+
+'''겸양,겸손,농사''' :
+
+"Working the earth is the lowest form 'o labor."
+
+"땅 일구는 게 일 중에서는 젤루 낮은 일이쥬."
+
+"But it provides food for them as writes books, plays music, and other such things."
+
+"그려두 책 쓰는 이들, 풍악 울리는 이들, 그런저런 일 허는 이들 먹을 것은 여기서 나와유."
+
+"Surely 'tis a <span style="color:red">humb</span>le living, to devote yer life to <span style="color:red">farm</span>in'."
+
+"한평생을 <span style="color:blue">농사</span>에 바치는 거, 그거야말루 참말 <span style="color:blue">겸손</span>한 살림이쥬."
+
+"It's about all I do with meself, 'cept when I find time for <span style="color:red">carv</span>in' <span style="color:red">hipp</span>os."
+
+"나는 허는 일이 그게 거진 다유. 짬 날 적에 <span style="color:blue">하마</span> <span style="color:blue">깎</span>는 것만 빼구유."
+
+
+'''carv,hipp''' : 
+
+'''깎,하마''' :
+
+"I'll show ya one."
+
+"하나 뵈 줄게유."
+
+The old man gets a fiendish gleam in his eyes as he reaches into his pouch and takes out a small wooden <span style="color:red">hipp</span>o.
+
+노인이 눈에 짓궂은 빛을 띠며 주머니에 손을 넣어 작은 나무 <span style="color:blue">하마</span>를 꺼낸다.
+
+"Aint she purty?"
+
+"이쁘쥬?"
+
+"If I don't make the purtiest gol' danged <span style="color:red">hipp</span>os you ever did see, you can call me <span style="color:red">Mort</span>imer."
+
+"내가 깎는 게 댁이 여태 본 중에 참말루 젤 이쁜 <span style="color:blue">하마</span>가 아니믄, 나를 <span style="color:blue">모티머</span>라구 불러두 돼유."
+
+
+'''mort''' : 
+
+'''모티머''' :
+
+"He's a mighty foolish fellow."
+
+"아주 어리숙한 사람이유."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"See ya."
+
+"또 봐유."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Can't help you there."
+
+"그건 못 도와주겄네유."
+
+
+[[Category:Ultima6Translation]]

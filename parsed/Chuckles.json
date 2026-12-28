@@ -1,0 +1,1888 @@
+{
+"page": "Chuckles",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_010.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Chuckles'''<br><br>'''처클스'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "narration",
+"raw": "a carefree fellow in a ludicrous costume.",
+"lang": "en",
+"pair": 9
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "우스꽝스런 복장을 한 태평한 사내다.<br><br>",
+"lang": "ko",
+"pair_of": 7
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "dialogue",
+"raw": "\"Ho eyo he hum, I've got a <span style=\"color:red\">clue</span>! It's important, and just for you!\"",
+"lang": "en",
+"speaker": null,
+"pair": 15
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"에야디야, 내게 <span style=\"color:blue\">단서</span>가 있지! 오직 너만을 위한 중요한 <span style=\"color:blue\">단서</span>!\"",
+"lang": "ko",
+"pair_of": 13
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 20
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 18
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Why, I'm Chuckles the jester, of course! You've <span style=\"color:red\">hear</span>d of me haven't you? Sure you have!\"",
+"lang": "en",
+"speaker": null,
+"pair": 24
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">이름</span>은 들어 봤나, 광대 처클스! 내 이름 <span style=\"color:blue\">들어</span> 봤지? <span style=\"color:blue\">분명</span> 그럴걸!\"",
+"lang": "ko",
+"pair_of": 22
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "kw_header",
+"raw": "'''hear''' : ",
+"lang": "en",
+"keywords": [
+"hear"
+],
+"pair": 29
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "ko_header",
+"raw": "'''들어,분명''' :",
+"lang": "ko",
+"pair_of": 27
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"You've heard a <span style=\"color:red\">word</span>? Why that's <span style=\"color:red\">absu</span>rd!\"",
+"lang": "en",
+"speaker": null,
+"pair": 33
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">이름</span>을 들었다고? 그럴 리 없어!\"",
+"lang": "ko",
+"pair_of": 31
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 38
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "ko_header",
+"raw": "'''직업''' : ",
+"lang": "ko",
+"pair_of": 36
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"To <span style=\"color:red\">jape</span>, to <span style=\"color:red\">jeer</span>, to <span style=\"color:red\">pran</span>ce, to <span style=\"color:red\">frol</span>ic! To keep this place unmelancholic!\"",
+"lang": "en",
+"speaker": null,
+"pair": 42
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">놀려먹고</span>, <span style=\"color:blue\">골려먹고</span>, <span style=\"color:blue\">뛰고 떠들지</span>! 이곳을 유쾌하게 만들기 위해!\"",
+"lang": "ko",
+"pair_of": 40
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"I practice <span style=\"color:red\">tom</span>foolery for <span style=\"color:red\">Lord Brit</span>ish - or anyone else who passes too close.\"",
+"lang": "en",
+"speaker": null,
+"pair": 46
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">로드 브리티시</span>, 아니, 내게 가까이 다가오는 모든 이들을 위해 <span style=\"color:blue\">어중이짓</span>을 한다네.\"",
+"lang": "ko",
+"pair_of": 44
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "kw_header",
+"raw": "'''jape''' : ",
+"lang": "en",
+"keywords": [
+"jape"
+],
+"pair": 51
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "ko_header",
+"raw": "'''놀려먹고''' : ",
+"lang": "ko",
+"pair_of": 49
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"And <span style=\"color:red\">jeer</span>!\"",
+"lang": "en",
+"speaker": null,
+"pair": 55
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"그리고 <span style=\"color:blue\">골려먹고</span>!\"",
+"lang": "ko",
+"pair_of": 53
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "kw_header",
+"raw": "'''jeer''' : ",
+"lang": "en",
+"keywords": [
+"jeer"
+],
+"pair": 60
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "ko_header",
+"raw": "'''골려먹고''' :",
+"lang": "ko",
+"pair_of": 58
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "dialogue",
+"raw": "\"And <span style=\"color:red\">pran</span>ce! To <span style=\"color:red\">danc</span>e a Corybantic <span style=\"color:red\">danc</span>e!\"",
+"lang": "en",
+"speaker": null,
+"pair": 64
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"그리고 <span style=\"color:blue\">뛰지</span>! <span style=\"color:blue\">법석</span>을 떨며 <span style=\"color:blue\">춤</span>을 춘다고!\"",
+"lang": "ko",
+"pair_of": 62
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "kw_header",
+"raw": "'''pran,danc''' :",
+"lang": "en",
+"keywords": [
+"pran",
+"danc"
+],
+"pair": 69
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "ko_header",
+"raw": "'''뛰고,뛰지,법석,춤''' :",
+"lang": "ko",
+"pair_of": 67
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:red\">Jeer</span> and <span style=\"color:red\">pran</span>ce! <span style=\"color:red\">Pran</span>ce and <span style=\"color:red\">frol</span>ic!\"",
+"lang": "en",
+"speaker": null,
+"pair": 73
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">골려먹고 뛰어</span>! <span style=\"color:blue\">뛰고 떠들지</span>!\" ",
+"lang": "ko",
+"pair_of": 71
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "kw_header",
+"raw": "'''frol''' : ",
+"lang": "en",
+"keywords": [
+"frol"
+],
+"pair": 78
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "ko_header",
+"raw": "'''떠들지''' :",
+"lang": "ko",
+"pair_of": 76
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"I <span style=\"color:red\">lurc</span>h 'round like an <span style=\"color:red\">alco</span>holic!\"",
+"lang": "en",
+"speaker": null,
+"pair": 82
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">고주망태 술꾼</span>마냥 비틀거리지!\"",
+"lang": "ko",
+"pair_of": 80
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "kw_header",
+"raw": "'''tom''' : ",
+"lang": "en",
+"keywords": [
+"tom"
+],
+"pair": 87
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "ko_header",
+"raw": "'''어중이짓''' :",
+"lang": "ko",
+"pair_of": 85
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "dialogue",
+"raw": "\"'Cause Dick and Harry both called in sick.\"",
+"lang": "en",
+"speaker": null,
+"pair": 91
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"떠중이는 아파서 못 나왔거든.\"",
+"lang": "ko",
+"pair_of": 89
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "kw_header",
+"raw": "'''lord,brit''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit"
+],
+"pair": 96
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "ko_header",
+"raw": "'''로드,브리티시''' :",
+"lang": "ko",
+"pair_of": 94
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"Call him <span style=\"color:red\">Mr</span>. <span style=\"color:red\">Nose</span>... But don't tell him I said so!\"",
+"lang": "en",
+"speaker": null,
+"pair": 100
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">콧대 높으신 양반</span>이라 불러... 내가 그랬다고는 하지 말고!\"",
+"lang": "ko",
+"pair_of": 98
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "kw_header",
+"raw": "'''mr,nose''' : ",
+"lang": "en",
+"keywords": [
+"mr",
+"nose"
+],
+"pair": 105
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "ko_header",
+"raw": "'''콧대,높으신,양반''' :",
+"lang": "ko",
+"pair_of": 103
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"Shhh! Don't let him know I told you!\"",
+"lang": "en",
+"speaker": null,
+"pair": 109
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"쉿! 내가 말했다는 사실을 들키면 안돼!\"",
+"lang": "ko",
+"pair_of": 107
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "kw_header",
+"raw": "'''clue''' :",
+"lang": "en",
+"keywords": [
+"clue"
+],
+"pair": 114
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "ko_header",
+"raw": "'''단서''' :",
+"lang": "ko",
+"pair_of": 112
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"Yes, it's crucial to your <span style=\"color:red\">ques</span>t. Do you want to know what it is?\"",
+"lang": "en",
+"speaker": null,
+"pair": 118
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"그래, 네 <span style=\"color:blue\">탐험</span>에 매우 중요한 거라고. 그게 뭔지 알고 싶어?\"",
+"lang": "ko",
+"pair_of": 116
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "choice",
+"raw": "'''yes'''-\"Perhaps I don't want to tell you!\"",
+"lang": "en",
+"speaker": null,
+"pair": 122
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "choice",
+"raw": "'''예'''-\"이야기를 해주기가 싫어지는데!\"",
+"lang": "ko",
+"pair_of": 120
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "choice",
+"raw": "'''no'''-\"Perhaps I'll tell you anyway!\"",
+"lang": "en",
+"speaker": null,
+"pair": 126
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "choice",
+"raw": "'''아니오'''-\"이야기를 해주고 싶어지네!\"",
+"lang": "ko",
+"pair_of": 124
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"Do you think I will?\"",
+"lang": "en",
+"speaker": null,
+"pair": 130
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"내가 이야기를 해줄 것 같아?\"",
+"lang": "ko",
+"pair_of": 128
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "choice",
+"raw": "'''yes'''-\"How foolish of you to think so!\"",
+"lang": "en",
+"speaker": null,
+"pair": 134
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "choice",
+"raw": "'''예'''-\"그런 멍청한 생각을 하다니!\"",
+"lang": "ko",
+"pair_of": 132
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "choice",
+"raw": "'''no'''-\"Congratulations! You're exactly right! I won't tell you the <span style=\"color:red\">clue</span>...\"",
+"lang": "en",
+"speaker": null,
+"pair": 138
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "choice",
+"raw": "'''아니오'''-\"바로 맞췄어! <span style=\"color:blue\">단서</span>를 알려주지 않을 거지롱...\"",
+"lang": "ko",
+"pair_of": 136
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "dialogue",
+"raw": "\"But I will give you this <span style=\"color:red\">hint</span> that may lead you to it...\"",
+"lang": "en",
+"speaker": null,
+"pair": 142
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "dialogue",
+"raw": "\"하지만 <span style=\"color:blue\">단서</span>에 이르는 <span style=\"color:blue\">실마리</span>를 주도록 하지...\"",
+"lang": "ko",
+"pair_of": 140
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "dialogue",
+"raw": "\"Search the <span style=\"color:red\">ches</span>t in <span style=\"color:red\">Nyst</span>ul's room.\"",
+"lang": "en",
+"speaker": null,
+"pair": 146
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">니스툴</span>의 방에서 <span style=\"color:blue\">상자</span>를 뒤져 보라고.\"",
+"lang": "ko",
+"pair_of": 144
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "kw_header",
+"raw": "'''hint''' : ",
+"lang": "en",
+"keywords": [
+"hint"
+],
+"pair": 151
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "ko_header",
+"raw": "'''실마리''' :",
+"lang": "ko",
+"pair_of": 149
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"If <span style=\"color:red\">hint</span>s were <span style=\"color:red\">mint</span>s and <span style=\"color:red\">mint</span>s were <span style=\"color:red\">hint</span>s, think what a <span style=\"color:red\">worl</span>d it would be!\"",
+"lang": "en",
+"speaker": null,
+"pair": 155
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "dialogue",
+"raw": "\"내가 정성껏 만 실, <span style=\"color:blue\">세상</span>에 알리지 말지어다!\"",
+"lang": "ko",
+"pair_of": 153
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "kw_header",
+"raw": "'''ques,ches''' : ",
+"lang": "en",
+"keywords": [
+"ques",
+"ches"
+],
+"pair": 160
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "ko_header",
+"raw": "'''탐험,상자''' :",
+"lang": "ko",
+"pair_of": 158
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "dialogue",
+"raw": "\"A <span style=\"color:red\">ques</span>t, a <span style=\"color:red\">ches</span>t, oh what a <span style=\"color:red\">jest</span>!\"",
+"lang": "en",
+"speaker": null,
+"pair": 164
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">탐험</span>하면 역시 <span style=\"color:blue\">상자</span>와 <span style=\"color:blue\">농담</span>이지!\"",
+"lang": "ko",
+"pair_of": 162
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "kw_header",
+"raw": "'''jest''' : ",
+"lang": "en",
+"keywords": [
+"jest"
+],
+"pair": 169
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "ko_header",
+"raw": "'''농담''' :",
+"lang": "ko",
+"pair_of": 167
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "dialogue",
+"raw": "\"Have you heard the one about the nun, the dragon, and the drunken penguin?\"",
+"lang": "en",
+"speaker": null,
+"pair": 173
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "dialogue",
+"raw": "\"수녀와 용, 술취한 펭귄에 관한 이야기 들어 봤나?\"",
+"lang": "ko",
+"pair_of": 171
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "choice",
+"raw": "'''no'''-\"That's too bad... Neither have I!\"",
+"lang": "en",
+"speaker": null,
+"pair": 177
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "choice",
+"raw": "'''아니오'''-\"안타깝네... 나도 모르는데!\"",
+"lang": "ko",
+"pair_of": 175
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "choice",
+"raw": "'''yes'''-\"Good! Maybe you can <span style=\"color:red\">teac</span>h it to me someday!\"",
+"lang": "en",
+"speaker": null,
+"pair": 181
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "choice",
+"raw": "'''예'''-\"잘됐네! 나중에 나한테도 좀 <span style=\"color:blue\">가르쳐</span> 줘!\"",
+"lang": "ko",
+"pair_of": 179
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "kw_header",
+"raw": "'''teac,prea''' : ",
+"lang": "en",
+"keywords": [
+"teac",
+"prea"
+],
+"pair": 186
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "ko_header",
+"raw": "'''가르쳐,가로쳐''' :",
+"lang": "ko",
+"pair_of": 184
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "dialogue",
+"raw": "\"To <span style=\"color:red\">teac</span>h, to <span style=\"color:red\">prea</span>ch, what waste of <span style=\"color:red\">spee</span>ch!\"",
+"lang": "en",
+"speaker": null,
+"pair": 190
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">가르쳐</span>? <span style=\"color:blue\">가로쳐</span>? <span style=\"color:blue\">괄호쳐</span>!\"",
+"lang": "ko",
+"pair_of": 188
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 193,
+"kind": "kw_header",
+"raw": "'''mint,worl,spee,lurc,alco,word,absu,done''' : ",
+"lang": "en",
+"keywords": [
+"mint",
+"worl",
+"spee",
+"lurc",
+"alco",
+"word",
+"absu",
+"done"
+],
+"pair": 195
+},
+{
+"n": 194,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 195,
+"kind": "ko_header",
+"raw": "'''세상,괄호쳐,고주망태,술꾼,쫑나기,네놈''' :",
+"lang": "ko",
+"pair_of": 193
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "dialogue",
+"raw": "\"I just said <span style=\"color:red\">that</span>!\"",
+"lang": "en",
+"speaker": null,
+"pair": 199
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "dialogue",
+"raw": "\"...이라고 <span style=\"color:blue\">나님</span>이 말했다!\"",
+"lang": "ko",
+"pair_of": 197
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "kw_header",
+"raw": "'''that''' : ",
+"lang": "en",
+"keywords": [
+"that"
+],
+"pair": 204
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "ko_header",
+"raw": "'''나님''' :",
+"lang": "ko",
+"pair_of": 202
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "dialogue",
+"raw": "\"You just said '<span style=\"color:red\">that</span>!'\"",
+"lang": "en",
+"speaker": null,
+"pair": 208
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "dialogue",
+"raw": "\"...이라고 <span style=\"color:blue\">네놈</span>이 말했다!\"",
+"lang": "ko",
+"pair_of": 206
+},
+{
+"n": 209,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "kw_header",
+"raw": "'''nyst''' : ",
+"lang": "en",
+"keywords": [
+"nyst"
+],
+"pair": 213
+},
+{
+"n": 212,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 213,
+"kind": "ko_header",
+"raw": "'''니스툴''' :",
+"lang": "ko",
+"pair_of": 211
+},
+{
+"n": 214,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 215,
+"kind": "dialogue",
+"raw": "\"Oh, he's no <span style=\"color:red\">fun</span>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 217
+},
+{
+"n": 216,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 217,
+"kind": "dialogue",
+"raw": "\"아, <span style=\"color:blue\">재미</span> 없는 사람이야.\"",
+"lang": "ko",
+"pair_of": 215
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 220,
+"kind": "kw_header",
+"raw": "'''fun''' : ",
+"lang": "en",
+"keywords": [
+"fun"
+],
+"pair": 222
+},
+{
+"n": 221,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 222,
+"kind": "ko_header",
+"raw": "'''재미''' :",
+"lang": "ko",
+"pair_of": 220
+},
+{
+"n": 223,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 224,
+"kind": "dialogue",
+"raw": "\"I'll show you <span style=\"color:red\">fun</span> before I'm <span style=\"color:red\">done</span>!\"",
+"lang": "en",
+"speaker": null,
+"pair": 226
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "dialogue",
+"raw": "\"내가 <span style=\"color:blue\">쫑나기</span> 전에 <span style=\"color:blue\">재미</span>가 뭔지 보여주지!\"",
+"lang": "ko",
+"pair_of": 224
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 229,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 231
+},
+{
+"n": 230,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 231,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 229
+},
+{
+"n": 232,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 233,
+"kind": "dialogue",
+"raw": "\"I did my best, did I amuse you? If not, I hope I did confuse you.\"",
+"lang": "en",
+"speaker": null,
+"pair": 235
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "dialogue",
+"raw": "\"나좀 힘썼는데 즐거웠지? 나름 가려운 델 긁어줬지.\"",
+"lang": "ko",
+"pair_of": 233
+},
+{
+"n": 236,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 237,
+"kind": "dialogue",
+"raw": "\"Did you enjoy my jokes?\"",
+"lang": "en",
+"speaker": null,
+"pair": 239
+},
+{
+"n": 238,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 239,
+"kind": "dialogue",
+"raw": "\"내 <span style=\"color:blue\">농담</span>이 재미있었나?\"",
+"lang": "ko",
+"pair_of": 237
+},
+{
+"n": 240,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 241,
+"kind": "choice",
+"raw": "'''no'''-\"Really? I'll just have to try harder, then!\"",
+"lang": "en",
+"speaker": null,
+"pair": 243
+},
+{
+"n": 242,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 243,
+"kind": "choice",
+"raw": "'''아니오'''-\"그래? 그렇다면 더더욱 열심히!\"",
+"lang": "ko",
+"pair_of": 241
+},
+{
+"n": 244,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 245,
+"kind": "dialogue",
+"raw": "\"Why is Dupre like a horseshoe?\"",
+"lang": "en",
+"speaker": null,
+"pair": 247
+},
+{
+"n": 246,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 247,
+"kind": "dialogue",
+"raw": "\"듀프레와 말편자의 공통점이 뭘까?\"",
+"lang": "ko",
+"pair_of": 245
+},
+{
+"n": 248,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 249,
+"kind": "dialogue",
+"raw": "\"It's because they both have the letter 'r' in them!\"",
+"lang": "en",
+"speaker": null,
+"pair": 251
+},
+{
+"n": 250,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 251,
+"kind": "dialogue",
+"raw": "\"둘 다 피읖이 들어간다는 점이 공통점이지!\"",
+"lang": "ko",
+"pair_of": 249
+},
+{
+"n": 252,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 253,
+"kind": "choice",
+"raw": "'''yes'''-\"You did? Then I'll tell you another one!\"",
+"lang": "en",
+"speaker": null,
+"pair": 255
+},
+{
+"n": 254,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 255,
+"kind": "choice",
+"raw": "'''예'''-\"그랬어? 그렇다면 하나 더!\"",
+"lang": "ko",
+"pair_of": 253
+},
+{
+"n": 256,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 257,
+"kind": "dialogue",
+"raw": "\"Riddle me this: Do you know what the goose said to the avatar?\"",
+"lang": "en",
+"speaker": null,
+"pair": 259
+},
+{
+"n": 258,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 259,
+"kind": "dialogue",
+"raw": "\"자, 맞춰봐. 거위가 아바타에게 뭐라고 말했게?\"",
+"lang": "ko",
+"pair_of": 257
+},
+{
+"n": 260,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 261,
+"kind": "choice",
+"raw": "'''yes'''-\"No, no, no, that's not how it works! You're supposed to say you don't, so I can tell you!\"",
+"lang": "en",
+"speaker": null,
+"pair": 263
+},
+{
+"n": 262,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 263,
+"kind": "choice",
+"raw": "'''예'''-\"아니, 아니지. 그렇게 말하면 안돼! 모른다고 해야 내가 답을 말할 수 있잖아!\"",
+"lang": "ko",
+"pair_of": 261
+},
+{
+"n": 264,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 265,
+"kind": "dialogue",
+"raw": "\"Let's try it again.\"",
+"lang": "en",
+"speaker": null,
+"pair": 267
+},
+{
+"n": 266,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 267,
+"kind": "dialogue",
+"raw": "\"다시 해 보라고.\"",
+"lang": "ko",
+"pair_of": 265
+},
+{
+"n": 268,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 269,
+"kind": "choice",
+"raw": "'''no'''-\"It said 'ankh ankh!'\"",
+"lang": "en",
+"speaker": null,
+"pair": 271
+},
+{
+"n": 270,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 271,
+"kind": "choice",
+"raw": "'''아니오'''-\"'앙크 앙크'라고 했지!\"",
+"lang": "ko",
+"pair_of": 269
+},
+{
+"n": 272,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 273,
+"kind": "dialogue",
+"raw": "\"What did you think of that one?\"",
+"lang": "en",
+"speaker": null,
+"pair": 275
+},
+{
+"n": 274,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 275,
+"kind": "dialogue",
+"raw": "\"이번 것은 어땠어?\"",
+"lang": "ko",
+"pair_of": 273
+},
+{
+"n": 276,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 277,
+"kind": "dialogue",
+"raw": "\"Well, who asked you, anyway?\"",
+"lang": "en",
+"speaker": null,
+"pair": 279
+},
+{
+"n": 278,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 279,
+"kind": "dialogue",
+"raw": "\"뭐, 누가 물어보기라도 했나?\"",
+"lang": "ko",
+"pair_of": 277
+},
+{
+"n": 280,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 281,
+"kind": "dialogue",
+"raw": "\"Oh, that's right, I did!\"",
+"lang": "en",
+"speaker": null,
+"pair": 283
+},
+{
+"n": 282,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 283,
+"kind": "dialogue",
+"raw": "\"아, 맞다. 내가 물었지!\"",
+"lang": "ko",
+"pair_of": 281
+},
+{
+"n": 284,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 285,
+"kind": "dialogue",
+"raw": "\"Hee hee, ho ho, to spread good cheer I go! Come talk to me again and I'll give you another show!\"",
+"lang": "en",
+"speaker": null,
+"pair": 287
+},
+{
+"n": 286,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 287,
+"kind": "dialogue",
+"raw": "\"히히 호호, 큰 웃음 퍼뜨리러 나는야 간다! 다시 만나면 또다른 구경거리를 보여 주지!\"",
+"lang": "ko",
+"pair_of": 285
+},
+{
+"n": 288,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 289,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 290,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 292
+},
+{
+"n": 291,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 292,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 290
+},
+{
+"n": 293,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 294,
+"kind": "dialogue",
+"raw": "\"Ho ho, hee hee, thou art <span style=\"color:red\">fun</span>nier than me! To ask a <span style=\"color:red\">jest</span>er of <Last Input>!\"",
+"lang": "en",
+"speaker": null,
+"pair": 296
+},
+{
+"n": 295,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 296,
+"kind": "dialogue",
+"raw": "\"뭐라고, <입력>? 호호 히히, 광대에게 그런걸 묻다니 넌 나보다 더 웃겨!\"<br><br>",
+"lang": "ko",
+"pair_of": 294
+},
+{
+"n": 297,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 298,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 299,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

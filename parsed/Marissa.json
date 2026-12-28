@@ -1,0 +1,1042 @@
+{
+"page": "Marissa",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_102.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Marissa=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a finely adorned woman with a tight mouth and wide eyes.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Hello again.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''Initial visit''' :",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Hello.\" She bows formally.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "cond_header",
+"raw": "'''At pub''' : ",
+"lang": "en"
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "She bows stiffly. \"I'm sorry, good madam/sir, but my shop is closed for now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"See me some other time, when I am available for business.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Marissa. You may call me '@Miss Trihune.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "kw_header",
+"raw": "'''miss,trih''' : ",
+"lang": "en",
+"keywords": [
+"miss",
+"trih"
+]
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"Yes, that is much better.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "kw_header",
+"raw": "'''buy,tuni,dres,pant,clot''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"tuni",
+"dres",
+"pant",
+"clot"
+]
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "cond_header",
+"raw": "'''No character selected''' : ",
+"lang": "en"
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"Suit yourself,\" she sniffs, offended.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "cond_header",
+"raw": "'''Character selected''' : ",
+"lang": "en"
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "narration",
+"raw": "1. Tunic",
+"lang": "en"
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "narration",
+"raw": "2. Dress",
+"lang": "en"
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "narration",
+"raw": "3. Pants",
+"lang": "en"
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"Which one?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"It'll cost you 1 gold for that <Item Name>. Interested?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "choice",
+"raw": "'''yes, full'''-\"You look pretty full to me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "choice",
+"raw": "'''yes'''-\"Excellent!\" After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "choice",
+"raw": "'''yes, no gold'''-<NPC Name> looks at <Character Name>. \"How rude! Don't ask for something you can't pay for!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "choice",
+"raw": "'''no'''-\"Suit yourself,\" she sniffs, offended.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "kw_header",
+"raw": "'''sell''' : ",
+"lang": "en",
+"keywords": [
+"sell"
+]
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "cond_header",
+"raw": "'''No cloth for sale''' : ",
+"lang": "en"
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"Sorry, none of you has anything of interest.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "cond_header",
+"raw": "'''No character selected''' : ",
+"lang": "en"
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"Just as well. That cloth is rather shabby...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "cond_header",
+"raw": "'''Character has no cloth''' : ",
+"lang": "en"
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"I don't see any cloth, other than what you're wearing!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "cond_header",
+"raw": "'''Have cloth''' :",
+"lang": "en"
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "<NPC Name> turns to <Character Name> and asks \"Will you take 20 gold for that cloth?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "choice",
+"raw": "'''yes'''-\"Done!\" She hands <Character Name> 20 gold pieces and takes the cloth.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "choice",
+"raw": "'''no'''-\"Just as well. That cloth is rather shabby...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "kw_header",
+"raw": "'''silk''' : ",
+"lang": "en",
+"keywords": [
+"silk"
+]
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"Yes, I can work with silk. But 'tis out of fashion...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "\"Nobody wears silk clothes this season.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "kw_header",
+"raw": "'''arbe''' : ",
+"lang": "en",
+"keywords": [
+"arbe"
+]
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"Oh, he's a threadmaker who lives here in town.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"Silly little man, but a fine spinner.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "dialogue",
+"raw": "\"I get all my thread straight from him. No other source would do.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "kw_header",
+"raw": "'''bolt''' : ",
+"lang": "en",
+"keywords": [
+"bolt"
+]
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"Yes, that silly Arbeth person can spin spidersilk into thread.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "dialogue",
+"raw": "\"Charlotte, from New Magincia, weaves thread into silk cloth.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"Bring me a bolt of her finest silk cloth, and then I can sew you a silk bag.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "kw_header",
+"raw": "'''ball,mamm,bag,plan''' : ",
+"lang": "en",
+"keywords": [
+"ball",
+"mamm",
+"bag",
+"plan"
+]
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "\"Oh, I understand. A large silk bag.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "dialogue",
+"raw": "\"Well, 'tis hardly a challenge for one of my skills. But, since it is important, I'll do it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "cond_header",
+"raw": "'''If no plans''' : ",
+"lang": "en"
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"But I'll need to see the plans.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "cond_header",
+"raw": "'''If no silk''' : ",
+"lang": "en"
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"But I'll need a bolt of silk to do it, of course.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "cond_header",
+"raw": "'''If have silk and plans''' : ",
+"lang": "en"
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"But it will cost you 75 gold. Alright?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "choice",
+"raw": "'''yes, but no gold'''-\"Come back when you have the gold, <Character Name>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "choice",
+"raw": "'''yes'''-She takes the silk cloth and begins to work, following the balloon plans.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "narration",
+"raw": "She works in silence, intent on her sewing.",
+"lang": "en"
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "narration",
+"raw": "After a while, she completes the silk bag.",
+"lang": "en"
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "dialogue",
+"raw": "\"There, 'tis done!\" she cries, handing you the bag.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "choice",
+"raw": "'''no'''-\"Very well,\" she sniffs, offended.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"I create garments of the highest fashion.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "kw_header",
+"raw": "'''high,fash''' : ",
+"lang": "en",
+"keywords": [
+"high",
+"fash"
+]
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"Clothes fit to see the King in.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "dialogue",
+"raw": "\"Yes, well, come see me again.\" She yawns widely.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"Hmph! I am not a gossip, <Gender>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en"
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "dialogue",
+"raw": "\"'Tis not my place to speak of that...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

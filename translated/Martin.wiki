@@ -1,0 +1,109 @@
+[[image:t_052.jpg]]
+
+
+=='''Martin'''<br><br>'''마틴'''==
+
+
+
+===Introduction===
+
+a jolly, red-faced innkeeper.
+
+쾌활하고 얼굴이 불그레한 여관 주인이다.
+
+
+
+===대화===
+
+"Vell, hello again/dere, mine friend! Velcome to the Varrior's Stead!"
+
+"아, 또 만났슴니다/안녕하심니까, 내 친구! '전사의 쉼터'에 잘 왔슴니다!"
+
+"Vat can I be doing for thee this <Time of Day>?"
+
+"이 <시간>에 내가 무엇을 해 드릴 수 있겠슴니까?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Mine name ist Martin, but my friends call me '<span style="color:red">Dutc</span>h.'"
+
+"내 이름은 마틴임니다. 하지만 내 친구들은 나를 '<span style="color:blue">더치</span>'라고 부름니다."
+
+
+'''dutc''' : 
+
+'''더치''' :
+
+"Ja, dat's mine name!"
+
+"야, 그게 내 이름임니다!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I run dis <span style="color:red">inn</span>."
+
+"내가 이 <span style="color:blue">여관</span>을 운영함니다."
+
+
+'''rest,inn,room''' : 
+
+'''휴식,여관,방''' :
+
+<span style="color:red">Room</span> und board ist 5 gold per night per person."
+
+<span style="color:blue">방</span> 운트 식사, 한 사람 하룻밤에 금화 5냥임니다."
+
+"Interested?"
+
+"생각 있슴니까?"
+
+'''no'''-"Vell, perhaps some other time, ja?"
+
+'''아니오'''-"그럼, 아마 다음 기회에, 야?"
+
+'''yes, no gold'''-"Ach, I'm sorry, but I must haf my # gold."
+
+'''예, 금화가 없다면'''-"아흐, 미안함니다. 하지만 내 금화 #냥은 꼭 받아야 함니다."
+
+"Come back ven fortune makes you rich, ah?"
+
+"운이 따라서 부자가 되면 다시 오십시오, 아?"
+
+'''yes'''-He shows you to your <span style="color:red">room</span>, and you drift off into a well-earned sleep.
+
+'''예'''-그가 당신을 <span style="color:blue">방</span>으로 안내하고, 당신은 응당 누릴 만한 잠에 빠져든다.
+
+The next morning, Martin serves you a huge, tasty breakfast.
+
+이튿날 아침, 마틴이 푸짐하고 맛있는 아침 식사를 차려 준다.
+
+"A good breakfast is the beginning of a good day!" he cries.
+
+"좋은 아침 식사가 좋은 하루의 시작임니다!" 그가 외친다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Haf a good journey!" he calls as you leave.
+
+"좋은 여행 하십시오!" 당신이 떠날 때 그가 외친다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+I speak your language not so good. Vat is meaning '<Last Input>'
+
+나 당신들 말 그리 잘 못함니다. '<입력>' 무슨 뜻임니까
+
+
+[[Category:Ultima6Translation]]

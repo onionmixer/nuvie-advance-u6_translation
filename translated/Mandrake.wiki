@@ -1,0 +1,525 @@
+[[image:t_180.jpg]]
+
+
+=='''Mandrake'''<br><br>'''맨드레이크'''==
+
+
+
+===Introduction===
+
+a charming fellow with a peacock feather in his cap.
+
+모자에 공작 깃털을 꽂은 매력적인 사내다.
+
+
+
+===대화===
+
+'''initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome, welcome! 'Tis always a pleasure to see a new face."
+
+"어서 오게, 어서 오게! 새 얼굴을 보는 건 언제나 즐거운 일이지."
+
+"My name is Mandrake. And what may I call thee?"
+
+"내 이름은 맨드레이크라네. 자네는 뭐라고 부르면 되겠나?"
+
+"A pleasure, to be sure, <Given Name>. I hope I'll be seeing a lot more of you." He gives you a sly wink.
+
+"만나서 정말 반갑네, <이름>. 앞으로 자주 보게 되면 좋겠군." 그가 당신에게 은근한 눈짓을 보낸다.
+
+"Well met, sirrah!"
+
+"반갑네, 젊은 친구!"
+
+"You look like the sort who knows how to enjoy a good <span style="color:red">stor</span>y."
+
+"자네는 좋은 <span style="color:blue">이야기</span>를 즐길 줄 아는 사람 같군."
+
+'''subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"<Avatar Name>! It's been too long. What brings you to this part of the realm?"
+
+"<이름>! 이게 얼마 만인가. 이 고장에는 무슨 일로 왔나?"
+
+"Well, never mind that for the moment. Let me <span style="color:red">sing</span> thee a <span style="color:red">song</span>!"
+
+"뭐, 그 얘긴 잠시 접어 두세. 내 자네에게 <span style="color:blue">노래</span> 한 곡 불러 주겠네!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Mandrake, my friend, Mandrake. Like the <span style="color:red">root</span>, but <span style="color:red">tall</span>er, <span style="color:red">hand</span>somer, and <span style="color:red">loud</span>er."
+
+"맨드레이크라네, 친구, 맨드레이크. 그 <span style="color:blue">뿌리</span>와 같은 이름이지만, 내 쪽이 <span style="color:blue">키</span>도 더 크고, 더 <span style="color:blue">잘생</span>겼고, 더 <span style="color:blue">시끄럽</span>다네."
+
+
+'''root''' : 
+
+'''뿌리''' :
+
+"It grows in swamps, but I'm found mostly in <span style="color:red">tave</span>rns."
+
+"그건 늪에서 자라지만, 나는 주로 <span style="color:blue">선술집</span>에서 볼 수 있지."
+
+
+'''tall,hand,loud''' : 
+
+'''키,잘생,시끄럽''' :
+
+"So I've heard."
+
+"그렇다고들 하더군."
+
+
+'''tave''' : 
+
+'''선술집''' :
+
+"I visit them all."
+
+"어디든 다 들른다네."
+
+"The <span style="color:red">Fall</span>en <span style="color:red">Virg</span>in and the <span style="color:red">Swor</span>d and <span style="color:red">Keg</span> are rowdy and rough."
+
+"'<span style="color:blue">타락</span>한 <span style="color:blue">처녀</span>'와 '<span style="color:blue">검</span>과 <span style="color:blue">술통</span>'은 떠들썩하고 거칠지."
+
+"The <span style="color:red">Blue</span> <span style="color:red">Bott</span>le serves <span style="color:red">Fras</span>ier's <span style="color:red">Foll</span>y - the finest ale in all Britannia."
+
+"'<span style="color:blue">푸른</span> <span style="color:blue">병</span>'에서는 '<span style="color:blue">프레이저</span>의 <span style="color:blue">객기</span>'를 내놓는다네 - 온 브리타니아에서 가장 훌륭한 맥주지."
+
+"But the <span style="color:red">Cat</span>'s <span style="color:red">Lair</span> is still my favorite."
+
+"하지만 내가 제일 좋아하는 곳은 여전히 '<span style="color:blue">고양이</span> <span style="color:blue">굴</span>'일세."
+
+
+'''fras,foll''' : 
+
+'''프레이저,객기''' :
+
+"You should try some! 'Twill do thee a world of good."
+
+"자네도 좀 마셔 보게! 몸에 더없이 좋을 걸세."
+
+
+'''fall,virg''' : 
+
+'''타락,처녀''' :
+
+"'Tis in <span style="color:red">Bucc</span>aneer's <span style="color:red">Den</span> - no place for the timid."
+
+"<span style="color:blue">버커니어스</span> <span style="color:blue">덴</span>에 있다네 - 소심한 사람이 갈 곳은 못 되지."
+
+
+'''bucc,den''' : 
+
+'''버커니어스,덴''' :
+
+"If thou knowest not where it is, I'll not be the one to say."
+
+"자네가 그곳이 어디인지 모른다면, 내 입으로 말해 주지는 않겠네."
+
+
+'''swor,keg''' : 
+
+'''검,술통''' :
+
+"Over in <span style="color:red">Jhel</span>om, it is. They always love a good <span style="color:red">braw</span>l."
+
+"저기 <span style="color:blue">젤롬</span>에 있지. 거기 사람들은 언제나 화끈한 <span style="color:blue">주먹다짐</span>을 좋아한다네."
+
+
+'''braw,jhel''' : 
+
+'''주먹다짐,젤롬''' :
+
+"Lots of warriors there."
+
+"거긴 전사가 많다네."
+
+"They fight just about every night, but they don't mean anything by it. 'Tis all in fun."
+
+"거의 매일 밤 싸우지만 악의가 있어서 그러는 건 아니라네. 다 재미로 하는 걸세."
+
+
+'''blue,bott''' : 
+
+'''푸른,병''' :
+
+"'Tis in <span style="color:red">Moon</span>glow."
+
+"<span style="color:blue">문글로우</span>에 있다네."
+
+"<span style="color:red">Dery</span>dlus often drinks there - the man can put away more ale than any other I've met."
+
+"<span style="color:blue">데리들러스</span>가 거기서 자주 마시지 - 내가 만나 본 누구보다도 맥주를 많이 들이켜는 사내라네."
+
+"Many's the time he's drunk me under the table."
+
+"그 친구와 마시다 내가 먼저 곯아떨어진 게 한두 번이 아닐세."
+
+
+'''moon''' : 
+
+'''문글로우''' :
+
+"Too honest a town to be much fun, but some fine people live there."
+
+"너무 정직한 마을이라 별 재미는 없지만, 좋은 사람들이 좀 살고 있지."
+
+"You should have <span style="color:red">Penu</span>mbra tell your fortune sometime."
+
+"언제 한번 <span style="color:blue">페넘브라</span>에게 점을 봐 달라고 해 보게."
+
+
+'''dery''' : 
+
+'''데리들러스''' :
+
+"Give him my regards if you see him."
+
+"만나거든 내 안부를 전해 주게."
+
+
+'''penu''' : 
+
+'''페넘브라''' :
+
+"I hear she has <span style="color:red">stra</span>nge <span style="color:red">powe</span>rs."
+
+"그 여인에게 <span style="color:blue">신비</span>한 <span style="color:blue">능력</span>이 있다고 들었네."
+
+
+'''stra,powe''' : 
+
+'''신비,능력''' :
+
+"Yes, the <span style="color:red">gift</span> of <span style="color:red">prop</span>hecy."
+
+"그래, <span style="color:blue">예언</span>의 <span style="color:blue">재능</span>일세."
+
+
+'''gift,prop''' : 
+
+'''재능,예언''' :
+
+"So I hear."
+
+"그렇다더군."
+
+
+'''cat,lair''' : 
+
+'''고양이,캣,굴''' :
+
+"A wonderful place! Dr. <span style="color:red">Cat</span> gives me free drinks just for <span style="color:red">sing</span>ing."
+
+"멋진 곳이지! 닥터 <span style="color:blue">캣</span>은 내가 <span style="color:blue">노래</span>만 해 줘도 술을 공짜로 준다네."
+
+"He loves games of all kinds too. Mention my name to him and he'll be sure to treat thee well."
+
+"그 친구는 온갖 놀이도 좋아하지. 내 이름을 대면 자네를 틀림없이 잘 대접해 줄 걸세."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">trav</span>el all over to spread <span style="color:red">impo</span>rtant @<span style="color:red">news</span> throughout the realm - and <span style="color:red">tale</span>s and <span style="color:red">song</span>s as well."
+
+"나는 사방을 <span style="color:blue">여행</span>하며 온 나라에 <span style="color:blue">중요</span>한 @<span style="color:blue">소식</span>을 전한다네 - <span style="color:blue">이야기</span>와 <span style="color:blue">노래</span>도 함께 말일세."
+
+"If you have time enough, I'll favor you with all three."
+
+"자네에게 시간만 넉넉하다면, 세 가지를 다 들려주겠네."
+
+
+'''trav,impo,news''' : 
+
+'''여행,중요,소식''' :
+
+"My <span style="color:red">trav</span>els were interrupted recently in a most fearsome manner."
+
+"얼마 전 내 <span style="color:blue">여행</span>이 아주 무시무시하게 끊긴 일이 있었다네."
+
+"I was captured by the <span style="color:red">garg</span>oyles, and taken down to the other side of the world, where they held me prisoner."
+
+"<span style="color:blue">가고일</span>들에게 붙잡혀 세상 반대편 아래로 끌려갔고, 거기서 포로로 갇혀 있었지."
+
+"But such was my good fortune that one of them helped me to escape."
+
+"하지만 운이 퍽 좋았던 덕에 그들 가운데 하나가 내 탈출을 도와주었다네."
+
+"He spoke but little of our tongue, but I believe he said his name was 'Beh Lem.'"
+
+"우리 말은 거의 못 했지만, 자기 이름이 '베 렘'이라고 했던 것 같네."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"I've seen their handiwork many a time in my <span style="color:red">trav</span>els."
+
+"<span style="color:blue">여행</span>길에 그들이 저질러 놓은 짓을 여러 번 보았네."
+
+"I believe they have taken over all of the shrines of the <span style="color:red">eigh</span>t <span style="color:red">virt</span>ues."
+
+"<span style="color:blue">여덟</span> <span style="color:blue">미덕</span>의 성소를 그들이 모조리 차지한 것 같더군."
+
+
+'''eigh,virt''' : 
+
+'''여덟,미덕''' :
+
+"Oh, you know: honesty, compassion, valour, justice, sacrifice, honor, spirituality, and humility."
+
+"아, 알지 않나. 정직, 동정, 용맹, 정의, 희생, 명예, 영성, 그리고 겸양 말일세."
+
+"That's what you get for choosing such <span style="color:red">stuf</span>fy <span style="color:red">prin</span>ciples as a basis."
+
+"그렇게 <span style="color:blue">답답</span>한 <span style="color:blue">원리</span>를 바탕으로 골랐으니 그 꼴이 나는 걸세."
+
+
+'''stuf,prin''' : 
+
+'''답답,원리''' :
+
+"Truth, love and courage... hah!"
+
+"진리, 사랑, 용기라... 하!"
+
+"If it had been up to me, I'd have chosen <span style="color:red">wine</span>, <span style="color:red">wome</span>n and <span style="color:red">song</span> instead."
+
+"나한테 맡겼더라면 그 대신 <span style="color:blue">술</span>과 <span style="color:blue">여자</span>와 <span style="color:blue">노래</span>를 골랐을 걸세."
+
+"<span style="color:red">Thin</span>k of the <span style="color:red">virt</span>ues those would <span style="color:red">lead</span> to!"
+
+"그것들이 어떤 <span style="color:blue">미덕</span>으로 <span style="color:blue">이어</span>질지 <span style="color:blue">생각</span>해 보게!"
+
+
+'''wine,wome,lead,thin''' : 
+
+'''술,여자,이어,생각''' :
+
+"I've thought it over..."
+
+"내 곰곰이 따져 보았네..."
+
+"The <span style="color:red">prin</span>ciples of <span style="color:red">wine</span>, <span style="color:red">wome</span>n and <span style="color:red">song</span> would <span style="color:red">lead</span> to the <span style="color:red">eigh</span>t <span style="color:red">virt</span>ues of
+
+"<span style="color:blue">술</span>과 <span style="color:blue">여자</span>와 <span style="color:blue">노래</span>의 <span style="color:blue">원리</span>는 다음 <span style="color:blue">여덟</span> <span style="color:blue">미덕</span>으로 <span style="color:blue">이어</span>진다네.
+
+drunkenness, sensuality, harmony, lust, laziness, dance, indulgence, and happiness."
+
+만취, 관능, 조화, 색욕, 게으름, 춤, 방종, 그리고 행복."
+
+"Now there would be the foundation for a fine world to live in!"
+
+"그거야말로 살기 좋은 세상의 바탕이 될 걸세!"
+
+
+'''sing,song''' : 
+
+'''노래''' :
+
+"Would you care to donate a coin or two?"
+
+"동전 한두 닢 보태 주겠나?"
+
+'''no'''-"As you wish."
+
+'''아니오'''-"좋을 대로 하게."
+
+'''yes'''-How much do you give him?
+
+'''예'''-그에게 얼마를 주겠는가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''Have enough'''-"Thank you kindly."
+
+'''충분하다면'''-"참으로 고맙네."
+
+"Ok, here we go!"
+
+"좋아, 그럼 시작하겠네!"
+
+"The dragon is a scaly sort
+
+"용이란 놈은 비늘투성이
+
+Who spouts flame when he sneezes.
+
+재채기하면 불길을 뿜지.
+
+Many a bold knight has he fought,
+
+용감한 기사 숱하게 맞서 싸웠네,
+
+For he goes where e'er he pleases."
+
+놈은 어디든 내키는 대로 가니까."
+
+
+"Mister Porcupine's naught but spines,
+
+"고슴도치 씨는 온몸이 가시뿐,
+
+To the dismay of him and his missus.
+
+저도 제 마누라도 속이 타지.
+
+For that for which he truly pines
+
+그가 진정 애타게 바라는 건
+
+Is one of her sweet kisses."
+
+아내의 달콤한 입맞춤 한 번이니."
+
+
+"A gypsy girl and a butterfly
+
+"집시 아가씨와 나비 한 마리
+
+Were out in the woods at play
+
+숲속에 나와 놀고 있었네
+
+And when I saw them I said 'Oh my!
+
+그 모습 보고 나는 말했지 '이런!
+
+What a perfect sunny day!'"
+
+이 얼마나 화창하고 완벽한 날인가!'"
+
+
+'''tale,stor''' : 
+
+'''이야기''' :
+
+"Perhaps my <span style="color:red">stor</span>ies would be worth a few coins?"
+
+"내 <span style="color:blue">이야기</span>라면 동전 몇 닢 값은 하지 않겠나?"
+
+'''no'''-"As you wish."
+
+'''아니오'''-"좋을 대로 하게."
+
+'''yes'''-How much do you give him?
+
+'''예'''-그에게 얼마를 주겠는가?
+
+'''Not Enough'''-You don't have that much.
+
+'''부족하다면'''-당신에게는 그만한 돈이 없다.
+
+'''Have enough'''-"You're too kind."
+
+'''충분하다면'''-"친절도 하군."
+
+Mandrake tells you <span style="color:red">tale</span>s for quite a while, yet listening to them you lose track of time.
+
+맨드레이크는 꽤 오랫동안 <span style="color:blue">이야기</span>를 들려주지만, 듣다 보니 당신은 시간 가는 줄을 모른다.
+
+He tells you of ships sailing off the edge of the world, of earthquakes, and mad wizards, and fierce battles.
+
+그는 세상 끝 너머로 떠나 버린 배들, 지진, 미친 마법사들, 격렬한 전투 이야기를 들려준다.
+
+He speaks of spells that halt the flow of time, a man who found a way to fly, and the <span style="color:red">stra</span>nge secret of the wisps.
+
+시간의 흐름을 멈추는 주문, 하늘을 나는 법을 찾아낸 남자, 그리고 도깨비불의 <span style="color:blue">신비</span>한 비밀을 이야기한다.
+
+He tells you that there are two bands of gypsies who <span style="color:red">trav</span>el the King's Way, who are often mistaken for each other.
+
+왕의 길을 <span style="color:blue">여행</span>하는 집시 무리가 둘 있는데 사람들이 곧잘 서로 헷갈린다는 이야기도 들려준다.
+
+He speaks of the pirate ship Empire, which was much dreaded in its day, and of the giant ants that can be found in the Dry Land.
+
+한때 몹시 두려움을 샀던 해적선 엠파이어 호, 그리고 메마른 땅에서 볼 수 있는 거대 개미 이야기도 한다.
+
+Your head is filled with wondrous visions.
+
+당신의 머릿속은 경이로운 광경으로 가득 찬다.
+
+But finally
+
+하지만 마침내
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+he notices that Dupre has begun to doze off, and decides to bring his <span style="color:red">tale</span>s to an end.
+
+그는 듀프레가 꾸벅꾸벅 졸기 시작한 것을 알아채고, <span style="color:blue">이야기</span>를 끝맺기로 한다.
+
+'''If Dupre not in party''' : 
+
+'''듀프레가 일행에 없다면''' :
+
+his <span style="color:red">tale</span>s come to an end.
+
+그의 <span style="color:blue">이야기</span>는 끝이 난다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Leaving so soon, <Given Name>? And I was enjoying your company so." He bows and kisses your hand.
+
+"벌써 가려는가, <이름>? 자네와 함께 있어 참 즐거웠는데." 그가 허리를 숙여 당신의 손에 입을 맞춘다.
+
+"Well, <Avatar Name>, I'm glad you stopped by to chat with me. We must do it again sometime."
+
+"그래, <이름>, 들러서 말동무가 되어 주어 기쁘네. 언제 또 이러세."
+
+
+"I'll be glad to play another <span style="color:red">song</span> for you when next we meet."
+
+"다음에 만나면 기꺼이 <span style="color:blue">노래</span> 한 곡 더 들려주겠네."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I'll tell you of that later, perhaps."
+
+"그 얘기는 나중에 해 주겠네, 아마도."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Oh, why bother with such a boring subject? How about a <span style="color:red">song</span> instead?"
+
+"아, 그런 따분한 얘기를 뭐 하러 하나? 그 대신 <span style="color:blue">노래</span> 한 곡 어떤가?"
+
+"I <span style="color:red">sing</span> better if I keep my belly full, and my <span style="color:red">wine</span>skin as well."
+
+"배가 든든하고 <span style="color:blue">술</span>부대도 차 있어야 내 <span style="color:blue">노래</span>가 더 잘 나온다네."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Maybe I can talk to you about that after I get out of these stocks."
+
+"그 얘기는 내가 이 형틀에서 풀려난 뒤에나 해 줄 수 있겠군."
+
+
+[[Category:Ultima6Translation]]

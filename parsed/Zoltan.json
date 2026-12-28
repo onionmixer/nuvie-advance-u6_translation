@@ -1,0 +1,1563 @@
+{
+"page": "Zoltan",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_133.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Zoltan=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a lively soul of a gypsy, with a bit of a wild look to him.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''If mean to Kador''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Anyone who would mistreat a dog has no business with Zoltan.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''If don't pay Zoltan for dance''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Hah! You again! You are no friend to Zoltan.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"I dance for you, and how do you repay me?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"Perhaps a few coins might ease the sting of your insult.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "narration",
+"raw": "Do you give him any money?",
+"lang": "en"
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "choice",
+"raw": "'''no'''-\"So be it. Leave me before I place a gypsy curse on you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"Huzzah! I am Zoltan, king of the gypsies!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"Huzzah! I am still Zoltan, king of the gypsies!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "kw_header",
+"raw": "'''name,job''' : ",
+"lang": "en",
+"keywords": [
+"name",
+"job"
+]
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"As I said, I am Zoltan, king of the gypsies!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "kw_header",
+"raw": "'''zolt''' : ",
+"lang": "en",
+"keywords": [
+"zolt"
+]
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"Yes, Zoltan, king of the gypsies!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "kw_header",
+"raw": "'''king''' : ",
+"lang": "en",
+"keywords": [
+"king"
+]
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"I have no lands nor castles, as most rulers do. Nay, for I am the king of the open road.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "kw_header",
+"raw": "'''artu''' : ",
+"lang": "en",
+"keywords": [
+"artu"
+]
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"Arturos? Never heard of him.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "kw_header",
+"raw": "'''duck''' : ",
+"lang": "en",
+"keywords": [
+"duck"
+]
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "He licks his lips and smiles. \"A duck? No, haven't seen any around here.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "kw_header",
+"raw": "'''land,cast''' : ",
+"lang": "en",
+"keywords": [
+"land",
+"cast"
+]
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "dialogue",
+"raw": "\"You cannot tie a gypsy down to a single place.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"We are free spirits, and must roam like the wind throughout the land.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "kw_header",
+"raw": "'''road''' : ",
+"lang": "en",
+"keywords": [
+"road"
+]
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"The roads wander everywhere, just like a gypsy!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "kw_header",
+"raw": "'''wind''' : ",
+"lang": "en",
+"keywords": [
+"wind"
+]
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "dialogue",
+"raw": "\"The four winds - they are gypsies too!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "kw_header",
+"raw": "'''roam,wand''' : ",
+"lang": "en",
+"keywords": [
+"roam",
+"wand"
+]
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"As a gypsy's body wanders, so does his mind.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"Just now I am thinking of what you might buy from me today.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "kw_header",
+"raw": "'''free,spir''' : ",
+"lang": "en",
+"keywords": [
+"free",
+"spir"
+]
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"Aye, my spirit is free, but my advice is not.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "kw_header",
+"raw": "'''gyps''' : ",
+"lang": "en",
+"keywords": [
+"gyps"
+]
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"Ask my people for advice, or what they have to sell.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"Gypsies see and hear much, and occasionally happen across items of interest...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "kw_header",
+"raw": "'''advi''' : ",
+"lang": "en",
+"keywords": [
+"advi"
+]
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"Tell you what. Since I'm in a good mood, I'll only charge you two gold coins. Is it a deal?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "choice",
+"raw": "'''no'''-\"Whatever you say.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "choice",
+"raw": "'''yes, not enough gold'''-\"Come back when you're not so down on your luck.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "choice",
+"raw": "'''yes, enough gold'''-\"I'll tell you this:\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"Powder kegs are useful for persuading uncooperative doors to open.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "kw_header",
+"raw": "'''silv,tabl''' : ",
+"lang": "en",
+"keywords": [
+"silv",
+"tabl"
+]
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"I'd be glad to help you out. But 'tis a hard life, sometimes, being a gypsy.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"You'd be willing to pay ten gold for the information, would you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "choice",
+"raw": "'''no'''-\"Let me know if you change your mind.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "choice",
+"raw": "'''yes, no gold'''-\"Come back when you have the money.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "choice",
+"raw": "'''yes, have gold'''-\"Some gorgio called 'Captain John' brought us the silver tablet and paid us to take it to the Lycaeum.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"While we were on the way there, we were ambushed by Captain Hawkins and his crew.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "The tablet was broken in two during the scuffle. The pirates got away with the bigger half.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"Hawkins took my finest earring as well - I spit on his mother's grave!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"Most likely they went to Buccaneer's Den with their loot.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"We took the corner of the tablet that they missed to the Lycaeum and sold it to Mariah.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "kw_header",
+"raw": "'''hawk''' : ",
+"lang": "en",
+"keywords": [
+"hawk"
+]
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "\"He's the lowest scum I ever met.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "kw_header",
+"raw": "'''bucc,den''' : ",
+"lang": "en",
+"keywords": [
+"bucc",
+"den"
+]
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "dialogue",
+"raw": "\"It's no place for an honest soul like you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "dialogue",
+"raw": "\"But if you're determined to go, I hear it's on an island due east of Paws.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "kw_header",
+"raw": "'''paws''' : ",
+"lang": "en",
+"keywords": [
+"paws"
+]
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"We pass Paws often in our travels. Taynith likes to go drinking there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "kw_header",
+"raw": "'''lyca''' : ",
+"lang": "en",
+"keywords": [
+"lyca"
+]
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"It's on the same island as Moonglow.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "kw_header",
+"raw": "'''moon''' : ",
+"lang": "en",
+"keywords": [
+"moon"
+]
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "dialogue",
+"raw": "\"It's on the same island as the Lycaeum.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "kw_header",
+"raw": "'''mari''' : ",
+"lang": "en",
+"keywords": [
+"mari"
+]
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"She knows how to be generous to poor wandering gypsies. You should follow her example!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "kw_header",
+"raw": "'''capt,john''' : ",
+"lang": "en",
+"keywords": [
+"capt",
+"john"
+]
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "dialogue",
+"raw": "\"Captain John? I talked to him when he gave us the silver tablet for Mariah.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "dialogue",
+"raw": "\"He's madder than a gremlin! Claims as he's been living with the gargoyles.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "dialogue",
+"raw": "\"He talks as if there's nothing evil about them.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "dialogue",
+"raw": "\"He said the tablet had something to do with translating.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "kw_header",
+"raw": "'''gorg''' : ",
+"lang": "en",
+"keywords": [
+"gorg"
+]
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "dialogue",
+"raw": "\"Either you're a gorgio or my name's not Zoltan!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "kw_header",
+"raw": "'''kari,tayn''' : ",
+"lang": "en",
+"keywords": [
+"kari",
+"tayn"
+]
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "dialogue",
+"raw": "\"There are no women like gypsy women!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "cond_header",
+"raw": "'''If asked to dance''' : ",
+"lang": "en"
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "dialogue",
+"raw": "\"Farewell! My fellow gypsies and I will dance to your health and good fortune!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en"
+},
+{
+"n": 199,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 200,
+"kind": "dialogue",
+"raw": "\"Farewell.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 203,
+"kind": "kw_header",
+"raw": "'''danc''' : ",
+"lang": "en",
+"keywords": [
+"danc"
+]
+},
+{
+"n": 204,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 205,
+"kind": "narration",
+"raw": "Karina produces a fiddle from somewhere and begins to play a tune at a very high tempo.",
+"lang": "en"
+},
+{
+"n": 206,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 207,
+"kind": "narration",
+"raw": "Zoltan dances a wild dance for you, leaping and capering about frantically.",
+"lang": "en"
+},
+{
+"n": 208,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 209,
+"kind": "narration",
+"raw": "His chest glistens with sweat as he walks up to you expectantly.",
+"lang": "en"
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "narration",
+"raw": "Do you give him any money?",
+"lang": "en"
+},
+{
+"n": 212,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 213,
+"kind": "choice",
+"raw": "'''no'''-\"Hah! I should know better than to expect a gorgio to appreciate a fine gypsy dance.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 214,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 215,
+"kind": "narration",
+"raw": "Proudly, he turns his back on you.",
+"lang": "en"
+},
+{
+"n": 216,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 217,
+"kind": "choice",
+"raw": "'''yes'''-How much do you give?",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "cond_header",
+"raw": "'''If not enough gold''' : ",
+"lang": "en"
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "narration",
+"raw": "You don't have that much.",
+"lang": "en"
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "cond_header",
+"raw": "'''If have eenough gold''' : ",
+"lang": "en"
+},
+{
+"n": 224,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 225,
+"kind": "dialogue",
+"raw": "Zoltan pockets the money. \"Thanks.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 226,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "kw_header",
+"raw": "'''fine,magi,sale,sell,buy,good,item,inte,reag''' : ",
+"lang": "en",
+"keywords": [
+"fine",
+"magi",
+"sale",
+"sell",
+"buy",
+"good",
+"item",
+"inte",
+"reag"
+]
+},
+{
+"n": 229,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 230,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 231,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 232,
+"kind": "dialogue",
+"raw": "\"Which of these?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 233,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 234,
+"kind": "dialogue",
+"raw": "\"<Item Name> costs # per portion.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 235,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 236,
+"kind": "dialogue",
+"raw": "\"How many do you want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 237,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 238,
+"kind": "choice",
+"raw": "'''If enough gold'''-<NPC Name> hands <Character Name> the <Item Name>",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 239,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 240,
+"kind": "choice",
+"raw": "'''If can't carry enough'''-\"You can't carry that much!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 241,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 242,
+"kind": "dialogue",
+"raw": "\"I'll just give you #.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 243,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 244,
+"kind": "choice",
+"raw": "'''If can't carry any'''-\"You can't carry any!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 245,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 246,
+"kind": "choice",
+"raw": "'''If not enough gold'''-\"You can't afford that much!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 247,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 248,
+"kind": "dialogue",
+"raw": "\"I'll give you #.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 249,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 250,
+"kind": "choice",
+"raw": "'''If not enough gold for one'''-\"You can't afford any $1!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 251,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 252,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 253,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 254,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 255,
+"kind": "dialogue",
+"raw": "\"Why worry yourself with that?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 256,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 257,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 258,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

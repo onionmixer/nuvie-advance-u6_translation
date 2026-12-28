@@ -1,0 +1,250 @@
+[[image:t_063.jpg]]
+
+
+=='''Isabella'''<br><br>'''이사벨라'''==
+
+
+
+===Introduction===
+
+a woman of elegant demeanor, wearing a finely embroidered dress.
+
+곱게 수놓은 드레스를 입은, 몸가짐이 우아한 여인이다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Good <Time of Day>, Avatar. I'm glad thy travels have brought thee here again."
+
+"좋은 <시간>이에요, 아바타. 여행길이 그대를 다시 이곳으로 이끌어 주어 기쁘군요."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Ah, <Gender> <Avatar Name>, the famous Avatar!"
+
+"아, <성별> <이름>, 그 유명한 아바타시군요!"
+
+"I have heard much of thy exploits, but never expected to meet you in person."
+
+"그대의 공적은 많이 들었지만, 직접 만나게 되리라고는 생각지도 못했어요."
+
+"'Tis indeed an honor."
+
+"참으로 영광입니다."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Lady Isabella. Thy name, of course, is <span style="color:red">well</span> <span style="color:red">know</span>n <span style="color:red">thro</span>ughout the <span style="color:red">land</span>."
+
+"저는 레이디 이사벨라입니다. 그대의 이름이야 물론 <span style="color:blue">온</span> <span style="color:blue">나라</span>에 <span style="color:blue">잘</span> <span style="color:blue">알</span>려져 있지요."
+
+
+'''well,know,thro,land''' : 
+
+'''잘,알,온,나라''' :
+
+"The tales of thy exploits are <span style="color:red">know</span>n by even the smallest of children."
+
+"그대의 공적에 얽힌 이야기는 가장 어린 아이들까지도 <span style="color:blue">알</span>고 있답니다."
+
+"I recognized thee from the <span style="color:red">port</span>rait <span style="color:red">Wood</span>roffe made the last time thou came to our <span style="color:red">land</span>."
+
+"그대가 지난번 우리 <span style="color:blue">나라</span>에 왔을 때 <span style="color:blue">우드로프</span>가 그린 <span style="color:blue">초상</span>을 보고 그대를 알아보았어요."
+
+
+'''wood,pain,port''' : 
+
+'''우드로프,그림,초상''' :
+
+"One of the finest <span style="color:red">arti</span>sans that ever dwelt in <span style="color:red">Mino</span>c."
+
+"<span style="color:blue">미녹</span>에 살았던 가장 뛰어난 <span style="color:blue">장인</span> 가운데 한 사람이었지요."
+
+"Alas, he <span style="color:red">die</span>d of the <span style="color:red">flu</span> two years ago."
+
+"안타깝게도 그는 두 해 전에 <span style="color:blue">독감</span>으로 <span style="color:blue">죽음</span>을 맞았어요."
+
+
+'''die,flu''' : 
+
+'''죽음,독감''' :
+
+"Aye, a pity, that."
+
+"네, 안타까운 일이지요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"'Tis my privilege to be mayor of <span style="color:red">Mino</span>c, the <span style="color:red">city</span> of <span style="color:red">sacr</span>ifice."
+
+"영광스럽게도 <span style="color:blue">희생</span>의 <span style="color:blue">도시</span> <span style="color:blue">미녹</span>의 시장을 맡고 있습니다."
+
+"We are <span style="color:red">reno</span>wned for our fine <span style="color:red">craf</span>tsmen."
+
+"우리는 훌륭한 <span style="color:blue">장인</span>들로 <span style="color:blue">명성</span>이 높지요."
+
+
+'''city,mino,reno,craf''' : 
+
+'''도시,미녹,명성,장인''' :
+
+"The <span style="color:red">arti</span>san's <span style="color:red">guil</span>d is located here."
+
+"<span style="color:blue">장인</span> <span style="color:blue">조합</span>이 이곳에 있답니다."
+
+
+'''sacr''' : 
+
+'''희생''' :
+
+"We were entrusted with the <span style="color:red">Rune</span> of <span style="color:red">Sacr</span>ifice."
+
+"우리는 <span style="color:blue">희생</span>의 <span style="color:blue">룬</span>을 맡게 되었지요."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"I gave it to <span style="color:red">Selg</span>anor, the <span style="color:red">arti</span>san's <span style="color:red">guil</span>dmaster."
+
+"제가 그것을 <span style="color:blue">장인</span> <span style="color:blue">조합</span>장 <span style="color:blue">셀가노르</span>에게 주었어요."
+
+
+'''arti,guil''' : 
+
+'''장인,조합''' :
+
+"When the <span style="color:red">Rune</span> of <span style="color:red">Sacr</span>ifice was sent to our <span style="color:red">city</span>, I entrusted it to their care."
+
+"<span style="color:blue">희생</span>의 <span style="color:blue">룬</span>이 우리 <span style="color:blue">도시</span>로 보내졌을 때, 제가 그들에게 맡겨 보관하게 했지요."
+
+
+'''selg''' : 
+
+'''셀가노르''' :
+
+"He's a fine <span style="color:red">musi</span>cian. He lives just across the road from me, in the <span style="color:red">guil</span>d hall."
+
+"그는 훌륭한 <span style="color:blue">음악</span>가랍니다. 저희 집 바로 길 건너편, <span style="color:blue">조합</span> 회관에 살지요."
+
+
+'''musi''' : 
+
+'''음악''' :
+
+"If I weren't so <span style="color:red">busy</span>, I'd take <span style="color:red">less</span>ons from him myself."
+
+"이렇게 <span style="color:blue">바쁘</span>지만 않다면 저도 그에게 <span style="color:blue">교습</span>을 받을 텐데요."
+
+
+'''busy,less''' : 
+
+'''바쁘,교습''' :
+
+"Aye, this is a big <span style="color:red">city</span>."
+
+"네, 여기는 큰 <span style="color:blue">도시</span>니까요."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"The good <span style="color:red">heal</span>er <span style="color:red">Tara</span> should be able to tell you the <span style="color:red">mant</span>ra."
+
+"훌륭한 <span style="color:blue">치료사</span> <span style="color:blue">타라</span>가 <span style="color:blue">만트라</span>를 알려 줄 수 있을 거예요."
+
+"Go ask at her house, on the north side of town."
+
+"마을 북쪽에 있는 그녀의 집에 가서 물어보세요."
+
+
+'''heal,tara''' : 
+
+'''치료사,타라''' :
+
+"<span style="color:red">Tara</span> is a very compassionate woman."
+
+"<span style="color:blue">타라</span>는 동정심이 무척 깊은 여인이에요."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"I've heard rumors of such creatures, but I <span style="color:red">know</span> no one who has actually seen one."
+
+"그런 생물에 대한 소문은 들었지만, 실제로 본 사람을 저는 <span style="color:blue">알</span>지 못해요."
+
+
+'''ball,fly,airs,ligh
+
+'''열기구,비행,비행선,가벼운
+
+"The balloonist flew off on an <span style="color:red">impo</span>rtant <span style="color:red">miss</span>ion, and never returned."
+
+"그 열기구 조종사는 <span style="color:blue">중요</span>한 <span style="color:blue">임무</span>를 띠고 날아간 뒤로 돌아오지 않았어요."
+
+"<span style="color:red">Selg</span>anor should be able to tell you more about it."
+
+"<span style="color:blue">셀가노르</span>가 더 자세히 이야기해 줄 수 있을 거예요."
+
+"Tell me, is it true you once rode in a balloon whilst on the quest of the Avatar?"
+
+"그런데, 그대가 아바타의 탐험 중에 열기구를 탄 적이 있다는 게 사실인가요?"
+
+'''no'''-"Ah, well..."
+
+'''아니오'''-"아, 그렇군요..."
+
+"Some tales are but empty words, with less substance than the breath that carries them."
+
+"어떤 이야기는 빈말일 뿐이라, 그 말을 실어 나르는 숨결보다도 실속이 없지요."
+
+'''yes'''-"It must have been wonderful, to drift amongst the very clouds..."
+
+'''예'''-"구름 사이를 떠다니다니, 틀림없이 멋졌겠지요..."
+
+
+'''impo,miss''' : 
+
+'''중요,임무''' :
+
+"Yes, ask <span style="color:red">Selg</span>anor."
+
+"네, <span style="color:blue">셀가노르</span>에게 물어보세요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, and please honor us with your presence again soon."
+
+"안녕히 가세요. 부디 곧 다시 찾아와 우리를 영광스럽게 해 주세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."°+î°+"Ah, thou wouldst be interested to hear of that."
+
+"그건 도와드릴 수 없군요." "아, 그 이야기라면 그대도 듣고 싶어 하겠지요."
+
+
+[[Category:Ultima6Translation]]

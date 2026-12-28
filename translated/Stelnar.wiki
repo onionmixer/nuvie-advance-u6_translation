@@ -1,0 +1,269 @@
+[[image:t_045.jpg]]
+
+
+=='''Stelnar'''<br><br>'''스텔나르'''==
+
+
+
+===Introduction===
+
+an angry-looking man wearing short swords on either hip.
+
+양쪽 허리에 짧은 검을 찬, 성난 얼굴의 남자다.
+
+
+
+===대화===
+
+'''Brawling''' : 
+
+'''난투 중이라면''' :
+
+He was just about to punch someone when you approached him.
+
+당신이 다가갔을 때 그는 막 누군가에게 주먹을 날리려던 참이었다.
+
+"This is no time for talk. There's fighting to do!"
+
+"지금은 얘기할 때가 아니오. 싸워야 하니까!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Good <Time of Day>."
+
+"좋은 <시간>이오."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Ho there, <Gender>!"
+
+"이보시오, 거기, <성별>!"
+
+'''If Shamino in party''' : 
+
+'''샤미노가 일행에 있다면''' :
+
+"Good <Time of Day>, Stelnar." <span style="color:red">Sham</span>ino and Stelnar shake hands. "<Avatar Name>, this is Stelnar Starhelm."
+
+"좋은 <시간>이야, 스텔나르." <span style="color:blue">샤미노</span>와 스텔나르가 악수를 나눈다. "<이름>, 이쪽은 스텔나르 스타헬름이야."
+
+"Pleased to meet you, <Gender> <Avatar Name>."
+
+"만나서 반갑소, <이름> <성별>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm called Starhelm."
+
+"스타헬름이라 불리오."
+
+
+'''arvi''' : 
+
+'''아빈''' :
+
+"<span style="color:red">Arvi</span>n? He seems a good sort."
+
+"<span style="color:blue">아빈</span>? 괜찮은 사람 같소."
+
+
+'''culh''' : 
+
+'''컬럼''' :
+
+"He's a bard. I do not really know him."
+
+"음유시인이오. 잘은 모르오."
+
+
+'''jerr''' : 
+
+'''제리스''' :
+
+"Oh, yes. Brave fellow."
+
+"아, 그렇소. 용감한 친구요."
+
+
+'''sham,rang''' : 
+
+'''샤미노,레인저''' :
+
+"<span style="color:red">Sham</span>ino and I travelled the <span style="color:red">Spir</span>itwood together for a time."
+
+"<span style="color:blue">샤미노</span>와 나는 한동안 <span style="color:blue">영혼숲</span>을 함께 돌아다녔소."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am a <span style="color:red">mons</span>ter-<span style="color:red">slay</span>er."
+
+"나는 <span style="color:blue">괴물</span> <span style="color:blue">사냥</span>꾼이오."
+
+
+'''mons,slay''' : 
+
+'''괴물,사냥''' :
+
+"I hate all <span style="color:red">mons</span>ters. They are a <span style="color:red">blig</span>ht on the face of <span style="color:red">Brit</span>annia!"
+
+"나는 <span style="color:blue">괴물</span>이라면 모조리 싫소. 놈들은 <span style="color:blue">브리타니아</span> 땅을 좀먹는 <span style="color:blue">역병</span>이오!"
+
+"For the past year I've been killing <span style="color:red">wisp</span>s and the like in <span style="color:red">Spir</span>itwood."
+
+"지난 한 해 동안 <span style="color:blue">영혼숲</span>에서 <span style="color:blue">도깨비불</span> 따위를 죽이고 다녔소."
+
+
+'''blig,spir,wisp''' : 
+
+'''역병,영혼숲,도깨비불''' :
+
+"<span style="color:red">Wisp</span>s are nasty flickers, very hard to kill. Not like <span style="color:red">garg</span>oyles, now."
+
+"<span style="color:blue">도깨비불</span>은 고약한 깜빡이들이라 죽이기가 아주 어렵소. <span style="color:blue">가고일</span>하고는 다르오."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"There's one that they call Sin 'Vraal."
+
+"신브랄이라 불리는 놈이 하나 있소."
+
+"If I had my way, that <span style="color:red">garg</span>oyle would be a <span style="color:red">stat</span>ue."
+
+"내 뜻대로 할 수 있다면 그 <span style="color:blue">가고일</span>은 <span style="color:blue">석상</span>이 됐을 거요."
+
+
+'''stat''' : 
+
+'''석상''' :
+
+"They turn to stone when ye <span style="color:red">slay</span> them."
+
+"놈들은 <span style="color:blue">사냥</span>해 죽이면 돌로 변하오."
+
+"That's drivel, friend Starhelm!" says Van Kellian.
+
+"그건 헛소리일세, 스타헬름 친구!" 반 켈리언이 말한다.
+
+"A <span style="color:red">garg</span>oyle's a flesh and blood beast."
+
+"<span style="color:blue">가고일</span>은 피와 살로 된 짐승이라네."
+
+"Stone indeed!"
+
+"돌이라니, 원!"
+
+"Bards! A <span style="color:red">garg</span>oyle is an <span style="color:red">ugly</span> <span style="color:red">mons</span>ter, and that's that."
+
+"음유시인이란 것들은! <span style="color:blue">가고일</span>은 <span style="color:blue">추한</span> <span style="color:blue">괴물</span>이고, 그걸로 끝이오."
+
+
+'''ugly''' : 
+
+'''추한''' :
+
+"Van murmurs "Ugliness is but skin deep, just as beauty is."
+
+"반이 중얼거린다. "추함도 아름다움과 마찬가지로 살갗 한 꺼풀일 뿐이지."
+
+"<span style="color:red">Garg</span>oyle skin is very thick and deep, as everyone knows."
+
+"<span style="color:blue">가고일</span>의 살갗은 아주 두껍고 깊지. 누구나 아는 사실이야."
+
+"Never trust anything <span style="color:red">ugly</span>."
+
+"<span style="color:blue">추한</span> 것은 절대 믿지 마시오."
+
+
+'''sin,vraa,'vra''' : 
+
+'''신브랄''' :
+
+"He's a vicious <span style="color:red">daem</span>on."
+
+"그놈은 흉악한 <span style="color:blue">악마</span>요."
+
+
+'''daem,demo''' : 
+
+'''악마''' :
+
+"Yes, Sin 'Vraal is an evil wretch."
+
+"그렇소, 신브랄은 사악한 놈이오."
+
+"How could <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish imagine that a <span style="color:red">garg</span>oyle could understand <span style="color:red">virt</span>ue?"
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서는 어찌 <span style="color:blue">가고일</span> 따위가 <span style="color:blue">미덕</span>을 이해할 수 있다고 여기실 수 있단 말이오?"
+
+
+'''lord,brit,virt''' : 
+
+'''로드,브리티시,브리타니아,미덕''' :
+
+"<span style="color:red">Lord</span> <span style="color:red">Brit</span>ish defeated Sin 'Vraal in the underworld."
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 지하세계에서 신브랄을 무찌르셨소."
+
+"The <span style="color:red">garg</span>oyle went to live in the <span style="color:red">Dry</span> <span style="color:red">Land</span>."
+
+"그 <span style="color:blue">가고일</span>은 <span style="color:blue">메마른</span> <span style="color:blue">땅</span>으로 가서 살게 됐소."
+
+
+'''dry,land''' : 
+
+'''메마른,땅''' :
+
+"'Tis a <span style="color:red">dese</span>rt east of the Bloody Plains. There is a <span style="color:red">shri</span>ne there."
+
+"피의 평원 동쪽에 있는 <span style="color:blue">사막</span>이오. 거기에 <span style="color:blue">성소</span>가 하나 있소."
+
+
+'''shri,dese''' : 
+
+'''성소,사막''' :
+
+"I've never been to that <span style="color:red">dese</span>rt, or the <span style="color:red">Shri</span>ne of Honesty."
+
+"나는 그 <span style="color:blue">사막</span>에도, 정직의 <span style="color:blue">성소</span>에도 가 본 적이 없소."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, <Avatar Name>."
+
+"잘 가시오, <이름>."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Have a pleasant <Time of Day>, <Gender>."
+
+"즐거운 <시간> 보내시오, <성별>."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+I cannot help ye with that."
+
+그건 도와줄 수 없소."
+
+
+[[Category:Ultima6Translation]]

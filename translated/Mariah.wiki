@@ -1,0 +1,365 @@
+[[image:t_033.jpg]]
+
+=='''Mariah'''<br><br>'''머라이어'''==
+
+
+
+===Introduction===
+
+a freckled young lady with an enchanting smile.
+
+주근깨가 있고 미소가 매혹적인 젊은 아가씨다.
+
+
+
+===대화===
+
+'''Answered question''' : 
+
+'''질문에 답했다면''' :
+
+"Good <Time of Day>, <Gender>, can I help thee?"
+
+"좋은 <시간>이에요, <성별>. 도와 드릴 일이 있나요?"
+
+'''Not answered question''' : 
+
+'''질문에 답하지 않았다면''' :
+
+"I'm sorry to put you to the trouble, but I'm only supposed to help those who know the ways of magic."
+
+"번거롭게 해서 미안하지만, 저는 마법의 이치를 아는 분만 돕게 되어 있어요."
+
+"So I have to ask you a question to test you..."
+
+"그래서 시험 삼아 질문을 하나 드려야 해요..."
+
+"What does the magic syllable 'Zu' mean?"
+
+"마법 음절 'Zu'는 무슨 뜻인가요?"
+
+"What does the magic syllable 'Quas' mean?"
+
+"마법 음절 'Quas'는 무슨 뜻인가요?"
+
+"What does the magic syllable 'Hur' mean?"
+
+"마법 음절 'Hur'는 무슨 뜻인가요?"
+
+"What does the magic syllable 'Jux' mean?"
+
+"마법 음절 'Jux'는 무슨 뜻인가요?"
+
+"What does the magic syllable 'Ort' mean?"
+
+"마법 음절 'Ort'는 무슨 뜻인가요?"
+
+'''Wrong answer''' : 
+
+'''틀린 답이라면''' :
+
+"No, that's not it. Haven't you a Compendium of knowledge to draw on?"
+
+"아니요, 그게 아니에요. 찾아볼 만한 지식의 일람이 없으신가요?"
+
+"I'd suggest you find a Compendium to <span style="color:red">stud</span>y, then come talk to me again."
+
+"일람을 구해서 <span style="color:blue">연구</span>해 보신 다음에 다시 저를 찾아오시길 권해요."
+
+'''Correct Answer''' : 
+
+'''맞는 답이라면''' :
+
+"That's right! Now then, what can I help you with?"
+
+"맞아요! 자, 그럼 무엇을 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"They call me Mariah."
+
+"사람들은 저를 머라이어라고 불러요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm the newest member of the <span style="color:red">Coun</span>cil of <span style="color:red">Wiza</span>rds. Somebody has to keep things running smoothly."
+
+"저는 <span style="color:blue">마법</span> <span style="color:blue">평의회</span>에 가장 새로 들어온 회원이에요. 누군가는 일이 순조롭게 돌아가도록 챙겨야 하니까요."
+
+"In my spare time I use the @<span style="color:red">libr</span>ary to pursue my own <span style="color:red">stud</span>ies."
+
+"남는 시간에는 @<span style="color:blue">도서관</span>에서 제 나름의 <span style="color:blue">연구</span>를 하고요."
+
+
+'''coun,wiza''' : 
+
+'''평의회,마법''' :
+
+"They get so caught up in their work sometimes that they forget even to <span style="color:red">eat</span> and <span style="color:red">slee</span>p!"
+
+"그분들은 가끔 일에 너무 몰두하신 나머지 <span style="color:blue">식사</span>도 <span style="color:blue">잠</span>도 잊어버리신다니까요!"
+
+
+'''eat,slee''' : 
+
+'''식사,잠''' :
+
+"Such things matter little to them. They often <span style="color:red">dwel</span>l <span style="color:red">apar</span>t from the <span style="color:red">real</span>m of the <span style="color:red">sens</span>es."
+
+"그분들께 그런 건 별로 중요하지 않아요. <span style="color:blue">감각</span>의 <span style="color:blue">영역</span> <span style="color:blue">밖</span>에 <span style="color:blue">머무</span>실 때가 많거든요."
+
+
+'''dwel,apar,real,sens''' : 
+
+'''머무,밖,영역,감각''' :
+
+"Aye, indeed."
+
+"네, 정말 그래요."
+
+
+'''libr,stud''' : 
+
+'''도서관,연구''' :
+
+"'Tis the finest <span style="color:red">libr</span>ary in all Britannia."
+
+"브리타니아 전체에서 가장 훌륭한 <span style="color:blue">도서관</span>이에요."
+
+"I <span style="color:red">stud</span>y many different things, but I find learning old languages the most interesting."
+
+"여러 가지를 <span style="color:blue">연구</span>하지만, 저는 옛 언어를 배우는 게 가장 재미있어요."
+
+"One can learn so much about how our own language developed!"
+
+"우리말이 어떻게 발전해 왔는지 정말 많은 걸 알 수 있거든요!"
+
+
+'''book''' : 
+
+'''책''' :
+
+'''Don't have book''' : 
+
+'''책이 없다면''' :
+
+"Nystul sent word to me that thou hast a <span style="color:red">book</span> written in a strange tongue."
+
+"니스툴 님이 기별을 보내셨어요. 당신이 낯선 언어로 쓰인 <span style="color:blue">책</span>을 가지고 계시다고요."
+
+"I'd not mind looking at it for thee..."
+
+"제가 봐 드리는 건 얼마든지 괜찮은데요..."
+
+"But I'd find the task much easier if thou wouldst bring it here!"
+
+"여기로 가져와 주시면 일이 훨씬 쉬울 거예요!"
+
+
+'''Have book, no tablet''' : 
+
+'''책은 있고 서판은 없다면''' :
+
+"I'd be glad to look at it for thee." She examines the <span style="color:red">book</span>.
+
+"기꺼이 봐 드릴게요." 여인이 <span style="color:blue">책</span>을 살펴본다.
+
+"Oh! I've seen this script before!"
+
+"어머! 이 문자, 전에 본 적이 있어요!"
+
+"I have part of an <span style="color:red">anci</span>ent <span style="color:red">silv</span>er <span style="color:red">tabl</span>et in my <span style="color:red">stud</span>y with writing both in our language and this."
+
+"제 <span style="color:blue">연구</span>실에 <span style="color:blue">고대</span> <span style="color:blue">은</span> <span style="color:blue">서판</span>의 일부가 있는데, 거기에 우리말과 이 문자가 함께 적혀 있어요."
+
+"I have learned only a little from <span style="color:red">stud</span>ying it, but I can make out a few words."
+
+"그걸 <span style="color:blue">연구</span>해서 알아낸 건 조금뿐이지만, 낱말 몇 개는 알아볼 수 있어요."
+
+"The title is 'The <span style="color:red">Book</span> of Prophecies,' and it says something about 'the end of our world.'"
+
+"제목은 '예언의 <span style="color:blue">책</span>'이고, '우리 세계의 종말'에 관한 무언가가 적혀 있어요."
+
+"If only I had the other <span style="color:red">half</span> of the <span style="color:red">tabl</span>et, perhaps I'd be able to <span style="color:red">deci</span>pher the rest of the <span style="color:red">book</span>."
+
+"<span style="color:blue">서판</span>의 나머지 <span style="color:blue">반쪽</span>만 있다면, <span style="color:blue">책</span>의 나머지도 <span style="color:blue">해독</span>할 수 있을 텐데요."
+
+
+'''Have book, no tablet, subsequent times''' : 
+
+'''책은 있고 서판은 없다면, 두 번째부터''' :
+
+"I must have both halves of the <span style="color:red">tabl</span>et before I can tell you any more."
+
+"<span style="color:blue">서판</span>의 반쪽 둘이 다 있어야 더 알려 드릴 수 있어요."
+
+"This piece I have had for quite some time, and I've learned all I can from it."
+
+"제가 가진 이 조각은 꽤 오래 가지고 있었고, 여기서 알아낼 수 있는 건 다 알아냈어요."
+
+
+'''Have book and tablet''' : 
+
+'''책과 서판이 있다면''' :
+
+"With both pieces of the <span style="color:red">tabl</span>et, I should be able to work out a translation."
+
+"<span style="color:blue">서판</span> 두 조각이 다 있으니, 번역을 해낼 수 있을 거예요."
+
+She <span style="color:red">stud</span>ies the <span style="color:red">tabl</span>et for a while, and then starts reading, haltingly, from the <span style="color:red">book</span>.
+
+여인이 한동안 <span style="color:blue">서판</span>을 <span style="color:blue">연구</span>하더니, <span style="color:blue">책</span>을 더듬더듬 읽어 내려가기 시작한다.
+
+An <span style="color:red">anci</span>ent prophecy tells of the final days, when the end of our world shall come.
+
+<span style="color:blue">고대</span>의 예언은 우리 세계의 종말이 찾아올 마지막 날들에 대해 말한다.
+
+Three signs will precede the end.
+
+종말에 앞서 세 가지 징조가 나타날 것이다.
+
+Thrice shall a being of great evil come unto our land, and by this it shall be known that the end is nigh.
+
+크나큰 악의 존재가 세 번 우리 땅에 올 것이며, 이로써 종말이 가까웠음을 알게 될 것이다.
+
+This evil one is of another race, who consider the evil one a great prophet.
+
+이 악한 자는 다른 종족에 속하며, 그 종족은 이 악한 자를 위대한 예언자로 여긴다.
+
+Yet this false prophet follows not the principles of Control, Passion and Diligence.
+
+그러나 이 거짓 예언자는 통제, 열정, 근면의 원리를 따르지 않는다.
+
+One day the false prophet will come and desecrate our most holy shrine.
+
+어느 날 거짓 예언자가 찾아와 우리의 가장 거룩한 성소를 더럽힐 것이다.
+
+And the false prophet will steal our most holy artifact, the Codex of Ultimate Wisdom.
+
+그리고 거짓 예언자는 우리의 가장 거룩한 유물, 궁극의 지혜의 경전을 훔쳐 갈 것이다.
+
+This shall be the first sign of the end.
+
+이것이 종말의 첫 번째 징조가 될 것이다.
+
+Then, it is written, the false prophet shall descend deep into the bowels of the earth.
+
+그런 다음, 기록된 바에 따르면, 거짓 예언자는 땅속 깊은 곳으로 내려갈 것이다.
+
+And the false prophet will cause the underworld to collapse.
+
+그리고 거짓 예언자는 지하세계를 무너뜨릴 것이다.
+
+This will cause great earthquakes to tear our world asunder, and there will be a time of plague and famine.*
+
+이로 인해 큰 지진이 일어나 우리 세계를 갈가리 찢을 것이며, 역병과 기근의 시대가 올 것이다.*
+
+This shall be the second sign of the end.
+
+이것이 종말의 두 번째 징조가 될 것이다.
+
+One last time shall the false prophet come.
+
+거짓 예언자는 마지막으로 한 번 더 올 것이다.
+
+This time, the false prophet will come with a band of warriors.
+
+이번에는 거짓 예언자가 전사의 무리와 함께 올 것이다.
+
+And they will destroy all that remains of the gargoyle race.
+
+그리고 그들은 가고일 종족의 남은 모든 것을 멸할 것이다.
+
+There is only one way that this prophecy may be averted:
+
+이 예언을 피할 길은 오직 하나뿐이다.
+
+That is by the sacrifice of the false prophet.
+
+그것은 거짓 예언자의 희생이다.
+
+
+Mariah pauses for a while, deep in thought.
+
+머라이어는 깊은 생각에 잠겨 한동안 말이 없다.
+
+"When they refer to 'the false prophet,' they must mean you." she says.
+
+"여기서 말하는 '거짓 예언자'는 틀림없이 당신일 거예요." 여인이 말한다.
+
+"It would seem that they have reason to think you evil, from their perspective."
+
+"그들의 관점에서 보면, 당신을 악하다고 여길 만한 까닭이 있는 것 같아요."
+
+"This is a difficult matter to resolve. I think you'd better seek out more information."
+
+"풀기 어려운 문제네요. 정보를 더 찾아보시는 게 좋겠어요."
+
+"There's a gargoyle named Sin'Vraal living out in the desert. He speaks our language."
+
+"저 멀리 사막에 신브랄이라는 가고일이 살고 있어요. 그는 우리말을 할 줄 알아요."
+
+"Perhaps he could tell you more about this <span style="color:red">book</span>, and of how the gargoyles view us."
+
+"어쩌면 그가 이 <span style="color:blue">책</span>에 대해, 그리고 가고일들이 우리를 어떻게 보는지에 대해 더 알려 줄 수 있을 거예요."
+
+
+'''half,tabl,anci,silv,deci''' : 
+
+'''반쪽,서판,고대,은,해독''' :
+
+'''Do not have Hawkin's tablet''' : 
+
+'''호킨스의 서판이 없다면''' :
+
+"I got my piece of the <span style="color:red">tabl</span>et from some gypsies whom I met at a pub."
+
+"제 <span style="color:blue">서판</span> 조각은 술집에서 만난 집시들한테서 얻었어요."
+
+"Mayhap they can tell thee where to look for the other piece."
+
+"어쩌면 그들이 나머지 조각을 어디서 찾아야 할지 알려 줄지도 몰라요."
+
+"Bring both pieces of the <span style="color:red">tabl</span>et here and I will tell thee what I can."
+
+"<span style="color:blue">서판</span> 두 조각을 모두 이리 가져오시면, 제가 알 수 있는 건 다 말씀드릴게요."
+
+
+'''Have Hawkin's tablet''' : 
+
+'''호킨스의 서판이 있다면''' :
+
+"Ah, thou hast found the rest of the <span style="color:red">tabl</span>et! Go get the other <span style="color:red">half</span> from my <span style="color:red">stud</span>y and bring it here."
+
+"아, <span style="color:blue">서판</span>의 나머지를 찾으셨군요! 제 <span style="color:blue">연구</span>실에서 다른 <span style="color:blue">반쪽</span>을 가져다가 이리 가지고 오세요."
+
+"With the two of them together I should be able to tell you more."
+
+"둘을 함께 놓으면 더 알려 드릴 수 있을 거예요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Fare thee well."
+
+"안녕히 가세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"그건 도와 드릴 수 없어요."
+
+
+[[Category:Ultima6Translation]]

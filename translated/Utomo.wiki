@@ -1,0 +1,393 @@
+[[image:t_057.jpg]]
+
+
+=='''Utomo'''<br><br>'''우토모'''==
+
+
+
+===Introduction===
+
+a huge, dark-skined man with a close-set face.
+
+이목구비가 가운데로 몰린, 덩치 크고 피부가 검은 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"<span style="color:red">Ombo</span>go <span style="color:red">sano</span>!" he says, smiling widely.
+
+"<span style="color:blue">옴보고</span> <span style="color:blue">사노</span>!" 그가 활짝 웃으며 말한다.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"<span style="color:red">Ombo</span>go <span style="color:red">dono</span>," he grunts at you from behind a large forge.
+
+"<span style="color:blue">옴보고</span> <span style="color:blue">도노</span>." 그가 커다란 화덕 뒤에서 당신에게 퉁명스럽게 내뱉는다.
+
+
+'''buy''' : 
+
+'''구입''' :
+
+I have <span style="color:red">many</span> things here. You want <span style="color:red">arms</span> or <span style="color:red">armo</span>r?"
+
+여기 물건 <span style="color:blue">많</span>다. <span style="color:blue">무기</span> 원하나, <span style="color:blue">갑옷</span> 원하나?"
+
+
+'''arms,armo''' : 
+
+'''무기,갑옷''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 열었을 때 와라!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"너희 중 누구?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"What else?"
+
+"또 뭐?"
+
+"Which item?"
+
+"어느 물건?"
+
+'''No item selected''' : 
+
+'''물건을 선택하지 않았다면''' :
+
+"What else?"
+
+"또 뭐?"
+
+'''Item selected''' : 
+
+'''물건을 선택했다면''' :
+
+"<span style="color:red">Sell</span> <Item Name> for # gold."
+
+"<Item Name>, 금화 #냥에 <span style="color:blue">팔</span>겠다."
+
+"Okay, <Character Name>?"
+
+"좋나, <Character Name>?"
+
+'''yes, no room'''-"<Item Name> is too heavy for you, <Character Name>!"
+
+'''예, 공간이 없다면'''-"<Item Name>, 너한테 너무 무겁다, <Character Name>!"
+
+'''yes'''-After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+'''예'''-<Character Name>의 금화를 받은 뒤, <NPC Name>가 <Item Name>을 건넨다.
+
+'''yes, no gold'''-"<Item Name> cost too much for you, <Character Name>!"
+
+'''예, 금화가 없다면'''-"<Item Name>, 너한테 너무 비싸다, <Character Name>!"
+
+
+'''sell''' : 
+
+'''판매,팔''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 열었을 때 와라!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''Have no items''' : 
+
+'''물건이 없다면''' :
+
+"But you no have thing I want!"
+
+"하지만 너, 내가 원하는 물건 없다!"
+
+'''Have items''' : 
+
+'''물건이 있다면''' :
+
+"<Character Name> have something I want..."
+
+"<Character Name>, 내가 원하는 것 가졌다..."
+
+"Which of you?"
+
+"너희 중 누구?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"What else?"
+
+"또 뭐?"
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"Which item?"
+
+"어느 물건?"
+
+"I give # gold for that <Item Name>, okay <Character Name>?"
+
+"그 <Item Name>, 금화 #냥 준다. 좋나, <Character Name>?"
+
+'''no'''-"Maybe later."'''-or-'''"Maybe something else?"
+
+'''아니오'''-"나중에 하자."'''-혹은-'''"다른 물건은?"
+
+'''yes'''-"<span style="color:red">Good</span>!" <NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>.
+
+'''예'''-"<span style="color:blue">좋</span>다!" <NPC Name>가 <Character Name>에게 금화 #냥을 건네고 <Item Name>을 받는다.
+
+"No more, ah? Okay."
+
+"더 없나, 아? 알았다."
+
+
+'''ombo''' : 
+
+'''옴보고''' :
+
+"That mean 'hello.'"
+
+"그거 '안녕' 뜻이다."
+
+
+'''dono''' : 
+
+'''도노''' :
+
+"That mean 'person I don't know.'"
+
+"그거 '내가 모르는 사람' 뜻이다."
+
+
+'''sano''' : 
+
+'''사노''' :
+
+"That mean 'friend.'"
+
+"그거 '친구' 뜻이다."
+
+
+'''name''' : 
+
+'''이름''' :
+
+'''Subsequent times''' : 
+
+'''처음이 아니라면''' :
+
+"<span style="color:red">Utom</span>o remember you, how you not remember <span style="color:red">Utom</span>o?"
+
+"<span style="color:blue">우토모</span> 너 기억한다. 너 어째서 <span style="color:blue">우토모</span> 기억 못 하나?"
+
+'''Initial time''' : 
+
+'''첫 번째라면''' :
+
+"<span style="color:red">Utom</span>o, <span style="color:red">from</span> <span style="color:red">isla</span>nd."
+
+"<span style="color:blue">우토모</span>. <span style="color:blue">섬</span> <span style="color:blue">출신</span>."
+
+
+'''utom,isla''' : 
+
+'''우토모,섬''' :
+
+"<span style="color:red">Utom</span>o mean '<span style="color:red">isla</span>nd' in my language. I also <span style="color:red">from</span> <span style="color:red">isla</span>nd."
+
+"<span style="color:blue">우토모</span>, 내 말로 '<span style="color:blue">섬</span>' 뜻이다. 나도 <span style="color:blue">섬</span> <span style="color:blue">출신</span>."
+
+"Bring <span style="color:red">magi</span>c <span style="color:red">fan</span> <span style="color:red">from</span> <span style="color:red">isla</span>nd. This town new <span style="color:red">home</span> for <span style="color:red">Utom</span>o now."
+
+"<span style="color:blue">섬</span>에서 <span style="color:blue">마법</span> <span style="color:blue">부채</span> 가져왔다. 이 마을, 이제 <span style="color:blue">우토모</span> 새 <span style="color:blue">고향</span>."
+
+
+'''fan,magi''' : 
+
+'''부채,마법''' :
+
+"Lady on <span style="color:red">isla</span>nd make <span style="color:red">magi</span>c <span style="color:red">fan</span>s. They make <span style="color:red">big</span> wind, blow <span style="color:red">ship</span>s all around."
+
+"<span style="color:blue">섬</span>의 여인, <span style="color:blue">마법</span> <span style="color:blue">부채</span> 만든다. 부채, <span style="color:blue">큰</span> 바람 만든다. <span style="color:blue">배</span> 이리저리 날려 보낸다."
+
+
+'''job'''
+
+'''직업'''
+
+"<span style="color:red">Utom</span>o make <span style="color:red">good</span> <span style="color:red">weap</span>ons. Make one for you if you like."
+
+"<span style="color:blue">우토모</span> <span style="color:blue">좋</span>은 <span style="color:blue">무기</span> 만든다. 너 원하면 하나 만들어 준다."
+
+
+'''weap''' : 
+
+'''무기''' :
+
+"Learn to make as boy. I live on <span style="color:red">isla</span>nd then."
+
+"소년 때 만드는 법 배웠다. 그때 나 <span style="color:blue">섬</span>에 살았다."
+
+
+'''from,home''' : 
+
+'''출신,고향,집''' :
+
+"I come here <span style="color:red">from</span> <span style="color:red">many</span> <span style="color:red">days</span> away. My <span style="color:red">home</span> <span style="color:red">burn</span>ed by <span style="color:red">evil</span> <span style="color:red">man</span>."
+
+"나 <span style="color:blue">많</span>은 <span style="color:blue">날</span> 걸리는 먼 곳에서 여기 왔다. 내 <span style="color:blue">고향</span>, <span style="color:blue">악</span>한 <span style="color:blue">남자</span>가 <span style="color:blue">불</span>태웠다."
+
+
+'''many,days''' : 
+
+'''많,날''' :
+
+"I not sure where. Got ride on <span style="color:red">big</span> <span style="color:red">ship</span>."
+
+"어딘지 잘 모른다. <span style="color:blue">큰</span> <span style="color:blue">배</span> 얻어 탔다."
+
+
+'''big,ship''' : 
+
+'''큰,배''' :
+
+"I stow away when night come. After long time we land and I jump off."
+
+"밤 왔을 때 몰래 숨어 탔다. 오랜 시간 뒤 우리 땅에 닿았고 나 뛰어내렸다."
+
+
+'''burn,evil,man''' : 
+
+'''불,악,남자''' :
+
+He say to me, 'You <span style="color:red">man</span>, you leave <span style="color:red">home</span> and <span style="color:red">kill</span> <span style="color:red">good</span> <span style="color:red">peop</span>le with me.' I ran <span style="color:red">from</span> him."
+
+그가 나에게 말했다. '너 <span style="color:blue">남자</span>다. 너 <span style="color:blue">고향</span> 떠나 나와 함께 <span style="color:blue">좋</span>은 <span style="color:blue">사람</span>들 <span style="color:blue">죽</span>여라.' 나 그에게서 도망쳤다."
+
+
+'''kill,good,peop''' : 
+
+'''죽,좋,사람''' :
+
+"Like <span style="color:red">peop</span>le in town. Like Lord British."
+
+"마을 <span style="color:blue">사람</span>들 같은. 로드 브리티시 같은."
+
+
+'''Andr''' : 
+
+'''안드레아''' :
+
+"<span style="color:red">Utom</span>o go and drink at her <span style="color:red">home</span>."
+
+"<span style="color:blue">우토모</span> 그 여자 <span style="color:blue">집</span>에 가서 술 마셨다."
+
+She try <span style="color:red">kiss</span> <span style="color:red">Utom</span>o. <span style="color:red">Utom</span>o say, 'I no want you' but she <span style="color:red">kiss</span> anyway."
+
+그 여자 <span style="color:blue">우토모</span>에게 <span style="color:blue">입맞춤</span>하려 했다. <span style="color:blue">우토모</span> '나 너 원하지 않는다' 말했다. 하지만 그 여자 그래도 <span style="color:blue">입맞춤</span>했다."
+
+"<span style="color:red">Utom</span>o not go <span style="color:red">back</span> there."
+
+"<span style="color:blue">우토모</span> 거기 <span style="color:blue">돌아</span>가지 않는다."
+
+
+'''kiss''' : 
+
+'''입맞춤''' :
+
+"<span style="color:red">Utom</span>o have <span style="color:red">girl</span> <span style="color:red">back</span> <span style="color:red">home</span>."
+
+"<span style="color:blue">우토모</span>, <span style="color:blue">고향</span>에 <span style="color:blue">여자</span> 있다."
+
+"She not thin like Andrea."
+
+"그 여자 안드레아처럼 마르지 않았다."
+
+"Someday <span style="color:red">Utom</span>o go <span style="color:red">back</span> and get her."
+
+"언젠가 <span style="color:blue">우토모</span> <span style="color:blue">돌아</span>가서 그 여자 데려온다."
+
+"Someday."
+
+"언젠가."
+
+He plays the poker over the hot coals and looks absently into the fire.
+
+그는 달아오른 숯 위로 부지깽이를 이리저리 놀리며 멍하니 불을 들여다본다.
+
+
+'''girl,back''' : 
+
+'''여자,돌아''' :
+
+Her name Yuna. She <span style="color:red">good</span> tree climber. I not see her for long time."
+
+그 여자 이름 유나. 나무 타는 솜씨 <span style="color:blue">좋</span>다. 나 그 여자 오래 못 봤다."
+
+
+'''omdu,yaf''' : 
+
+'''옴두,야프''' :
+
+"In my land it mean 'You have <span style="color:red">good</span> meal in sun.'"
+
+"내 땅에서 그거 '너 햇볕 아래 <span style="color:blue">좋</span>은 식사 해라' 뜻이다."
+
+"It is goodbye in my land."
+
+"내 땅의 작별 인사다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"<span style="color:red">Omdu</span> <span style="color:red">Yaf</span>."
+
+"<span style="color:blue">옴두</span> <span style="color:blue">야프</span>."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I speak not too much your language."
+
+"나 너희 말 그리 많이 못 한다."
+
+
+[[Category:Ultima6Translation]]

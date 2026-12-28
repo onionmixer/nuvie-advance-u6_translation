@@ -1,0 +1,223 @@
+[[image:t_182.jpg]]
+
+
+=='''Phoenix'''<br><br>'''피닉스'''==
+
+
+
+===Introduction===
+
+a graceful, silver haired woman in robes of blue.<br>
+
+푸른 로브를 입은, 은발의 우아한 여인이다.
+
+
+
+===대화===
+
+She eyes you suspiciously. "What do you want?"
+
+여인이 당신을 의심스러운 눈으로 훑어본다. "무슨 볼일이야?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Phoenix."
+
+"난 피닉스야."
+
+
+'''job''' : 
+
+'''직업''' :
+
+I used to be <span style="color:red">capt</span>ain of the <span style="color:red">Blac</span>k <span style="color:red">Thec</span>hu."
+
+예전에는 <span style="color:blue">블랙</span> <span style="color:blue">테추</span> 호의 <span style="color:blue">선장</span>이었지."
+
+"But now I'm a member of the <span style="color:red">thie</span>ves <span style="color:red">guil</span>d, and I don't care who knows it."
+
+"하지만 지금은 <span style="color:blue">도둑</span> <span style="color:blue">조합</span>의 회원이고, 누가 알든 상관 안 해."
+
+"Britain is the wealthiest city in the <span style="color:red">worl</span>d, and I make a tidy living sneaking up there at night to '<span style="color:red">libe</span>rate' a few possessions."
+
+"브리튼은 <span style="color:blue">세상</span>에서 가장 부유한 도시야. 밤에 몰래 올라가서 재물 몇 점을 '<span style="color:blue">해방</span>'해 주는 걸로 꽤 쏠쏠하게 먹고살지."
+
+"Of course, I only <span style="color:red">stea</span>l from those who have too much wealth for their own good."
+
+"물론, 주체 못 할 만큼 재물이 많은 자들 것만 <span style="color:blue">훔치</span>지."
+
+
+'''libe,stea,thie''' : 
+
+'''해방,훔치,도둑''' :
+
+"It's an honorable profession, with as long a tradition as any other."
+
+"명예로운 직업이야. 다른 어느 직업 못지않게 전통도 오래됐고."
+
+
+'''capt,blac,thec''' : 
+
+'''선장,블랙,테추''' :
+
+"She was the finest ship that ever sailed. But those days are past."
+
+"지금껏 바다를 누빈 배 가운데 가장 훌륭한 배였어. 하지만 그 시절은 지나갔지."
+
+"The <span style="color:red">crew</span>'s scattered to the <span style="color:red">four</span> <span style="color:red">corn</span>ers of the <span style="color:red">eart</span>h, and the <span style="color:red">Thec</span>hu's off amongst the <span style="color:red">star</span>s."
+
+"<span style="color:blue">선원</span>들은 <span style="color:blue">땅</span>의 <span style="color:blue">네</span> <span style="color:blue">귀퉁이</span>로 뿔뿔이 흩어졌고, <span style="color:blue">테추</span> 호는 <span style="color:blue">별</span>들 사이로 떠나 버렸어."
+
+
+'''crew,star''' : 
+
+'''선원,별''' :
+
+"We were at port one day when the anchor chain snapped, and the <span style="color:red">Thec</span>hu drifted off the <span style="color:red">edge</span> of the <span style="color:red">worl</span>d."
+
+"어느 날 항구에 대어 놓았는데 닻사슬이 끊어지는 바람에, <span style="color:blue">테추</span> 호가 <span style="color:blue">세상</span> <span style="color:blue">끝</span> 너머로 떠내려가 버렸어."
+
+"I'd join her if I could, and sail through space..."
+
+"할 수만 있다면 나도 그 배를 따라가서 우주를 항해할 텐데..."
+
+
+'''four,corn,eart,edge,worl''' : 
+
+'''네,귀퉁이,땅,끝,세상''' :
+
+"The <span style="color:red">worl</span>d is flat, you know." She eyes you appraisingly.
+
+"<span style="color:blue">세상</span>은 평평해, 알지?" 여인이 당신을 저울질하듯 바라본다.
+
+"Surely any well educated person would be aware of that."
+
+"제대로 배운 사람이라면 그쯤은 당연히 알 텐데."
+
+
+'''belt''' : 
+
+'''허리띠''' :
+
+"You want my <span style="color:red">belt</span>? I'm sorry, lass/laddy, but I'm not ready to <span style="color:red">reti</span>re just yet."
+
+"내 <span style="color:blue">허리띠</span>를 달라고? 미안하지만, 아가씨/젊은이, 난 아직 <span style="color:blue">은퇴</span>할 생각이 없어."
+
+
+'''reti''' : 
+
+'''은퇴''' :
+
+"No way! I'm making too good a living to give it up now."
+
+"천만에! 이렇게 벌이가 좋은데 지금 그만둘 순 없어."
+
+"If you want to get my <span style="color:red">belt</span>, use your <span style="color:red">wit</span>s. <span style="color:red">Prov</span>e you're <span style="color:red">wort</span>hy to <span style="color:red">repl</span>ace me."
+
+"내 <span style="color:blue">허리띠</span>를 갖고 싶으면 <span style="color:blue">재치</span>를 써 봐. 네가 나를 <span style="color:blue">대신</span>할 <span style="color:blue">자격</span>이 있다는 걸 <span style="color:blue">증명</span>해."
+
+
+'''wit,prov,wort,repl''' : 
+
+'''재치,증명,자격,대신''' :
+
+"Figure it out yourself."
+
+"직접 알아내."
+
+
+'''guil''' : 
+
+'''조합''' :
+
+"If you want to join the <span style="color:red">guil</span>d, go talk to <span style="color:red">Budo</span> about it."
+
+"<span style="color:blue">조합</span>에 들고 싶으면 <span style="color:blue">부도</span>한테 가서 얘기해."
+
+
+'''budo''' : 
+
+'''부도''' :
+
+"He lives in <span style="color:red">Bucc</span>aneer's <span style="color:red">Den</span>."
+
+"그는 <span style="color:blue">버커니어스</span> <span style="color:blue">덴</span>에 살아."
+
+"These tunnels can take you there - unless you get lost, or the rats get you..."
+
+"이 굴들을 따라가면 거기까지 갈 수 있어 - 길을 잃거나 쥐들한테 당하지만 않는다면..."
+
+
+'''bucc,den''' : 
+
+'''버커니어스,덴''' :
+
+"The rumors of <span style="color:red">pira</span>tes there are just idle <span style="color:red">chat</span>ter."
+
+"거기 <span style="color:blue">해적</span>이 있다는 소문은 그냥 실없는 <span style="color:blue">잡담</span>일 뿐이야."
+
+She smiles. "I haven't been there in a while. It's a lovely little town..."
+
+여인이 미소 짓는다. "안 가 본 지 좀 됐네. 아담하고 예쁜 마을인데..."
+
+
+'''chat''' : 
+
+'''잡담''' :
+
+"I don't know about you, but some of us have more important things to do with our time."
+
+"넌 어떤지 몰라도, 우리 중에는 시간을 더 중요한 데 써야 하는 사람도 있어."
+
+
+'''pira''' : 
+
+'''해적''' :
+
+"<span style="color:red">Pira</span>tes? I'm sure I wouldn't know a thing about them."
+
+"<span style="color:blue">해적</span>? 난 그런 건 전혀 모르는 일이야."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"About time you were on your way. One thing before you go..." She draws her dagger.
+
+"이제야 가는군. 가기 전에 한 가지만..." 여인이 단검을 뽑는다.
+
+"Don't tell anyone where my hideout is. If you do, some night you'll go to sleep and never wake up again."
+
+"내 은신처가 어디인지 아무한테도 말하지 마. 말했다간, 어느 날 밤 잠들었다가 다시는 깨어나지 못할 거야."
+
+"You'll never know when it's coming."
+
+"그게 언제 닥칠지는 결코 모를 거야."
+
+"She turns and throws the dagger at a little mouse that was sniffing around for food, pinning it to the wall by its tail.
+
+"여인이 돌아서서, 먹이를 찾아 킁킁거리던 작은 생쥐에게 단검을 던져 꼬리를 벽에 꽂아 버린다.
+
+'''If Sherry in party''' : 
+
+'''셰리가 일행에 있다면''' :
+
+"Eeeeek!" Sherry runs up your leg, and it takes several minutes before you can coax her back down again.
+
+"찌이이익!" 셰리가 당신의 다리를 타고 뛰어오르고, 달래서 다시 내려오게 하는 데 몇 분이 걸린다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I haven't got all day to stand around talking. Get to the point, or go bother someone else."
+
+"온종일 서서 떠들 시간 없어. 용건을 말하든가, 아니면 딴 사람한테 가서 귀찮게 굴어."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,240 @@
+[[image:t_137.jpg]]
+
+
+=='''Blaine'''<br><br>'''블레인'''==
+
+
+
+===Introduction===
+
+a slightly built gypsy lad.
+
+호리호리한 집시 청년이다.
+
+
+
+===대화===
+
+'''If didn't tip dog''' : 
+
+'''개에게 팁을 주지 않았다면''' :
+
+"Our dog did his best trick for you. You should show him some appreciation."
+
+"우리 개가 당신을 위해 제일 잘하는 재주를 부렸잖아요. 성의 표시는 좀 해 주셔야지요."
+
+"Good <Time of Day>."
+
+"좋은 <시간>이에요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am called Blaine."
+
+"블레인이라고 해요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am a <span style="color:red">jugg</span>ler. But I would fain <span style="color:red">join</span> thee and go <span style="color:red">adve</span>nturing."
+
+"<span style="color:blue">저글</span>러예요. 하지만 기꺼이 당신과 <span style="color:blue">합류</span>해서 <span style="color:blue">모험</span>을 떠나고 싶어요."
+
+
+'''join,adve''' : 
+
+'''합류,모험''' :
+
+'''Already in party''' : 
+
+'''이미 합류했다면''' :
+
+"I have <span style="color:red">join</span>ed you already!"
+
+"벌써 <span style="color:blue">합류</span>했잖아요!"
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Do you want me to come with you?"
+
+"제가 같이 갔으면 하세요?"
+
+'''no'''-"Okay. Let me know if you need my help later."
+
+'''아니오'''-"알겠어요. 나중에 제 도움이 필요하면 말해 주세요."
+
+'''yes, in boat'''-"Not while you're in that thing!"
+
+'''예, 배 위라면'''-"그런 걸 타고 계신 동안은 안 돼요!"
+
+'''yes, party full'''-"You have enough travelling with you already."
+
+'''예, 일행이 다 찼다면'''-"이미 같이 다니는 사람이 충분하시잖아요."
+
+"If you ask one of them to <span style="color:red">leav</span>e first, I'd be happy to <span style="color:red">join</span> you."
+
+"그중 한 명한테 먼저 <span style="color:blue">떠나</span> 달라고 하시면, 기꺼이 <span style="color:blue">합류</span>할게요."
+
+'''yes'''-"I look forward to the many <span style="color:red">adve</span>ntures we will share."
+
+'''예'''-"우리가 함께할 수많은 <span style="color:blue">모험</span>이 기대돼요."
+
+
+'''leav''' : 
+
+'''방출,떠나''' :
+
+"I knew it! You don't really want to have a gypsy around."
+
+"그럴 줄 알았어요! 사실은 집시를 곁에 두고 싶지 않으신 거죠."
+
+"You wish me to <span style="color:red">leav</span>e you now, right?"
+
+"이제 제가 <span style="color:blue">떠나</span> 줬으면 하시는 거죠, 맞죠?"
+
+'''no'''-"Oh, pardon my mistake."
+
+'''아니오'''-"아, 제가 오해했네요. 죄송해요."
+
+"It's just that we gypsies often have trouble finding acceptance among the gorgios."
+
+"우리 집시들은 고르지오들 사이에서 받아들여지기가 힘들 때가 많아서 그래요."
+
+"I'm very grateful that you've given me the chance to come along on your quest."
+
+"당신의 탐험에 따라나설 기회를 주셔서 정말 고맙게 생각해요."
+
+'''yes, on boat'''-"Let's get our feet back on solid ground first, okay?"
+
+'''예, 배 위라면'''-"우선 단단한 땅부터 다시 밟고 나서요, 네?"
+
+'''yes'''-"Fine. I'll be with my fellow gypsies if you change your mind."
+
+'''예'''-"좋아요. 마음이 바뀌시면 전 동료 집시들과 함께 있을게요."
+
+"I suppose you'll be wanting to keep all this equipment."
+
+"이 장비는 전부 가지고 계시고 싶겠죠."
+
+He leaves everything he was carrying in a pile on the ground.
+
+그는 지니고 있던 것을 모두 땅바닥에 한 무더기로 쌓아 둔다.
+
+
+'''jugg''' : 
+
+'''저글''' :
+
+I charge five gold for <span style="color:red">jugg</span>ling. Would you like to see some?"
+
+<span style="color:blue">저글</span>링은 금화 5냥을 받아요. 좀 보시겠어요?"
+
+'''no'''-"Perhaps some other time."
+
+'''아니오'''-"그럼 다음 기회에요."
+
+'''yes, but no gold'''-"Best check your purse."
+
+'''예, 그러나 금화가 없다면'''-"돈주머니를 확인해 보세요."
+
+'''yes, have gold'''-The gypsy <span style="color:red">jugg</span>ler takes three wands out of his knapsack and sets their ends afire.
+
+'''예, 금화가 있다면'''-집시 <span style="color:blue">저글</span>러가 배낭에서 막대 세 개를 꺼내 그 끝에 불을 붙인다.
+
+Tossing them into the air, he begins <span style="color:red">jugg</span>ling.
+
+그는 막대들을 공중으로 던져 올리며 <span style="color:blue">저글</span>링을 시작한다.
+
+The pattern is elaborate, almost hypnotic as the tips of the wands describe great flaming arcs and spirals through the air.
+
+막대 끝이 허공에 불타는 커다란 호와 나선을 그려 내는 그 무늬는 정교하고, 최면을 거는 듯하기까지 하다.
+
+At regular intervals he tosses one around behind his back.
+
+그는 일정한 간격으로 막대 하나를 등 뒤로 돌려 던진다.
+
+Yet somehow it always finds its way back into the pattern with the other two, without missing a beat.
+
+그런데도 그 막대는 어떻게든 한 박자도 놓치지 않고 언제나 나머지 둘과 함께 제 무늬 속으로 돌아온다.
+
+At last he catches all three of the wands in one hand, waves them with a great flourish, and bows deeply before you.*
+
+마침내 그는 막대 세 개를 모두 한 손으로 받아 쥐고 크게 한 번 멋들어지게 휘두르더니, 당신 앞에 깊이 허리를 숙인다.*
+
+As he extinguishes the wands, he says "I hope you enjoyed the show."
+
+막대의 불을 끄며 그가 말한다. "공연이 즐거우셨기를 바라요."
+
+
+'''advi''' : 
+
+'''조언''' :
+
+"My <span style="color:red">advi</span>ce will cost you a gold coin. What do you say?"
+
+"제 <span style="color:blue">조언</span>은 금화 한 닢을 내셔야 해요. 어떠세요?"
+
+'''no'''-"As you wish."
+
+'''아니오'''-"좋으실 대로요."
+
+'''yes, but no gold'''-"Best check your purse."
+
+'''예, 그러나 금화가 없다면'''-"돈주머니를 확인해 보세요."
+
+'''yes, have gold'''-"Almost due east of Iolo's hut there lives a powerful enchanter."
+
+'''예, 금화가 있다면'''-"이올로의 오두막에서 거의 정동쪽에 강력한 마법사가 살아요."
+
+
+'''buy,sell''' : 
+
+'''구입,판매''' :
+
+"I don't have anything to <span style="color:red">sell</span> just now. Check back with me next week."
+
+"지금은 <span style="color:blue">판매</span>할 게 아무것도 없어요. 다음 주에 다시 들러 보세요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Here's a little tune to lighten your step on the road ahead."
+
+"앞길의 발걸음이 가벼워지도록 짧은 노래 한 가락 들려 드릴게요."
+
+"Said the youthful earl to the gypsy girl,
+
+"젊은 백작이 집시 아가씨에게 말했네,
+
+As the moon was casting its silver shine:"
+
+달빛이 은빛으로 내리던 그때에:"
+
+"Dear little lady, my gypsy lady,
+
+"귀여운 아가씨, 나의 집시 아가씨,
+
+Let me kiss those sweet lips of thine."
+
+그대의 달콤한 입술에 입 맞추게 해 주오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와 드릴 수 없어요."
+
+
+[[Category:Ultima6Translation]]

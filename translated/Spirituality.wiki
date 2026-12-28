@@ -1,0 +1,121 @@
+=='''Shrine of Spirituality'''<br><br>'''영성의 사원'''==
+
+
+
+===Introduction===
+
+the altar of Spirituality.
+
+영성의 제단이다.<br>
+
+
+
+===대화===
+
+As you kneel before the altar, a mystical voice sounds in your head.
+
+제단 앞에 무릎을 꿇자 신비로운 목소리가 당신의 머릿속에 울린다.
+
+'''If karma low''' :
+
+'''카르마가 낮다면''' :
+
+"Thou hast much to learn about spirituality."
+
+"당신은 영성에 대해 한참 더 배워야 하겠습니다."
+
+'''If karma OK''' : 
+
+'''카르마가 충분하다면''' :
+
+"Thy deeds have shown admirable spirituality."
+
+"당신의 행동은 영성이 무엇인지 잘 보여줍니다."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Thy deeds serve as an example to all."
+
+"당신의 행동은 모든 이들에게 귀감이 됩니다."
+
+
+Do you wish to meditate at this altar?
+
+이 제단에서 명상을 하겠습니까(y/n)?
+
+'''no''' -end conversation
+
+'''no''' -대화 종료
+
+'''yes'''-"Who will meditate?"
+
+'''yes'''-"누가 명상합니까?"
+
+"Speak the Mantra of Spirituality."
+
+"영성의 만트라를 말하세요."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+'''om''' : 
+
+'''om''' :
+
+"Throughout this varied and eternal world, soul is the only element."
+
+"이 다채롭고 영구한 세상을 구성하는 유일한 원소는 영혼이다."
+
+"The wealth of the spirit is the only true wealth."
+
+"영혼이 부유한 자만이 진정한 부자이다."
+
+'''If not ready to gain a level''' : 
+
+'''레벨을 올릴 준비가 되지 않았다면''' :
+
+You receive no enlightenment.
+
+당신은 깨달음을 얻지 못하였다.
+
+'''If ready to gain a level''' : 
+
+'''레벨을 올릴 준비가 되었다면''' :
+
+<Player Name> has gained a level...
+
+<Player Name>의 레벨과...
+
+intelligence...
+
+지능...
+
+strength...
+
+체력...
+
+and dexterity!
+
+그리고 민첩이 상승하였다!
+
+"There is naught else for you to learn here and now."
+
+"지금 여기서 당신이 배울 것은 아무것도 없습니다."
+
+"Return when thy journey has progressed further."
+
+"여정이 더 진척된 후에 돌아오십시오."<br><br>
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,210 @@
+[[image:t_021.jpg]]
+
+
+=='''Daver'''<br><br>'''데이버'''==
+
+
+
+===Introduction===
+
+a man wearing a long grey cloak.
+
+긴 회색 망토를 걸친 남자다.
+
+
+
+===대화===
+
+He wears gloves with the fingers cut off, and carries a large hourglass with him.
+
+손가락 부분을 잘라 낸 장갑을 끼고, 커다란 모래시계를 들고 다닌다.
+
+"Good <Time of Day>, friend <span style="color:red">Avat</span>ar."
+
+"좋은 <시간>일세, <span style="color:blue">아바타</span> 친구."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Daver McCord."
+
+"데이버 매코드라네."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Every hour of the day, I ring the <span style="color:red">bell</span> a <span style="color:red">numb</span>er of <span style="color:red">time</span>s."
+
+"하루의 매 <span style="color:blue">시간</span>마다 정해진 <span style="color:blue">횟수</span>만큼 <span style="color:blue">종</span>을 치지."
+
+
+'''bell''' : 
+
+'''종''' :
+
+"According to the <span style="color:red">numb</span>ers on the hourglass, you see."
+
+"모래시계의 <span style="color:blue">숫자</span>에 맞춰서 말일세."
+
+
+'''numb''' : 
+
+'''횟수,숫자''' :
+
+"Well, I usually know what <span style="color:red">time</span> it is up here in my head somehow."
+
+"글쎄, <span style="color:blue">시간</span>이 얼마나 됐는지는 어찌 된 셈인지 대개 여기 이 머릿속으로 안다네."
+
+"But just in case, I start this hourglass at sunup, turning it over every nine hours."
+
+"하지만 만일을 대비해서, 해 뜰 때 이 모래시계를 세워 놓고 아홉 시간마다 뒤집는다네."
+
+
+'''time''' : 
+
+'''시간''' :
+
+"It is especially important for those with shops."
+
+"가게를 하는 사람들에게 특히 중요하지."
+
+"They know when to <span style="color:red">open</span> for <span style="color:red">busi</span>ness, eat lunch, close, and that <span style="color:red">sort</span> of thing."
+
+"언제 <span style="color:blue">영업</span>하러 문을 <span style="color:blue">열</span>고, 점심을 먹고, 문을 닫을지, 그런 <span style="color:blue">부류</span>의 일들을 알게 되니까."
+
+"Another of <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish's innovations, this <span style="color:red">bell</span> thing."
+
+"이 <span style="color:blue">종</span> 치는 일도 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 새로 들이신 것 가운데 하나라네."
+
+
+'''avat''' : 
+
+'''아바타''' :
+
+"You look much taller in person. Woodroffe's painting does not do you <span style="color:red">just</span>ice."
+
+"직접 보니 키가 훨씬 커 보이는군. 우드로프의 그림은 자네에게 <span style="color:blue">공정</span>하지 못했네."
+
+
+'''just''' : 
+
+'''공정''' :
+
+"Heh, heh. I know little of that. I'm just the <span style="color:red">bell</span>-ringer."
+
+"허, 허. 그런 건 잘 모른다네. 난 그저 <span style="color:blue">종</span>지기일 뿐이니."
+
+
+'''open,busi,sort''' : 
+
+'''열,영업,부류''' :
+
+"Hmmm. I guess that you don't keep a regular schedule, being the <span style="color:red">Avat</span>ar and all."
+
+"흐음. 자네는 <span style="color:blue">아바타</span>이고 하니 규칙적인 일과를 지키지는 않겠군."
+
+"Probably out till all hours, collecting <span style="color:red">rune</span>s and such."
+
+"아마 밤늦도록 나다니며 <span style="color:blue">룬</span> 같은 걸 모으고 있겠지."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"Magical little things."
+
+"마법이 깃든 작은 물건이지."
+
+"There's a symbol on one side, and a letter on the other."
+
+"한쪽 면에는 문양이, 다른 쪽 면에는 글자가 하나 있다네."
+
+"Probably spell something out if you put 'em all on a necklace."
+
+"전부 목걸이에 꿰면 아마 무슨 낱말이 될 걸세."
+
+"But that hasn't been done for a long <span style="color:red">time</span>."
+
+"하지만 오랜 <span style="color:blue">시간</span> 동안 그렇게 한 적이 없다네."
+
+"After the Codex of Ultimate Wisdom was brought back from the underworld, <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish <span style="color:red">gave</span> the <span style="color:red">rune</span>s to the <span style="color:red">lord</span>s of the <span style="color:red">eigh</span>t <span style="color:red">citi</span>es."
+
+"궁극의 지혜의 경전을 지하세계에서 가져온 뒤, <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 <span style="color:blue">룬</span>을 <span style="color:blue">여덟</span> <span style="color:blue">도시</span>의 <span style="color:blue">영주</span>들에게 <span style="color:blue">하사</span>하셨다네."
+
+
+'''eigh,citi,gave''' : 
+
+'''여덟,도시,하사''' :
+
+"Let's see now." He counts them off on his fingers.
+
+"어디 보자." 그가 손가락을 꼽으며 하나씩 센다.
+
+"Minoc, Trinsic, Jhelom, Yew, Skara Brae, Britain, Moonglow..."
+
+"미녹, 트린식, 젤롬, 유, 스카라브래, 브리튼, 문글로우..."
+
+"...Ah yes, and New Magincia. I hear each of the <span style="color:red">lord</span>s knows a <span style="color:red">mant</span>ra."
+
+"...아 그렇지, 그리고 뉴 마진시아. 듣자 하니 <span style="color:blue">영주</span>마다 <span style="color:blue">만트라</span>를 하나씩 알고 있다더군."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Haven't the foggiest what those are for."
+
+"그게 무엇에 쓰는 건지는 통 모르겠네."
+
+"Something to do with the <span style="color:red">shri</span>nes, I think."
+
+"<span style="color:blue">성소</span>와 관계가 있는 것 같네만."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"Always wanted to visit them. Never had the <span style="color:red">time</span>."
+
+"늘 가 보고 싶었지. 도무지 <span style="color:blue">시간</span>이 없었다네."
+
+"Heh, heh, heh!"
+
+"허, 허, 허!"
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시,영주''' :
+
+"<span style="color:red">Lord</span> <span style="color:red">Brit</span>ish appointed <span style="color:red">lord</span>s to rule the <span style="color:red">eigh</span>t <span style="color:red">citi</span>es."
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 <span style="color:blue">여덟</span> <span style="color:blue">도시</span>를 다스릴 <span style="color:blue">영주</span>들을 임명하셨지."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Until we meet again."
+
+"다시 만날 때까지 잘 지내게."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry, I cannot help you with that."
+
+"미안하네만, 그건 도와줄 수가 없군."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,217 @@
+[[image:t_153.jpg]]
+
+
+=='''Shubin'''<br><br>'''슈빈'''==
+
+
+
+===Introduction===
+
+a man with a wide bottom. His voice is almost like a woman's.
+
+엉덩이가 펑퍼짐한 남자다. 목소리가 거의 여자 같다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Ooh, you look so <span style="color:red">thin</span>! Here, have a bite of bread."
+
+"어머나, 너무 <span style="color:blue">홀쭉</span>하시네요! 자, 빵 한 입 드세요."
+
+He gives you a <span style="color:red">roll</span>; it is still warm from the oven.
+
+그가 당신에게 <span style="color:blue">롤빵</span>을 하나 건넨다. 화덕에서 갓 나와 아직 따뜻하다.
+
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Why, hello there, <Gender>."
+
+"어머, 안녕하세요, <성별>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Shubin, <Gender>."
+
+"제 이름은 슈빈이에요, <성별>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+I'm a <span style="color:red">cook</span>, <Gender>."
+
+저는 <span style="color:blue">요리사</span>예요, <성별>."
+
+
+'''sand''' : 
+
+'''샌디''' :
+
+"He is my friend."
+
+"그 사람은 제 친구예요."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"<span style="color:red">Sand</span>y says the <span style="color:red">mant</span>ra of eating is 'yum,' <Gender>. Hee, hee!"
+
+"<span style="color:blue">샌디</span>가 그러는데 먹기의 <span style="color:blue">만트라</span>는 'yum'이래요, <성별>. 히, 히!"
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+You friend Iolo rolls his eyes. "Such wisdom we can surely do without!"
+
+당신의 친구 이올로가 눈을 굴린다. "그런 지혜라면 없어도 아무 지장이 없겠습니다!"
+
+"That's one of the eight <span style="color:red">mant</span>ras, isn't it?"
+
+"그게 여덟 <span style="color:blue">만트라</span> 가운데 하나지요, 그렇지요?"
+
+'''no'''-"Oh, do not tease old Shubin so, <Gender>!"
+
+'''아니오'''-"아이, 이 늙은 슈빈을 그렇게 놀리지 마세요, <성별>!"
+
+'''yes'''-"Oh, thank you, thank you, thank you!"
+
+'''예'''-"아, 고마워요, 고마워요, 고마워요!"
+
+
+'''thin,roll''' : 
+
+'''홀쭉,롤빵''' :
+
+'''If given rolls''' : 
+
+'''롤빵을 이미 주었다면''' :
+
+"I have no more <span style="color:red">roll</span>s, <Gender>."
+
+"<span style="color:blue">롤빵</span>이 이제 없어요, <성별>."
+
+'''If not given rolls''' : 
+
+'''롤빵을 아직 주지 않았다면''' :
+
+He ask anxiously "Do you like it, <Gender>?"
+
+그가 조마조마해하며 묻는다. "입에 맞으세요, <성별>?"
+
+'''no'''-"Such a picky eater. No wonder you're so skinny, <Gender>."
+
+'''아니오'''-"입이 참 까다로우시네요. 그러니 그렇게 비쩍 마르셨지요, <성별>."
+
+'''yes'''-"Have a whole tray, then."
+
+'''예'''-"그럼 한 쟁반 다 드세요."
+
+
+'''cook''' : 
+
+'''요리사''' :
+
+"Being a <span style="color:red">cook</span> is like being an <span style="color:red">adve</span>nturer, <Gender>."
+
+"<span style="color:blue">요리사</span>로 사는 건 <span style="color:blue">모험가</span>로 사는 것과 같아요, <성별>."
+
+
+'''adve''' : 
+
+'''모험가''' :
+
+"Yes, <Gender>. I must gather up all my <span style="color:red">ingr</span>edients with <span style="color:red">care</span>."
+
+"네, <성별>. 저는 <span style="color:blue">재료</span>를 전부 <span style="color:blue">신중</span>하게 모아야 하거든요."
+
+
+'''care''' : 
+
+'''신중''' :
+
+"So that I have the right <span style="color:red">ingr</span>edients, <Gender>."
+
+"꼭 맞는 <span style="color:blue">재료</span>를 갖추려면 그래야지요, <성별>."
+
+
+'''ingr''' : 
+
+'''재료''' :
+
+"<span style="color:red">Adve</span>nturers are always searching for this or that, <Gender>. So are <span style="color:red">cook</span>s."
+
+"<span style="color:blue">모험가</span>들은 늘 이것저것 찾아다니잖아요, <성별>. <span style="color:blue">요리사</span>도 마찬가지예요."
+
+"Do you know of Magincian Pastry?"
+
+"마진시아식 페이스트리를 아세요?"
+
+It is a marvellous dish, <Gender>. My friend <span style="color:red">Sand</span>y gave me the recipe..."
+
+정말 기막힌 요리예요, <성별>. 제 친구 <span style="color:blue">샌디</span>가 조리법을 알려 주었지요..."
+
+"I'm only missing one <span style="color:red">ingr</span>edient..."
+
+"딱 한 가지 <span style="color:blue">재료</span>가 없어서요..."
+
+
+"Well, I'd like to make it, <Gender>, but I cannot get one of the <span style="color:red">ingr</span>edients..."
+
+"글쎄, 만들고는 싶은데요, <성별>, <span style="color:blue">재료</span> 하나를 구할 수가 없어요..."
+
+"I sure would appreciate it if you brought it back for me if you came across one in your travels, <Gender>..."
+
+"여행하시다가 혹시 하나 보게 되시거든 가져다주시면 정말 고맙겠어요, <성별>..."
+
+"If you could find time for old Shubin, that is..."
+
+"이 늙은 슈빈을 위해 짬을 내 주실 수 있다면 말이지만요..."
+
+
+"Would it be too much trouble to bring me back a <span style="color:red">drag</span>on's <span style="color:red">egg</span>, <Gender>?"
+
+"<span style="color:blue">용</span>의 <span style="color:blue">알</span>을 하나 가져다주시는 건 너무 큰 폐가 될까요, <성별>?"
+
+'''yes'''-He sighs. "Well, <Gender>, it did no harm to ask, I suppose."
+
+'''예'''-그가 한숨을 쉰다. "뭐, <성별>, 물어봐서 해 될 건 없었겠지요."
+
+'''no'''-"I just know you will remember Shubin, <Gender>. Thank you."
+
+'''아니오'''-"이 슈빈을 꼭 기억해 주실 줄 알아요, <성별>. 고마워요."
+
+
+'''drag,egg''' : 
+
+'''용,알''' :
+
+"Have you one with you?"
+
+"지금 하나 갖고 계세요?"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye, <Gender>."
+
+"안녕히 가세요, <성별>."
+
+
+[[Category:Ultima6Translation]]

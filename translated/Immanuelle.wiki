@@ -1,0 +1,211 @@
+[[image:t_80.jpg]]
+
+
+=='''Immanuelle'''<br><br>'''임마누엘'''==
+
+
+
+===Introduction===
+
+a sultry, dark-skinned woman dressed in riding-leathers.
+
+승마용 가죽옷을 입은, 피부가 검고 관능적인 여자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, my friend. What can I do for you?
+
+"또 왔네요, 친구. 뭘 해 드릴까요?
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello, stranger(s). What can I do for thee¢ this <Time of Day>?"
+
+"어서 와요, 낯선 분(들). 이 <시간>에 뭘 해 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Some</span> call me Immanuelle, <Gender>."
+
+"<span style="color:blue">어떤</span> 이들은 저를 임마누엘이라 부르죠, <성별>."
+
+"Others call me...<span style="color:red">some</span>thing <span style="color:red">else</span>."
+
+"또 어떤 이들은 저를... <span style="color:blue">다른</span> <span style="color:blue">무언가</span>로 부르고요."
+
+She winks at you.
+
+그녀가 당신에게 윙크한다.
+
+
+'''some,else''' : 
+
+'''어떤,무언가,언젠가,다른''' :
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"Perhaps <span style="color:red">some</span> time I will <span style="color:red">show</span> you..."
+
+"어쩌면 <span style="color:blue">언젠가</span> <span style="color:blue">보여</span> 줄지도 모르죠..."
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"I think you get the idea."
+
+"무슨 뜻인지는 알겠죠?"
+
+
+'''show''' : 
+
+'''보여''' :
+
+"Not here."
+
+"여기선 안 돼요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I raise <span style="color:red">hors</span>es here, in the stables."
+
+"여기 마구간에서 <span style="color:blue">말</span>을 길러요."
+
+"I also <span style="color:red">sell</span> <span style="color:red">hors</span>es, if you wish to buy one."
+
+"<span style="color:blue">말</span>을 <span style="color:blue">팔</span>기도 하니까, 한 마리 사고 싶으면 말해요."
+
+
+'''sell,hors''' : 
+
+'''팔,말''' :
+
+"I can hardly bear to part with any of these magnificent beasts."
+
+"이 훌륭한 녀석들은 어느 하나도 떠나보내기가 여간 힘든 게 아니에요."
+
+"But there are a few that fail to please me."
+
+"하지만 제 마음에 차지 않는 녀석도 몇 있죠."
+
+"If you wish to buy one of them, just say the word."
+
+"그런 녀석을 한 마리 사고 싶으면, 말만 해요."
+
+
+'''buy'''
+
+'''구입'''
+
+'''Not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게를 열었을 때 와요!"
+
+'''At shop''' : 
+
+'''가게에 있다면''' :
+
+'''Avatar solo, has horse''' : 
+
+'''혼자이고 이미 말이 있다면''' :
+
+"But thou already hast a <span style="color:red">hors</span>e!"
+
+"하지만 이미 <span style="color:blue">말</span>이 있잖아요!"
+
+'''Avatar in party, all have horses''' : 
+
+'''일행이 있고 모두 말이 있다면''' :
+
+"But all of you are already on <span style="color:red">hors</span>es!"
+
+"하지만 다들 벌써 <span style="color:blue">말</span>을 타고 있잖아요!"
+
+'''No horse''' : 
+
+'''말이 없다면''' :
+
+"Which of you?"
+
+"어느 분이죠?"
+
+"Aye, <Character Name>, thou hast need of a <span style="color:red">hors</span>e."
+
+"그래요, <Character Name>, 당신에겐 <span style="color:blue">말</span>이 필요하군요."
+
+'''Not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"But thou canst not afford one!"
+
+"하지만 살 돈이 없잖아요!"
+
+'''Have gold''' : 
+
+'''금화가 있다면''' :
+
+"My price is # gold pieces, no less. Interested?"
+
+"값은 금화 #냥, 그 밑으로는 안 돼요. 살래요?"
+
+'''yes'''-"Good!" <NPC Name> takes <Character Name>'s gold, and hands over the reins of a fine <span style="color:red">hors</span>e.
+
+'''예'''-"좋아요!" <NPC Name>가 <Character Name>의 금화를 받고 멋진 <span style="color:blue">말</span>의 고삐를 건넨다.
+
+'''no'''-"Perhaps <span style="color:red">some</span> other time then."
+
+'''아니오'''-"그럼 <span style="color:blue">언젠가</span> 다음 기회에요."
+
+'''Party members don't have horses''' :
+
+'''일행 중에 말이 없는 이가 있다면''' :
+
+"How about one of thy friends/thy friend?"
+
+"친구분들 중 한 분은/친구분은 어때요?"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back again soon!"
+
+"곧 또 와요!"
+
+As you leave, she blows you a kiss.
+
+당신이 떠날 때, 그녀가 손으로 입맞춤을 날려 보낸다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon, <Gender>?"
+
+"뭐라고 했죠, <성별>?"
+
+
+[[Category:Ultima6Translation]]

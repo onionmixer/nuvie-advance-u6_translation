@@ -1,0 +1,171 @@
+[[image:t_058.jpg]]
+
+=='''Nicodemus'''<br><br>'''니코데무스'''==
+
+
+
+===Introduction===
+
+a wizened old man with a ready smile.
+
+
+
+===대화===
+
+"Good <Time of Day>, Avatar. For what purpose hast thou come?"
+
+
+'''buy,reag''' : 
+
+"Which of you?"
+
+"Which of these?"
+
+<Item Name> costs # per portion."
+
+"How many dost thou want?"
+
+'''Have enough gold''' : 
+
+<NPC Name> hands <Character Name> the <Item Name>.
+
+'''Not enough space''' :
+
+"Thou cannot carry that much!"
+
+"I'll give thee #; thou dost not need the rest."
+
+'''No space''' : 
+
+"Thou cannot carry any <Item Name>!"
+
+'''Not enough gold''' :
+
+"Thou cannot afford that much!"
+
+"I'll give thee #; thou cannot have the rest."
+
+'''No gold''' : 
+
+"Thou cannot afford any <Item Name>!"
+
+
+'''lear,spel''' : 
+
+'''If no spellbook, solo''' : 
+
+"But thou hast not a spellbook!"
+
+'''If no spellbook, party''' : 
+
+"But none of you has a spellbook!"
+
+'''If have spellbook''' : 
+
+"Which of you?"
+
+"In which Circle does <Character Name> wish to study?"
+
+'''If not 1-8''' : 
+
+"As everybody knows, there are only eight circles."
+
+'''Level higher than character''' : 
+
+"I sense that <Character Name> is only ready for the # Circle."
+
+"But such matters are not my concern..."
+
+'''If no spells available''' :
+
+"I have no spells of that circle."
+
+
+"Which of these?"
+
+"That spell costs # gold. Interested?"
+
+'''no'''-"Perhaps <Character Name> is not ready for this circle."
+
+'''yes'''-<NPC Name> hands <Character Name> a piece of rune-covered parchment.
+
+'''yes, no gold'''-"<Character Name> lacks the # gold required."
+
+
+'''book''' : 
+
+"Which of you?"
+
+'''No space''' : 
+
+"But thou cannot carry a spellbook!"
+
+'''Not enough gold''' : 
+
+"But thou cannot afford a spellbook!"
+
+"A spellbook costs 45 gold pieces. Interested?"
+
+'''no'''-"Perhaps one of thy friends then."
+
+'''yes'''-
+
+
+'''staf''' : 
+
+"Yes, I make magical yew staves."
+
+"If thou knowest the Enchant spell, thou canst lock a spell within the staff for quick use!"
+
+"A yew staff costs 100 gold pieces, but it's worth twice that!"
+
+"Wouldst thou like to buy one?"
+
+'''no'''-"Perhaps some other time, then."
+
+'''yes'''-"Which of you?"
+
+'''no space'''-"But thou cannot carry a staff!"
+
+'''no gold'''-"But thou cannot afford a staff!"
+
+'''space and gold'''-The old man hands <Character Name> a yew staff.
+
+
+'''name''' : 
+
+"I am Nicodemus."
+
+
+'''job''' : 
+
+"Why, bless me, I work here!"
+
+"I sell reagents, teach spells, and craft magic staves."
+
+"I also do a little experimenting."
+
+
+'''expe''' : 
+
+"Oh, nothing a great adventurer such as yourself would be interested in."
+
+
+'''hint''' : 
+
+He gets a suspicious look in his eyes.
+
+"Don't be too nosy, girlie/sonny!"
+
+
+'''bye''' : 
+
+"Come back anytime!"
+
+
+'''other''' : 
+
+"Nope, nope, I won't talk about that!"
+
+
+[[Category:Ultima6Translation]]

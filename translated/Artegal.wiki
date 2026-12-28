@@ -1,0 +1,47 @@
+[[image:t_123.jpg]]
+
+
+=='''Artegal'''<br><br>'''아르테갈'''==
+
+
+
+===Introduction===
+
+a heavily scarred man with a look of agony on his face.
+
+고통스러운 표정을 한, 흉터투성이의 남자다.
+
+
+
+===대화===
+
+"The pain, the pain... Will it never stop?"
+
+"아파, 아파... 이 고통은 끝나지 않는 건가?"
+
+'''bye''' : 
+
+'''작별''' :
+
+"Too many... There were too many of them..."
+
+"너무 많았어... 놈들이 너무 많았어..."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"My head is pounding like a drum..."
+
+"머리가 북처럼 쿵쿵 울려..."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Oh, the pain!"
+
+"으윽, 아파!"
+
+
+[[Category:Ultima6Translation]]

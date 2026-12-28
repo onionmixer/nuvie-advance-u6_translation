@@ -1,0 +1,155 @@
+[[image:t_120.jpg]]
+
+
+==Enrik==
+
+
+
+===Introduction===
+
+a scarred man with a gap-toothed grin and large, calloused hands.
+
+
+
+===대화===
+
+'''If fighting''' : 
+
+"Don't like talking when I'm fighting!"
+
+'''Initial visit''' : 
+
+"Hello, hello."
+
+'''Subsequent visits''' : 
+
+"Right. You been here before." He studies you carefully.
+
+"What'll it be?"
+
+'''buy''' : 
+
+Hey, what's it look like, I'm a mind reader?"
+
+"Do ya want arms or armor?"
+
+
+'''armo''' : 
+
+'''If shop closed''' : 
+
+"Come by my shop when I'm open!"
+
+'''If shop open''' : 
+
+"Which of you?"
+
+"Which item?"
+
+"That <Item Name> costs # gold."
+
+"Interested, <Character Name>?"
+
+'''no'''-"Changed your mind, eh?"
+
+'''yes, but full'''-"But that'd make you o'erburdened, <Character Name>!"
+
+'''yes'''-After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+'''yes, not enough gold'''-"But you don't got enough gold, <Character Name>!"
+
+
+'''arm,arms''' : 
+
+'''If shop closed''' : 
+
+"Come by my shop when I'm open!"
+
+'''If shop open''' : 
+
+"Which of you?"
+
+"Which item?"
+
+"That <Item Name> costs # gold."
+
+"Interested, <Character Name>?"
+
+'''no'''-"Changed your mind, eh?"
+
+'''yes, but full'''-"But that'd make you o'erburdened, <Character Name>!"
+
+'''yes'''-After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+'''yes, not enough gold'''-"But you don't got enough gold, <Character Name>!"
+
+
+'''sell''' : 
+
+'''If shop closed''' : 
+
+"Come by my shop when I'm open!"
+
+'''If shop open''' : 
+
+'''Nothing interesting''' : 
+
+"Sorry, none of you's got anything I need."
+
+'''Have something interesting''' : 
+
+"Aye, <Character Name> has somethin' interestin'..."
+
+"Which of you?"
+
+"Which item?"
+
+"Will you take # gold for that <Item Name>0, <Character Name>?"
+
+'''no, no other items'''-"Mebbe some other time."
+
+'''no, have other items'''-"Mebbe somethin' else?"
+
+'''yes'''-"Done!"
+
+<NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>.
+
+
+'''job''' : 
+
+"And my mutter said I was thick."
+
+"You can buy's arms from me or sell me yer used stuff."
+
+
+'''name''' : 
+
+"Enrik. Enrik the Hammer's what I'm known as 'round here."
+
+
+'''enri''' : 
+
+"I prefers Hammer."
+
+
+'''hamm''' : 
+
+"They call me that 'cause I's got a good left."
+
+
+'''good,left''' : 
+
+"Keep it up and I'll show ya," he growls.
+
+
+'''bye''' : 
+
+"Yeah, gotta get back ta work."
+
+
+'''other''' : 
+
+He gives you a blank stare.
+
+
+[[Category:Ultima6Translation]]

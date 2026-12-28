@@ -1,0 +1,1463 @@
+{
+"page": "Ariana",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_013.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Ariana'''<br><br>'''아리아나'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a cute little girl with short hair.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "귀여운 단발머리 소녀다.<br><br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en",
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "ko_header",
+"raw": "'''첫 방문시''' :",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "dialogue",
+"raw": "\"My parents told me never to talk to strangers. What's your name?\"",
+"lang": "en",
+"speaker": null,
+"pair": 21
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"엄마가 모르는 사람과는 이야기하지 말랬어요. 이름이 뭐에요?\"",
+"lang": "ko",
+"pair_of": 19
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"Ok. Now I can talk to you!\"",
+"lang": "en",
+"speaker": null,
+"pair": 25
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"좋아요. 이제 이야기해도 되겠네요!\"",
+"lang": "ko",
+"pair_of": 23
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en",
+"pair": 29
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "ko_header",
+"raw": "'''다음 방문시''' :",
+"lang": "ko",
+"pair_of": 27
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"Oh, hello again.\"",
+"lang": "en",
+"speaker": null,
+"pair": 33
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"아, 안녕하세요.\"",
+"lang": "ko",
+"pair_of": 31
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 38
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 36
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "She curtsies gracefully. \"Ariana is my name.\"",
+"lang": "en",
+"speaker": null,
+"pair": 42
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "소녀가 우아하게 무릎을 굽혀 인사한다. \"아리아나라고 해요.\"",
+"lang": "ko",
+"pair_of": 40
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 47
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "ko_header",
+"raw": "'''직업''' :",
+"lang": "ko",
+"pair_of": 45
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"I'm learning to be a <span style=\"color:red\">bard</span>. I like to <span style=\"color:red\">play</span> the <span style=\"color:red\">harp</span>sichord best.\"",
+"lang": "en",
+"speaker": null,
+"pair": 51
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">음유시인</span>이 되려고 공부하는 중이에요. <span style=\"color:blue\">하프시코드 연주</span>를 제일 좋아하지요.\"",
+"lang": "ko",
+"pair_of": 49
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "kw_header",
+"raw": "'''bard''' : ",
+"lang": "en",
+"keywords": [
+"bard"
+],
+"pair": 56
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "ko_header",
+"raw": "'''음유시인''' :",
+"lang": "ko",
+"pair_of": 54
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"I want to be a <span style=\"color:red\">bard</span> when I grow up. They have more <span style=\"color:red\">fun</span> than anybody!\"",
+"lang": "en",
+"speaker": null,
+"pair": 60
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "dialogue",
+"raw": "\"저는 커서 <span style=\"color:blue\">음유시인</span>이 되고 싶어요. 다른 어떤 일들보다도 <span style=\"color:blue\">재미</span>가 있으니까요!\"",
+"lang": "ko",
+"pair_of": 58
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "kw_header",
+"raw": "'''comp''' : ",
+"lang": "en",
+"keywords": [
+"comp"
+],
+"pair": 65
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "ko_header",
+"raw": "'''동정''' :",
+"lang": "ko",
+"pair_of": 63
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"They taught me all about <span style=\"color:red\">comp</span>assion. They say it's very important for <span style=\"color:red\">bard</span>s.\"",
+"lang": "en",
+"speaker": null,
+"pair": 69
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "dialogue",
+"raw": "\"그분들은 제게 <span style=\"color:blue\">동정</span>에 관한 모든 것을 가르치셨어요. <span style=\"color:blue\">음유시인</span>에게는 매우 중요한 거라 하셨지요.\"",
+"lang": "ko",
+"pair_of": 67
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "kw_header",
+"raw": "'''mant''' : ",
+"lang": "en",
+"keywords": [
+"mant"
+],
+"pair": 74
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "ko_header",
+"raw": "'''만트라''' :",
+"lang": "ko",
+"pair_of": 72
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"I can't remember it now... And <span style=\"color:red\">Ken</span>neth just taught it to me last week...\"",
+"lang": "en",
+"speaker": null,
+"pair": 78
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"기억이 나질 않네요... <span style=\"color:blue\">케네스</span> 선생님께서 바로 지난 주에 가르쳐 주신 건데...\"",
+"lang": "ko",
+"pair_of": 76
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"Wait, I know! It's 'mo!'\"",
+"lang": "en",
+"speaker": null,
+"pair": 82
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"아, 생각났다! 'mo'에요!\"",
+"lang": "ko",
+"pair_of": 80
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"Or maybe it was 'om'... Or 'mu,' or 'um'... It was something like that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 86
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"아니, 'om'이었나... 아니면 'mu', 아니면 'um'... 뭐 그런 거였는데.\"",
+"lang": "ko",
+"pair_of": 84
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "kw_header",
+"raw": "'''rune''' : ",
+"lang": "en",
+"keywords": [
+"rune"
+],
+"pair": 91
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "ko_header",
+"raw": "'''룬''' :",
+"lang": "ko",
+"pair_of": 89
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "cond_header",
+"raw": "'''Already have rune''' : ",
+"lang": "en",
+"pair": 95
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "ko_header",
+"raw": "'''이미 룬을 획득했다면''' :",
+"lang": "ko",
+"pair_of": 93
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"I already gave it to you, silly. I hope you can figure out how to use it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 99
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "\"바보, 이미 당신께 드렸잖아요. 사용법을 아시길 바래요.\"",
+"lang": "ko",
+"pair_of": 97
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "cond_header",
+"raw": "'''Ariana has rune, first time''' : ",
+"lang": "en",
+"pair": 103
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "ko_header",
+"raw": "'''룬을 가진 아리아나에게, 첫번째로''' :",
+"lang": "ko",
+"pair_of": 101
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"I have the <span style=\"color:red\">Rune</span> of <span style=\"color:red\">Comp</span>assion. Isn't it pretty?\" She reaches into her pocket and takes it out to show you.",
+"lang": "en",
+"speaker": null,
+"pair": 107
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">룬</span>이에요. 참 예쁘죠?\" 소녀가 호주머니에 손을 넣어 <span style=\"color:blue\">룬</span>을 꺼내들고 당신에게 보여 준다.",
+"lang": "ko",
+"pair_of": 105
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"Do you need it for something?\"",
+"lang": "en",
+"speaker": null,
+"pair": 111
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"이게 필요하신 거에요?\"",
+"lang": "ko",
+"pair_of": 109
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "choice",
+"raw": "'''no'''-\"Ok.\"",
+"lang": "en",
+"speaker": null,
+"pair": 115
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "choice",
+"raw": "'''아니오'''-\"알았어요.\"",
+"lang": "ko",
+"pair_of": 113
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "choice",
+"raw": "'''yes'''-\"Are you on an important quest?\"",
+"lang": "en",
+"speaker": null,
+"pair": 119
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "choice",
+"raw": "'''예'''-\"중요한 탐험 중이신가요?\"",
+"lang": "ko",
+"pair_of": 117
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "choice",
+"raw": "'''no'''-\"I'd best hold onto it then. I was told to look after it carefully.\"",
+"lang": "en",
+"speaker": null,
+"pair": 123
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "choice",
+"raw": "'''아니오'''-\"그러면 제가 갖고 있을게요. 주의해서 간수하라는 말을 들어서요.\"",
+"lang": "ko",
+"pair_of": 121
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "choice",
+"raw": "'''yes'''-\"I'm not supposed to let anyone else have it. But if you truly need it...\"",
+"lang": "en",
+"speaker": null,
+"pair": 127
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "choice",
+"raw": "'''예'''-\"원래는 다른 사람에게 이걸 주면 안되거든요. 하지만 이게 정말 필요하시다면...\"",
+"lang": "ko",
+"pair_of": 125
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "dialogue",
+"raw": "\"I don't know what I should do.\"",
+"lang": "en",
+"speaker": null,
+"pair": 131
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "dialogue",
+"raw": "\"어떻게 해야 할지 모르겠네요.\"",
+"lang": "ko",
+"pair_of": 129
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "dialogue",
+"raw": "\"I know! My parents run the Blue Boar Tavern. Go ask them if you can borrow the <span style=\"color:red\">rune</span>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 135
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"그래! 부모님이 푸른 멧돼지 선술집을 운영하시는데요. 가서 <span style=\"color:blue\">룬</span>을 빌려도 될지 물어 보세요.\"",
+"lang": "ko",
+"pair_of": 133
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "dialogue",
+"raw": "\"If they say 'tis okay, I'll give it to you.\"",
+"lang": "en",
+"speaker": null,
+"pair": 139
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "dialogue",
+"raw": "\"부모님께서 허락하시면 이걸 당신께 드릴게요.\"",
+"lang": "ko",
+"pair_of": 137
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "cond_header",
+"raw": "'''Ariana has rune, subsequent times''' :",
+"lang": "en",
+"pair": 143
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "ko_header",
+"raw": "'''룬을 가진 아리아나에게, 다음 만남에서''' :",
+"lang": "ko",
+"pair_of": 141
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"Hi! Did you get permission from my parents to borrow the <span style=\"color:red\">rune</span>?\"",
+"lang": "en",
+"speaker": null,
+"pair": 147
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"안녕하세요! 우리 부모님께 <span style=\"color:blue\">룬</span>을 빌려도 좋다고 허락을 받았나요?\"",
+"lang": "ko",
+"pair_of": 145
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "choice",
+"raw": "'''yes, full'''-\"Oh, you're carrying too much right now. You'd better come back for it later.\"",
+"lang": "en",
+"speaker": null,
+"pair": 151
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "choice",
+"raw": "'''예, 소지품 여유가 없다면'''-\"이런, 지금은 짐이 너무 많으신데요. 나중에 다시 와서 받으세요.\"",
+"lang": "ko",
+"pair_of": 149
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "choice",
+"raw": "'''yes'''-\"Then here you are.\" She hands you the <span style=\"color:red\">rune</span>. \"I wish you the best of luck on your quest.\"",
+"lang": "en",
+"speaker": null,
+"pair": 155
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "choice",
+"raw": "'''예'''-\"여기 있어요.\" 소녀가 당신에게 <span style=\"color:blue\">룬</span>을 건넨다. \"탐험 내내 행운이 함께 하길 바랄게요.\"",
+"lang": "ko",
+"pair_of": 153
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "choice",
+"raw": "'''no'''-\"Well, if you get their permission later, let me know.\"",
+"lang": "en",
+"speaker": null,
+"pair": 159
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "choice",
+"raw": "'''아니오'''-\"아, 나중에 허락을 받게 되면 알려 주세요.\"",
+"lang": "ko",
+"pair_of": 157
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "kw_header",
+"raw": "'''song,musi,play,harp''' : ",
+"lang": "en",
+"keywords": [
+"song",
+"musi",
+"play",
+"harp"
+],
+"pair": 164
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "ko_header",
+"raw": "'''노래,음악,연주,하프시코드''' :",
+"lang": "ko",
+"pair_of": 162
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "dialogue",
+"raw": "\"I've been studying to be a <span style=\"color:red\">bard</span> since I was this many.\" She holds up three fingers.",
+"lang": "en",
+"speaker": null,
+"pair": 168
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"전 제 나이가 이거였을 때부터 <span style=\"color:blue\">음유시인</span> 공부를 했어요.\" 소녀는 손가락을 세 개 든다.",
+"lang": "ko",
+"pair_of": 166
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "\"I'd like to <span style=\"color:red\">play</span> something for you, but I'm not good enough yet.\"",
+"lang": "en",
+"speaker": null,
+"pair": 172
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "dialogue",
+"raw": "\"뭐라도 <span style=\"color:blue\">연주</span>해 드리고 싶지만, 아직은 그럴 실력이 못 되요.\"",
+"lang": "ko",
+"pair_of": 170
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "narration",
+"raw": "She looks away for a moment, then turns back to you, blushing slightly.",
+"lang": "en",
+"pair": 176
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "narration",
+"raw": "소녀는 잠시 먼 곳을 쳐다보다가 다소 상기된 얼굴로 당신에게 고개를 돌린다.",
+"lang": "ko",
+"pair_of": 174
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "dialogue",
+"raw": "\"Will you come back to hear my <span style=\"color:red\">musi</span>c when I am older, if you can?\"",
+"lang": "en",
+"speaker": null,
+"pair": 180
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "dialogue",
+"raw": "\"괜찮다면, 제가 좀 더 자랐을 때 제 <span style=\"color:blue\">음악</span>을 들으러 와주시겠어요?\"",
+"lang": "ko",
+"pair_of": 178
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "choice",
+"raw": "'''no'''-The little girl sniffles, seeming suddenly on the verge of tears.",
+"lang": "en",
+"speaker": null,
+"pair": 184
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "choice",
+"raw": "'''아니오'''-훌쩍거리는 소녀는 금방이라도 울음을 터뜨릴 것만 같다.",
+"lang": "ko",
+"pair_of": 182
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "dialogue",
+"raw": "\"I'm sorry,\" she says, \"I shouldn't have asked.\" She turns her back, as if ashamed to face you.",
+"lang": "en",
+"speaker": null,
+"pair": 188
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "dialogue",
+"raw": "\"미안해요. 부탁하지 말았어야 했는데.\" 소녀는 당신을 쳐다보기 부끄러운 듯 등을 돌린다.",
+"lang": "ko",
+"pair_of": 186
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "choice",
+"raw": "'''yes'''-The little girl's face breaks out into a smile bright enough to light up the whole room.",
+"lang": "en",
+"speaker": null,
+"pair": 192
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "choice",
+"raw": "'''예'''-소녀의 환한 미소로 인해 방 전체가 밝아진다.",
+"lang": "ko",
+"pair_of": 190
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "dialogue",
+"raw": "\"Really? I would like that very much.\"",
+"lang": "en",
+"speaker": null,
+"pair": 196
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "dialogue",
+"raw": "\"정말요? 그래 주시면 정말 좋겠어요.\"",
+"lang": "ko",
+"pair_of": 194
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "kw_header",
+"raw": "'''fun''' : ",
+"lang": "en",
+"keywords": [
+"fun"
+],
+"pair": 201
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "ko_header",
+"raw": "'''재미''' :",
+"lang": "ko",
+"pair_of": 199
+},
+{
+"n": 202,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 203,
+"kind": "dialogue",
+"raw": "\"Oh yes, lots of it!\"",
+"lang": "en",
+"speaker": null,
+"pair": 205
+},
+{
+"n": 204,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 205,
+"kind": "dialogue",
+"raw": "\"아, 그래요. 재미가 넘치죠!\"",
+"lang": "ko",
+"pair_of": 203
+},
+{
+"n": 206,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "kw_header",
+"raw": "'''ken''' : ",
+"lang": "en",
+"keywords": [
+"ken"
+],
+"pair": 210
+},
+{
+"n": 209,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 210,
+"kind": "ko_header",
+"raw": "'''케네스''' :",
+"lang": "ko",
+"pair_of": 208
+},
+{
+"n": 211,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 212,
+"kind": "dialogue",
+"raw": "\"He's my teacher.\"",
+"lang": "en",
+"speaker": null,
+"pair": 214
+},
+{
+"n": 213,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 214,
+"kind": "dialogue",
+"raw": "\"제 선생님이세요.\"",
+"lang": "ko",
+"pair_of": 212
+},
+{
+"n": 215,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 216,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 217,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 219
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 217
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "dialogue",
+"raw": "\"See you later.\"",
+"lang": "en",
+"speaker": null,
+"pair": 223
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "dialogue",
+"raw": "\"또 봐요.\"",
+"lang": "ko",
+"pair_of": 221
+},
+{
+"n": 224,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 228
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 226
+},
+{
+"n": 229,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 230,
+"kind": "dialogue",
+"raw": "\"What do you mean?\"",
+"lang": "en",
+"speaker": null,
+"pair": 232
+},
+{
+"n": 231,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 232,
+"kind": "dialogue",
+"raw": "\"그게 뭐에요?\"<br><br>",
+"lang": "ko",
+"pair_of": 230
+},
+{
+"n": 233,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

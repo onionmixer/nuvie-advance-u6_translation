@@ -1,0 +1,209 @@
+[[image:t_029.jpg]]
+
+
+=='''Lynn'''<br><br>'''린'''==
+
+
+
+===Introduction===
+
+a tall, willowy woman with long blond hair.
+
+긴 금발 머리의, 키가 크고 버들가지처럼 호리호리한 여인이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Well, hello again, Avatar!"
+
+"어머, 또 오셨네요, 아바타님!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"How can I help thee this fine <Time of Day>?"
+
+"이 좋은 <시간>에 무엇을 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Lynn."
+
+"린이에요."
+
+"Thou needn't tell me thy name, <Avatar Name>. The Avatar is famous throughout the land!"
+
+"성함은 말씀 안 하셔도 돼요, <이름>. 아바타님은 온 나라에 이름난 분이신걸요!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am a fletcher."
+
+"화살 장인이에요."
+
+"I make <span style="color:red">arro</span>ws and <span style="color:red">bolt</span>s for the armies of Lord British himself!"
+
+"다름 아닌 로드 브리티시의 군대에 들어갈 <span style="color:blue">화살</span>과 <span style="color:blue">볼트</span>를 만든답니다!"
+
+
+'''buy,arro,bolt''' : 
+
+'''구입,화살,볼트''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 문을 열었을 때 와 주세요!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이신가요?"
+
+1) <span style="color:red">Arro</span>ws
+
+1) <span style="color:blue">화살</span>
+
+2) Crossbow <span style="color:red">Bolt</span>s
+
+2) 십자궁 <span style="color:blue">볼트</span>
+
+"Which item?"
+
+"어느 물건으로 하시겠어요?"
+
+'''No character/item selected''' : 
+
+'''인물/물건을 선택하지 않았다면''' :
+
+"Beg pardon, <Gender>?"
+
+"뭐라고 하셨나요, <성별>?"
+
+'''Item selected''' : 
+
+'''물건을 선택했다면''' :
+
+"I <span style="color:red">sell</span> <Item Name>s only by the dozen."
+
+"<Item Name>는 열두 개 묶음으로만 <span style="color:blue">판매</span>해요."
+
+"How many dozens?"
+
+"몇 묶음 드릴까요?"
+
+'''Partially full''' : 
+
+'''소지품 여유가 일부만 있다면''' :
+
+"Thou canst not carry that many!"
+
+"그렇게 많이는 못 드세요!"
+
+"I will <span style="color:red">sell</span> thee just # dozen <Item Name>s."
+
+"<Item Name>는 #묶음만 <span style="color:blue">판매</span>할게요."
+
+'''Completely full''' : 
+
+'''소지품 여유가 전혀 없다면''' :
+
+"But thou canst not carry any <Item Name>s!"
+
+"하지만 <Item Name>를 하나도 못 드시는걸요!"
+
+'''Partial gold''' : 
+
+'''금화가 일부만 있다면''' :
+
+"Thou hast not enough gold for that many!"
+
+"그만큼 사시기엔 금화가 모자라요!"
+
+"I will <span style="color:red">sell</span> thee just # dozen <Item Name>s."
+
+"<Item Name>는 #묶음만 <span style="color:blue">판매</span>할게요."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"But thou canst not afford any <Item Name>s!"
+
+"하지만 <Item Name>를 살 금화가 전혀 없으신걸요!"
+
+'''Enough gold/space''' : 
+
+'''금화와 소지품 여유가 충분하다면''' :
+
+Lynn takes <Character Name>'s money and hands over the <Item Name>s.
+
+린이 <Character Name>의 돈을 받고 <Item Name>를 건넨다.
+
+"I appreciate thy business."
+
+"이용해 주셔서 고마워요."
+
+"Is there aught else thou wouldst <span style="color:red">buy</span>?"
+
+"더 <span style="color:blue">구입</span>하실 것이 있나요?"
+
+'''no, no purchase'''-"Perhaps some other time."
+
+'''아니오, 구입하지 않았다면'''-"그럼 다음 기회에요."
+
+'''no, made purchase'''-"Enjoy thy <Item Name>s."
+
+'''아니오, 구입했다면'''-"<Item Name> 잘 쓰세요."
+
+
+'''sell''' : 
+
+'''판매''' :
+
+"I have all I need, and have no reason to purchase anything more."
+
+"필요한 건 다 갖추고 있어서, 더 사들일 까닭이 없어요."
+
+"But I appreciate thy offer."
+
+"그래도 말씀은 고마워요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell! I hope I've aided thy quest!"
+
+"안녕히 가세요! 제가 탐험에 보탬이 되었으면 좋겠네요!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon?"
+
+"뭐라고 하셨나요?"
+
+
+[[Category:Ultima6Translation]]

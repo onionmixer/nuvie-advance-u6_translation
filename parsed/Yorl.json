@@ -1,0 +1,2040 @@
+{
+"page": "Yorl",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_86.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Yorl=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a huge, imposing man adorned in a leather apron.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Good <Time of Day>, friend.\" He extends a huge hand which resembles a slab of meat.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Ah!\" He rumbles up to you with a large, bloody hook.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "narration",
+"raw": "You feel like bolting, but then he drops it in a pocket on his apron and extends a bloody hand.",
+"lang": "en"
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "narration",
+"raw": "He smells strongly of fish.",
+"lang": "en"
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"What do ya need?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Yorl. A short name, but a strong one!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "kw_header",
+"raw": "'''yorl,stro''' : ",
+"lang": "en",
+"keywords": [
+"yorl",
+"stro"
+]
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"My father was a coastal raider.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"But don't let that out.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "narration",
+"raw": "He lets out a holler and laughs loudly.",
+"lang": "en"
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "kw_header",
+"raw": "'''coas,raid''' : ",
+"lang": "en",
+"keywords": [
+"coas",
+"raid"
+]
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "narration",
+"raw": "He suddenly stops laughing and looks at you, his eyes angry and wide.",
+"lang": "en"
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"Who told you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "narration",
+"raw": "With that he throws his head back and laughs again.",
+"lang": "en"
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "kw_header",
+"raw": "'''fath''' : ",
+"lang": "en",
+"keywords": [
+"fath"
+]
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"Yes, I had one.\" He hollers again, this time slapping you on the back.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"I'm a fisherman.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"'Tisn't quite as exciting as some jobs, but it keeps me near the sea.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''sea''' : ",
+"lang": "en",
+"keywords": [
+"sea"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"Oh, aye, love the sea I do.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"Even if the fishing's been poor of late.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "kw_header",
+"raw": "'''fish,buy,sell''' : ",
+"lang": "en",
+"keywords": [
+"fish",
+"buy",
+"sell"
+]
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"Fish come, fish go. Right now, the fish have gone.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "dialogue",
+"raw": "\"But they'll come back!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"And when they do, I'll be waitin' for 'em with my nets!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "kw_header",
+"raw": "'''net''' : ",
+"lang": "en",
+"keywords": [
+"net"
+]
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"Aye, you haveta use nets to do serious fishing.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"A pole'll never catch you enough to sell.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "kw_header",
+"raw": "'''pole''' : ",
+"lang": "en",
+"keywords": [
+"pole"
+]
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Never use 'em myself. I stick to nets--faster and easier.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"Man's gotta make a living!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "kw_header",
+"raw": "'''ghos''' : ",
+"lang": "en",
+"keywords": [
+"ghos"
+]
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"That's a tale they tell in town. I've seen no spirits. Except at old Stivius'.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "kw_header",
+"raw": "'''tale''' : ",
+"lang": "en",
+"keywords": [
+"tale"
+]
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"You know, 'bout Marn's pa haunting the vineyard.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "narration",
+"raw": "He leans closer wiping his hands on his apron.",
+"lang": "en"
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"I think Stivius has been drinkin' his profits.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "kw_header",
+"raw": "'''amul,lock''' : ",
+"lang": "en",
+"keywords": [
+"amul",
+"lock"
+]
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "dialogue",
+"raw": "\"I took it from Quenton's dead body to give to Marney for safe keeping.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "kw_header",
+"raw": "'''marn''' : ",
+"lang": "en",
+"keywords": [
+"marn"
+]
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"She's the loveliest thing ever seen in these parts.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "dialogue",
+"raw": "\"I'm her father now. And if any man should want her hand, he'd better be able to take me square!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "narration",
+"raw": "He gives you a huge grin and flexes a massive bicep.",
+"lang": "en"
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "kw_header",
+"raw": "'''vine''' : ",
+"lang": "en",
+"keywords": [
+"vine"
+]
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "dialogue",
+"raw": "\"They say that Quen's ghost haunts that area of town.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"I can't imagine why. The sea was his lifeblood.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "kw_header",
+"raw": "'''stiv''' : ",
+"lang": "en",
+"keywords": [
+"stiv"
+]
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "narration",
+"raw": "He removes a large hook from his pocket and begins to clean it as he talks.",
+"lang": "en"
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"He's a strange little guy. They say he's the only one who saw Quen murdered.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "dialogue",
+"raw": "\"I wish we'd had a better witness.\" He flips the hook over and over examining it.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "dialogue",
+"raw": "\"Still, those Gargoyles would frighten any man.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "\"'Specially one as small as him.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "kw_header",
+"raw": "'''quen''' : ",
+"lang": "en",
+"keywords": [
+"quen"
+]
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "narration",
+"raw": "He pauses for a moment and looks distantly past your shoulder.",
+"lang": "en"
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "dialogue",
+"raw": "\"He and I were mates. I can still remember the moment they told me he was dead.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "dialogue",
+"raw": "He swallows hard and his eyes become glassy. \"I miss old Quen.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "kw_header",
+"raw": "'''they''' : ",
+"lang": "en",
+"keywords": [
+"they"
+]
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "dialogue",
+"raw": "\"Gideon and Stivius.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "dialogue",
+"raw": "\"They came to my house before dawn and told me that Quen had been killed by gargoyles.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "kw_header",
+"raw": "'''gide''' : ",
+"lang": "en",
+"keywords": [
+"gide"
+]
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "dialogue",
+"raw": "\"He owns the Haunting Inn. He's good people, though his wife is a bit of a nag.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "kw_header",
+"raw": "'''wife''' : ",
+"lang": "en",
+"keywords": [
+"wife"
+]
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"She always complains that my house is an eyesore.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "dialogue",
+"raw": "\"I tell you if she comes around here, I'll show her what an eyesore really is!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "narration",
+"raw": "He slaps you on the back and laughs.",
+"lang": "en"
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "kw_header",
+"raw": "'''eye,sore''' : ",
+"lang": "en",
+"keywords": [
+"eye",
+"sore"
+]
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "dialogue",
+"raw": "\"This is a fishhouse. It's meant to be an eyesore.\" He laughs again.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "kw_header",
+"raw": "'''garg''' : ",
+"lang": "en",
+"keywords": [
+"garg"
+]
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "dialogue",
+"raw": "\"I never seen a one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"I seen alot o' things out at sea, serpents as big as the biggest four-master.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "dialogue",
+"raw": "\"But 'nary a single gargoyle.\" He looks out towards the sea.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "kw_header",
+"raw": "'''four,mast''' : ",
+"lang": "en",
+"keywords": [
+"four",
+"mast"
+]
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "dialogue",
+"raw": "\"One o' the tall ships. My father used to pilot one o' the biggest in Lord British's fleet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "dialogue",
+"raw": "\"The Merideth Ann. She was a sight to behold, she was.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 195,
+"kind": "cond_header",
+"raw": "'''Meri,Ann''' : ",
+"lang": "en"
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "dialogue",
+"raw": "\"She'd seen many a battle with pirates. Then she went to her grave in a storm.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "dialogue",
+"raw": "\"Took nearly two hundred men with her.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "kw_header",
+"raw": "'''grav,stor''' : ",
+"lang": "en",
+"keywords": [
+"grav",
+"stor"
+]
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "dialogue",
+"raw": "\"Came up all of a sudden. I say it was Mondain's doing.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "narration",
+"raw": "He pulls the pipe from his mouth and tamps the tobacco with his stout thumb.",
+"lang": "en"
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "dialogue",
+"raw": "\"Anyhow, that's when I lost my father.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 209,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "kw_header",
+"raw": "'''mond''' : ",
+"lang": "en",
+"keywords": [
+"mond"
+]
+},
+{
+"n": 212,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 213,
+"kind": "narration",
+"raw": "He stops trying to relight his pipe and looks at you.",
+"lang": "en"
+},
+{
+"n": 214,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 215,
+"kind": "dialogue",
+"raw": "\"Where have you been scuttled? That's too long a story for this <Time of Day>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 216,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "kw_header",
+"raw": "'''scut''' : ",
+"lang": "en",
+"keywords": [
+"scut"
+]
+},
+{
+"n": 219,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 220,
+"kind": "dialogue",
+"raw": "\"Never mind.\" He sticks his hands in his apron.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 221,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "kw_header",
+"raw": "'''serp''' : ",
+"lang": "en",
+"keywords": [
+"serp"
+]
+},
+{
+"n": 224,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 225,
+"kind": "narration",
+"raw": "He turns his head back towards you, purses his lips, then speaks.",
+"lang": "en"
+},
+{
+"n": 226,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 227,
+"kind": "dialogue",
+"raw": "\"It was a calm night, it was.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 228,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 229,
+"kind": "dialogue",
+"raw": "\"Quen and I had 'cided to go out on that glassy sea for a fish.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 230,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 231,
+"kind": "dialogue",
+"raw": "\"Not just any fish, mind ya, a light-horn.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 232,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 233,
+"kind": "narration",
+"raw": "He pulls a pipe out of his apron.",
+"lang": "en"
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 236,
+"kind": "kw_header",
+"raw": "'''ligh,horn''' : ",
+"lang": "en",
+"keywords": [
+"ligh",
+"horn"
+]
+},
+{
+"n": 237,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 238,
+"kind": "dialogue",
+"raw": "\"When we were boys, Quen's father often talked about such a fish.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 239,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 240,
+"kind": "dialogue",
+"raw": "\"Said if a body could catch one, good fortune would be his.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 241,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 242,
+"kind": "narration",
+"raw": "He brings the pipe to his lips and lights it.",
+"lang": "en"
+},
+{
+"n": 243,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 244,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 245,
+"kind": "kw_header",
+"raw": "'''catc,good,fort''' : ",
+"lang": "en",
+"keywords": [
+"catc",
+"good",
+"fort"
+]
+},
+{
+"n": 246,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 247,
+"kind": "dialogue",
+"raw": "\"Yes, good fortune.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 248,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 249,
+"kind": "dialogue",
+"raw": "\"He said the fish had a glowing horn on it's snout.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 250,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 251,
+"kind": "dialogue",
+"raw": "\"It only comes close to the surface when the sea is like glass.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 252,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 253,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 254,
+"kind": "kw_header",
+"raw": "'''surf,glas''' : ",
+"lang": "en",
+"keywords": [
+"surf",
+"glas"
+]
+},
+{
+"n": 255,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 256,
+"kind": "dialogue",
+"raw": "\"You see, the fish thought the surface was a mirror and it came up to admire its horn.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 257,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 258,
+"kind": "narration",
+"raw": "He chuckles to himself, teeth clenched around the pipe.",
+"lang": "en"
+},
+{
+"n": 259,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 260,
+"kind": "dialogue",
+"raw": "\"Anyway, Quen and I 'cided we'd catch us one in our skiff.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 261,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 262,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 263,
+"kind": "kw_header",
+"raw": "'''skif''' : ",
+"lang": "en",
+"keywords": [
+"skif"
+]
+},
+{
+"n": 264,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 265,
+"kind": "narration",
+"raw": "He pulls the pipe from his mouth and blows some smoke rings.",
+"lang": "en"
+},
+{
+"n": 266,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 267,
+"kind": "dialogue",
+"raw": "\"Well, even though the skiff was small, we figured that we'd spear the beast and drag it back to port.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 268,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 269,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 270,
+"kind": "kw_header",
+"raw": "'''drag,port,spea''' : ",
+"lang": "en",
+"keywords": [
+"drag",
+"port",
+"spea"
+]
+},
+{
+"n": 271,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 272,
+"kind": "dialogue",
+"raw": "\"I know it sounds crazy now, but you have to remember, we were only boys.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 273,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 274,
+"kind": "dialogue",
+"raw": "\"Anyway, we rowed out past Ivers Rounding and sat in our skiff waiting to see one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 275,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 276,
+"kind": "narration",
+"raw": "He looks out to sea again and chuckles.",
+"lang": "en"
+},
+{
+"n": 277,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 278,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 279,
+"kind": "kw_header",
+"raw": "'''iver,roun''' : ",
+"lang": "en",
+"keywords": [
+"iver",
+"roun"
+]
+},
+{
+"n": 280,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 281,
+"kind": "dialogue",
+"raw": "\"You know, past where the alchemist lives.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 282,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 283,
+"kind": "dialogue",
+"raw": "\"Anyway, we sat there for hours with 'nary a sign of life...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 284,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 285,
+"kind": "dialogue",
+"raw": "\"Then, suddenly, in the distance we could see a tall neck rising out of the water and heading towards us.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 286,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 287,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 288,
+"kind": "kw_header",
+"raw": "'''alch,hora''' : ",
+"lang": "en",
+"keywords": [
+"alch",
+"hora"
+]
+},
+{
+"n": 289,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 290,
+"kind": "dialogue",
+"raw": "\"Old Horance? He's a crazy old coot who lives on the isle.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 291,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 292,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 293,
+"kind": "kw_header",
+"raw": "'''tall,neck''' : ",
+"lang": "en",
+"keywords": [
+"tall",
+"neck"
+]
+},
+{
+"n": 294,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 295,
+"kind": "dialogue",
+"raw": "\"As it came closer, a huge wave preceded it and we could make out a giant mouth.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 296,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 297,
+"kind": "narration",
+"raw": "He takes his pipe from his mouth and gestures at you.",
+"lang": "en"
+},
+{
+"n": 298,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 299,
+"kind": "dialogue",
+"raw": "\"I tell you, you've never seen two boys make a skiff travel so fast in all your life.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 300,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 301,
+"kind": "narration",
+"raw": "He laughs out loud, this time bending over to support himself.",
+"lang": "en"
+},
+{
+"n": 302,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 303,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 304,
+"kind": "kw_header",
+"raw": "'''tren,bell''' : ",
+"lang": "en",
+"keywords": [
+"tren",
+"bell"
+]
+},
+{
+"n": 305,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 306,
+"kind": "dialogue",
+"raw": "\"He's a stuffy one. Never likes to come down here, says it smells.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 307,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 308,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 309,
+"kind": "kw_header",
+"raw": "'''deza''' : ",
+"lang": "en",
+"keywords": [
+"deza"
+]
+},
+{
+"n": 310,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 311,
+"kind": "dialogue",
+"raw": "\"She's a heavily rigged one, she is.\" He winks at you and laughs.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 312,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 313,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 314,
+"kind": "kw_header",
+"raw": "'''mich''' : ",
+"lang": "en",
+"keywords": [
+"mich"
+]
+},
+{
+"n": 315,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 316,
+"kind": "dialogue",
+"raw": "\"I don't much care for that one. He used to be one of Mondain's henchmen.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 317,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 318,
+"kind": "dialogue",
+"raw": "\"I'd plot a course 'round him if I were you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 319,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 320,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 321,
+"kind": "kw_header",
+"raw": "'''lord,brit''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit"
+]
+},
+{
+"n": 322,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 323,
+"kind": "dialogue",
+"raw": "\"My father used to sail in one of his fleets. A brave and mighty ruler he is.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 324,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 325,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 326,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 327,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 328,
+"kind": "dialogue",
+"raw": "He slaps a hand on your back \"Good fortune, and may the wind be at your back.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 329,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 330,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 331,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 332,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 333,
+"kind": "dialogue",
+"raw": "\"That doesn't concern me. Ask another.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 334,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 335,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 336,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

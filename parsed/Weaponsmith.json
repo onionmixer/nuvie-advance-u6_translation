@@ -1,0 +1,1516 @@
+{
+"page": "Weaponsmith",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_174.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Weaponsmith=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a young, nervous-looking gargoyle.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Learned Gargish, not submitted''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"The False Prophet!\" the gargoyle screams. \"Guards! Guards!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''Not learned Gargish, not submitted''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"An-bal-sil-fer!\" the gargoyle screams. \"Agra-lem! Agra-Lem!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "narration",
+"raw": "Suddenly realizing that he is holding a weapon, the gargoyle attacks!",
+"lang": "en"
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "cond_header",
+"raw": "'''Learned Gargish, submitted''' : ",
+"lang": "en"
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "dialogue",
+"raw": "\"To ask how I can help you, noble one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "dialogue",
+"raw": "\"The False Prophet!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"To thank you for your upcoming sacrifice.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"To greatly respect your nobility and courage.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "kw_header",
+"raw": "'''buy,sell''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"sell"
+]
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"To not understand what that means.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"To create these items for the use of all.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "kw_header",
+"raw": "'''all''' : ",
+"lang": "en",
+"keywords": [
+"all"
+]
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"To give these wares to any gargoyle who has need of them.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"To invite you to look around at my wares as well.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"To ask if any of them interest you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "kw_header",
+"raw": "'''ware''' : ",
+"lang": "en",
+"keywords": [
+"ware"
+]
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"To have but a few items available.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"To be far less adept than my former master.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "kw_header",
+"raw": "'''boom''' : ",
+"lang": "en",
+"keywords": [
+"boom"
+]
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "cond_header",
+"raw": "'''If already given boomerang''' : ",
+"lang": "en"
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"To wish I had more boomerangs, that I might give you another.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "cond_header",
+"raw": "'''If not at shop''' : ",
+"lang": "en"
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"To ask you to see me at my shop!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "cond_header",
+"raw": "'''If at shop, not have boomerang''' : ",
+"lang": "en"
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"Ah, to see you admire these boomerangs, the work of my master.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"To regret being unable to create boomerangs myself.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"To have only a few left in stock, but to offer you one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "narration",
+"raw": "Do you accept the gift?",
+"lang": "en"
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "choice",
+"raw": "'''yes, but already given boomerang'''-The gargoyle nods. \"Yes, to see that you already have enough weapons.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "choice",
+"raw": "'''yes, if Shamino in party'''-As you take the boomerang, Shamino speaks.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"Aye, 'tis a most interesting weapon, <Name>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "\"Perhaps when our quest is through I can study its use.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "cond_header",
+"raw": "'''yes, if Shamino not in party''' : ",
+"lang": "en"
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "narration",
+"raw": "The gargoyle hands you a boomerang.",
+"lang": "en"
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "choice",
+"raw": "'''no'''-The gargoyle speaks. \"To ask if anything else interests you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "kw_header",
+"raw": "'''zu,ylem''' : ",
+"lang": "en",
+"keywords": [
+"zu",
+"ylem"
+]
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "cond_header",
+"raw": "'''If already give zu ylem dust''' : ",
+"lang": "en"
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"To regret that I have such a small supply of zu ylem dust.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "cond_header",
+"raw": "'''If not at shop''' : ",
+"lang": "en"
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"To ask that you see me at my shop!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "cond_header",
+"raw": "'''If never given dust''' : ",
+"lang": "en"
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"Yes, to be a very interesting weapon.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"To knock out even a large animal with just a single pouch of this powder!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "dialogue",
+"raw": "\"To be used most often by hunters, to avoid harming the meat.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"Unfortunately, to make this powder from plants that can no longer be found.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "dialogue",
+"raw": "\"Here, to offer you one.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "narration",
+"raw": "Do you accept the gift?",
+"lang": "en"
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "choice",
+"raw": "'''yes'''-He hands you a small pouch. \"To hope you find it useful.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "choice",
+"raw": "'''no'''-The gargoyle nods. \"To understand your reluctance.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "dialogue",
+"raw": "\"To know the dangers of zu ylem dust to the untrained user.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "kw_header",
+"raw": "'''good''' : ",
+"lang": "en",
+"keywords": [
+"good"
+]
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"To consider him a discredit to the race!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"Most of all, to consider him a dishonor to my late master!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "kw_header",
+"raw": "'''dish''' : ",
+"lang": "en",
+"keywords": [
+"dish"
+]
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "dialogue",
+"raw": "To cheapen all our loss, all our grief, by his self-pity.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "\"To have lost my master, like a father to me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"Yet to maintain control, to maintain diligence.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"Most of all to maintain passion for life.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"To feel that the goodscrafter dishonors us all by abandoning our principles.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "dialogue",
+"raw": "\"To feel that the goodscrafter needs a trip to the catacombs.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "kw_header",
+"raw": "'''cata''' : ",
+"lang": "en",
+"keywords": [
+"cata"
+]
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "\"Yes, to have visited them myself once, long ago.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "dialogue",
+"raw": "\"To find there shrines to our three principles: control, passion and diligence.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"To speak with these shrines and meditate, to receive new insight.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"To not remember where the catacombs are.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "dialogue",
+"raw": "\"To be sent there by the Temple of Singularity.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "kw_header",
+"raw": "'''temp,sing''' : ",
+"lang": "en",
+"keywords": [
+"temp",
+"sing"
+]
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"To find that to the north, in the mountains.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "dialogue",
+"raw": "\"To advise you to find some way to fly if you wish to get there, though!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "kw_header",
+"raw": "'''fly''' : ",
+"lang": "en",
+"keywords": [
+"fly"
+]
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"To be unable to reach the Temple on foot; to be forced to fly over the mountains.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "kw_header",
+"raw": "'''snak,veno,silv''' : ",
+"lang": "en",
+"keywords": [
+"snak",
+"veno",
+"silv"
+]
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "dialogue",
+"raw": "\"To be a powerful but dangerous drug!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "dialogue",
+"raw": "\"To turn gargoyle warriors into unstoppable fighters!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"But to always be fatal after the battle ends.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "dialogue",
+"raw": "\"To be created by the snake charmer, who lives to the southwest.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "kw_header",
+"raw": "'''char''' : ",
+"lang": "en",
+"keywords": [
+"char"
+]
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "dialogue",
+"raw": "\"Yes, to suggest you visit him if you are interested.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "dialogue",
+"raw": "\"To find the snake-summoning horn a most impressive sight!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 195,
+"kind": "kw_header",
+"raw": "'''plan''' : ",
+"lang": "en",
+"keywords": [
+"plan"
+]
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "dialogue",
+"raw": "\"To create the zu ylem dust from plants that can no longer be found.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "dialogue",
+"raw": "\"But to know of far worse effects of the disasters.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "kw_header",
+"raw": "'''armo,helm,belt''' : ",
+"lang": "en",
+"keywords": [
+"armo",
+"helm",
+"belt"
+]
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "dialogue",
+"raw": "\"To see little of interest in that item.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 207,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 208,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 209,
+"kind": "dialogue",
+"raw": "\"May your long work and strength lead to success!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 212,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 213,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 214,
+"kind": "dialogue",
+"raw": "\"To be but a simple weaponsmith, False Prophet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 215,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 216,
+"kind": "dialogue",
+"raw": "\"To lack a name, as is appropriate for my station.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "kw_header",
+"raw": "'''disa''' : ",
+"lang": "en",
+"keywords": [
+"disa"
+]
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "dialogue",
+"raw": "\"Yes, surely to know of the disasters?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "dialogue",
+"raw": "\"To have only barely survived the earthquakes after the Codex disappeared.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 224,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "kw_header",
+"raw": "'''job,weap,mast,work''' : ",
+"lang": "en",
+"keywords": [
+"job",
+"weap",
+"mast",
+"work"
+]
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "dialogue",
+"raw": "\"To be the master weaponsmith now, although to have but recently been a simple apprentice.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 229,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 230,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 231,
+"kind": "kw_header",
+"raw": "'''appr''' : ",
+"lang": "en",
+"keywords": [
+"appr"
+]
+},
+{
+"n": 232,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 233,
+"kind": "dialogue",
+"raw": "\"To greatly regret the loss of my master, killed during the disasters.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "dialogue",
+"raw": "\"But to carry on in the face of adversity.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 236,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 237,
+"kind": "dialogue",
+"raw": "\"And certainly not to lose all passion for life, like the worthless goodscrafter!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 238,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 239,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 240,
+"kind": "kw_header",
+"raw": "'''join''' : ",
+"lang": "en",
+"keywords": [
+"join"
+]
+},
+{
+"n": 241,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 242,
+"kind": "dialogue",
+"raw": "\"To wish I could leave on adventures...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 243,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 244,
+"kind": "dialogue",
+"raw": "\"But to be dedicated to my important work.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 245,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 246,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 247,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 248,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 249,
+"kind": "dialogue",
+"raw": "\"To know nothing of <Last Input>, being but a simple weaponsmith.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 250,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 251,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 252,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

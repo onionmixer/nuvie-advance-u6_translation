@@ -1,0 +1,205 @@
+[[image:t_048.jpg]]
+
+
+=='''Lyssandra'''<br><br>'''리산드라'''==
+
+
+
+===Introduction===
+
+a girl of perhaps twelve years.
+
+열두 살쯤 되어 보이는 소녀다.
+
+
+
+===대화===
+
+She is agile, and balances trays of <span style="color:red">mug</span>s deftly on each hand.
+
+몸놀림이 날래서, 양손에 <span style="color:blue">잔</span>이 가득한 쟁반을 하나씩 능숙하게 받쳐 들고 있다.
+
+It is a wonder how she can duck the hurled debris and avoid the flying fists.
+
+날아드는 잡동사니를 숙여 피하고 휘두르는 주먹을 비켜 가는 모습이 그저 신기할 따름이다.
+
+She is quick, and never spills a drop of ale.
+
+동작이 빨라서, 맥주 한 방울도 흘리는 법이 없다.
+
+"Hallo, <Gender>. Welcome to the '<span style="color:red">Swor</span>d and <span style="color:red">Keg</span>.'"
+
+"안녕하세요, <성별>. '<span style="color:blue">검</span>과 <span style="color:blue">술통</span>'에 잘 오셨어요."
+
+
+'''swor,keg,drin,orde''' : 
+
+'''검,술통,술,주문''' :
+
+"Sometimes 'tis rough here but I doesn't mind."
+
+"가끔은 여기가 험해지기도 하지만 전 괜찮아요."
+
+"Some day I'll be a <span style="color:red">figh</span>ter, ye know."
+
+"두고 보세요, 전 언젠가 <span style="color:blue">전사</span>가 될 거니까요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"It's Lyssandra, but ye can call me Andy."
+
+"리산드라예요. 그치만 앤디라고 부르셔도 돼요."
+
+
+'''Andy''' : 
+
+'''앤디''' :
+
+"I know 'tis a boy's name, but I like it all the same."
+
+"남자애 이름인 건 알지만, 그래도 전 마음에 들어요."
+
+
+'''job,mug''' : 
+
+'''직업,잔''' :
+
+"I take <span style="color:red">orde</span>rs for <span style="color:red">drin</span>ks, <Gender>."
+
+"<span style="color:blue">술</span> <span style="color:blue">주문</span>을 받아요, <성별>."
+
+
+'''figh,braw''' : 
+
+'''싸움,전사''' :
+
+"The <span style="color:red">figh</span>ting here usually begins over--"
+
+"여기서 <span style="color:blue">싸움</span>은 보통 그것 때문에 시작돼요--"
+
+Her voice drops to a whisper, "--the <span style="color:red">rat</span>!"
+
+소녀가 목소리를 낮춰 속삭인다. "--그 <span style="color:blue">쥐</span>요!"
+
+"Around sunset things get really rowdy here!"
+
+"해 질 무렵이면 여긴 정말 난장판이 돼요!"
+
+
+'''rat,mous''' : 
+
+'''쥐,생쥐''' :
+
+"Shhh!" She glances about to see if you have been overheard.
+
+"쉬잇!" 소녀는 당신의 말을 누가 엿듣지 않았는지 주위를 살핀다.
+
+"See yon hole in the north wall?"
+
+"저기 북쪽 벽에 구멍 보이죠?"
+
+"Look carefully at where floor and wall meet."
+
+"바닥이랑 벽이 만나는 데를 잘 보세요."
+
+"That's where it took the <span style="color:red">rune</span>!"
+
+"저기로 그놈이 <span style="color:blue">룬</span>을 가지고 들어갔어요!"
+
+"They tried all manner of tricks to get it out but they all failed."
+
+"다들 그걸 꺼내려고 온갖 꾀를 다 써 봤지만 전부 실패했어요."
+
+"I had an <span style="color:red">idea</span>, but nobody <span style="color:red">list</span>ened to me."
+
+"저한테 <span style="color:blue">생각</span>이 하나 있었는데, 아무도 제 말을 <span style="color:blue">들</span>어 주지 않았어요."
+
+
+'''idea,list''' : 
+
+'''생각,들''' :
+
+"Do ye know of the talking <span style="color:red">mous</span>e? Lord British's friend?"
+
+"말하는 <span style="color:blue">생쥐</span> 아세요? 로드 브리티시의 친구 말이에요."
+
+'''no'''-"Well, ye would think it was a dumb <span style="color:red">idea</span> anyways..."
+
+'''아니오'''-"뭐, 어차피 바보 같은 <span style="color:blue">생각</span>이라고 하실 거예요..."
+
+'''yes'''-"A <span style="color:red">mous</span>e could get the <span style="color:red">rune</span>, of that I'm sure!"
+
+'''예'''-"<span style="color:blue">생쥐</span>라면 <span style="color:blue">룬</span>을 꺼내 올 수 있어요, 그건 틀림없어요!"
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"I know <span style="color:red">how</span> to get it from the <span style="color:red">you</span>-know-<span style="color:red">what</span>."
+
+"'<span style="color:blue">알잖아요</span>, <span style="color:blue">그것</span>'한테서 그걸 <span style="color:blue">어떻게</span> 꺼내 오는지 전 알아요."
+
+
+'''what,you,how''' : 
+
+'''그것,알잖아요,어떻게''' :
+
+"The <span style="color:red">rat</span>," she whispers conspiratorially to you.
+
+"그 <span style="color:blue">쥐</span>요." 소녀가 은밀한 이야기라도 하듯 당신에게 속삭인다.
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Culham has oft sung of it, with Jerris and Starhelm."
+
+"컬럼이 제리스, 스타헬름하고 같이 그걸 자주 노래했어요."
+
+
+'''Star''' : 
+
+'''스타헬름''' :
+
+"His real name is Stelnar."
+
+"진짜 이름은 스텔나르예요."
+
+"He would be much nicer if he were not so angry all the time."
+
+"맨날 그렇게 화만 내지 않으면 훨씬 좋은 사람일 텐데요."
+
+
+'''Jerr''' : 
+
+'''제리스''' :
+
+"He is brave when <span style="color:red">figh</span>ting, but he is afraid to sing by himself."
+
+"<span style="color:blue">싸움</span>할 때는 용감한데, 혼자 노래하는 건 무서워해요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Bye-bye, <Gender>. It was nice talking to you."
+
+"안녕히 가세요, <성별>. 얘기해서 즐거웠어요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help ye with that."
+
+"그건 도와 드릴 수 없어요."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,287 @@
+[[image:t_037.jpg]]
+
+
+=='''Dargoth'''<br><br>'''다르고스'''==
+
+
+
+===Introduction===
+
+a stern, severe man in white robes.
+
+흰 로브를 입은 엄하고 깐깐한 남자다.
+
+
+
+===대화===
+
+You interrupt the man from his research.
+
+당신은 연구 중이던 남자를 방해한다.
+
+"Yes, yes, what is it?"
+
+"그래, 그래, 무슨 일이오?"
+
+"You've come for <span style="color:red">heal</span>ing, I suppose."
+
+"<span style="color:blue">치료</span>받으러 온 모양이군."
+
+
+'''heal''' : 
+
+'''치료''' :
+
+'''Uninjured''' : 
+
+'''부상당하지 않았다면''' :
+
+"I can do nothing for those scars. Still, they look <span style="color:red">heal</span>ed."
+
+"그 흉터들은 내가 어찌해 줄 수 없소. 그래도 다 <span style="color:blue">치료</span>된 듯하군."
+
+"Why do you waste my time? None of you are wounded!"
+
+"왜 내 시간을 낭비하게 하는 거요? 다친 사람은 아무도 없잖소!"
+
+'''Injured''' : 
+
+'''부상당했다면''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+'''Avatar''' : 
+
+'''아바타라면''' :
+
+"<Character Name>, your injury is most interesting!"
+
+"<Character Name>, 당신의 부상은 대단히 흥미롭구려!"
+
+'''Non-Avatar''' : 
+
+'''아바타가 아니라면''' :
+
+"Ah! <Character Name>, you have an injury worthy of my skill!"
+
+"아! <Character Name>, 내 솜씨를 쓸 만한 부상을 입었구려!"
+
+"It will cost you 30 gold for me to <span style="color:red">heal</span> you, interested?"
+
+"<span style="color:blue">치료</span>해 주는 값은 금화 30냥이오. 하겠소?"
+
+'''yes'''-Laying hands upon <Character Name>, Dargoth mends the wounds.
+
+'''예'''-다르고스가 <Character Name>에게 손을 얹어 상처를 낫게 한다.
+
+"What else do you need?"
+
+"또 무엇이 필요하오?"
+
+'''no'''-"I need to be paid to <span style="color:red">heal</span> you."
+
+'''아니오'''-"<span style="color:blue">치료</span>를 하려면 돈을 받아야 하오."
+
+
+'''cure''' : 
+
+'''해독''' :
+
+'''Not poisoned''' : 
+
+'''중독되지 않았다면''' :
+
+"You don't look good, but you're not poisoned."
+
+"안색이 좋지는 않소만, 중독된 건 아니오."
+
+"Why do you waste my time? None of you are poisoned!"
+
+"왜 내 시간을 낭비하게 하는 거요? 중독된 사람은 아무도 없잖소!"
+
+'''Poisoned''' : 
+
+'''중독되었다면''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+'''Avatar''' : 
+
+'''아바타라면''' :
+
+"Fascinating, <Character Name>! I have read about such poison only in ancient books!"
+
+"놀랍군, <Character Name>! 이런 독은 옛 책에서나 읽어 보았소!"
+
+'''Non-Avatar''' : 
+
+'''아바타가 아니라면''' :
+
+"I haven't gotten many cases like this since they invented swamp boots."
+
+"늪 장화가 발명된 뒤로는 이런 환자를 별로 받아 보지 못했소."
+
+"It'll cost 10 gold to <span style="color:red">cure</span> you, interested?"
+
+"<span style="color:blue">해독</span>해 주는 값은 금화 10냥이오. 하겠소?"
+
+'''yes'''-Laying hands upon <Character Name>, Dargoth removes the poison.
+
+'''예'''-다르고스가 <Character Name>에게 손을 얹어 독을 없앤다.
+
+'''yes, no gold'''-If you can't pay, I can't <span style="color:red">cure</span> you."
+
+'''예, 금화가 없다면'''-돈을 못 낸다면 <span style="color:blue">해독</span>해 줄 수 없소."
+
+'''no'''-"Oh."
+
+'''아니오'''-"아, 그렇소."
+
+
+'''resu''' : 
+
+'''부활''' :
+
+'''No characters dead''' : 
+
+'''죽은 인물이 없다면''' :
+
+He raises an eyebrow.
+
+그가 한쪽 눈썹을 치켜올린다.
+
+"You may not be my choice for dinner conversation, but none of you are dead."
+
+"당신들이 저녁 식사 자리의 말동무로 고르고 싶은 상대는 아니오만, 죽은 사람은 아무도 없잖소."
+
+'''Character dead''' :  
+
+'''죽은 인물이 있다면''' :
+
+Seeing the dead body that <Character Name> carries, he becomes more polite.
+
+<Character Name>가 지고 있는 시신을 보자, 그의 태도가 한결 정중해진다.
+
+"I am sorry you've lost a compatriot."
+
+"동료를 잃었다니 유감이오."
+
+"For 400 gold I can attempt <span style="color:red">resu</span>rrection, interested?"
+
+"금화 400냥이면 <span style="color:blue">부활</span>을 시도해 볼 수 있소. 하겠소?"
+
+'''no'''-"<span style="color:red">Resu</span>rrection is a difficult task. I'm sorry, but I need to be paid."
+
+'''아니오'''-"<span style="color:blue">부활</span>은 어려운 일이오. 미안하지만 돈은 받아야겠소."
+
+'''yes, no gold'''-"That ain't enough money."
+
+'''예, 금화가 없다면'''-"그 돈으로는 모자라오."
+
+"You are # gold piece(s) short."
+
+"금화 #냥이 모자라오."
+
+"Go see a gravedigger. I'll reckon his price'll be lower."
+
+"무덤 파는 이나 찾아가 보시오. 그쪽 값이 더 쌀 거요."
+
+'''yes, have gold'''-Your party takes up a collection for their fallen comrade
+
+'''예, 금화가 있다면'''-당신의 일행은 쓰러진 동료를 위해 돈을 모은다
+
+Dargoth lays hands upon the corpse...
+
+다르고스가 시신에 손을 얹는다...
+
+"Doman..."
+
+"Doman..."
+
+"thixus..."
+
+"thixus..."
+
+"anretu!"
+
+"anretu!"
+
+And the dead live again!
+
+그러자 죽은 자가 다시 살아난다!
+
+'''If have another corpse''' : 
+
+'''시신이 또 있다면''' :
+
+"I see that <Character Name> carries another slain friend."
+
+"<Character Name>가 목숨을 잃은 벗을 또 한 명 지고 있구려."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Dargoth, master of medical lore."
+
+"나는 다르고스, 의술의 대가요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"My true calling is research."
+
+"내 진정한 소명은 연구요."
+
+"My studies here have advanced the <span style="color:red">heal</span>ing art throughout the world!"
+
+"이곳에서 한 내 연구가 온 세상의 <span style="color:blue">치료</span>술을 발전시켰소!"
+
+"But, more often than not, I am called upon to <span style="color:red">cure</span> poison ivy and <span style="color:red">heal</span> paper cuts!"
+
+"하지만 정작 불려 가서 하는 일이라곤 옻독을 <span style="color:blue">해독</span>하고 종이에 벤 상처를 <span style="color:blue">치료</span>하는 것이 태반이오!"
+
+"I grow weary of such trifles!"
+
+"그런 하찮은 일에는 이제 신물이 나오!"
+
+
+'''bye,no''' : 
+
+'''작별,아니오''' :
+
+"Stay out of trouble!"
+
+"말썽에 휘말리지 마시오!"
+
+"I don't want to see my fine workmanship wasted!"
+
+"내 훌륭한 솜씨가 헛되이 되는 꼴은 보고 싶지 않으니!"
+
+
+'''yes''' : 
+
+'''예''' :
+
+"Well, what can I do for thee?"
+
+"그래, 무얼 해 드리면 되겠소?"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Come, come, get to the point. I'm a busy man!"
+
+"자, 자, 요점만 말하시오. 난 바쁜 사람이오!"
+
+
+[[Category:Ultima6Translation]]

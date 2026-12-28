@@ -1,0 +1,1368 @@
+{
+"page": "Marney",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_89.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Marney'''<br><br>'''마니'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a tall, delicate looking female. Her smile puts you at ease.",
+"lang": "en"
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"Hello <Gender>, welcome to my home.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "narration",
+"raw": "Her eyes are as blue as the ocean and her movements as rythmic as the tide.",
+"lang": "en"
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"I recognize you from before.\" She winks at you.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"What can I do for you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "dialogue",
+"raw": "\"My father chose an ancient word for my name.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "dialogue",
+"raw": "\"It means the cool breeze after a storm has passed. Marney.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"I look after the dock.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "kw_header",
+"raw": "'''dock,skif''' : ",
+"lang": "en",
+"keywords": [
+"dock",
+"skif"
+]
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"Oh, you're probably wanting a skiff to get out to old Horance's island.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"Well, we have none for sale, but feel free to borrow the one at the dock.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"Be sure to return it, though!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "kw_header",
+"raw": "'''marn''' : ",
+"lang": "en",
+"keywords": [
+"marn"
+]
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"It is in a poem my mother wrote to him when they first met.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "narration",
+"raw": "She grabs a locket that hangs around her neck and opens it.",
+"lang": "en"
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "narration",
+"raw": "Inside is a folded piece of cloth with words printed on it. She begins to read.",
+"lang": "en"
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"At first we met and dark clouds gathered, the thunder sounding your approach.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"Then comes the storm of our hearts pounding and in the end the marney's touch.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "kw_header",
+"raw": "'''poem''' : ",
+"lang": "en",
+"keywords": [
+"poem"
+]
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"Certainly you can look at it.\" She hands the tiny cloth to you.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "narration",
+"raw": "Looking at it, you discover that she has read only the first verse of the poem.",
+"lang": "en"
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "The second reads, \"If I should leave and you are lonely,",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "narration",
+"raw": "Remember where my love is kept:",
+"lang": "en"
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "narration",
+"raw": "Inside a basket made of promise,",
+"lang": "en"
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "You'll find my dreams of us have slept.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "kw_header",
+"raw": "'''bask''' : ",
+"lang": "en",
+"keywords": [
+"bask"
+]
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"A basket? I have one in my hope chest. Feel free to look for yourself.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "kw_header",
+"raw": "'''lock,amul''' : ",
+"lang": "en",
+"keywords": [
+"lock",
+"amul"
+]
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"My mother gave me this just before she was taken by those evil men.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"My mother told me to give it to father when he returned from the sea.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"Yorl gave it back to me after he was killed.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "kw_header",
+"raw": "'''sea''' : ",
+"lang": "en",
+"keywords": [
+"sea"
+]
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"My father had gone out to help Yorl bring in the catch that afternoon.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "kw_header",
+"raw": "'''rune''' : ",
+"lang": "en",
+"keywords": [
+"rune"
+]
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"I am sorry for our town. You see, my father was the caretaker of the rune stone.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"After he died, we had no way of finding out where he put it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "kw_header",
+"raw": "'''ghos''' : ",
+"lang": "en",
+"keywords": [
+"ghos"
+]
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "narration",
+"raw": "She bows her head a moment and with a shaky voice begins to speak.",
+"lang": "en"
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"It is something I care not to talk about. His memory brings only sadness to me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "kw_header",
+"raw": "'''quen,fath''' : ",
+"lang": "en",
+"keywords": [
+"quen",
+"fath"
+]
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "dialogue",
+"raw": "\"My father? He was a brave man and very strong.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "\"That he died in such a violent way was so wrong.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"But I am sure there is a reason for it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "narration",
+"raw": "Her blue eyes glisten with new-formed tears.",
+"lang": "en"
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "kw_header",
+"raw": "'''murd,kill,die''' : ",
+"lang": "en",
+"keywords": [
+"murd",
+"kill",
+"die"
+]
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "narration",
+"raw": "She rubs her nose with the knuckle of her hand.",
+"lang": "en"
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"I can not see why those beasts would kill him, but perhaps it was just unfortunate.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "dialogue",
+"raw": "\"Still, I can't see why he was at the inn that late.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "dialogue",
+"raw": "\"Had he been drinking, Yorl would have been with him.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "kw_header",
+"raw": "'''yorl''' : ",
+"lang": "en",
+"keywords": [
+"yorl"
+]
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"Oh, Yorl.\" She smiles to herself. \"He and father were never apart.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"After my mother was kidnapped, Yorl helped my father get back on his feet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "dialogue",
+"raw": "\"They were always together.\" Her gaze returns to you.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "dialogue",
+"raw": "\"If my father had been drinking at the inn, Yorl would have been there.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "kw_header",
+"raw": "'''haun,inn''' : ",
+"lang": "en",
+"keywords": [
+"haun",
+"inn"
+]
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"My father and Yorl would go there after a good catch.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"Gideon had been a friend of theirs since youth.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "dialogue",
+"raw": "\"The three would would drink and reminisce together.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "kw_header",
+"raw": "'''garg,beas''' : ",
+"lang": "en",
+"keywords": [
+"garg",
+"beas"
+]
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "She looks at you and swallows. \"I cannot talk about these creatures.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "kw_header",
+"raw": "'''tren,bell''' : ",
+"lang": "en",
+"keywords": [
+"tren",
+"bell"
+]
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "dialogue",
+"raw": "\"I believe he has done all he can for me.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "dialogue",
+"raw": "\"When my father was murdered, he took charge to find the gargoyles.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "dialogue",
+"raw": "\"None were found though.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "kw_header",
+"raw": "'''mich''' : ",
+"lang": "en",
+"keywords": [
+"mich"
+]
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "Her eyes brighten at the mention of his name. \"He is a very handsome man.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "\"I see him only occasionally when he comes into town.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "dialogue",
+"raw": "She looks absently out the window. \"Yorl would never let me see him though.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "kw_header",
+"raw": "'''gide''' : ",
+"lang": "en",
+"keywords": [
+"gide"
+]
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "dialogue",
+"raw": "\"He and his wife are very kind to me. They have taught me so much about how to treat others.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "kw_header",
+"raw": "'''stiv''' : ",
+"lang": "en",
+"keywords": [
+"stiv"
+]
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "dialogue",
+"raw": "\"He is a sweet little man. He brought me wine on my sixteenth birthday.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "dialogue",
+"raw": "\"I'm quite fond of him.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "kw_header",
+"raw": "'''deza''' : ",
+"lang": "en",
+"keywords": [
+"deza"
+]
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "dialogue",
+"raw": "\"She has done as much as she can to heal my wounded heart.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "dialogue",
+"raw": "\"She bakes for me and we have long talks about almost everything.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 192,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 193,
+"kind": "dialogue",
+"raw": "\"I wish I were as beautiful as she.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 194,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "kw_header",
+"raw": "'''hora''' : ",
+"lang": "en",
+"keywords": [
+"hora"
+]
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "dialogue",
+"raw": "\"Ah, now, Horance is much wiser than most know.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 199,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 200,
+"kind": "dialogue",
+"raw": "\"He is also my mentor when it comes to poetry.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "dialogue",
+"raw": "\"He has a way of reminding me that I am too concerned with myself.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "dialogue",
+"raw": "\"It is a gentle way, but a firm reminder.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 207,
+"kind": "kw_header",
+"raw": "'''lord,brit''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit"
+]
+},
+{
+"n": 208,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 209,
+"kind": "dialogue",
+"raw": "\"I saw him once when I was a little girl.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "dialogue",
+"raw": "\"We had gone to his castle for a celebration and there he sat on a great white charger.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 212,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 213,
+"kind": "dialogue",
+"raw": "\"What a sight he was.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 214,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 215,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 216,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "dialogue",
+"raw": "\"I am sorry that I wept. It is not your fault. Goodbye.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 219,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "dialogue",
+"raw": "As you ask this, she begins to cry.Gathering her strength she looks at you. \"Sorry?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 224,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

@@ -1,0 +1,153 @@
+[[image:t_002.jpg]]
+
+=='''Dupre''' <br><br> '''듀프레'''==
+
+
+
+===Introduction===
+
+a ruggedly handsome man, wearing a gleaming suit of armor.<br>
+
+번쩍이는 갑옷 차림의 사나이는 야성미를 풍긴다. <br><br>
+
+===대화===
+
+"Yes, <Avatar Name>?"
+
+"왜 그러나, <이름>?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"It's Dupre - sounds like dew pray, remember?"
+
+"듀프레일세, 듀-프-레. 잊은 겐가?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Why, <span style="color:red">ques</span>ting, of course! We've been on many a <span style="color:red">ques</span>t together, you and I."
+
+"그야 당연히 <span style="color:blue">탐험</span>이지! 자네와 난 이제껏 많은 <span style="color:blue">탐험</span>을 함께 해 왔지 않은가."
+
+
+'''ques''' : 
+
+'''탐험''' :
+
+"Yes, you've gone on some really fine ones."
+
+"그래. 자네가 맡았던 일들은 정말 근사했지."
+
+"When you're not around I have to settle for <span style="color:red">resc</span>uing <span style="color:red">dams</span>els, <span style="color:red">find</span>ing <span style="color:red">grai</span>ls, and the like."
+
+"자네가 없는 동안 나는 <span style="color:blue">아가씨</span> <span style="color:blue">구출</span>이나 <span style="color:blue">성배</span> 찾기 따위의 일을 해야 하는데 말일세."
+
+
+'''resc,dams''' : 
+
+'''아가씨,구출''' :
+
+"It could be worse."
+
+"그나마 다행이지."
+
+"Some of them are pretty <span style="color:red">eage</span>r to show their <span style="color:red">grat</span>itude, if you <span style="color:red">know</span> what I <span style="color:red">mean</span>..."
+
+"일부 아가씨들은 <span style="color:blue">고마움</span>을 꽤나 <span style="color:blue">격렬</span>하게 표시하려 하거든. 무슨 뜻인지 알지?"
+
+
+'''eage,grat,know,mean''' : 
+
+'''고마움,격렬''' :
+
+"Wink wink, nudge nudge, say no more..."
+
+"(찡긋)(찡긋)(쿡)(쿡) 그만 하지..."
+
+
+'''find,grai''' : 
+
+'''성배''' :
+
+"That's right."
+
+"그렇다니까."
+
+"<span style="color:red">Lord</span> <span style="color:red">British</span> likes to keep grails around to use at his <span style="color:red">banq</span>uets, but he's always losing them."
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 <span style="color:red">연회</span>에 쓸 성배를 모아 두길 좋아하시거든. 그런데 허구한 날 잃어버리신다네."
+
+
+'''lord,brit,banq''' : 
+
+'''로드,브리티시,연회''' :
+
+"He'll throw us a fine feast if you can deal with the <span style="color:red">garg</span>oyle <span style="color:red">inva</span>sion somehow."
+
+"자네가 저 <span style="color:blue">가고일</span> <span style="color:blue">침공</span>만 처리해 준다면 그분께서 성대한 잔치를 열어 주시겠지."
+
+
+'''garg,inva''' : 
+
+'''가고일,침공''' :
+
+"They may be the toughest threat we've ever faced.
+
+"우리가 이제껏 맞섰던 그 어떤 적들보다도 위협적인 상대일 거야."
+
+
+'''join''' : 
+
+'''합류''' :
+
+"I've been with you since the start of this <span style="color:red">ques</span>t, haven't I?"
+
+"지금 이 <span style="color:blue">탐험</span>의 시작부터 자네와 함께 한 게 아니었던가?"
+
+
+'''leav''' : 
+
+'''방출''' :
+
+"<span style="color:red">Lord</span> <span style="color:red">British</span> gave me strict orders not to leave your side until this <span style="color:red">ques</span>t is complete."
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 이 <span style="color:blue">탐험</span>이 끝날 때까지 자네 곁을 떠나지 말라고 엄명을 내리셨네."
+
+"Besides, you know how I hate to miss a good <span style="color:red">ques</span>t."
+
+"그런 이유가 아니라도 멋진 <span style="color:blue">탐험</span>의 기회를 놓치는 건 내가 싫어서 말이야."
+
+
+'''duck''' : 
+
+'''오리''' :
+
+"Please, let's not talk about ducks..."
+
+"부탁이니 오리 이야기는 하지 말게..."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Yes, enough chit chat. Let's go find some action!"
+
+"그래. 잡담은 이쯤 하고 이제 행동을 취해 보세나!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Ask Iolo about that."
+
+"이올로에게 물어 보게나."<br><br>
+
+
+[[Category:Ultima6Translation]]

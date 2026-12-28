@@ -1,0 +1,114 @@
+=='''Shrine of Honesty'''<br><br>'''정직의 성소'''==
+
+===Introduction===
+
+the altar of Honesty.
+
+정직의 제단이다.<br>
+
+===대화===
+
+As you kneel before the altar, a mystical voice sounds in your head.
+
+제단 앞에 무릎을 꿇자 신비로운 목소리가 당신의 머릿속에 울린다.
+
+'''If karma low''' : 
+
+'''카르마가 낮다면''' :
+
+"Thou hast much to learn about honesty."
+
+"당신은 정직함에 대해 한참 더 배워야 합니다."
+
+'''If karma OK''' : 
+
+'''카르마가 충분하다면''' :
+
+"Thy deeds have shown admirable honesty."
+
+"당신은 정직함을 스스로의 행동으로 훌륭히 증명하였습니다."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Thy deeds serve as an example to all."
+
+"당신의 행동은 모든 이의 귀감이 됩니다."
+
+
+Do you wish to meditate at this altar?
+
+이 제단에서 명상하겠습니까?
+
+'''no'''-end conversation
+
+'''아니오'''-대화 종료
+
+'''yes'''-"Who will meditate?"
+
+'''예'''-"누가 명상합니까?"
+
+"Speak the Mantra of Honesty."
+
+"정직의 만트라를 말하세요."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+'''ahm''' : 
+
+'''ahm''' :
+
+"Whatsoever things are true..."
+
+"무엇에든지 참되며..."
+
+"Whatsoever things are honest..."
+
+"무엇에든지 정직하며..."
+
+"If there be any virtue and if there be any praise, think on these things."
+
+"무슨 덕이 있든지 무슨 기림이 있든지, 이것들을 생각하라."
+
+
+'''If not ready to gain a level''' : 
+
+'''레벨을 올릴 준비가 되지 않았다면''' :
+
+"You receive no enlightenment.
+
+"깨달음을 얻지 못하였습니다."
+
+'''If ready to gain a level''' : 
+
+'''레벨을 올릴 준비가 되었다면''' :
+
+<Player Name> has gained a level...
+
+<Player Name>의 레벨과...
+
+and intelligence!
+
+그리고 지능이 상승하였다!
+
+"There is naught else for you to learn here and now."
+
+"지금 여기에서 당신이 배울 것은 이제 없습니다."
+
+"Return when thy journey has progressed further."
+
+"여행이 더 진척되면 다시 돌아오십시오."<br><br>
+
+
+[[Category:Ultima6Translation]]

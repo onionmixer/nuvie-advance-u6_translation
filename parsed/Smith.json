@@ -1,0 +1,1364 @@
+{
+"page": "Smith",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_132.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Smith=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a fine looking horse.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"Hello again!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"Hello, my name is Smith. Who are you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"Oh, I had something important to tell you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"I can't remember what it was, though...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''clue''' : ",
+"lang": "en",
+"keywords": [
+"clue"
+]
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"Oh, that's right, I have a clue for you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"You're the Warrior of Destiny, right?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"Well, when you go to rescue Lord British from the underworld, be sure to bring his sandlewood box with you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "cond_header",
+"raw": "'''If Dupre in party''' : ",
+"lang": "en"
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"We went to all that trouble just to hear this?\" says Dupre.",
+"lang": "en",
+"speaker": "Dupre"
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "dialogue",
+"raw": "\"We rescued Lord British from the underworld years ago!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"Well, even if you didn't like my clue, it wouldn't kill you to say 'thank you.'\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "kw_header",
+"raw": "'''than''' : ",
+"lang": "en",
+"keywords": [
+"than"
+]
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"You're welcome.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "kw_header",
+"raw": "'''warr,dest,lord,brit,unde,sand,box,resc''' : ",
+"lang": "en",
+"keywords": [
+"warr",
+"dest",
+"lord",
+"brit",
+"unde",
+"sand",
+"box",
+"resc"
+]
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"I don't know what it all means; I just know it's important.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"It's 'Smith', like in 'blacksmith'.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "kw_header",
+"raw": "'''blac''' : ",
+"lang": "en",
+"keywords": [
+"blac"
+]
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"They make my shoes.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "kw_header",
+"raw": "'''shoe''' : ",
+"lang": "en",
+"keywords": [
+"shoe"
+]
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"They're nailed to my feet, see?\" He holds up a hoof for you to look at.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "kw_header",
+"raw": "'''nail,feet''' : ",
+"lang": "en",
+"keywords": [
+"nail",
+"feet"
+]
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"You should try it. Saves you from looking for your shoes every morning.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"I eat Iolo's hay to keep it from piling up everywhere and making a mess.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "cond_header",
+"raw": "'''If Iolo in party''' : ",
+"lang": "en"
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "Iolo winks at you. \"And a fine job you do of it, too. I don't know what I'd do without you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "kw_header",
+"raw": "'''eat,hay,pile,mess''' : ",
+"lang": "en",
+"keywords": [
+"eat",
+"hay",
+"pile",
+"mess"
+]
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"Hay is the greatest menace to the well being of Britannia.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "dialogue",
+"raw": "\"It takes constant vigilance to keep it from engulfing the entire realm.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"I've devoted my life to the task.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "kw_header",
+"raw": "'''mena,task''' : ",
+"lang": "en",
+"keywords": [
+"mena",
+"task"
+]
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "It's a thankless job, but I am a determined horse.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"Hay, thou hath met thy nemesis, thy doom, and his name is Smith!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"Farewell, two-legger\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "cond_header",
+"raw": "'''If Iolo/Dupre in party''' : ",
+"lang": "en"
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "You see Iolo give Dupre a nudge in the ribs. \"You owe me a drink,\" he says, grinning.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "He turns to you. \"Sir Know-it-all here bet me that there was no such thing as a talking horse!\"",
+"lang": "en",
+"speaker": "He"
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"Now I've seen everything. I suppose we'll be inviting some ducks over for tea next.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"I don't have the answer to everything. I'm just a horse, you know.\"Introduction''' :",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "narration",
+"raw": "a fine looking horse.",
+"lang": "en"
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "\"Hello again!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "dialogue",
+"raw": "\"Hello, my name is Smith. Who are you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"Oh, I had something important to tell you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"I can't remember what it was, though...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "kw_header",
+"raw": "'''clue''' : ",
+"lang": "en",
+"keywords": [
+"clue"
+]
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"Oh, that's right, I have a clue for you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "dialogue",
+"raw": "\"You're the Warrior of Destiny, right?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "dialogue",
+"raw": "\"Well, when you go to rescue Lord British from the underworld, be sure to bring his sandlewood box with you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "cond_header",
+"raw": "'''If Dupre in party''' : ",
+"lang": "en"
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"We went to all that trouble just to hear this?\" says Dupre.",
+"lang": "en",
+"speaker": "Dupre"
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"We rescued Lord British from the underworld years ago!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"Well, even if you didn't like my clue, it wouldn't kill you to say 'thank you.'\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "kw_header",
+"raw": "'''than''' : ",
+"lang": "en",
+"keywords": [
+"than"
+]
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "dialogue",
+"raw": "\"You're welcome.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "kw_header",
+"raw": "'''warr,dest,lord,brit,unde,sand,box,resc''' : ",
+"lang": "en",
+"keywords": [
+"warr",
+"dest",
+"lord",
+"brit",
+"unde",
+"sand",
+"box",
+"resc"
+]
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "dialogue",
+"raw": "\"I don't know what it all means; I just know it's important.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "dialogue",
+"raw": "\"It's 'Smith', like in 'blacksmith'.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "kw_header",
+"raw": "'''blac''' : ",
+"lang": "en",
+"keywords": [
+"blac"
+]
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"They make my shoes.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "kw_header",
+"raw": "'''shoe''' : ",
+"lang": "en",
+"keywords": [
+"shoe"
+]
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "dialogue",
+"raw": "\"They're nailed to my feet, see?\" He holds up a hoof for you to look at.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "kw_header",
+"raw": "'''nail,feet''' : ",
+"lang": "en",
+"keywords": [
+"nail",
+"feet"
+]
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "dialogue",
+"raw": "\"You should try it. Saves you from looking for your shoes every morning.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "dialogue",
+"raw": "\"I eat Iolo's hay to keep it from piling up everywhere and making a mess.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "cond_header",
+"raw": "'''If Iolo in party''' : ",
+"lang": "en"
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "dialogue",
+"raw": "Iolo winks at you. \"And a fine job you do of it, too. I don't know what I'd do without you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "kw_header",
+"raw": "'''eat,hay,pile,mess''' : ",
+"lang": "en",
+"keywords": [
+"eat",
+"hay",
+"pile",
+"mess"
+]
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "dialogue",
+"raw": "\"Hay is the greatest menace to the well being of Britannia.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 192,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 193,
+"kind": "dialogue",
+"raw": "\"It takes constant vigilance to keep it from engulfing the entire realm.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 194,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 195,
+"kind": "dialogue",
+"raw": "\"I've devoted my life to the task.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "kw_header",
+"raw": "'''mena,task''' : ",
+"lang": "en",
+"keywords": [
+"mena",
+"task"
+]
+},
+{
+"n": 199,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 200,
+"kind": "dialogue",
+"raw": "It's a thankless job, but I am a determined horse.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "dialogue",
+"raw": "\"Hay, thou hath met thy nemesis, thy doom, and his name is Smith!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 205,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 206,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 207,
+"kind": "dialogue",
+"raw": "\"Farewell, two-legger\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 208,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 209,
+"kind": "cond_header",
+"raw": "'''If Iolo/Dupre in party''' : ",
+"lang": "en"
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "dialogue",
+"raw": "You see Iolo give Dupre a nudge in the ribs. \"You owe me a drink,\" he says, grinning.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 212,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 213,
+"kind": "dialogue",
+"raw": "He turns to you. \"Sir Know-it-all here bet me that there was no such thing as a talking horse!\"",
+"lang": "en",
+"speaker": "He"
+},
+{
+"n": 214,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 215,
+"kind": "dialogue",
+"raw": "\"Now I've seen everything. I suppose we'll be inviting some ducks over for tea next.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 216,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 219,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 220,
+"kind": "dialogue",
+"raw": "\"I don't have the answer to everything. I'm just a horse, you know.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 221,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

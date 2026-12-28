@@ -1,0 +1,279 @@
+[[image:t_179.jpg]]
+
+
+=='''Sionnach'''<br><br>'''쇼나크'''==
+
+
+
+===Introduction===
+
+a troubadour with a drum. His tailored suit is travel-worn but bright.
+
+북을 든 음유시인이다. 몸에 맞춰 지은 옷은 여행으로 낡았어도 빛깔은 화사하다.
+
+
+
+===대화===
+
+'''If Avatar female, speaking to Sylaina''' : 
+
+'''아바타가 여성이고, 실레이나와 이야기하는 중이라면''' :
+
+"Excuse me, ma'am. We are, um, indisposed." He returns his attentions to Sylaina.
+
+"실례해요, 부인. 우리가, 음, 지금은 좀 곤란해서요." 그는 다시 실레이나에게 관심을 돌린다.
+
+'''If Avatar male, speaking to Sylaina''' : 
+
+'''아바타가 남성이고, 실레이나와 이야기하는 중이라면''' :
+
+"Pardon me, sir, but I hate to keep my dear one waiting."
+
+"미안해요, 나리. 내 소중한 사람을 기다리게 하고 싶지 않아서요."
+
+"You understand, of course." He returns his attentions to Sylaina.
+
+"물론 이해하시겠지요." 그는 다시 실레이나에게 관심을 돌린다.
+
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Greetings, folks." <Given Name>
+
+"안녕하세요, 여러분." <이름>
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Why, hello there, my friend. You've grown a bit since we met last."
+
+"아니, 이게 누구예요, 친구. 지난번 만났을 때보다 좀 컸네요."
+
+"I'm afraid I can't recall your name; you'll have to forgive me."
+
+"미안하지만 이름이 기억나질 않네요. 용서해 주세요."
+
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+"It has been a while, Master Iolo."
+
+"오랜만이에요, 이올로 선생님."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Sionnach." (He pronounces it 'ShaNOK'.)
+
+"내 이름은 쇼나크예요." (그는 'ShaNOK'이라고 발음한다.)
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm a <span style="color:red">drum</span>mer and a <span style="color:red">sing</span>er."
+
+"<span style="color:blue">북</span>을 치고 <span style="color:blue">노래</span>하는 사람이에요."
+
+
+'''drum''' : 
+
+'''북''' :
+
+Would you like me to play for you?"
+
+한 곡 쳐 드릴까요?"
+
+'''no'''-"As you wish, <Given Name>."
+
+'''아니오'''-"뜻대로 하세요, <이름>."
+
+'''yes'''-The <span style="color:red">drum</span> is wide and flat. Sionnach holds it by the strings on the back of it.
+
+'''예'''-<span style="color:blue">북</span>은 넓적하고 납작하다. 쇼나크는 뒷면의 줄을 잡아 북을 든다.
+
+Then, he taps it in intricate patterns using both ends of the dowel held loosely in his other hand.
+
+그러고는 다른 손에 느슨하게 쥔 나무 막대의 양 끝으로 북을 두드려 복잡한 장단을 친다.
+
+It sounds thus: 'RUM-TE-TUM, RUM-TE-TUM, TUMBLETY-TUM-TE-TUM!'The beat is invigorating and exciting.
+
+소리는 이렇다. '둥-더-둥, 둥-더-둥, 두구두구-둥-더-둥!' 박자가 기운차고 신이 난다.
+
+"That's a <span style="color:red">batt</span>le <span style="color:red">summ</span>ons."
+
+"이건 <span style="color:blue">전투</span> <span style="color:blue">소집</span> 신호예요."
+
+
+'''batt,summ''' : 
+
+'''전투,소집''' :
+
+"'Twas long ago... Back when men forced sorcerous secrets from demons..."
+
+"오랜 옛날 일이에요... 사내들이 악마에게서 마법의 비밀을 억지로 캐내던 시절..."
+
+"Back when women wove moonbeams into cloth of indescribably fine texture..."
+
+"여인들이 달빛을 엮어 말로 다 못 할 만큼 고운 천을 짜던 시절..."
+
+"Long ago, Lord Fennian devised a language of raps and knocks on the great <span style="color:red">drum</span>s used by his armies."
+
+"그 옛날, 페니언 경은 자기 군대가 쓰던 커다란 <span style="color:blue">북</span>을 두드리고 치는 소리로 된 언어를 고안했어요."
+
+"Each <span style="color:red">drum</span> was made of the entire skin of a bull, stretched taut by a dozen cords."
+
+"<span style="color:blue">북</span> 하나하나가 황소 한 마리의 가죽을 통째로 써서, 열두 가닥 줄로 팽팽하게 당겨 만든 것이었지요."
+
+"It's true. I <span style="color:red">read</span> that in a <span style="color:red">book</span> I <span style="color:red">foun</span>d at the <span style="color:red">Lyca</span>eum."
+
+"정말이에요. <span style="color:blue">리케움</span>에서 <span style="color:blue">찾</span>은 <span style="color:blue">책</span>에서 <span style="color:blue">읽</span>었어요."
+
+
+'''book,lyca,read,foun''' : 
+
+'''책,리케움,읽,찾''' :
+
+"I also <span style="color:red">read</span> a number of maritime histories."
+
+"해양사 책도 여러 권 <span style="color:blue">읽</span>었어요."
+
+"They record the facts behind the many <span style="color:red">song</span>s of different <span style="color:red">ship</span>s."
+
+"여러 <span style="color:blue">배</span>를 다룬 수많은 <span style="color:blue">노래</span>에 얽힌 사실이 거기 적혀 있어요."
+
+
+'''song,ship''' : 
+
+'''노래,배''' :
+
+"The sea is not always a gentle, generous friend."
+
+"바다가 늘 너그럽고 다정한 벗인 것만은 아니에요."
+
+"Storms have brought down many a haughty vessel: the evil <span style="color:red">Empi</span>re, the <span style="color:red">Dutc</span>hman, the <span style="color:red">Virt</span>uous..."
+
+"폭풍은 오만한 배를 숱하게 가라앉혔지요. 사악한 <span style="color:blue">엠파이어</span> 호, <span style="color:blue">더치맨</span> 호, <span style="color:blue">버추어스</span> 호..."
+
+"Have you heard of the <span style="color:red">Virt</span>uous?"
+
+"<span style="color:blue">버추어스</span> 호 이야기를 들어 봤나요?"
+
+
+'''dutc,empi''' : 
+
+'''더치맨,엠파이어''' :
+
+"I don't know where she rests. Ask other bards."
+
+"그 배가 어디 잠들어 있는지는 몰라요. 다른 음유시인들에게 물어보세요."
+
+"There's probably great treasure on her, and on the <span style="color:red">Virt</span>uous, too."
+
+"아마 그 배에는 굉장한 보물이 있을 거예요. <span style="color:blue">버추어스</span> 호에도요."
+
+
+'''sing,virt''' : 
+
+'''노래,버추어스''' :
+
+Sionnach <span style="color:red">sing</span>s softly for you.
+
+쇼나크가 당신을 위해 나직이 <span style="color:blue">노래</span>한다.
+
+"A southerner from Serpent's Hold
+
+"서펜트 홀드에서 온 남쪽 사나이
+
+Once slew a pirate crew of eight.
+
+여덟 명 해적 패거리를 베어 넘겼네.
+
+Young Keegan was this warrior bold,
+
+젊은 키건이 바로 그 용감한 전사,
+
+And thus he claimed the 'Bitter Kate.'"
+
+그리하여 '비터 케이트' 호를 차지했네."
+
+
+"He broke a bottle 'cross her bow
+
+"뱃머리에 술병을 깨뜨리니
+
+And '<span style="color:red">Virt</span>uous' became her name.
+
+'<span style="color:blue">버추어스</span>'가 그 배의 이름 되었네.
+
+For many years she served him well;
+
+오랜 세월 배는 그를 잘 섬겼고,
+
+Good Captain Keegan rose to fame."
+
+훌륭한 키건 선장 이름을 떨쳤네."
+
+
+"The Barston Bay came north to fight,
+
+"바스턴 베이 호가 싸우러 북으로 왔네,
+
+The Jolly Roger on her mast.
+
+돛대에는 해골 깃발 내걸고.
+
+To cold Loch Lake she sailed that night.
+
+그 밤 차가운 로크 호수로 배를 몰았네.
+
+To sink Keegan's <span style="color:red">ship</span> with cannon blast."
+
+키건의 <span style="color:blue">배</span>를 대포로 가라앉히려고."
+
+
+"Ah, the old Bitter Kate, she's mended her ways,
+
+"아, 옛날의 비터 케이트, 못된 버릇을 고치고,
+
+And as the <span style="color:red">Virt</span>uous, ended her days."
+
+<span style="color:blue">버추어스</span>라는 이름으로 생을 마쳤네."
+
+
+"Captain Keegan, he sleeps the endless sleep
+
+"키건 선장, 그는 끝없는 잠을 자고
+
+While on Loch Lake's shore the <span style="color:red">Virt</span>uous lays."
+
+<span style="color:blue">버추어스</span>는 로크 호수 기슭에 누워 있네."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Take care!"
+
+"몸조심하세요!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That I cannot help you with."
+
+"그건 도와 드릴 수가 없네요."
+
+
+[[Category:Ultima6Translation]]

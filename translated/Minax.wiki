@@ -1,0 +1,213 @@
+[[image:t_190.jpg]]
+
+=='''Minax'''<br><br>'''미낵스'''==
+
+
+
+===Introduction===
+
+a stone statue of the evil witch Minax.
+
+사악한 마녀 미낵스의 석상이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"For what dost thou return, Avatar?"
+
+"무엇 때문에 돌아왔소, 아바타여?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+You remember quite clearly how you defeated Minax in your second visit to Brittania.
+
+당신은 브리타니아를 두 번째로 방문했을 때 미낵스를 물리친 일을 아주 또렷이 기억한다.
+
+With a mighty sword blow, you slew the witch and destroyed her evil works.
+
+당신은 힘찬 검의 일격으로 그 마녀를 베어 죽이고 그녀가 벌여 놓은 사악한 일들을 무너뜨렸다.
+
+The statue speaks!
+
+석상이 말을 한다!
+
+"We meet again, Avatar."
+
+"다시 만났구려, 아바타여."
+
+"Fear not! I have but one <span style="color:red">task</span> now, and am no threat."
+
+"두려워 마시오! 내게는 이제 단 하나의 <span style="color:blue">과업</span>만 있을 뿐, 위협이 되지 않소."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Surely you of all people would recognize me as Minax."
+
+"누구보다도 그대라면 내가 미낵스임을 분명 알아볼 것이오."
+
+
+'''job,task''' : 
+
+'''직업,과업''' :
+
+"The gargoyles have enshrined my spirit here as the embodiment of <span style="color:red">pass</span>ion.
+
+"가고일들이 내 영혼을 <span style="color:blue">열정</span>의 화신으로 이곳에 모셨소.
+
+
+'''pass,mant''' : 
+
+'''열정,만트라''' :
+
+"I was once a mighty sorceress."
+
+"나는 한때 강대한 여마법사였소."
+
+"<span style="color:red">Pass</span>ion was the essence of my soul."
+
+"<span style="color:blue">열정</span>은 내 영혼의 본질이었소."
+
+"But that <span style="color:red">pass</span>ion knew no bounds."
+
+"그러나 그 <span style="color:blue">열정</span>은 한계를 몰랐소."
+
+"I wanted everything, and because of this strove to conquer all."
+
+"나는 모든 것을 원했고, 그 때문에 모든 것을 정복하려 애썼소."
+
+"<span style="color:red">Pass</span>ion must be directed, focused."
+
+"<span style="color:blue">열정</span>에는 방향이 있어야 하고, 초점이 있어야 하오."
+
+"Unbridled <span style="color:red">pass</span>ion, desire for all things, leads only to chaos."
+
+"고삐 풀린 <span style="color:blue">열정</span>, 모든 것을 향한 욕망은 혼돈으로 이어질 뿐이오."
+
+"The gargoyles understand <span style="color:red">pass</span>ion."
+
+"가고일들은 <span style="color:blue">열정</span>을 이해하고 있소."
+
+"Their society is based on the <span style="color:red">pass</span>ionate leading those who lack motivation."
+
+"그들의 사회는 <span style="color:blue">열정</span> 있는 자가 의욕 없는 자를 이끄는 것에 바탕을 두고 있소."
+
+"In this way, they have the will to struggle against their harsh world."
+
+"그렇게 하여 그들은 혹독한 세계에 맞서 싸울 의지를 얻는 것이오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If understand''' : 
+
+'''이해했다면''' :
+
+"Farewell, Avatar."
+
+"잘 가시오, 아바타여."
+
+"May thy <span style="color:red">pass</span>ion drive thy quest toward success."
+
+"그대의 <span style="color:blue">열정</span>이 탐험을 성공으로 밀고 나가기를."
+
+'''If don't understand''' : 
+
+'''이해하지 못했다면''' :
+
+"Thou wilt need <span style="color:red">pass</span>ion to succeed in thy quest, Avatar."
+
+"아바타여, 탐험에 성공하려면 <span style="color:blue">열정</span>이 필요할 것이오."
+
+
+"But thou must limit thy <span style="color:red">pass</span>ion, lest balance and order be lost."
+
+"그러나 균형과 질서를 잃지 않으려면 그대의 <span style="color:blue">열정</span>에 한계를 두어야 하오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I have no concern for matters such as <Last Input>"
+
+"<입력> 같은 일에는 관심이 없소"
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"I am enshrined here in eternal contemplation of the principle of <span style="color:red">pass</span>ion."
+
+"나는 <span style="color:blue">열정</span>의 원리를 영원히 묵상하도록 이곳에 모셔져 있소."
+
+
+"Contemplate what thou hast learned. Repeat after me the <span style="color:red">Mant</span>ra of <span style="color:red">Pass</span>ion."
+
+"배운 것을 묵상하시오. 나를 따라 <span style="color:blue">열정</span>의 <span style="color:blue">만트라</span>를 되뇌시오."
+
+<span style="color:red">Or</span>.... 
+
+<span style="color:blue">Or</span>....
+
+<span style="color:red">Or</span>.... 
+
+<span style="color:blue">Or</span>....
+
+<span style="color:red">Or</span>.... 
+
+<span style="color:blue">Or</span>....
+
+
+'''or''' : 
+
+'''Or''' :
+
+"I can teach thee no more."
+
+"더는 그대에게 가르칠 것이 없소."
+
+
+"Thy understanding is flawed. But I can teach thee no more."
+
+"그대의 이해에는 흠이 있소. 그러나 더는 그대에게 가르칠 것이 없소."
+
+
+"But thou wilt most of all need a clear vision of thy goal to be worthy."
+
+"그러나 자격을 갖추려면 무엇보다도 목표를 또렷이 보는 눈이 필요할 것이오."
+
+
+'''Based upon karma level''' : 
+
+'''카르마 수준에 따라''' :
+
+"Thy deeds show nought but unlimited <span style="color:red">pass</span>ion"
+
+"그대의 행실은 끝없는 <span style="color:blue">열정</span>밖에 보여 주지 않소"
+
+"Thy deeds show misguided but strong <span style="color:red">pass</span>ion"
+
+"그대의 행실은 방향은 그릇되었으나 강한 <span style="color:blue">열정</span>을 보여 주오"
+
+"Thy deeds show the merits of thy <span style="color:red">pass</span>ion"
+
+"그대의 행실은 그대의 <span style="color:blue">열정</span>이 지닌 장점을 보여 주오"
+
+"I admire thy deeds and thy <span style="color:red">pass</span>ion"
+
+"그대의 행실과 <span style="color:blue">열정</span>에 감탄하오"
+
+
+[[Category:Ultima6Translation]]

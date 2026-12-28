@@ -1,0 +1,111 @@
+[[image:t_94.jpg]]
+
+
+==Conor==
+
+
+
+===Introduction===
+
+a stalwart fellow, with a look of placid concentration.
+
+
+
+===대화===
+
+'''If Iolo in party''' : 
+
+You think you see a brief flicker of recognition pass between Iolo and the fisherman.
+
+But before you can be certain, he turns to address you.
+
+'''Initial visit''' : 
+
+"Good <Time of Day>. Is there anything I can do for you?"
+
+'''Subsequent visits''' : 
+
+"Hello, <Avatar Name>. It's good to see you again."
+
+
+'''name''' : 
+
+"Oh, forgive me for not introducing myself. I am Conor Starfalcon. And what is your name?"
+
+"Well met, <Gender>!"
+
+
+'''iolo''' : 
+
+"We've met before. But that was many years ago."
+
+
+'''met,befo,many,year,ago''' : 
+
+"Yes, long ago."
+
+
+'''job''' : 
+
+"I am a fisherman. In catching fish, as in all of life, there is something to be learned."
+
+
+'''fish,catc,life,lear''' : 
+
+"I still have not mastered the way of the fisherman."
+
+"But I think perhaps the key to enlightenment lies not so much in the destination as in the road one travels."
+
+
+'''mast,way,road,enli,dest,trav''' : 
+
+"I am satisfied to live here and learn what I can from the fish."
+
+
+'''shri''' : 
+
+"The Shrine of Humility is far to the southeast."
+
+"I'd be glad to take you there in my boat, but I'm afraid it is too small to weather the high seas."
+
+
+'''boat''' : 
+
+"It's down at the beach. Feel free to borrow it if you have need."
+
+
+'''humb,humi''' : 
+
+"You seek to find the humblest in New Magincia? That's a difficult task."
+
+"I'd hate to commend one of my neighbors to you and fail to do justice to the others."
+
+"The one thing I can tell you for certain is that it isn't me you're looking for."
+
+
+'''mant''' : 
+
+"The Mantra of Humility is 'lum'. If you seek the shrine, I hope you find it."
+
+
+'''guil,kora''' : 
+
+"I used to be a guildmaster. But that was long ago."
+
+
+'''shie,war''' : 
+
+"I no longer follow the way of the warrior."
+
+
+'''bye''' : 
+
+"If I can help you with anything else, let me know."
+
+
+'''other''' : 
+
+"I can't help you with that."
+
+
+[[Category:Ultima6Translation]]

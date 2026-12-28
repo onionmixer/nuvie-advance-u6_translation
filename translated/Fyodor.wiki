@@ -1,0 +1,273 @@
+[[image:t_020.jpg]]
+
+
+=='''Fyodoor'''<br><br>'''표도르'''==
+
+===Introduction===
+
+a man in a multicolored jacket. His fingers are long and graceful.
+
+알록달록한 윗옷을 입은 남자다. 손가락이 길고 우아하다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, <Gender>."
+
+"또 뵙습니다, <성별>."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Good <Time of Day>, <Gender>."
+
+"좋은 <시간>입니다, <성별>."
+
+"What can I do for you?"
+
+"무엇을 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Fyodor. What is thy name?"
+
+"제 이름은 표도르입니다. 당신의 이름은 무엇입니까?"
+
+"Pleased to meet thee, `<Last Input>."
+
+"만나서 반갑습니다, <입력>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I make <span style="color:red">clot</span>h upon my <span style="color:red">loom</span>. Perhaps you'd like to <span style="color:red">buy</span> some."
+
+"저는 <span style="color:blue">베틀</span>로 <span style="color:blue">천</span>을 짭니다. 좀 <span style="color:blue">구입</span>하시겠습니까?"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+'''Store closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"I fear I have none with me, <Gender>."
+
+"죄송하지만 지금은 가진 것이 없습니다, <성별>."
+
+"Come back when I'm at my <span style="color:red">loom</span>; I'll help thee then."
+
+"제가 <span style="color:blue">베틀</span> 앞에 있을 때 다시 오십시오. 그때 도와 드리겠습니다."
+
+'''Store open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"<span style="color:red">Clot</span>h or <span style="color:red">thre</span>ad, <Character Name>?"
+
+"<span style="color:blue">천</span>입니까, <span style="color:blue">실</span>입니까, <Character Name>?"
+
+'''clot,thre''' : 
+
+'''천,실''' :
+
+"It'll cost you # gold for the <Item Name>. Interested?"
+
+"<Item Name> 값은 금화 #냥입니다. 사시겠습니까?"
+
+'''yes, full'''-"You look pretty full to me."
+
+'''예, 소지품 여유가 없다면'''-"짐이 꽉 찬 것 같습니다만."
+
+'''yes'''-"Excellent!" After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>
+
+'''예'''-"좋습니다!" <Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다
+
+"You'll find none better."
+
+"이보다 좋은 물건은 찾지 못하실 겁니다."
+
+'''yes, no gold'''-"You haven't the money."
+
+'''예, 금화가 없다면'''-"돈이 없으시군요."
+
+'''no, or no item selected'''-"That is fine <Item Name>."
+
+'''아니오, 혹은 물건을 선택하지 않았다면'''-"그건 좋은 <Item Name>입니다만."
+
+
+'''sell''' : 
+
+'''판매''' :
+
+'''Store closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"But I don't need wool here, <Gender>!"
+
+"하지만 여기서는 양모가 필요 없습니다, <성별>!"
+
+"Come back when I'm at my <span style="color:red">loom</span>; I'll deal with thee then."
+
+"제가 <span style="color:blue">베틀</span> 앞에 있을 때 다시 오십시오. 그때 거래하겠습니다."
+
+'''Store open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''No wool''' : 
+
+'''양모가 없다면''' :
+
+"Sorry, none of you has anything I need."
+
+"죄송하지만 제게 필요한 물건을 가진 분이 없습니다."
+
+'''Have wool''' : 
+
+'''양모가 있다면''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+<NPC Name> turns to <Character Name> and says "Will you take 8 gold for that wool?"
+
+<NPC Name>가 <Character Name>를 돌아보며 말한다. "그 양모를 금화 8냥에 파시겠습니까?"
+
+'''yes'''-"Done!" He hands <Character Name> 8 gold pieces and takes the wool.
+
+'''예'''-"좋습니다!" 그가 <Character Name>에게 금화 8냥을 건네고 양모를 받는다.
+
+'''yes, has no wool'''-"Sorry, you haven't any wool."
+
+'''예, 양모가 없다면'''-"죄송하지만 양모를 갖고 계시지 않습니다."
+
+'''no'''-"Changed your mind, eh?"
+
+'''아니오'''-"마음이 바뀌셨습니까?"
+
+
+'''clot,loom''' : 
+
+'''천,베틀''' :
+
+"I push the pedals with my feet--like this."
+
+"발로 페달을 밟습니다--이렇게 말입니다."
+
+"Then I pull these levers."
+
+"그런 다음 이 레버들을 당깁니다."
+
+"The pattern depends on which combinations of levers and pedals I move."
+
+"레버와 페달을 어떻게 짝지어 움직이느냐에 따라 무늬가 달라집니다."
+
+"My father's <span style="color:red">loom</span> was not so complicated as mine. This design came from one of <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish's <span style="color:red">old</span> <span style="color:red">book</span>s."
+
+"제 아버지의 <span style="color:blue">베틀</span>은 제 것만큼 복잡하지 않았습니다. 이 설계는 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>의 <span style="color:blue">옛</span> <span style="color:blue">책</span> 가운데 하나에서 나온 것입니다."
+
+"I work on a large new <span style="color:red">loom</span>. The plans for it were found in one of <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish's <span style="color:red">old</span> <span style="color:red">book</span>s."
+
+"저는 커다란 새 <span style="color:blue">베틀</span>로 일합니다. 그 설계도는 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>의 <span style="color:blue">옛</span> <span style="color:blue">책</span> 가운데 하나에서 찾은 것입니다."
+
+
+'''lord,brit,old,book''' : 
+
+'''로드,브리티시,옛,책''' :
+
+"<span style="color:red">Lord</span> <span style="color:red">Brit</span>ish treasures antiques. There is one <span style="color:red">book</span> for which he hath offered a reward:
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서는 골동품을 아끼십니다. 그분께서 보상을 내거신 <span style="color:blue">책</span>이 한 권 있습니다.
+
+"'The <span style="color:red">Wiza</span>rd of <span style="color:red">Oz</span>.'"
+
+"'<span style="color:blue">오즈</span>의 <span style="color:blue">마법사</span>'입니다."
+
+
+'''wiza,oz''' : 
+
+'''마법사,오즈''' :
+
+"By Master L. Frank Baum, I believe."
+
+"엘 프랭크 바움 선생이 쓴 책일 겁니다."
+
+"It concerns a girl adventurer, a strange land, and a clever <span style="color:red">ball</span>oonist."
+
+"모험에 나선 소녀와 낯선 나라, 그리고 꾀 많은 <span style="color:blue">열기구</span> 조종사에 관한 이야기입니다."
+
+
+'''ball''' : 
+
+'''열기구''' :
+
+"Are they not made of <span style="color:red">silk</span>, in the form of a great <span style="color:red">bag</span>?"
+
+"그것은 <span style="color:blue">비단</span>으로, 커다란 <span style="color:blue">자루</span> 모양으로 만드는 것이 아닙니까?"
+
+
+'''silk,bag''' : 
+
+'''비단,자루''' :
+
+"'Tis a wondrous strong stuff, <span style="color:red">silk</span>, and very light."
+
+"<span style="color:blue">비단</span>은 놀랍도록 질기고 아주 가벼운 물건이지요."
+
+"I regret that I am not skillful enough to weave <span style="color:red">silk</span>."
+
+"아쉽게도 저는 <span style="color:blue">비단</span>을 짤 만큼 솜씨가 좋지 못합니다."
+
+"In New Magincia, however, lives the <span style="color:red">silk</span>-weaver <span style="color:red">Char</span>lotte."
+
+"하지만 뉴 마진시아에 <span style="color:blue">비단</span> 직조공 <span style="color:blue">샬럿</span>이 살고 있습니다."
+
+
+'''char''' : 
+
+'''샬럿''' :
+
+"She is the only person I know of who can weave <span style="color:red">silk</span>."
+
+"제가 아는 사람 가운데 <span style="color:blue">비단</span>을 짤 수 있는 이는 그녀뿐입니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May our paths cross again some day."
+
+"언젠가 우리의 길이 다시 만나기를 바랍니다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That I cannot help thee with."
+
+"그건 도와 드릴 수 없습니다."
+
+
+[[Category:Ultima6Translation]]

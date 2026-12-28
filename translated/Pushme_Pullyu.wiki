@@ -1,0 +1,173 @@
+[[image:t_130.jpg]]
+
+
+=='''Pushme Pullyu'''<br><br>'''푸시미 풀유'''==
+
+
+
+===Introduction===
+
+a bizarre, two-headed beast. Both heads take turns speaking to you.
+
+머리가 둘 달린 기괴한 짐승이다. 두 머리가 번갈아 가며 당신에게 말을 건다.
+
+
+
+===대화===
+
+"Stand over here!"
+
+"이쪽에 서 봐!"
+
+"Stand over there!"
+
+"저쪽에 서 봐!"
+
+"Come hear our <span style="color:red">puzz</span>le anywhere!"
+
+"어디서든 우리 <span style="color:blue">수수께끼</span> 들어 봐!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Should I answer you today? If asked tomorrow, I would say..."
+
+"오늘 내가 대답해 줘야 할까? 내일 물었다면 이렇게 말할 텐데..."
+
+"That my partner and I are the <span style="color:red">Push</span>me <span style="color:red">Pull</span>yu, and speaking in <span style="color:red">ridd</span>les is what we do."
+
+"내 짝과 나는 <span style="color:blue">푸시미</span> <span style="color:blue">풀유</span>이고, <span style="color:blue">수수께끼</span>로 말하는 게 우리 일이라고."
+
+"But which is <span style="color:red">Pull</span>yu, and which is <span style="color:red">Push</span>me? If you'd asked yesterday, I'd have told thee!"
+
+"하지만 누가 <span style="color:blue">풀유</span>고 누가 <span style="color:blue">푸시미</span>게? 어제 물었다면 알려 줬을 텐데!"
+
+
+'''push''' : 
+
+'''푸시미''' :
+
+"If you asked my partner, thinking him wise, he'd tell you the <span style="color:red">Push</span>me always <span style="color:red">lie</span>s!"
+
+"내 짝을 똑똑하다 여겨 물어본다면, 그 녀석은 <span style="color:blue">푸시미</span>가 늘 <span style="color:blue">거짓말</span>한다고 말할걸!"
+
+
+'''pull''' : 
+
+'''풀유''' :
+
+"If you asked my partner, then forsooth, he'd say the <span style="color:red">Pull</span>yu always speaks <span style="color:red">tru</span>th!"
+
+"내 짝에게 물어본다면, 정말이지, 그 녀석은 <span style="color:blue">풀유</span>가 늘 <span style="color:blue">진실</span>을 말한다고 할걸!"
+
+
+'''ly,lie,fals''' : 
+
+'''거짓말,거짓''' :
+
+"My partner <span style="color:red">lie</span>s, and that is <span style="color:red">tru</span>e. It is because he's the <span style="color:red">Pull</span>yu!"
+
+"내 짝은 <span style="color:blue">거짓말</span>을 해, 그건 <span style="color:blue">진실</span>이야. 왜냐하면 그 녀석이 <span style="color:blue">풀유</span>니까!"
+
+
+'''tru''' : 
+
+'''진실''' :
+
+"I'll always tell the <span style="color:red">tru</span>th to thee. That's because I am the <span style="color:red">Push</span>me!"
+
+"나는 너에게 늘 <span style="color:blue">진실</span>만 말해. 왜냐하면 내가 <span style="color:blue">푸시미</span>니까!"
+
+
+'''job,ridd,puzz''' : 
+
+'''직업,수수께끼''' :
+
+"If my partner said you should go <span style="color:red">west</span>, then he would be a lying pest!"
+
+"내 짝이 너더러 <span style="color:blue">서쪽</span>으로 가라 했다면, 그 녀석은 거짓말쟁이 골칫덩이일 거야!"
+
+"If my partner said you should go <span style="color:red">east</span>, then he would be a lying beast!"
+
+"내 짝이 너더러 <span style="color:blue">동쪽</span>으로 가라 했다면, 그 녀석은 거짓말쟁이 짐승일 거야!"
+
+
+"If my partner said 'Go <span style="color:red">east</span>.' to you, then he'd have said that which is <span style="color:red">tru</span>e."
+
+"내 짝이 너에게 '<span style="color:blue">동쪽</span>으로 가.' 했다면, 그 녀석은 <span style="color:blue">진실</span>을 말한 거야."
+
+"If my partner said to you 'Go <span style="color:red">west</span>.', then his advice would be the best."
+
+"내 짝이 너에게 '<span style="color:blue">서쪽</span>으로 가.' 했다면, 그 녀석의 조언이 으뜸일 거야."
+
+
+'''east,west''' : 
+
+'''동쪽,서쪽''' :
+
+"If you asked my partner which was best, he'd say '<span style="color:red">East</span> lie beasts, so go quest <span style="color:red">west</span>.'"
+
+"어느 쪽이 좋으냐고 내 짝에게 물으면, 그 녀석은 '<span style="color:blue">동쪽</span>엔 짐승들이 있으니 <span style="color:blue">서쪽</span>으로 탐험을 떠나.' 할걸."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"So soon to leave?"
+
+"벌써 떠나려고?"
+
+"You'd leave so soon?"
+
+"이렇게 빨리 떠난다고?"
+
+"Take three blind mice, a dish and spoon!"
+
+"눈먼 생쥐 세 마리랑 접시랑 숟가락을 가져가!"
+
+"And if, perhaps, you've solved our <span style="color:red">ridd</span>le,"
+
+"그리고 혹시라도 우리 <span style="color:blue">수수께끼</span>를 풀었다면,"
+
+"Then go dance with the cat and fiddle!"
+
+"고양이랑 바이올린이랑 춤추러 가!"
+
+Both heads smile innocently at you.
+
+두 머리가 천진하게 당신을 보며 웃는다.
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+Dupre is staring at them, his jaw hanging wide open.
+
+듀프레는 입을 떡 벌린 채 그들을 바라보고 있다.
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+Iolo says "That's got to be the most baffling thing I've ever heard."
+
+이올로가 말한다. "제가 여태 들어 본 것 중에 가장 알쏭달쏭한 소리가 틀림없군요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Is that a <span style="color:red">lie</span>, or is it <span style="color:red">tru</span>e?"
+
+"그건 <span style="color:blue">거짓말</span>일까, <span style="color:blue">진실</span>일까?"
+
+"Could we be more confused than you?"
+
+"우리가 너보다 더 헷갈릴 수 있을까?"
+
+
+[[Category:Ultima6Translation]]

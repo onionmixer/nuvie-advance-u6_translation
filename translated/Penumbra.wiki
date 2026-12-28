@@ -1,0 +1,363 @@
+[[image:t_041.jpg]]
+
+
+=='''Penumbra'''<br><br>'''페넘브라'''==
+
+
+
+===Introduction===
+
+a small, inscrutable woman, cloaked in shadows.
+
+그림자에 싸인, 속을 알 수 없는 자그마한 여자다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Ah, hello Avatar. I was wondering when you would get here."
+
+"아, 어서 와요, 아바타. 언제쯤 오려나 하고 있었지요."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"I see you have yet to fulfill your destiny."
+
+"아직 당신의 운명을 이루지 못했군요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am the one known as @<span style="color:red">Penu</span>mbra."
+
+"나는 @<span style="color:blue">페넘브라</span>라 불리는 사람이에요."
+
+
+'''penu''' : 
+
+'''페넘브라''' :
+
+"I am the daughter of the eclipse."
+
+"나는 일식의 딸이랍니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am a <span style="color:red">fort</span>une <span style="color:red">tell</span>er."
+
+"나는 <span style="color:blue">점술사</span>예요."
+
+
+'''fort,tell''' : 
+
+'''점술사,말''' :
+
+"Yes, I can <span style="color:red">fore</span>tell your <span style="color:red">futu</span>re for you."
+
+"그래요, 당신의 <span style="color:blue">미래</span>를 <span style="color:blue">예언</span>해 줄 수 있어요."
+
+
+'''fore,futu''' : 
+
+'''예언,미래''' :
+
+"I require a small donation for my services."
+
+"내 수고에는 약간의 성의가 필요하답니다."
+
+How much do you give her?
+
+그녀에게 얼마를 줄 것인가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''no gold'''-"So be it."
+
+'''금화를 주지 않는다면'''-"그렇다면 할 수 없지요."
+
+'''Give gold'''-She holds her hands out on either side of her crystal ball, not quite touching it, and closes her eyes.
+
+'''금화를 준다면'''-그녀는 수정구 양옆으로 닿을 듯 말 듯 두 손을 내밀고 눈을 감는다.
+
+After a time, she speaks.
+
+얼마 뒤, 그녀가 입을 연다.
+
+"The <span style="color:red">futu</span>re looks dark. All is unclear."
+
+"<span style="color:blue">미래</span>가 어두워 보여요. 모든 것이 흐릿하군요."
+
+"Some more gold would shed further light on your destiny..."
+
+"금화가 조금 더 있다면 당신의 운명이 한결 밝게 비칠 텐데요..."
+
+How much do you give her?
+
+그녀에게 얼마를 줄 것인가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''no gold'''-"So be it."
+
+'''금화를 주지 않는다면'''-"그렇다면 할 수 없지요."
+
+'''Give gold'''-"Though all is dark, I see a light at the end of the tunnel."
+
+'''금화를 준다면'''-"온통 어둡지만, 터널 끝에 한 줄기 빛이 보여요."
+
+"Quickly - more coins before I lose the thread of this vision!"
+
+"어서요 - 이 환영의 실마리를 놓치기 전에 동전을 더!"
+
+How much do you give her?
+
+그녀에게 얼마를 줄 것인가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''no gold'''-"So be it."
+
+'''금화를 주지 않는다면'''-"그렇다면 할 수 없지요."
+
+'''Give gold'''-"Much conflict lies before you. Your end..."
+
+'''금화를 준다면'''-"당신 앞에는 숱한 싸움이 놓여 있어요. 당신의 끝은..."
+
+"I cannot see it. More gold is needed."
+
+"보이지 않아요. 금화가 더 필요해요."
+
+How much do you give her?
+
+그녀에게 얼마를 줄 것인가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''no gold'''-"So be it."
+
+'''금화를 주지 않는다면'''-"그렇다면 할 수 없지요."
+
+'''Give gold'''-"You shall travel throughout the land before you are through."
+
+'''금화를 준다면'''-"당신은 일을 다 마치기까지 온 나라를 두루 돌아다니게 될 거예요."
+
+"A few more coins and all should be clear."
+
+"동전 몇 닢만 더 있으면 모든 것이 또렷해질 거예요."
+
+How much do you give her?
+
+그녀에게 얼마를 줄 것인가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''no gold'''-"So be it."
+
+'''금화를 주지 않는다면'''-"그렇다면 할 수 없지요."
+
+'''Give gold'''-"You will journey into the depths of the earth..."
+
+'''금화를 준다면'''-"당신은 땅속 깊은 곳으로 여행하게 될 거예요..."
+
+"Strange creatures will you face..."
+
+"기이한 생물들과 맞서게 될 거예요..."
+
+"I can almost see the end now."
+
+"이제 끝이 거의 보일 듯해요."
+
+How much do you give her?
+
+그녀에게 얼마를 줄 것인가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''no gold'''-"So be it."
+
+'''금화를 주지 않는다면'''-"그렇다면 할 수 없지요."
+
+'''Give gold'''-"You and your companions will face terrible choices..."
+
+'''금화를 준다면'''-"당신과 동료들은 끔찍한 선택 앞에 서게 될 거예요..."
+
+"You will need powerful magic to prevail..."
+
+"이겨 내려면 강력한 마법이 필요할 거예요..."
+
+"Wait... There is some barrier before me."
+
+"잠깐... 무언가 장벽이 내 앞을 가로막고 있어요."
+
+"Give me just one more coin and I think I can break through it."
+
+"동전 딱 한 닢만 더 주면 뚫고 나갈 수 있을 것 같아요."
+
+How much do you give her?
+
+그녀에게 얼마를 줄 것인가?
+
+'''Too much'''-You don't have that much.
+
+'''너무 많다면'''-당신에게는 그만한 돈이 없다.
+
+'''no gold'''-"So be it."
+
+'''금화를 주지 않는다면'''-"그렇다면 할 수 없지요."
+
+'''Give gold'''-"Yes, now all is made clear to me!"
+
+'''금화를 준다면'''-"그래요, 이제 모든 것이 또렷이 보여요!"
+
+"I see a great Vortex."
+
+"거대한 소용돌이가 보여요."
+
+"There is a violet lens that is crucial to your quest. It is broken, and must be made whole."
+
+"당신의 탐험에 없어서는 안 될 보라색 렌즈가 있어요. 그것은 깨져 있으니, 온전하게 되돌려야 해요."
+
+"But one lens is not enough! A blue lens is needed as well."
+
+"하지만 렌즈 하나로는 모자라요! 푸른 렌즈도 필요하답니다."
+
+"You must have two lenses, else all is for naught."
+
+"렌즈가 둘 다 있어야 해요. 그렇지 않으면 모든 것이 허사예요."
+
+She opens her eyes. "I can see no more for now. Leave me, that I might rest."
+
+그녀가 눈을 뜬다. "지금은 더 보이지 않아요. 내가 쉴 수 있게 이만 가 줘요."
+
+
+'''beyv''' : 
+
+'''베이빈''' :
+
+"Yes he was a terribly <span style="color:red">hone</span>st fellow."
+
+"그래요, 그이는 지독히도 <span style="color:blue">정직</span>한 사람이었지요."
+
+"Alas, though, he lacked the virtue of tact."
+
+"하지만 안타깝게도, 그이에게는 눈치라는 미덕이 없었어요."
+
+"He told the truth once too often, and those he spoke of did not appreciate it."
+
+"그이는 진실을 너무 자주 입에 올렸고, 거기 오르내린 이들은 그것을 달가워하지 않았지요."
+
+"He's buried in the catacombs under Moonglow now, pushing up <span style="color:red">daff</span>odils."
+
+"지금은 문글로우 지하 묘지에 묻혀 <span style="color:blue">수선화</span> 거름이 되어 있답니다."
+
+"Even virtue has its price."
+
+"미덕에도 치러야 할 값이 있는 법이에요."
+
+
+'''daff''' : 
+
+'''수선화''' :
+
+"Yes, <span style="color:red">daff</span>odils."
+
+"그래요, <span style="color:blue">수선화</span>."
+
+
+'''hone''' : 
+
+'''정직''' :
+
+"I can <span style="color:red">tell</span> you of both the <span style="color:red">rune</span> and the <span style="color:red">mant</span>ra."
+
+"<span style="color:blue">룬</span>과 <span style="color:blue">만트라</span>, 둘 다 <span style="color:blue">말</span>해 줄 수 있어요."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"'Twas buried with <span style="color:red">Beyv</span>in, rest his shade."
+
+"<span style="color:blue">베이빈</span>과 함께 묻혔어요. 그이의 넋이 편히 쉬기를."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"For five gold coins I can use my powers to divine the <span style="color:red">mant</span>ra for you. Shall I do this?"
+
+"금화 5냥을 주면 내 힘으로 당신을 위해 <span style="color:blue">만트라</span>를 점쳐 줄 수 있어요. 그렇게 할까요?"
+
+'''no'''-"It is a small price for so profound a word."
+
+'''아니오'''-"그토록 심오한 낱말에 비하면 작은 값인데요."
+
+'''yes, no gold'''-"Your ambitions outreach your means."
+
+'''예, 금화가 없다면'''-"당신의 야망이 주머니 사정을 앞지르는군요."
+
+'''yes'''-She closes her eyes in concentration. For long minutes you wait.
+
+'''예'''-그녀가 눈을 감고 정신을 집중한다. 당신은 한참 동안 기다린다.
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+"What are we waiting for!" whispers Dupre.
+
+"대체 뭘 기다리고 있는 겐가!" 듀프레가 속삭인다.
+
+"She's doubtless fallen asleep, and you've wasted good money for nothing..."
+
+"틀림없이 잠들어 버린 걸세. 자넨 아까운 돈만 헛되이 날린 게야..."
+
+Finally <span style="color:red">Penu</span>mbra opens her eyes again. "The word you seek is 'ahm.'"
+
+마침내 <span style="color:blue">페넘브라</span>가 다시 눈을 뜬다. "당신이 찾는 낱말은 'ahm'이에요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Your destiny awaits."
+
+"당신의 운명이 기다리고 있어요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"You must seek the answer to that elsewhere."
+
+"그 답은 다른 곳에서 찾아야 해요."
+
+
+[[Category:Ultima6Translation]]

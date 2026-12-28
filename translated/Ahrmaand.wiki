@@ -1,0 +1,232 @@
+[[image:t_127.jpg]]
+
+
+=='''Ahrmaand'''<br><br>'''아르만드'''==
+
+
+
+===Introduction===
+
+a distinguished looking gentleman.
+
+기품 있어 보이는 신사다.
+
+
+
+===대화===
+
+'''Subsequent visits if male''' : 
+
+'''이후 방문시, 남자라면''' :
+
+"Ah, <Avatar Name>, thou hast come back to get better acquainted!"
+
+"아, <이름>, 더 가까이 사귀어 보려고 돌아왔구려!"
+
+"<Avatar Name>, seeing thee again, I feel as if the clouds have parted to reveal the sun once more."
+
+"<이름>, 그대를 다시 보니 구름이 걷히고 해가 다시 얼굴을 내민 듯하오."
+
+'''Subsequent visits if female''' : 
+
+'''이후 방문시, 여자라면''' :
+
+"Milady <Avatar Name>! If thou art as happy to see me as I to see thee, then this must be for thee a joyous occasion indeed."
+
+"<이름> 아가씨! 내가 그대를 보아 기쁜 만큼 그대도 나를 보아 기쁘다면, 그대에게 이는 참으로 경사스러운 순간일 것이오."
+
+
+'''Initial Visit''' : 
+
+'''첫 방문시''' :
+
+"Greetings, <Gender>, and welcome to the town of <span style="color:red">Cove</span>."
+
+"어서 오시오, <성별>. <span style="color:blue">코브</span> 마을에 온 것을 환영하오."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Ah, <Avatar Name>! 'Tis an honor to welcome thee once more to my humble village."
+
+"아, <이름>! 나의 소박한 마을에 그대를 다시 맞이하게 되어 영광이오."
+
+"How might I be of assistance this fine <Time of Day>?"
+
+"이 좋은 <시간>에 내가 무엇을 도우면 되겠소?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am the Viscount Ahrmaand. And what is thy name?"
+
+"나는 아르만드 자작이오. 그대의 이름은 무엇이오?"
+
+"Well met, <Gender>!"
+
+"만나서 반갑소, <성별>!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I govern here in <span style="color:red">Cove</span>. 'Tis hard work, but my people love me for it."
+
+"이곳 <span style="color:blue">코브</span>를 다스리고 있소. 고된 일이지만, 그 덕에 백성들이 나를 사랑한다오."
+
+"I always thought it a blessing to live so close to a <span style="color:red">shri</span>ne, though since the <span style="color:red">garg</span>oyles came none dare go near it."
+
+"나는 <span style="color:blue">성소</span> 가까이 사는 것을 늘 축복이라 여겼소만, <span style="color:blue">가고일</span>들이 온 뒤로는 아무도 감히 그 근처에 가지 못하오."
+
+
+'''cove,city''' : 
+
+'''코브,도시''' :
+
+"We have fine facilities here for healing the <span style="color:red">woun</span>ded and the <span style="color:red">sick</span>."
+
+"이곳에는 <span style="color:blue">부상자</span>와 <span style="color:blue">병자</span>를 치료하는 훌륭한 시설이 있소."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"In Britannia there are <span style="color:red">eigh</span>t <span style="color:red">shri</span>nes, one for each of the <span style="color:red">eigh</span>t <span style="color:red">virt</span>ues of the Avatar."
+
+"브리타니아에는 <span style="color:blue">여덟</span> 곳의 <span style="color:blue">성소</span>가 있소. 아바타의 <span style="color:blue">여덟</span> <span style="color:blue">미덕</span>마다 하나씩이오."
+
+"They are places where people can go to <span style="color:red">medi</span>tate on these <span style="color:red">virt</span>ues."
+
+"사람들이 찾아가 그 <span style="color:blue">미덕</span>들을 <span style="color:blue">명상</span>할 수 있는 곳이라오."
+
+
+'''eigh,virt''' : 
+
+'''여덟,미덕''' :
+
+"The <span style="color:red">virt</span>ues are honesty, <span style="color:red">comp</span>assion, valour, justice, sacrifice, honor, spirituality, and humility."
+
+"그 <span style="color:blue">미덕</span>이란 정직, <span style="color:blue">동정</span>, 용맹, 정의, 희생, 명예, 영성, 그리고 겸양이오."
+
+"'Tis good to <span style="color:red">medi</span>tate on these <span style="color:red">virt</span>ues often."
+
+"이 <span style="color:blue">미덕</span>들을 자주 <span style="color:blue">명상</span>하는 것이 좋소."
+
+
+'''medi''' : 
+
+'''명상''' :
+
+"Each <span style="color:red">shri</span>ne has its own <span style="color:red">mant</span>ra. This is a <span style="color:red">chan</span>t which one should recite whilst <span style="color:red">medi</span>tating therein."
+
+"<span style="color:blue">성소</span>마다 고유한 <span style="color:blue">만트라</span>가 있소. 그 안에서 <span style="color:blue">명상</span>하는 동안 외워야 하는 <span style="color:blue">영창</span>이라오."
+
+"Once there was a time when a special <span style="color:red">rune</span> was required to enter each <span style="color:red">shri</span>ne as well."
+
+"한때는 <span style="color:blue">성소</span>마다 들어가려면 특별한 <span style="color:blue">룬</span>도 있어야 하던 시절이 있었소."
+
+"Now the <span style="color:red">garg</span>oyles have taken the <span style="color:red">Shri</span>ne of <span style="color:red">Comp</span>assion, and it is lost to the people once more."
+
+"이제 <span style="color:blue">가고일</span>들이 <span style="color:blue">동정</span>의 <span style="color:blue">성소</span>를 차지해 버려, 그곳은 또다시 백성들이 갈 수 없는 곳이 되었소."
+
+
+'''comp,sick,woun,gert,garg''' : 
+
+'''동정,병자,부상자,저탄,가고일''' :
+
+"A party of adventurers came here after their attempt to defeat the <span style="color:red">garg</span>oyles at the <span style="color:red">Shri</span>ne of <span style="color:red">Comp</span>assion."
+
+"<span style="color:blue">동정</span>의 <span style="color:blue">성소</span>에서 <span style="color:blue">가고일</span>들을 물리치려 나섰던 모험가 일행이 그 뒤에 이곳으로 왔소."
+
+"I spoke with their <span style="color:red">lead</span>er when they arrived."
+
+"그들이 도착했을 때 내가 그 <span style="color:blue">대장</span>과 이야기를 나누었소."
+
+"Thou shouldst speak with him thyself. He told of a strange <span style="color:red">viol</span>et <span style="color:red">ener</span>gy <span style="color:red">fiel</span>d."
+
+"그대도 직접 그와 이야기해 보는 것이 좋겠소. 그는 기이한 <span style="color:blue">보라</span>색 <span style="color:blue">에너지</span> <span style="color:blue">역장</span>에 대해 말했소."
+
+"I think mayhap 'tis similar to the <span style="color:red">forc</span>e which blocked entry to the <span style="color:red">shri</span>nes many years ago."
+
+"내 생각에는 아마도 여러 해 전 <span style="color:blue">성소</span>의 출입을 막았던 <span style="color:blue">힘</span>과 비슷한 것이 아닐까 하오."
+
+"The <span style="color:red">eigh</span>t <span style="color:red">myst</span>ic <span style="color:red">rune</span>s were most useful in those days."
+
+"그 시절에는 <span style="color:blue">여덟</span> 개의 <span style="color:blue">신비</span>로운 <span style="color:blue">룬</span>이 매우 요긴했소."
+
+
+'''lead''' : 
+
+'''대장''' :
+
+"He's in bed at Sasha's, recuperating."
+
+"그는 사샤의 처소에서 자리에 누워 몸을 회복하고 있소."
+
+
+'''forc,rune,myst,fiel,ener,viol''' : 
+
+'''힘,룬,신비,역장,에너지,보라''' :
+
+"Use the <span style="color:red">Rune</span> of <span style="color:red">Comp</span>assion whilst <span style="color:red">chan</span>ting the <span style="color:red">Mant</span>ra of <span style="color:red">Comp</span>assion."
+
+"<span style="color:blue">동정</span>의 <span style="color:blue">만트라</span>를 <span style="color:blue">영창</span>하면서 <span style="color:blue">동정</span>의 <span style="color:blue">룬</span>을 써 보시오."
+
+"Methinks this may negate the <span style="color:red">garg</span>oyle's magic at that <span style="color:red">shri</span>ne."
+
+"내 생각에는 그리하면 그 <span style="color:blue">성소</span>에 걸린 <span style="color:blue">가고일</span>의 마법을 없앨 수 있을 듯하오."
+
+
+'''chan,mant''' : 
+
+'''영창,만트라''' :
+
+"Ask Lord British's Chancellor, Tholden."
+
+"로드 브리티시의 비서관 톨든에게 물어보시오."
+
+"He canst tell thee of the <span style="color:red">mant</span>ra, and like as not he will also know of the <span style="color:red">rune</span>."
+
+"그가 <span style="color:blue">만트라</span>에 대해 일러 줄 수 있을 것이고, 십중팔구 <span style="color:blue">룬</span>에 대해서도 알고 있을 것이오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"Twas a delight to converse with thee, my dear."
+
+"그대와 이야기를 나누어 즐거웠소, 어여쁜 이여."
+
+"My heart will be aflutter with anticipation till thou dost visit me again."
+
+"그대가 다시 나를 찾아올 때까지 내 가슴은 기대로 두근거릴 것이오."
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"Farewell sirrah, and good luck with thy quest."
+
+"잘 가시오, 젊은 친구. 그대의 탐험에 행운이 있기를 비오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"그건 도와줄 수 없소."
+
+
+[[Category:Ultima6Translation]]

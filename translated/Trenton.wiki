@@ -1,0 +1,389 @@
+[[image:t_82.jpg]]
+
+
+=='''Trenton'''<br><br>'''트렌턴'''==
+
+
+
+===Introduction===
+
+a tall, rather well dressed man with a wilted smile.
+
+시든 미소를 띤, 키가 크고 제법 잘 차려입은 남자다.
+
+
+
+===대화===
+
+"Yes?" he asks, reaching over and removing something invisible from your shoulder.
+
+"무슨 일인가?" 그가 묻더니, 손을 뻗어 당신 어깨에서 보이지 않는 무언가를 떼어 낸다.
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+Recognizing you, his smile flickers a moment. "You have come back. Well?"
+
+당신을 알아보자 그의 미소가 잠시 흔들린다. "다시 왔군. 그래서?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+'''Subsequent times''' : 
+
+'''처음이 아니라면''' :
+
+"You've forgotten? Well, '<span style="color:red">Your</span> <span style="color:red">hono</span>r' will do."
+
+"잊었나? 뭐, '<span style="color:blue">각하</span>'라고 부르면 되네."
+
+'''Initial time''' : 
+
+'''첫 번째라면''' :
+
+He sniffs the air as if smelling something bad.
+
+그는 무슨 고약한 냄새라도 맡은 듯 코를 킁킁거린다.
+
+"I am, of course, <span style="color:red">Tren</span>ton <span style="color:red">Bell</span>, the <span style="color:red">mayo</span>r."
+
+"나는 물론 <span style="color:blue">시장</span> <span style="color:blue">트렌턴</span> <span style="color:blue">벨</span>일세."
+
+"You may call me '<span style="color:red">Your</span> <span style="color:red">Hono</span>r'."
+
+"'<span style="color:blue">각하</span>'라고 불러도 좋네."
+
+
+'''tren,bell''' : 
+
+'''트렌턴,벨''' :
+
+"I would appreciate if you would use my <span style="color:red">titl</span>e, '<span style="color:red">Your</span> <span style="color:red">Hono</span>r'."
+
+"내 <span style="color:blue">직함</span>대로 '<span style="color:blue">각하</span>'라고 불러 주면 고맙겠네."
+
+
+'''titl''' : 
+
+'''직함''' :
+
+"Yes, I am <span style="color:red">mayo</span>r."
+
+"그렇네, 내가 <span style="color:blue">시장</span>일세."
+
+
+'''your,hono,mayo''' : 
+
+'''각하,시장''' :
+
+"Yes?"
+
+"무슨 일인가?"
+
+
+'''humb,floc,alar,pier,cave''' : 
+
+'''겸손,양 떼,걱정,부두,동굴''' :
+
+"Yes."
+
+"그렇네."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Well, surely thou canst <span style="color:red">read</span>, yes?"
+
+"글쎄, 자네도 <span style="color:blue">읽기</span>쯤은 할 줄 알 테지, 안 그런가?"
+
+
+'''read''' : 
+
+'''읽기''' :
+
+"Yes, <span style="color:red">read</span>ing books is good for your <span style="color:red">spir</span>itual side."
+
+"그렇네, 책 <span style="color:blue">읽기</span>는 자네의 <span style="color:blue">영적</span>인 면에 좋다네."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Job? I do not <span style="color:red">labo</span>r like <span style="color:red">othe</span>rs."
+
+"직업? 나는 <span style="color:blue">다른</span> 이들처럼 <span style="color:blue">노동</span>하지 않네."
+
+
+'''labo,othe,sail''' : 
+
+'''노동,다른,뱃사람''' :
+
+"You know: <span style="color:red">rig</span>ging the <span style="color:red">mast</span>s or <span style="color:red">swab</span>bing the <span style="color:red">deck</span>s."
+
+"알지 않나. <span style="color:blue">돛대</span>에 <span style="color:blue">삭구</span>를 매거나 <span style="color:blue">갑판</span>을 <span style="color:blue">걸레질</span>하는 일 말일세."
+
+
+'''mast,rig,swab,deck''' : 
+
+'''돛대,삭구,걸레질,갑판''' :
+
+"You aren't much of a <span style="color:red">sail</span>or are you?"
+
+"자네는 <span style="color:blue">뱃사람</span>과는 거리가 멀군, 안 그런가?"
+
+"<span style="color:red">Yorl</span> and that young <span style="color:red">Dela</span>ncy girl can tell you about that."
+
+"그런 것은 <span style="color:blue">요를</span>과 그 젊은 <span style="color:blue">딜랜시</span> 아가씨가 알려 줄 걸세."
+
+
+'''yorl''' : 
+
+'''요를''' :
+
+"He works at the <span style="color:red">pier</span> with the <span style="color:red">Dela</span>ncy girl."
+
+"그는 <span style="color:blue">딜랜시</span> 아가씨와 함께 <span style="color:blue">부두</span>에서 일하네."
+
+
+'''dela,marn''' : 
+
+'''딜랜시,마니''' :
+
+"She has run the <span style="color:red">pier</span> ever since her father, <span style="color:red">Quen</span>ton, was <span style="color:red">atta</span>cked by a <span style="color:red">garg</span>oyle."
+
+"그 아가씨는 아버지 <span style="color:blue">쿠엔튼</span>이 <span style="color:blue">가고일</span>에게 <span style="color:blue">습격</span>당한 뒤로 줄곧 <span style="color:blue">부두</span>를 맡아 왔네."
+
+He coughs then clears his throat.
+
+그는 기침을 하고 나서 목을 가다듬는다.
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"<span style="color:red">Quen</span>ton, not I, was in charge of its safe keeping."
+
+"그것을 안전하게 보관할 책임은 내가 아니라 <span style="color:blue">쿠엔튼</span>에게 있었네."
+
+"Just as I suspected, when he died, so too did our chances of finding the <span style="color:red">rune</span>."
+
+"내가 짐작한 그대로, 그가 죽자 <span style="color:blue">룬</span>을 찾을 가망도 함께 사라졌지."
+
+"You see, he never told anyone where it was located."
+
+"알다시피, 그는 그것이 어디 있는지 아무에게도 말하지 않았거든."
+
+
+'''shri,moon,gate''' : 
+
+'''성소,문게이트''' :
+
+"Speak to <span style="color:red">Hora</span>nce of that."
+
+"그 일은 <span style="color:blue">호렌스</span>에게 물어보게."
+
+"He may be mad, but he is still quick and astute in the ways of magic."
+
+"미쳤을지는 몰라도, 마법에 관해서라면 여전히 기민하고 예리한 사람이니."
+
+
+'''quen,atta''' : 
+
+'''쿠엔튼,습격''' :
+
+"We were not friends...not good friends, that is. He <span style="color:red">rese</span>nted my <span style="color:red">posi</span>tion."
+
+"우리는 친구가 아니었네... 그러니까, 가까운 친구는 아니었지. 그는 내 <span style="color:blue">지위</span>를 <span style="color:blue">못마땅</span>해했네."
+
+
+'''posi,rese''' : 
+
+'''지위,못마땅''' :
+
+"Yes, well, as <span style="color:red">mayo</span>r, I am the <span style="color:red">shep</span>herd of the <span style="color:red">spir</span>itual <span style="color:red">peop</span>le of this <span style="color:red">haml</span>et."
+
+"그래, 뭐, <span style="color:blue">시장</span>으로서 나는 이 <span style="color:blue">마을</span>의 <span style="color:blue">영적</span>인 <span style="color:blue">사람</span>들을 이끄는 <span style="color:blue">목자</span>일세."
+
+
+'''shep,spir,peop,haml''' : 
+
+'''목자,영적,사람,마을''' :
+
+"We do not believe in violence as a solution to our problems."
+
+"우리는 폭력이 우리 문제의 해결책이라고 믿지 않네."
+
+"My <span style="color:red">floc</span>k would not fight against anyone."
+
+"내 <span style="color:blue">양 떼</span>는 누구와도 싸우지 않을 걸세."
+
+"Therefore, I'm <span style="color:red">alar</span>med at the recent <span style="color:red">garg</span>oyle sightings."
+
+"그래서 나는 요즘 <span style="color:blue">가고일</span>이 목격된다는 소식에 <span style="color:blue">걱정</span>이 크네."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"Huge fierce creatures, they are."
+
+"거대하고 사나운 괴물들이지."
+
+"<span style="color:red">Quen</span>ton didn't even have time to <span style="color:red">scre</span>am before one of those <span style="color:red">beas</span>ts had killed him."
+
+"<span style="color:blue">쿠엔튼</span>은 <span style="color:blue">비명</span>을 지를 틈도 없이 그 <span style="color:blue">짐승</span>들 가운데 하나에게 죽임을 당했네."
+
+
+'''scre''' : 
+
+'''비명''' :
+
+"Many believe if he had <span style="color:red">scre</span>amed, <span style="color:red">some</span>one in the <span style="color:red">inn</span> would have <span style="color:red">hear</span>d him."
+
+"그가 <span style="color:blue">비명</span>을 질렀다면 <span style="color:blue">여관</span>에 있던 <span style="color:blue">누군가</span>가 <span style="color:blue">들</span>었을 것이라고 믿는 이가 많네."
+
+
+'''inn,some,hear''' : 
+
+'''여관,누군가,들''' :
+
+"A <span style="color:red">coup</span>le of <span style="color:red">trav</span>elers were staying there that <span style="color:red">nigh</span>t, but they said they <span style="color:red">hear</span>d nothing."
+
+"그날 <span style="color:blue">밤</span> 그곳에 <span style="color:blue">여행자</span> <span style="color:blue">두어</span> 명이 묵고 있었는데, 아무것도 못 <span style="color:blue">들</span>었다고 하더군."
+
+"Still, I find this <span style="color:red">stra</span>nge."
+
+"그래도 나는 이것이 <span style="color:blue">이상</span>하다고 보네."
+
+
+'''coup,trav''' : 
+
+'''두어,여행자''' :
+
+"I do not know their names."
+
+"그들의 이름은 모르네."
+
+"'Twas <span style="color:red">Gide</span>on questioned them, not I."
+
+"그들을 신문한 것은 내가 아니라 <span style="color:blue">기드온</span>이었으니."
+
+
+'''gide''' : 
+
+'''기드온''' :
+
+"He runs the <span style="color:red">Haun</span>ting <span style="color:red">Inn</span>."
+
+"그는 '<span style="color:blue">귀신</span> 들린 <span style="color:blue">여관</span>'을 운영하네."
+
+
+'''haun''' : 
+
+'''귀신''' :
+
+"The one the <span style="color:red">trav</span>elers were at. It's across the way." He frowns at you.
+
+"그 <span style="color:blue">여행자</span>들이 묵었던 곳일세. 길 건너편에 있네." 그가 당신을 보며 얼굴을 찌푸린다.
+
+
+'''stra''' : 
+
+'''이상''' :
+
+"Yes, you see, my brother is a guard for Lord British."
+
+"그렇네. 알다시피, 내 형제가 로드 브리티시의 경비병이거든."
+
+"A few months ago, a <span style="color:red">garg</span>oyle attempted to enter the castle proper."
+
+"몇 달 전, <span style="color:blue">가고일</span> 하나가 성 안쪽으로 들어오려 했다네."
+
+"He said that although they killed the <span style="color:red">beas</span>t, it's horrifying <span style="color:red">nois</span>es still give him <span style="color:red">nigh</span>tmares."
+
+"그 <span style="color:blue">짐승</span>을 죽이기는 했지만, 그놈이 내던 끔찍한 <span style="color:blue">소리</span> 때문에 아직도 <span style="color:blue">악몽</span>을 꾼다고 하더군."
+
+
+'''nigh,nois,beas''' : 
+
+'''밤,악몽,소리,짐승''' :
+
+"He keeps <span style="color:red">hear</span>ing its deep growl."
+
+"그 낮게 으르렁대는 소리가 자꾸만 <span style="color:blue">들</span>린다는 걸세."
+
+"I'm sure that even if <span style="color:red">Quen</span>ton couldn't <span style="color:red">scre</span>am, <span style="color:red">some</span>one would have <span style="color:red">hear</span>d that growl."
+
+"설령 <span style="color:blue">쿠엔튼</span>이 <span style="color:blue">비명</span>을 지르지 못했더라도, 그 으르렁대는 소리는 <span style="color:blue">누군가</span>가 틀림없이 <span style="color:blue">들</span>었을 걸세."
+
+
+'''deza''' : 
+
+'''데자나''' :
+
+"She is a peaceful woman. Very pleasant to talk to."
+
+"평화로운 여인일세. 이야기를 나누기에 아주 기분 좋은 사람이지."
+
+
+'''hora''' : 
+
+'''호렌스''' :
+
+"For the life of me I've never understood a word he's ever said."
+
+"아무리 애써도 나는 그가 하는 말을 한마디도 알아들은 적이 없네."
+
+"They say he drank one too many potions."
+
+"물약을 한 병쯤 지나치게 마셨다고들 하더군."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+"He is a very private sort. I've never been to his abode."
+
+"속을 좀처럼 드러내지 않는 사람일세. 나는 그의 거처에 가 본 적이 없네."
+
+"He lives east of here, along the road to Britain."
+
+"여기서 동쪽, 브리튼으로 가는 길가에 산다네."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye."
+
+"잘 가게."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I fail to see how that relates to the matter at hand..."
+
+"그것이 지금 다루는 문제와 무슨 상관인지 모르겠군..."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"You will have to ask another of that."
+
+"그건 다른 이에게 물어봐야 할 걸세."
+
+
+[[Category:Ultima6Translation]]

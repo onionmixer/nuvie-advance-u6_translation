@@ -1,0 +1,189 @@
+[[image:t_74.jpg]]
+
+
+=='''Doris'''<br><br>'''도리스'''==
+
+
+
+===Introduction===
+
+a stunningly beautiful young woman.
+
+눈부시게 아름다운 젊은 여인이다.
+
+
+===대화===
+
+The woman never looks up from the <span style="color:red">book</span> she's <span style="color:red">read</span>ing, even when you speak to her.
+
+여자는 당신이 말을 걸어도 <span style="color:blue">읽</span>고 있던 <span style="color:blue">책</span>에서 눈을 떼지 않는다.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Yes, what do you want?"
+
+"네, 무슨 일이죠?"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Yes, what do you want now?"
+
+"네, 이번엔 또 무슨 일이죠?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name's Doris, but <span style="color:red">you</span> can just call me '<span style="color:red">Hey</span> <span style="color:red">you</span>.'"
+
+"제 이름은 도리스지만, 그냥 '<span style="color:blue">이봐</span> <span style="color:blue">거기</span>'라고 불러도 돼요."
+
+"Everyone else does."
+
+"다들 그렇게 부르니까요."
+
+
+'''hey,you''' : 
+
+'''이봐,거기''' :
+
+"Typical," she mutters.
+
+"뻔하지." 그녀가 중얼거린다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm in charge of the Tinker's <span style="color:red">Inn</span> while my <span style="color:red">fath</span>er's away."
+
+"<span style="color:blue">아버지</span>가 안 계신 동안 제가 땜장이 <span style="color:blue">여관</span>을 맡고 있어요."
+
+"If you have any complaint, no matter how trivial, please feel free to bother me."
+
+"불만이 있으면 아무리 사소한 것이라도 부디 마음껏 저를 귀찮게 해 주세요."
+
+It doesn't really sound like she means what she said.
+
+아무리 들어도 진심으로 하는 말 같지는 않다.
+
+
+'''rest,inn,room''' : 
+
+'''휴식,여관,방''' :
+
+"<span style="color:red">Room</span> and board's 5 gold per night per person, cash in advance."
+
+"<span style="color:blue">방</span>과 식사는 한 사람 하룻밤에 금화 5냥, 선불이에요."
+
+"Interested?"
+
+"묵을 건가요?"
+
+'''no'''-"What a pity."
+
+'''아니오'''-"거참 아쉽네요."
+
+'''yes'''-Your party takes up a collection to pay for the <span style="color:red">room</span>s.
+
+'''예'''-일행이 <span style="color:blue">방</span>값을 치르려고 돈을 모은다.
+
+Putting all thoughts of the rude <span style="color:red">inn</span>keeper out of your mind, you drift off into a pleasant sleep.
+
+무례한 <span style="color:blue">여관</span> 주인 생각은 머릿속에서 모두 떨쳐 내고, 당신은 기분 좋은 잠에 빠져든다.
+
+The next morning, Doris sullenly serves you breakfast and then returns to her studies.
+
+이튿날 아침, 도리스는 뚱한 얼굴로 아침 식사를 차려 주고는 다시 공부로 돌아간다.
+
+'''yes, no gold'''-"No pay, no stay. 5 gold, cash in advance."
+
+'''예, 금화가 없다면'''-"돈 없으면 방도 없어요. 금화 5냥, 선불이에요."
+
+
+'''beau''' : 
+
+'''아름다움''' :
+
+"Yes, that's what they all say."
+
+"네, 다들 그렇게 말하죠."
+
+
+'''fath''' : 
+
+'''아버지''' :
+
+"My <span style="color:red">fath</span>er called me back from the <span style="color:red">Lyca</span>eum so that he could go fight the gargoyles."
+
+"<span style="color:blue">아버지</span>가 가고일과 싸우러 가시려고 저를 <span style="color:blue">리케움</span>에서 불러들이셨어요."
+
+
+'''book,read,lyca''' : 
+
+'''책,읽,리케움''' :
+
+"Yes, I'm learning the mystic arts from the <span style="color:red">grea</span>t <span style="color:red">Xiao</span>."
+
+"네, <span style="color:blue">위대</span>한 <span style="color:blue">샤오</span> 님께 신비의 술법을 배우고 있어요."
+
+"Though I doubt you'd know much about that sort of thing."
+
+"뭐, 그런 쪽은 잘 모르실 것 같지만요."
+
+
+'''xiao''' : 
+
+'''샤오''' :
+
+"She is the <span style="color:red">wise</span>st <span style="color:red">mage</span> in all <span style="color:red">Brit</span>annia."
+
+"그분은 온 <span style="color:blue">브리타니아</span>에서 가장 <span style="color:blue">현명</span>한 <span style="color:blue">마법사</span>예요."
+
+"Only she can teach the <span style="color:red">spel</span>ls of the <span style="color:red">grea</span>test <span style="color:red">powe</span>r."
+
+"가장 <span style="color:blue">위대</span>한 <span style="color:blue">힘</span>을 지닌 <span style="color:blue">주문</span>은 그분만이 가르칠 수 있어요."
+
+
+'''wise,mage,brit,powe,spel,grea''' : 
+
+'''현명,마법사,브리타니아,힘,주문,위대''' :
+
+"Mmm-hmm, that's right."
+
+"으흠, 맞아요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Mmm-hmmm," she mutters as you leave.
+
+"으흐음." 당신이 떠날 때 그녀가 중얼거린다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Oh really?"
+
+"아, 그래요?"
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Hmm, fascinating," she yawns.
+
+"흠, 참 흥미롭네요." 그녀가 하품을 한다.
+
+
+[[Category:Ultima6Translation]]

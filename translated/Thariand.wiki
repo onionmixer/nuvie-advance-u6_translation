@@ -1,0 +1,293 @@
+[[image:t_034.jpg]]
+
+
+=='''Thariand'''<br><br>'''타리안드'''==
+
+
+
+===Introduction===
+
+a busy looking man wearing a blue robe.
+
+푸른 로브를 입은 바빠 보이는 남자다.
+
+
+
+===대화===
+
+"So many books to keep organized, it's a wonder I have any time for my own <span style="color:red">stud</span>ies..."
+
+"정리해야 할 책이 이렇게 많으니, 내 <span style="color:blue">연구</span>를 할 시간이 난다는 게 신기할 지경이오..."
+
+"Can I help you with something?"
+
+"뭐 도와줄 일이라도 있소?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Thariand, of the <span style="color:red">blue</span> <span style="color:red">star</span>."
+
+"나는 <span style="color:blue">푸른</span> <span style="color:blue">별</span>의 타리안드요."
+
+
+'''blue,star''' : 
+
+'''푸른,별''' :
+
+"All the <span style="color:red">stud</span>ents of <span style="color:red">Nico</span>demus bear this sign."
+
+"<span style="color:blue">니코데무스</span>의 <span style="color:blue">제자</span>는 모두 이 표식을 지니고 있소."
+
+
+'''nico''' : 
+
+'''니코데무스''' :
+
+"He lives southeast of <span style="color:red">Yew</span>."
+
+"그분은 <span style="color:blue">유</span>의 남동쪽에 사시오."
+
+
+'''yew''' : 
+
+'''유''' :
+
+Somebody there should be able to give you directions."
+
+거기 누군가는 길을 알려 줄 수 있을 거요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm the librarian."
+
+"나는 사서요."
+
+"I prefer to spend my time <span style="color:red">stud</span>ying <span style="color:red">magi</span>c, but I'll help you find some books if you keep it quick."
+
+"나로서는 <span style="color:blue">마법</span> <span style="color:blue">연구</span>에 시간을 쓰고 싶지만, 빨리 끝내 준다면 책 찾는 것쯤은 도와주겠소."
+
+
+'''stud,magi''' : 
+
+'''연구,제자,마법''' :
+
+"Were I to master all the arcane lore contained within these volumes, I'd be the greatest sorcerer of all time!"
+
+"이 책들에 담긴 비전의 지식을 모두 통달한다면, 나는 역사상 가장 위대한 마법사가 될 거요!"
+
+"Of course, finding all the right books is no small task..."
+
+"물론, 맞는 책을 전부 찾아내는 것부터가 만만한 일이 아니지만..."
+
+
+'''help,find,book'''
+
+'''도움,찾기,책'''
+
+Were you interested in:
+
+관심 있는 쪽은:
+
+A. Fiction
+
+A. 소설
+
+B. Non-fiction
+
+B. 비소설
+
+C. Reference
+
+C. 참고 도서
+
+
+'''A:Fiction''' : 
+
+'''A:소설''' :
+
+In that category I can recommend:
+
+그 분야에서 추천할 만한 책은:
+
+821.34 Rzl4n
+
+821.34 Rzl4n
+
+The Caverns of Freitag
+
+프라이타크의 동굴
+
+
+Klr1734 N92 v3
+
+Klr1734 N92 v3
+
+Around the World in a Washtub
+
+빨래통 타고 세계 일주
+
+
+417.8 Baum c6
+
+417.8 Baum c6
+
+The Wizard of Oz
+
+오즈의 마법사
+
+
+'''B:Non-Fiction''' : 
+
+'''B:비소설''' :
+
+In that category I can recommend:
+
+그 분야에서 추천할 만한 책은:
+
+Ce 437.2 N19
+
+Ce 437.2 N19
+
+Mating Rituals of the Northern Plains Centaur
+
+북부 평원 켄타우로스의 짝짓기 의식
+
+
+027 z811f
+
+027 z811f
+
+Of Dreams and Visions
+
+꿈과 환영에 관하여
+
+
+718.5 B34 z5
+
+718.5 B34 z5
+
+The Lost Art of Ballooning
+
+잊힌 기술, 열기구 비행
+
+
+Y19 T343 LP
+
+Y19 T343 LP
+
+Summoning Incubi for Fun and Profit
+
+재미도 보고 돈도 버는 인큐버스 소환
+
+
+'''C:Reference''' : 
+
+'''C:참고 도서''' :
+
+In that category I can recommend:
+
+그 분야에서 추천할 만한 책은:
+
+665.556 Dlz
+
+665.556 Dlz
+
+Dilzal's Almanac of Good Advice
+
+딜잘의 유익한 조언 연감
+
+
+a001.3 bfb
+
+a001.3 bfb
+
+Priliwig's Universal Compendium of Knowledge
+
+프릴리위그의 만물 지식 일람
+
+
+998.99 ZWX
+
+998.99 ZWX
+
+The Lost Book of Mantras
+
+잃어버린 만트라의 책
+
+
+'''After getting book list''' : 
+
+'''책 목록을 받은 뒤''' :
+
+"Is there anything else you wanted to find?"
+
+"더 찾고 싶은 것이 있소?"
+
+'''yes'''-'''Goto Top'''
+
+'''예'''-'''맨 위로'''
+
+'''no'''-"Fine. You should have no trouble finding what you want once you have the call number."
+
+'''아니오'''-"좋소. 청구기호만 알면 원하는 책을 찾는 데 어려움은 없을 거요."
+
+"You do understand how our books are organized, don't you?"
+
+"우리 책이 어떻게 정리되어 있는지는 알고 있겠구려, 그렇지 않소?"
+
+'''yes'''-"Good. I have more important things to do than explain it to you."
+
+'''예'''-"다행이오. 나는 그걸 설명해 주는 것보다 중요한 일이 많으니."
+
+'''no'''-"Well then, I'd suggest you look it up in The <span style="color:red">Begi</span>nner's <span style="color:red">Guid</span>e to the <span style="color:red">Dewe</span>y <span style="color:red">Deci</span>mal <span style="color:red">Syst</span>em."
+
+'''아니오'''-"그렇다면 '<span style="color:blue">듀이</span> <span style="color:blue">십진</span> <span style="color:blue">분류법</span> <span style="color:blue">입문</span> <span style="color:blue">안내서</span>'를 찾아보길 권하오."
+
+"Its call number is T17 0035 r16RL.5 v43."
+
+"청구기호는 T17 0035 r16RL.5 v43이오."
+
+
+'''begi,guid,dewe,deci,syst''' : 
+
+'''입문,안내서,듀이,십진,분류법''' :
+
+"Oh, I'm sorry, I just remembered. That book was checked out last week. Try coming back for it later."
+
+"아, 미안하오, 방금 생각났소. 그 책은 지난주에 대출됐소. 나중에 다시 와 보시오."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"We have a book that tells the history of the <span style="color:red">shri</span>nes. If only I could remember the title..."
+
+"<span style="color:blue">성소</span>의 역사를 다룬 책이 있소. 제목만 기억나면 좋으련만..."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Remember, any books you take out of here are due back before the next bipolar lunar conjunction!"
+
+"잊지 마시오, 여기서 빌려 가는 책은 모두 다음 양극 월합 전에 반납해야 하오!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+You could probably find more information on that topic in Priliwig's Universial Compendium of Knowledge."
+
+그 주제라면 '프릴리위그의 만물 지식 일람'에서 더 많은 걸 찾을 수 있을 거요."
+
+
+[[Category:Ultima6Translation]]

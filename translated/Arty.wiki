@@ -1,0 +1,247 @@
+[[image:t_028.jpg]]
+
+
+=='''Arty'''<br><br>'''아티'''==
+
+
+
+===Introduction===
+
+a silent but good-natured man.
+
+말은 없지만 사람 좋은 남자다.
+
+
+
+===대화===
+
+He looks up from his tankard of ale, sees you and smiles.
+
+남자가 맥주 잔에서 고개를 들어 당신을 보고는 미소 짓는다.
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+He grins widely and waves at you.
+
+남자가 활짝 웃으며 당신에게 손을 흔든다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+He points to his mouth and shakes his head.
+
+남자가 자기 입을 가리키고는 고개를 젓는다.
+
+<Character Name> speaks. "I know of this person, <Gender>."
+
+<Character Name>가 말한다. "이 사람 이야기는 들어서 알고 있습니다, <성별>."
+
+"He is Arty the <span style="color:red">Mute</span>, a local <span style="color:red">ship</span>wright and an honored citizen."
+
+"<span style="color:blue">말</span> 못 하는 아티라고, 이 고장의 <span style="color:blue">배</span> 목수이자 존경받는 시민이지요."
+
+The man smiles and nods.
+
+남자가 미소 지으며 고개를 끄덕인다.
+
+
+'''mute''' : 
+
+'''말''' :
+
+Arty smiles and nods.
+
+아티가 미소 지으며 고개를 끄덕인다.
+
+
+'''deaf''' : 
+
+'''귀''' :
+
+The man shakes his head.
+
+남자가 고개를 젓는다.
+
+
+'''buy,ship,skif''' : 
+
+'''구입,배,쪽배''' :
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+The man looks at you, puzzled.
+
+남자가 어리둥절한 얼굴로 당신을 바라본다.
+
+'''Not at pub''' : 
+
+'''술집에 있지 않다면''' :
+
+'''Nothing for sale, or don't have skiff/ship as requested''' : 
+
+'''팔 물건이 없거나, 요청한 쪽배/배가 없다면''' :
+
+The man shakes his head and spreads his hands as if to say "sorry."
+
+남자가 고개를 젓고는 "미안합니다"라고 말하듯 두 손을 펴 보인다.
+
+'''only ships left''' : 
+
+'''배만 남았다면''' :
+
+The man smiles and points to the deed to a <span style="color:red">ship</span>.
+
+남자가 미소 지으며 <span style="color:blue">배</span>의 증서를 가리킨다.
+
+'''Only skiffs left''' : 
+
+'''쪽배만 남았다면''' :
+
+The man smiles and points to the deed to a <span style="color:red">skif</span>f.
+
+남자가 미소 지으며 <span style="color:blue">쪽배</span>의 증서를 가리킨다.
+
+'''Ships and skiffs left''' : 
+
+'''배와 쪽배가 남았다면''' :
+
+The man smiles and points to the deed to a <span style="color:red">ship</span> and the deed to a <span style="color:red">skif</span>f.
+
+남자가 미소 지으며 <span style="color:blue">배</span>의 증서와 <span style="color:blue">쪽배</span>의 증서를 가리킨다.
+
+
+'''Item available''' : 
+
+'''물건이 있다면''' :
+
+Who is <span style="color:red">buy</span>ing?
+
+누가 <span style="color:blue">구입</span>하는가?
+
+<NPC Name> shows <Character Name> a deed. Written on it is the price, # gold.
+
+<NPC Name>가 <Character Name>에게 증서를 보여 준다. 거기에는 금화 #냥이라는 값이 적혀 있다.
+
+Does <Character Name> want to <span style="color:red">buy</span> the deed?
+
+<Character Name>는 그 증서를 <span style="color:blue">구입</span>하겠는가?
+
+'''yes, full'''-<Character Name> cannot carry that.
+
+'''예, 소지품 여유가 없다면'''-<Character Name>는 그것을 들 수 없다.
+
+'''yes, have gold'''-After accepting the gold, <NPC Name> smiles and hands <Character Name> the deed.
+
+'''예, 금화가 있다면'''-금화를 받은 <NPC Name>가 미소 지으며 <Character Name>에게 증서를 건넨다.
+
+'''yes, have gold in party'''-Your party takes up a collection to purchase the vessel.
+
+'''예, 일행에게 금화가 있다면'''-일행이 돈을 모아 그 배를 산다.
+
+<NPC Name> seems pleased.
+
+<NPC Name>가 흡족해하는 듯하다.
+
+'''yes, no gold, player solo'''-<NPC Name> shrugs. You don't have enough gold for that.
+
+'''예, 금화가 없고 혼자라면'''-<NPC Name>가 어깨를 으쓱한다. 당신에게는 그만한 금화가 없다.
+
+'''yes, no gold, player in party'''-Your party doesn't have enough gold for that.
+
+'''예, 금화가 없고 일행이 있다면'''-당신 일행에게는 그만한 금화가 없다.
+
+'''no'''-Arty shrugs.
+
+'''아니오'''-아티가 어깨를 으쓱한다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+The man looks at you, puzzled.
+
+남자가 어리둥절한 얼굴로 당신을 바라본다.
+
+Then he raises his tankard and goes back to drinking.
+
+그러고는 잔을 들어 올리고 다시 술을 마신다.
+
+'''Not at pub''' : 
+
+'''술집에 있지 않다면''' :
+
+He smiles and points to the workbench.
+
+남자가 미소 지으며 작업대를 가리킨다.
+
+On the bench, you see the tools of a <span style="color:red">ship</span>wright.
+
+작업대 위에는 <span style="color:blue">배</span> 목수의 연장들이 놓여 있다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+Arty waves as you leave, then returns to
+
+당신이 떠나자 아티는 손을 흔들고, 다시
+
+'''at pub''' : 
+
+'''술집에 있다면''' :
+
+his ale.
+
+맥주를 마신다.
+
+'''not at pub''' : 
+
+'''술집에 있지 않다면''' :
+
+what he was doing.
+
+하던 일로 돌아간다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+The man just shrugs and takes another swig from his mug.
+
+남자는 그저 어깨를 으쓱하고 잔을 들어 한 모금 더 들이켠다.
+
+'''Not at pub''' : 
+
+'''술집에 있지 않다면''' :
+
+The man seems frustrated, as if there were something he wanted to say.
+
+남자는 무언가 하고 싶은 말이 있는 듯 답답해 보인다.
+
+'''-or-''' : 
+
+'''혹은''' :
+
+The man just shrugs.
+
+남자는 그저 어깨를 으쓱한다.
+
+
+[[Category:Ultima6Translation]]

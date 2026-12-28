@@ -1,0 +1,327 @@
+[[image:t_030.jpg]]
+
+
+=='''Terri'''<br><br>'''테리'''==
+
+
+
+===Introduction===
+
+a sharply dressed, very voluptuous woman.
+
+옷을 맵시 있게 차려입은, 몹시 육감적인 여인이다.
+
+
+
+===대화===
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+"I'm eating right now. Come see me at the <span style="color:red">mint</span> sometime and we can chat."
+
+"지금은 식사 중이에요. 언제 <span style="color:blue">조폐소</span>로 오시면 그때 얘기해요."
+
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello. My name's Terri - I run the <span style="color:red">mint</span>."
+
+"안녕하세요. 전 테리예요. <span style="color:blue">조폐소</span>를 맡고 있지요."
+
+"Say, aren't you the <span style="color:red">Avat</span>ar? Yes, I recognize you from your portrait..."
+
+"어머, 혹시 <span style="color:blue">아바타</span> 아니세요? 맞아요, 초상화에서 본 얼굴인걸요..."
+
+"My <span style="color:red">moth</span>er used to tell me stories about you when I was a girl."
+
+"제가 어렸을 때 <span style="color:blue">어머니</span>가 당신 이야기를 들려주시곤 했어요."
+
+"You probably wouldn't remember her, but she was at the big celebration right after you recovered the <span style="color:red">Code</span>x."
+
+"기억 못 하시겠지만, 어머니는 당신이 <span style="color:blue">경전</span>을 되찾은 직후에 열린 큰 축하연에 계셨어요."
+
+"Anyway... I just wanted to tell you that I always
+
+"아무튼... 이 말은 꼭 하고 싶었어요. 저는 늘
+
+'''female''' : 
+
+'''여자라면''' :
+
+wanted to grow up to be just like you..."
+
+커서 꼭 당신 같은 사람이 되고 싶었다고요..."
+
+'''male''' : 
+
+'''남자라면''' :
+
+hoped someday I'd meet a man like you..."
+
+언젠가 당신 같은 남자를 만나길 바랐다고요..."
+
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Oh, you've come back to visit me again!"
+
+"어머, 저를 보러 또 와 주셨네요!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"It's Terri... But I wish I had been named after you."
+
+"테리예요... 하지만 당신 이름을 따서 지었더라면 좋았을 텐데요."
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"Don't you think that would be a good name for an <span style="color:red">Avat</span>ar's wife?"
+
+"<span style="color:blue">아바타</span>의 아내 이름으로 잘 어울릴 것 같지 않아요?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"By royal decree, I am the only one allowed to <span style="color:red">mint</span> the <span style="color:red">offi</span>cial <span style="color:red">coin</span>age of the realm."
+
+"왕명에 따라, 이 나라의 <span style="color:blue">공식</span> <span style="color:blue">주화</span>를 <span style="color:blue">주조</span>할 수 있는 사람은 저 하나뿐이에요."
+
+"<span style="color:red">Copp</span>er <span style="color:red">penc</span>e, <span style="color:red">silv</span>er <span style="color:red">piec</span>es, and <span style="color:red">gold</span> <span style="color:red">crow</span>ns - they're all <span style="color:red">made</span> right here."
+
+"<span style="color:blue">구리</span> <span style="color:blue">펜스</span>, <span style="color:blue">은화</span>, <span style="color:blue">금화</span>까지, 모두 바로 여기서 <span style="color:blue">제작</span>해요."
+
+"My <span style="color:red">fath</span>er ran the <span style="color:red">mint</span> before me. But I get lonely here sometimes..."
+
+"저보다 앞서 <span style="color:blue">아버지</span>가 <span style="color:blue">조폐소</span>를 맡으셨어요. 그런데 여기 있으면 가끔 외로워요..."
+
+"It's so nice of you to come by and talk to me."
+
+"이렇게 들러서 말동무해 주시다니 정말 친절하세요."
+
+"<span style="color:red">Kyty</span>n will never believe it when I tell her I got to meet the <span style="color:red">Avat</span>ar in person!"
+
+"<span style="color:blue">아바타</span>를 직접 만났다고 하면 <span style="color:blue">키틴</span>은 절대 안 믿을 거예요!"
+
+
+'''avat''' : 
+
+'''아바타''' :
+
+"You must be the bravest woman/man I've ever met. I can't believe it's really you!"
+
+"당신은 제가 만나 본 사람 중에 가장 용감한 여자/남자일 거예요. 정말 당신이라니 믿기지가 않아요!"
+
+
+'''fath''' : 
+
+'''아버지''' :
+
+"May he rest in peace."
+
+"부디 편히 쉬시기를."
+
+
+'''moth''' : 
+
+'''어머니''' :
+
+"May she rest in peace."
+
+"부디 편히 쉬시기를."
+
+
+'''copp,penc,silv,piec''' : 
+
+'''구리,펜스,은화''' :
+
+"Of course, I'm sure you only carry <span style="color:red">gold</span> <span style="color:red">crow</span>ns with you, being as important as you are."
+
+"물론 당신처럼 중요한 분은 <span style="color:blue">금화</span>만 가지고 다니시겠지만요."
+
+She reaches over and squeezes your shoulder affectionately.
+
+여인이 손을 뻗어 당신의 어깨를 다정하게 꼭 쥔다.
+
+
+'''mint,offi,coin,made''' : 
+
+'''조폐소,주조,공식,주화,제작''' :
+
+"Here, let me show you." She takes out a sample of each <span style="color:red">coin</span> for you to look at.
+
+"자, 보여 드릴게요." 여인이 <span style="color:blue">주화</span>를 종류별로 하나씩 꺼내 당신에게 보여 준다.
+
+The <span style="color:red">penc</span>e has an ankh on one side, and crossed swords on the other.
+
+<span style="color:blue">펜스</span>는 한쪽 면에 앙크가, 다른 쪽 면에 엇갈린 칼 두 자루가 새겨져 있다.
+
+The <span style="color:red">silv</span>er <span style="color:red">piec</span>e has <span style="color:red">Lord</span> British's face on the front, and a serpent on the back.
+
+<span style="color:blue">은화</span>는 앞면에 <span style="color:blue">로드</span> 브리티시의 얼굴이, 뒷면에 뱀이 새겨져 있다.
+
+And the <span style="color:red">gold</span> <span style="color:red">crow</span>n is a familiar sight, with a <span style="color:red">crow</span>n and the symbol of the <span style="color:red">Code</span>x.
+
+그리고 <span style="color:blue">금화</span>는 눈에 익은 모습으로, 왕관과 <span style="color:blue">경전</span>의 상징이 새겨져 있다.
+
+All three of them look newly <span style="color:red">mint</span>ed - they're very shiny.
+
+셋 다 갓 <span style="color:blue">주조</span>한 듯 반짝반짝 빛난다.
+
+
+'''exch,trad''' : 
+
+'''교환''' :
+
+"Do you have any <span style="color:red">gold</span> <span style="color:red">nugg</span>ets you'd like to <span style="color:red">trad</span>e in for <span style="color:red">crow</span>ns?"
+
+"<span style="color:blue">금화</span>로 <span style="color:blue">교환</span>하고 싶은 <span style="color:blue">금</span><span style="color:blue">덩이</span>가 있으세요?"
+
+'''no'''-"Well, if you do later, you know where to find me."
+
+'''아니오'''-"그럼 나중에 생기면, 저를 어디서 찾으면 되는지 아시죠?"
+
+'''yes, no nuggets'''-"You must be mistaken. But let me know if you come across any <span style="color:red">gold</span> <span style="color:red">nugg</span>ets later."
+
+'''예, 금덩이가 없다면'''-"뭔가 착각하셨나 봐요. 그래도 나중에 <span style="color:blue">금</span><span style="color:blue">덩이</span>가 생기면 알려 주세요."
+
+'''yes'''-"Normally there's a ten percent tax on the <span style="color:red">exch</span>ange."
+
+'''예'''-"보통은 <span style="color:blue">교환</span>할 때 1할의 세금이 붙어요."
+
+"But since you're the <span style="color:red">Avat</span>ar, I'll give you a full hundred <span style="color:red">crow</span>ns for every stone's-weight of <span style="color:red">gold</span> you have."
+
+"하지만 당신은 <span style="color:blue">아바타</span>니까, 가지신 <span style="color:blue">금</span> 1스톤 무게마다 <span style="color:blue">금화</span> 100냥을 고스란히 드릴게요."
+
+She <span style="color:red">exch</span>anges all of your <span style="color:red">gold</span> <span style="color:red">nugg</span>ets for newly <span style="color:red">mint</span>ed <span style="color:red">crow</span>ns.
+
+여인이 당신의 <span style="color:blue">금</span><span style="color:blue">덩이</span>를 전부 갓 <span style="color:blue">주조</span>한 <span style="color:blue">금화</span>로 <span style="color:blue">교환</span>해 준다.
+
+
+'''gold,nugg,crow''' : 
+
+'''금,덩이,금화''' :
+
+"Britannia has been so prosperous lately that there's been a lot of demand for <span style="color:red">gold</span> <span style="color:red">coin</span>age."
+
+"요즘 브리타니아가 워낙 번창해서 <span style="color:blue">금</span> <span style="color:blue">주화</span>를 찾는 수요가 많아졌어요."
+
+"Of course we have you to thank for bringing us the <span style="color:red">Code</span>x and saving <span style="color:red">Lord</span> British."
+
+"물론 그게 다 <span style="color:blue">경전</span>을 가져다주시고 <span style="color:blue">로드</span> 브리티시를 구해 주신 당신 덕분이지요."
+
+"I get most of my <span style="color:red">gold</span> from people who bring in <span style="color:red">nugg</span>ets to <span style="color:red">exch</span>ange them for <span style="color:red">coin</span>s."
+
+"<span style="color:blue">금</span>은 대부분 <span style="color:blue">덩이</span>를 가져와 <span style="color:blue">주화</span>로 <span style="color:blue">교환</span>해 가는 사람들한테서 얻어요."
+
+"Do you have any <span style="color:red">gold</span> <span style="color:red">nugg</span>ets you'd like to <span style="color:red">trad</span>e in for <span style="color:red">crow</span>ns?"
+
+"<span style="color:blue">금화</span>로 <span style="color:blue">교환</span>하고 싶은 <span style="color:blue">금</span><span style="color:blue">덩이</span>가 있으세요?"
+
+
+'''code,lord''' : 
+
+'''경전,로드''' :
+
+"My <span style="color:red">moth</span>er told me all about it."
+
+"<span style="color:blue">어머니</span>한테서 전부 들었어요."
+
+
+'''kyty''' : 
+
+'''키틴''' :
+
+"She's a good friend of mine. She runs the <span style="color:red">muse</span>um."
+
+"저랑 친한 친구예요. <span style="color:blue">박물관</span>을 맡고 있지요."
+
+
+'''muse''' : 
+
+'''박물관''' :
+
+"You should visit there sometime. But please stay and talk to me a bit longer first...
+
+"언제 한번 가 보세요. 하지만 그 전에 여기서 저랑 조금만 더 얘기하다 가세요...
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"I know you're very busy, saving Britannia and all that, but I hope you'll come and visit me again...
+
+"브리타니아를 구하시느라 무척 바쁘신 건 알지만, 또 저를 보러 와 주시면 좋겠어요...
+
+'''female''' : 
+
+'''여자라면''' :
+
+"It really was delightful talking to you."
+
+"얘기 나눠서 정말 즐거웠어요."
+
+'''male''' : 
+
+'''남자라면''' :
+
+"And maybe if you have time for it, I could show you more than a few silly <span style="color:red">coin</span>s!"
+
+"그리고 시간이 되신다면, 시시한 <span style="color:blue">주화</span> 몇 닢 말고 더 많은 걸 보여 드릴 수도 있는데요!"
+
+As you turn to leave, she pinches you.
+
+당신이 떠나려고 돌아서자, 여인이 당신을 꼬집는다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+You notice she was staring at you with a dreamy look in her eyes.
+
+문득 보니 여인이 꿈꾸는 듯한 눈길로 당신을 빤히 바라보고 있었다.
+
+"Oh, I'm sorry, I wasn't listening. I was just
+
+"어머, 미안해요, 못 들었어요. 저는 그냥
+
+'''If female''' : 
+
+'''여자라면''' :
+
+thinking how nice it must be to be as beautiful as you."
+
+당신처럼 아름다우면 얼마나 좋을까 생각하고 있었어요."
+
+'''If male''' : 
+
+'''남자라면''' :
+
+noticing how strong and handsome you are..."
+
+당신이 참 강인하고 잘생겼다는 생각을 하고 있었어요..."
+
+She looks away and sighs.
+
+여인이 시선을 돌리며 한숨을 쉰다.
+
+
+[[Category:Ultima6Translation]]

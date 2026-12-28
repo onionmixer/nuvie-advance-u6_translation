@@ -1,0 +1,213 @@
+[[image:t_189.jpg]]
+
+=='''Mondain'''<br><br>'''몬데인'''==
+
+
+
+===Introduction===
+
+a stone statue of the evil wizard Mondain.
+
+사악한 마법사 몬데인의 석상이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"For what dost thou return, Avatar?"
+
+"무엇 때문에 돌아왔소, 아바타여?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+You remember as if it were yesterday how you defeated Mondain in your first visit to Brittania.
+
+당신은 브리타니아를 처음 방문했을 때 몬데인을 물리친 일을 마치 어제 일처럼 기억한다.
+
+Using the four stones, you went back in time to smash his power-gem.
+
+당신은 네 개의 돌을 써서 시간을 거슬러 올라가 그의 힘의 보석을 부수었다.
+
+The statue speaks!
+
+석상이 말을 한다!
+
+"We meet again, Avatar."
+
+"다시 만났구려, 아바타여."
+
+"Fear not! I have but one <span style="color:red">task</span> now, and am no threat."
+
+"두려워 마시오! 내게는 이제 단 하나의 <span style="color:blue">과업</span>만 있을 뿐, 위협이 되지 않소."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Surely you of all people would recognize me as Mondain."
+
+"누구보다도 그대라면 내가 몬데인임을 분명 알아볼 것이오."
+
+
+'''job,task''' : 
+
+'''직업,과업''' :
+
+"The gargoyles have enshrined my spirit here as the embodiment of <span style="color:red">cont</span>rol.
+
+"가고일들이 내 영혼을 <span style="color:blue">통제</span>의 화신으로 이곳에 모셨소.
+
+
+'''cont,mant''' : 
+
+'''통제,만트라''' :
+
+"I was once a mighty wizard."
+
+"나는 한때 강대한 마법사였소."
+
+"<span style="color:red">Cont</span>rol was the essence of my soul--<span style="color:red">cont</span>rol of self and <span style="color:red">cont</span>rol of others."
+
+"<span style="color:blue">통제</span>는 내 영혼의 본질이었소--자신에 대한 <span style="color:blue">통제</span>, 그리고 타인에 대한 <span style="color:blue">통제</span>."
+
+"But desire for more <span style="color:red">cont</span>rol overcame me."
+
+"그러나 더 많은 <span style="color:blue">통제</span>를 바라는 욕망이 나를 삼켰소."
+
+"I forsook my self-<span style="color:red">cont</span>rol in my hunger for conquest."
+
+"정복에 굶주린 나머지 나는 자기 <span style="color:blue">통제</span>를 저버렸소."
+
+"<span style="color:red">Cont</span>rol must start with the self and expand outward."
+
+"<span style="color:blue">통제</span>는 자신에게서 시작하여 바깥으로 넓혀 가야 하오."
+
+"The strong must lead. But to be strong one must <span style="color:red">cont</span>rol oneself first."
+
+"강한 자가 이끌어야 하오. 그러나 강해지려면 먼저 자신을 <span style="color:blue">통제</span>해야 하오."
+
+"The gargoyles understand <span style="color:red">cont</span>rol."
+
+"가고일들은 <span style="color:blue">통제</span>를 이해하고 있소."
+
+"Their society is based on the strong guiding the weak."
+
+"그들의 사회는 강한 자가 약한 자를 이끄는 것에 바탕을 두고 있소."
+
+"In this way, they survive in their harsh world."
+
+"그렇게 하여 그들은 혹독한 세계에서 살아남는 것이오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If understand''' : 
+
+'''이해했다면''' :
+
+"Farewell, Avatar."
+
+"잘 가시오, 아바타여."
+
+"May thy <span style="color:red">cont</span>rol help you succeed in thy quest."
+
+"그대의 <span style="color:blue">통제</span>가 탐험의 성공에 도움이 되기를."
+
+'''If don't understand''' : 
+
+'''이해하지 못했다면''' :
+
+"Thou wilt need <span style="color:red">cont</span>rol of others to succeed in thy quest, Avatar."
+
+"아바타여, 탐험에 성공하려면 타인에 대한 <span style="color:blue">통제</span>가 필요할 것이오."
+
+
+"But thou wilt most of all need <span style="color:red">cont</span>rol of thyself to be worthy"
+
+"그러나 자격을 갖추려면 무엇보다도 자신에 대한 <span style="color:blue">통제</span>가 필요할 것이오"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I have no concern for matters such as <Last Input>"
+
+"<입력> 같은 일에는 관심이 없소"
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"I am enshrined here in eternal <span style="color:red">cont</span>emplation of the principle of <span style="color:red">cont</span>rol."
+
+"나는 <span style="color:blue">통제</span>의 원리를 영원히 묵상하도록 이곳에 모셔져 있소."
+
+
+"<span style="color:red">Cont</span>emplate what thou hast learned. Repeat after me the <span style="color:red">Mant</span>ra of <span style="color:red">Cont</span>rol."
+
+"배운 것을 묵상하시오. 나를 따라 <span style="color:blue">통제</span>의 <span style="color:blue">만트라</span>를 되뇌시오."
+
+<span style="color:red">Un</span>.... 
+
+<span style="color:blue">Un</span>....
+
+<span style="color:red">Un</span>.... 
+
+<span style="color:blue">Un</span>....
+
+<span style="color:red">Un</span>.... 
+
+<span style="color:blue">Un</span>....
+
+
+'''un''' : 
+
+'''Un''' :
+
+"I can teach thee no more."
+
+"더는 그대에게 가르칠 것이 없소."
+
+
+"Thy understanding is flawed. But I can teach thee no more."
+
+"그대의 이해에는 흠이 있소. 그러나 더는 그대에게 가르칠 것이 없소."
+
+
+"But thou wilt most of all need a clear vision of thy goal to be worthy."
+
+"그러나 자격을 갖추려면 무엇보다도 목표를 또렷이 보는 눈이 필요할 것이오."
+
+
+'''Based upon karma level''' : 
+
+'''카르마 수준에 따라''' :
+
+"Thy deeds show a lack of <span style="color:red">cont</span>rol"
+
+"그대의 행실은 <span style="color:blue">통제</span>가 부족함을 보여 주오"
+
+"Thy deeds show a need for more <span style="color:red">cont</span>rol"
+
+"그대의 행실은 더 많은 <span style="color:blue">통제</span>가 필요함을 보여 주오"
+
+"Thy deeds show understanding of <span style="color:red">cont</span>rol"
+
+"그대의 행실은 <span style="color:blue">통제</span>를 이해하고 있음을 보여 주오"
+
+"I admire thy deeds and thy <span style="color:red">cont</span>rol"
+
+"그대의 행실과 <span style="color:blue">통제</span>에 감탄하오"
+
+
+[[Category:Ultima6Translation]]

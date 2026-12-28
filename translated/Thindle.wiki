@@ -1,0 +1,299 @@
+[[image:t_100.jpg]]
+
+
+=='''Thindle'''<br><br>'''신들'''==
+
+
+
+===Introduction===
+
+a little, white haired man hunched over with age.
+
+나이 탓에 등이 굽은, 머리가 하얗게 센 자그마한 노인이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Back, back, back they come." He smiles to himself and claps his hands.
+
+"또, 또, 또 돌아왔구먼." 그가 혼자 빙긋 웃으며 손뼉을 친다.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Yes, yes, yes," he says, bobbing his head up and down.
+
+"그래, 그래, 그래." 그가 고개를 위아래로 까딱이며 말한다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Thin</span>dle the spindler." He grins at you.
+
+"물레 돌리는 <span style="color:blue">신들</span>일세." 그가 당신을 보며 씩 웃는다.
+
+
+'''thin''' : 
+
+'''신들''' :
+
+"Yes, yes, yes. That was quite a guess!"
+
+"그래, 그래, 그래. 용케도 알아맞혔구먼!"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+Oh my, oh my, you must need <span style="color:red">clot</span>h."
+
+저런, 저런, <span style="color:blue">천</span>이 필요한 게로군."
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+"Come to my shop when I'm open and I'll <span style="color:red">sell</span> you some!"
+
+"문을 열었을 때 내 가게로 오게, 그럼 <span style="color:blue">팔</span>아 줌세!"
+
+'''At store''' : 
+
+'''가게에 있다면''' :
+
+"Which of you?"
+
+"자네들 중 누구인가?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Very well, but 'tis fine <span style="color:red">clot</span>h, yes indeed..."
+
+"알겠네, 하지만 좋은 <span style="color:blue">천</span>인데, 암, 그렇고말고..."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"It'll cost you 15 gold for the <span style="color:red">clot</span>h. Interested?"
+
+"<span style="color:blue">천</span> 값은 금화 15냥일세. 사겠나?"
+
+'''yes, but full'''-"You look pretty full to me."
+
+'''예, 그러나 소지품 여유가 없다면'''-"내가 보기엔 짐이 꽉 찼구먼."
+
+'''yes'''-"Excellent!" After accepting <Character Name>'s gold, <NPC Name> hands over the <span style="color:red">clot</span>h.
+
+'''예'''-"훌륭하네!" <Character Name>의 금화를 받은 뒤, <NPC Name>가 <span style="color:blue">천</span>을 건넨다.
+
+'''yes, but no gold'''-"No discounts, friend. Sorry."
+
+'''예, 그러나 금화가 없다면'''-"에누리는 없네, 친구. 미안하이."
+
+'''no'''-"Very well, but 'tis fine <span style="color:red">clot</span>h, yes indeed..."
+
+'''아니오'''-"알겠네, 하지만 좋은 <span style="color:blue">천</span>인데, 암, 그렇고말고..."
+
+
+'''sell''' : 
+
+'''판매,팔''' :
+
+"<span style="color:red">Sell</span>, now, its thread I feel."
+
+"<span style="color:blue">팔</span>겠다, 그렇다면 실이로구먼, 내 느낌엔."
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+"Come to my shop when I'm open and I'll <span style="color:red">buy</span> it!"
+
+"문을 열었을 때 내 가게로 오게, 그럼 내가 <span style="color:blue">구입</span>함세!"
+
+'''At store''' : 
+
+'''가게에 있다면''' :
+
+"Which of you?"
+
+"자네들 중 누구인가?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Very well, very well, I can see you don't want to <span style="color:red">sell</span>."
+
+"알겠네, 알겠네, <span style="color:blue">팔</span> 마음이 없는 게로군."
+
+'''No thread''' : 
+
+'''실이 없다면''' :
+
+"Sorry, you don't have any thread."
+
+"미안하지만 자네는 실이 없구먼."
+
+'''Character has thread''' : 
+
+'''인물에게 실이 있다면''' :
+
+<NPC Name> turns to <Character Name>, and says "Will you take 6 gold for that Thread?"
+
+<NPC Name>가 <Character Name>를 돌아보며 말한다. "그 실을 금화 6냥에 넘기겠나?"
+
+'''yes'''-"Done!" He hands <Character Name> 6 gold pieces and takes the thread.
+
+'''예'''-"됐네!" 그가 <Character Name>에게 금화 6냥을 건네고 실을 받는다.
+
+'''no'''-"Very well, very well, I can see you don't want to <span style="color:red">sell</span>."
+
+'''아니오'''-"알겠네, 알겠네, <span style="color:blue">팔</span> 마음이 없는 게로군."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"<span style="color:red">Sew</span>, <span style="color:red">sew</span>, I <span style="color:red">sew</span> 'cause I said so."
+
+"<span style="color:blue">바느질</span>, <span style="color:blue">바느질</span>, 한다고 했으니 <span style="color:blue">바느질</span>한다네."
+
+
+'''sew''' : 
+
+'''바느질''' :
+
+"<span style="color:red">Beau</span>tiful <span style="color:red">clot</span>hes, more pretty than those," he points to your stomach.
+
+"<span style="color:blue">멋</span>진 <span style="color:blue">옷</span>, 그것보다 더 예쁜 옷이라네." 그가 당신의 배를 가리킨다.
+
+
+'''beau,clot''' : 
+
+'''멋,천,옷''' :
+
+"Yes again, friend!"
+
+"이번에도 맞았네, 친구!"
+
+
+'''mort''' : 
+
+'''모튜드''' :
+
+"Shorty is my friend. We play <span style="color:red">flip</span>pits together."
+
+"땅딸보는 내 친구라네. 같이 <span style="color:blue">플리핏</span> 놀이를 한다네."
+
+
+'''silk,bag,ball''' : 
+
+'''비단,자루,열기구''' :
+
+"<span style="color:red">Silk</span>? Oh no, oh no."
+
+"<span style="color:blue">비단</span>? 아이고, 안 되네, 안 돼."
+
+"Can't work <span style="color:red">silk</span>, oh my, no."
+
+"<span style="color:blue">비단</span>은 못 다루네, 아이고, 못 다뤄."
+
+"See <span style="color:red">Char</span>lotte. She can, yes she can!"
+
+"<span style="color:blue">샬럿</span>을 찾아가게. 그 처자는 할 수 있네, 암, 할 수 있고말고!"
+
+
+'''char''' : 
+
+'''샬럿''' :
+
+"Humble <span style="color:red">Char</span>lotte, yes. She can help you."
+
+"겸손한 <span style="color:blue">샬럿</span>, 그래. 그 처자가 자네를 도와줄 걸세."
+
+"She lives in New Magincia."
+
+"뉴 마진시아에 산다네."
+
+
+'''flip''' : 
+
+'''플리핏''' :
+
+"You should learn, you should learn."
+
+"자네도 배워야 하네, 배워야 하네."
+
+"A <span style="color:red">nice</span> <span style="color:red">piec</span>e of <span style="color:red">bone</span> and a <span style="color:red">smal</span>l <span style="color:red">hard</span> <span style="color:red">pea</span>--that's all ya need."
+
+"<span style="color:blue">근사</span>한 <span style="color:blue">뼈</span> <span style="color:blue">조각</span> 하나에 <span style="color:blue">작</span>고 <span style="color:blue">단단</span>한 <span style="color:blue">완두콩</span> 한 알--그거면 된다네."
+
+
+'''nice,piec,bone''' : 
+
+'''근사,조각,뼈''' :
+
+"Like an old dog <span style="color:red">bone</span>. You'll need a <span style="color:red">hat</span> too."
+
+"오래된 개 <span style="color:blue">뼈</span>다귀 같은 것 말일세. <span style="color:blue">모자</span>도 있어야 하네."
+
+
+'''smal,hard,pea''' : 
+
+'''작,단단,완두콩''' :
+
+"The <span style="color:red">smal</span>ler, the better." He pulls an old <span style="color:red">bone</span> from his pocket and a <span style="color:red">smal</span>l <span style="color:red">pea</span>.
+
+"<span style="color:blue">작</span>을수록 좋다네." 그가 주머니에서 오래된 <span style="color:blue">뼈</span>와 <span style="color:blue">작</span>은 <span style="color:blue">완두콩</span>을 꺼낸다.
+
+"Now you get a <span style="color:red">hat</span>."
+
+"이제 자네가 <span style="color:blue">모자</span>를 구해 오게."
+
+
+'''hat''' : 
+
+'''모자''' :
+
+He puts the <span style="color:red">hat</span> down and mumbles "Put the <span style="color:red">pea</span> in front of <span style="color:red">bone</span>..."
+
+그가 <span style="color:blue">모자</span>를 내려놓고 중얼거린다. "<span style="color:blue">완두콩</span>을 <span style="color:blue">뼈</span> 앞에 놓고..."
+
+He gestures with his hands. "...and <span style="color:red">flip</span>pit on home." The <span style="color:red">pea</span> sails into the <span style="color:red">hat</span>.
+
+그가 손짓을 해 보인다. "...<span style="color:blue">플리핏</span> 튕겨 집으로 쏙." <span style="color:blue">완두콩</span>이 날아 <span style="color:blue">모자</span> 속으로 들어간다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Bye now. Bye. Say hi to <span style="color:red">Mort</span>ude if you see him."
+
+"잘 가게. 잘 가게. <span style="color:blue">모튜드</span>를 보거든 안부 전해 주게."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+He scratches his head and looks around.
+
+그가 머리를 긁적이며 주위를 둘러본다.
+
+
+[[Category:Ultima6Translation]]

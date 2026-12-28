@@ -1,0 +1,244 @@
+[[image:t_061.jpg]]
+
+
+=='''Pridgarm'''<br><br>'''프리드감'''==
+
+
+
+===Introduction===
+
+an old man, tall and thin. He spends all his time whittling.
+
+키가 크고 마른 노인으로, 줄곧 나무만 깎고 있다.
+
+
+
+===대화===
+
+'''Received keys''' : 
+
+'''열쇠를 받았다면''' :
+
+"Good <Time of Day>, <Gender>. Done with the <span style="color:red">key</span> yet?"
+
+"좋은 <시간>이유, <성별>. <span style="color:blue">열쇠</span>는 다 썼슈?"
+
+'''yes, no keys'''-"Well, where is it?"
+
+'''예, 열쇠가 없다면'''-"그럼, 어딨슈?"
+
+"Well, that does me no good."
+
+"그럼 나헌틴 소용이 없는디."
+
+"<span style="color:red">Need</span> it here."
+
+"여기 <span style="color:blue">필요</span>혀유."
+
+Without another word, the <span style="color:red">jail</span>er returns to his carving.
+
+더는 말없이, <span style="color:blue">감옥</span>지기는 다시 나무를 깎기 시작한다.
+
+'''yes, have keys'''-"Much obliged," the taciturn <span style="color:red">jail</span>er says as he takes the <span style="color:red">key</span>.
+
+'''예, 열쇠가 있다면'''-"고맙구먼유," 과묵한 <span style="color:blue">감옥</span>지기가 <span style="color:blue">열쇠</span>를 받으며 말한다.
+
+'''no'''-"Well, bring it back to me when you are."
+
+'''아니오'''-"그럼 다 쓰거든 도로 갖다주슈."
+
+Without another word, the <span style="color:red">jail</span>er returns to his carving.
+
+더는 말없이, <span style="color:blue">감옥</span>지기는 다시 나무를 깎기 시작한다.
+
+'''Don't have keys''' : 
+
+'''열쇠가 없다면''' :
+
+"Good <Time of Day>, <Gender>. What can I do for you?"
+
+"좋은 <시간>이유, <성별>. 뭘 도와드릴까유?"
+
+
+'''thie,robb''' : 
+
+'''도둑,강도''' :
+
+"He's in <span style="color:red">soli</span>tary, right over <span style="color:red">ther</span>e."
+
+"<span style="color:blue">독방</span>에 있슈, 바로 <span style="color:blue">저기</span>유."
+
+
+'''lock,see,meet,talk,soli,ther''' : 
+
+'''잠긴,만나,이야기,독방,저기''' :
+
+"You'll <span style="color:red">need</span> my <span style="color:red">key</span> to get in <span style="color:red">ther</span>e."
+
+"<span style="color:blue">저기</span> 들어가려면 내 <span style="color:blue">열쇠</span>가 <span style="color:blue">필요</span>할 거유."
+
+
+'''key,your,give,plea''' : 
+
+'''열쇠,당신,주,부탁''' :
+
+"Yup, I could <span style="color:red">give</span> you the <span style="color:red">key</span>...."
+
+"그려, <span style="color:blue">열쇠</span>를 <span style="color:blue">주</span>는 거야 헐 수 있지유...."
+
+"But not without Her <span style="color:red">Lady</span>ship's <span style="color:red">perm</span>ission."
+
+"허지만 <span style="color:blue">마님</span> <span style="color:blue">허가</span> 없인 안 되유."
+
+
+'''perm,impo,ques,avat,lett,lady,must,need''' : 
+
+'''허가,중요,탐험,아바타,서한,마님,꼭,필요''' :
+
+"You got a <span style="color:red">lett</span>er of <span style="color:red">perm</span>ission from Her <span style="color:red">Lady</span>ship?"
+
+"<span style="color:blue">마님</span>헌티 받은 <span style="color:blue">허가</span> <span style="color:blue">서한</span>은 있슈?"
+
+'''yes, no letter'''-"Gotta have a <span style="color:red">lett</span>er if you want to <span style="color:red">see</span> the <span style="color:red">thie</span>f."
+
+'''예, 서한이 없다면'''-"<span style="color:blue">도둑</span>을 <span style="color:blue">만나</span>려면 <span style="color:blue">서한</span>이 있어야 혀유."
+
+'''yes, have letter'''-"Okay, here's the <span style="color:red">key</span>."
+
+'''예, 서한이 있다면'''-"됐슈, 여기 <span style="color:blue">열쇠</span>유."
+
+"<span style="color:red">Give</span> it back when you're done."
+
+"다 쓰면 돌려<span style="color:blue">주</span>슈."
+
+'''no'''-"Well, gotta have a <span style="color:red">lett</span>er if you want to <span style="color:red">see</span> the <span style="color:red">thie</span>f."
+
+'''아니오'''-"글쎄, <span style="color:blue">도둑</span>을 <span style="color:blue">만나</span>려면 <span style="color:blue">서한</span>이 있어야 혀유."
+
+
+'''brib,mone,pay,give''' : 
+
+'''뇌물,돈,주''' :
+
+"You offering me a <span style="color:red">brib</span>e?"
+
+"나헌티 <span style="color:blue">뇌물</span>을 주겠다는 거유?"
+
+'''yes'''-He thinks for a moment.
+
+'''예'''-그가 잠시 생각에 잠긴다.
+
+"Nope. Sorry, not interested."
+
+"아녀. 미안허지만 관심 없슈."
+
+'''no'''-"Pity. Never been offered a <span style="color:red">brib</span>e before."
+
+'''아니오'''-"아쉽구먼. <span style="color:blue">뇌물</span> 주겠단 소린 여태 한 번도 못 들어 봤는디."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Name's Pridgarm."
+
+"이름은 프리드감이유."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I mind the <span style="color:red">jail</span>."
+
+"<span style="color:blue">감옥</span>을 지키유."
+
+"Got a <span style="color:red">pris</span>oner in <span style="color:red">soli</span>tary right now."
+
+"지금 <span style="color:blue">독방</span>에 <span style="color:blue">죄수</span>가 하나 있슈."
+
+
+'''jail''' : 
+
+'''감옥''' :
+
+"Got four of the cleanest <span style="color:red">cell</span>s you could ask fer."
+
+"더 바랄 게 없이 깨끗한 <span style="color:blue">감방</span>이 네 칸 있슈."
+
+
+'''cell''' : 
+
+'''감방''' :
+
+"Say, you looking to get the <span style="color:red">key</span>s to my <span style="color:red">jail</span> <span style="color:red">cell</span>s?"
+
+"가만, 우리 <span style="color:blue">감옥</span> <span style="color:blue">감방</span> <span style="color:blue">열쇠</span>를 얻으려는 거유?"
+
+'''no'''-"Okay. Never had nobody sound so interested in jest hearing about the <span style="color:red">jail</span> before."
+
+'''아니오'''-"알았슈. 그냥 <span style="color:blue">감옥</span> 얘기만 듣자고 그리 관심 갖는 사람은 여태 없었는디."
+
+'''yes'''-"Well, ya know, I shouldn't do this."
+
+'''예'''-"글쎄, 알다시피 이러면 안 되는디."
+
+"But Her <span style="color:red">Lady</span>ship is a little too strict about who she puts in here."
+
+"허지만 <span style="color:blue">마님</span>이 여기 가둘 사람을 두고 좀 너무 깐깐혀유."
+
+"So I make up fer it by being a little careless with the <span style="color:red">key</span>s, if you take my meaning."
+
+"그래서 내가 <span style="color:blue">열쇠</span>를 좀 허술허게 다뤄서 그걸 메꾸는 거유, 무슨 말인지 알겄쥬."
+
+He tosses you some <span style="color:red">key</span>s, then turns his back on you.
+
+그는 당신에게 <span style="color:blue">열쇠</span> 몇 개를 던져 주고는 등을 돌린다.
+
+
+'''pris''' : 
+
+'''죄수''' :
+
+"Feller <span style="color:red">brok</span>e into the <span style="color:red">grav</span>e of His <span style="color:red">Lord</span>ship, the late Mayor."
+
+"그 작자가 돌아가신 시장 <span style="color:blue">나리</span> <span style="color:blue">무덤</span>을 <span style="color:blue">파헤</span>쳤슈."
+
+
+'''rune,fami,free,feed,kids,rele,deal,go,allo,trad,brok,grav,lord''' : 
+
+'''룬,가족,석방,먹여,애들,거래,가,허락,교환,파헤,무덤,나리''' :
+
+"'Taint my place to <span style="color:red">talk</span> about that. You should <span style="color:red">go</span> <span style="color:red">see</span> Her <span style="color:red">Lady</span>ship, the Mayor."
+
+"그건 내가 <span style="color:blue">이야기</span>헐 처지가 아니유. <span style="color:blue">가</span>서 시장 <span style="color:blue">마님</span>을 <span style="color:blue">만나</span> 보슈."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+The <span style="color:red">jail</span>er nods and says "<Time of Day>."
+
+<span style="color:blue">감옥</span>지기가 고개를 끄덕이며 말한다. "<시간>."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Don't know nothing about that."
+
+"그런 건 아무것도 모르유."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+The old man simply shrugs and keeps on whittling.
+
+노인은 그저 어깨를 으쓱하고는 계속 나무를 깎는다.
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,255 @@
+[[image:t_046.jpg]]
+
+
+=='''Van Kellian'''<br><br>'''반 켈리언'''==
+
+
+
+===Introduction===
+
+a man dressed in velvets and silks of yellow, green and blue.
+
+노랑, 초록, 파랑의 벨벳과 비단옷을 차려입은 남자다.
+
+
+
+===대화===
+
+His voice is rich and mellow.
+
+그의 목소리는 깊고 부드럽다.
+
+'''Brawling''' : 
+
+'''난투 중이라면''' :
+
+He glances behind him and ducks, as if expecting someone to throw something at him.
+
+그는 누가 뭔가를 던지기라도 할 것처럼 뒤를 흘끗 보고 몸을 숙인다.
+
+"Bit of a brawl going on just now. Be glad to talk to you some other time."
+
+"지금 막 난투가 좀 벌어진 참이라서요. 이야기는 다음에 기꺼이 나누겠습니다."
+
+'''Not brawling''' : 
+
+'''난투 중이 아니라면''' :
+
+"How do you do. I am the bard Van Kellian."
+
+"처음 뵙겠습니다. 저는 음유시인 반 켈리언입니다."
+
+"Please, speak your name, <Gender>."
+
+"부디 성함을 말씀해 주시지요, <성별>."
+
+"A pleasure, to be sure, <Last Input>."
+
+"만나서 참으로 반갑습니다, <입력>."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"A very good <Time of Day> to ye, my friend."
+
+"참으로 좋은 <시간>입니다, 벗이여."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Call me Van."
+
+"반이라고 불러 주십시오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Why, <span style="color:red">sing</span>ing is my trade."
+
+"그야, <span style="color:blue">노래</span>하는 것이 제 생업이지요."
+
+"<span style="color:red">Song</span>s to soothe the soul and refresh the mind."
+
+"영혼을 달래고 마음을 맑게 해 주는 <span style="color:blue">노래</span>랍니다."
+
+"Shall I <span style="color:red">sing</span> for ye?"
+
+"한 곡 <span style="color:blue">노래</span>해 드릴까요?"
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+Iolo rolls his eyes and whispers to you.
+
+이올로가 어이없다는 듯 눈을 굴리며 당신에게 속삭인다.
+
+"He believes he does us a favor. This I must hear."
+
+"저 친구는 우리에게 선심이라도 쓰는 줄 아는군요. 이건 꼭 들어 봐야겠습니다."
+
+"Well? How about a <span style="color:red">song</span>?"
+
+"자, 어떻습니까? <span style="color:blue">노래</span> 한 곡?"
+
+'''no'''-"Well, perhaps another time, then."
+
+'''아니오'''-"그럼, 다음 기회에 하지요."
+
+'''yes'''-The bard plays a harp and <span style="color:red">sing</span>s.
+
+'''예'''-음유시인이 하프를 타며 <span style="color:blue">노래</span>한다.
+
+
+"Tho' she disdains to speak to me 
+
+"그녀는 내게 말 건네는 것조차 마다하건만
+
+Ah how I pine and sigh for her
+
+아, 나는 그녀 그리워 애태우며 한숨짓네
+
+I would that I were handsome
+
+내가 잘생긴 사내라면 좋으련만
+
+<span style="color:red">Sing</span> ho eyo he hum!"
+
+<span style="color:blue">노래</span>하세, 호 에요 헤 흠!"
+
+
+'''sing,song''' : 
+
+'''노래''' :
+
+"'Tis such a topsy-turvy world When my sweet lady-love whirls by
+
+"어여쁜 내 님이 빙그르 스쳐 가면 세상은 온통 뒤죽박죽이라네
+
+I would that I could catch her eye
+
+그 눈길 한 번 붙잡을 수 있다면 좋으련만
+
+<span style="color:red">Sing</span> ho eyo he hum!"
+
+<span style="color:blue">노래</span>하세, 호 에요 헤 흠!"
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Did ye know that the <span style="color:red">mant</span>ra of <span style="color:red">prid</span>e is '<span style="color:red">mul</span>?' A <span style="color:red">begg</span>ar told me that."
+
+"<span style="color:blue">자만</span>의 <span style="color:blue">만트라</span>가 '<span style="color:blue">mul</span>'이라는 것을 아셨습니까? 어느 <span style="color:blue">거지</span>가 알려 주더군요."
+
+
+'''prid,begg,mul''' : 
+
+'''자만,거지,mul''' :
+
+"There is little enough dignity in the life of a <span style="color:red">begg</span>ar."
+
+"<span style="color:blue">거지</span>의 삶에는 존엄이랄 것이 거의 없지요."
+
+"I gave him a few coins, of course."
+
+"물론 동전 몇 닢을 주었습니다."
+
+
+'''stel,star''' : 
+
+'''스텔나르,스타헬름''' :
+
+"<span style="color:red">Star</span>helm and I have often debated the nature of the <span style="color:red">garg</span>oyle Sin 'Vraal."
+
+"<span style="color:blue">스타헬름</span>과 저는 <span style="color:blue">가고일</span> 신브랄의 본성을 두고 자주 논쟁을 벌였지요."
+
+
+'''sin,vraa,'vra''' : 
+
+'''신브랄''' :
+
+"If Lord British suffers him to live, then I will not harm him."
+
+"로드 브리티시께서 그를 살려 두신다면, 저도 그를 해치지 않을 겁니다."
+
+"What possible threat could one <span style="color:red">garg</span>oyle living alone in the Dry Lands be?"
+
+"메마른 땅에서 홀로 사는 <span style="color:blue">가고일</span> 하나가 대체 무슨 위협이 되겠습니까?"
+
+<span style="color:red">Stel</span>nar says "I'll tell ye, Van."
+
+<span style="color:blue">스텔나르</span>가 말한다. "내가 말해 주지, 반."
+
+"If ye let one <span style="color:red">garg</span>oyle live, then ye'll be tempted to spare trolls, and then even cyclopses."
+
+"<span style="color:blue">가고일</span> 하나를 살려 두면, 트롤도 봐주고 싶어지고, 그다음엔 사이클롭스까지 봐주고 싶어지는 법이야."
+
+"And then ye forget <span style="color:red">valo</span>ur, and soon ye are overrun by monsters!"
+
+"그러다 <span style="color:blue">용맹</span>을 잊게 되고, 머지않아 괴물들에게 짓밟히고 마는 거지!"
+
+
+'''valo,comp''' : 
+
+'''용맹,동정''' :
+
+"<span style="color:red">Valo</span>ur comes from the courage to be virtuous."
+
+"<span style="color:blue">용맹</span>은 덕을 행하려는 용기에서 나옵니다."
+
+"Just as <span style="color:red">comp</span>assion comes from a love of all mankind."
+
+"<span style="color:blue">동정</span>이 온 인류에 대한 사랑에서 나오는 것과 마찬가지지요."
+
+"Aha! That means monsters are not deserving of mercy!" says <span style="color:red">Stel</span>nar
+
+"아하! 그렇다면 괴물은 자비를 받을 자격이 없다는 뜻이군!" <span style="color:blue">스텔나르</span>가 말한다
+
+"Courage grows. Why not love?"
+
+"용기는 자라납니다. 사랑이라고 그러지 말란 법이 있겠습니까?"
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"Well, I hear their skin is stony and rough."
+
+"글쎄요, 듣자 하니 살갗이 돌 같고 거칠다더군요."
+
+"Their cries are fierce yowlings to make the blood run cold with fear."
+
+"울부짖는 소리는 피가 얼어붙을 만큼 사납다고 하고요."
+
+"Though, mind ye, I myself have never faced one in combat."
+
+"하지만 저 자신은 싸움터에서 가고일과 맞서 본 적이 한 번도 없답니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good <Time of Day>, and farewell."
+
+"좋은 <시간> 되시고, 안녕히 가십시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Hmm. No, I cannot help ye with that."
+
+"흠. 아니요, 그건 도와 드릴 수 없군요."
+
+
+[[Category:Ultima6Translation]]

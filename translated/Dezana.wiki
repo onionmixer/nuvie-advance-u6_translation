@@ -1,0 +1,447 @@
+[[image:t_87.jpg]]
+
+
+=='''Dezana'''<br><br>'''데자나'''==
+
+
+
+===Introduction===
+
+a very large woman with a deliberate smile.
+
+작정하고 짓는 듯한 미소를 띤, 몸집이 아주 큰 여자다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"<span style="color:red">Deza</span>na knows much. Have you returned for more <span style="color:red">talk</span> or are you in <span style="color:red">need</span>?"
+
+"<span style="color:blue">데자나</span>는 아는 게 많답니다. <span style="color:blue">이야기</span>를 더 나누러 돌아왔나요, 아니면 <span style="color:blue">필요</span>한 게 있나요?"
+
+'''Subsequent visits''' :
+
+'''이후 방문시''' :
+
+"Mmm...yes?" She looks down at you, her eyes merely slits.
+
+"음...네?" 그녀가 당신을 내려다본다. 두 눈은 가느다란 틈새일 뿐이다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Deza</span>na." She smiles like a cat preparing for a meal.
+
+"<span style="color:blue">데자나</span>예요." 그녀가 식사를 앞둔 고양이처럼 미소 짓는다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I can <span style="color:red">heal</span>, <span style="color:red">cure</span>, and even <span style="color:red">resu</span>rrect."
+
+"<span style="color:blue">치료</span>도 하고, <span style="color:blue">해독</span>도 하고, <span style="color:blue">부활</span>까지도 시켜 줄 수 있지요."
+
+
+'''need''' : 
+
+'''필요''' :
+
+"Yes? What is thy <span style="color:red">need</span>--<span style="color:red">heal</span>ing, curing or <span style="color:red">resu</span>rrection?"
+
+"네? <span style="color:blue">필요</span>한 게 뭔가요--<span style="color:blue">치료</span>, 해독, 아니면 <span style="color:blue">부활</span>?"
+
+
+'''heal''' : 
+
+'''치료''' :
+
+'''Avatar healthy''' :
+
+'''아바타가 건강하다면''' :
+
+"You look fine to me."
+
+"제가 보기엔 멀쩡한데요."
+
+'''Party healthy''' : 
+
+'''일행이 모두 건강하다면''' :
+
+"None of you look hurt!"
+
+"다친 사람은 아무도 없어 보이는데요!"
+
+'''Injured''' : 
+
+'''부상당했다면''' :
+
+"Which of you?"
+
+"어느 분이죠?"
+
+"I see thy injury, <Character Name>."
+
+"다친 데가 보이네요, <Character Name>."
+
+"It will cost you 30 gold, interested?"
+
+"금화 30냥이 들 거예요. 하겠어요?"
+
+'''no'''-<NPC Name> approaches <Character Name> and binds the wounds.
+
+'''아니오'''-<NPC Name>가 <Character Name>에게 다가가 상처를 싸맨다.
+
+'''yes'''-"You must pay before I can <span style="color:red">heal</span> you."
+
+'''예'''-"돈을 내야 <span style="color:blue">치료</span>해 줄 수 있어요."
+
+"Is there something else I can do for you?"
+
+"또 해 줄 일이 있나요?"
+
+
+'''cure''' : 
+
+'''해독''' :
+
+'''Avatar healthy''' : 
+
+'''아바타가 건강하다면''' :
+
+"You don't look poisoned."
+
+"중독된 것 같지는 않은데요."
+
+'''Party healthy''' : 
+
+'''일행이 모두 건강하다면''' :
+
+"Perhaps you have a hangover, 'cause none of you are poisoned."
+
+"숙취가 아닐까요. 중독된 사람은 아무도 없으니까요."
+
+'''Poisoned''' : 
+
+'''중독되었다면''' :
+
+"Which of you?"
+
+"어느 분이죠?"
+
+"You look poisoned to me." She nods at <Character Name>.
+
+"제가 보기엔 중독됐네요." 그녀가 <Character Name>를 향해 고개를 끄덕인다.
+
+"It'll cost you 10 gold, interested?"
+
+"금화 10냥이 들 거예요. 하겠어요?"
+
+'''yes'''-<NPC Name> grabs a vial and pours it down <Character Name>'s throat.
+
+'''예'''-<NPC Name>가 약병을 집어 <Character Name>의 목구멍에 들이붓는다.
+
+<Character Name> feels much better.
+
+<Character Name>는 몸이 한결 나아진다.
+
+
+'''resu''' : 
+
+'''부활''' :
+
+'''No corpse''' : 
+
+'''시신이 없다면''' :
+
+"What? But you carry no dead body!"
+
+"뭐라고요? 시신을 지고 있지도 않잖아요!"
+
+'''Have corpse''' : 
+
+'''시신이 있다면''' :
+
+"I see that <Character Name> carries a departed friend."
+
+"<Character Name>가 세상을 떠난 벗을 데려왔네요."
+
+"<span style="color:red">Resu</span>rrection costs 400 gold, interested?"
+
+"<span style="color:blue">부활</span>은 금화 400냥이에요. 하겠어요?"
+
+'''no'''-"As you wish."
+
+'''아니오'''-"뜻대로 해요."
+
+'''yes, no gold'''-"You don't have enough gold."
+
+'''예, 금화가 없다면'''-"금화가 모자라네요."
+
+"You might think about a proper burial."
+
+"제대로 장례를 치러 주는 쪽을 생각해 보는 게 좋겠네요."
+
+'''yes, group gold'''-Your party takes up a collection for their fallen comrade.
+
+'''예, 일행의 금화로'''-일행이 쓰러진 동료를 위해 돈을 모은다.
+
+<NPC Name> lays hands upon the corpse...
+
+<NPC Name>가 시신에 손을 얹는다...
+
+"Doman..."
+
+"Doman..."
+
+"thixus..."
+
+"thixus..."
+
+"anretu!"
+
+"anretu!"
+
+And the dead live again!
+
+그러자 죽은 자가 다시 살아난다!
+
+'''If have another corpse''' :
+
+'''시신이 또 있다면''' :
+
+"I see that <Character Name> carries another slain friend."
+
+"<Character Name>가 목숨을 잃은 벗을 또 한 명 데려왔네요."
+
+
+'''deza''' : 
+
+'''데자나''' :
+
+"That is correct. Now, are you here to <span style="color:red">chat</span>, or are you in <span style="color:red">need</span>?"
+
+"맞아요. 자, <span style="color:blue">이야기</span>하러 왔나요, 아니면 <span style="color:blue">필요</span>한 게 있나요?"
+
+
+'''talk,conv,chat''' : 
+
+'''이야기,대화''' :
+
+"There are many words which <span style="color:red">trav</span>el about this small hamlet."
+
+"이 작은 마을에는 <span style="color:blue">떠도</span>는 말이 많답니다."
+
+"Many are intriguing, some are even dangerous. What words have you heard?"
+
+"흥미로운 것도 많고, 위험하기까지 한 것도 더러 있지요. 어떤 말을 들었나요?"
+
+
+'''ghos''' : 
+
+'''유령''' :
+
+"That is one worth speaking about. You see, many people <span style="color:red">trav</span>el the <span style="color:red">spir</span>it <span style="color:red">worl</span>d."
+
+"그건 말해 볼 만한 것이네요. 있잖아요, <span style="color:blue">혼령</span>의 <span style="color:blue">세계</span>를 <span style="color:blue">떠도</span>는 사람은 많답니다."
+
+"Some are <span style="color:red">lost</span> <span style="color:red">soul</span>s, others have a purpose. <span style="color:red">Quen</span>ton is not a <span style="color:red">lost</span> <span style="color:red">soul</span>."
+
+"<span style="color:blue">헤매</span>는 <span style="color:blue">영혼</span>도 있고, 목적이 있는 이도 있지요. <span style="color:blue">쿠엔튼</span>은 <span style="color:blue">헤매</span>는 <span style="color:blue">영혼</span>이 아니에요."
+
+
+'''trav,spir,worl''' : 
+
+'''떠도,혼령,세계''' :
+
+"It is a mystical place between here and the hereafter. <span style="color:red">Quen</span>ton resides there."
+
+"이승과 저승 사이에 있는 신비로운 곳이에요. <span style="color:blue">쿠엔튼</span>은 거기 머물고 있지요."
+
+
+'''lost,soul''' : 
+
+'''헤매,영혼''' :
+
+"They spent their whole life without learning anything or growing inside."
+
+"평생토록 아무것도 배우지 못하고 내면이 자라지도 못한 이들이에요."
+
+"They are as children left alone in a crib. Never learning, always seeking."
+
+"요람에 홀로 남겨진 아이와 같지요. 배우는 법은 없고, 늘 찾기만 해요."
+
+
+'''quen''' : 
+
+'''쿠엔튼''' :
+
+"He had attained much wisdom before he was forced from here."
+
+"그는 이곳에서 억지로 떠나게 되기 전에 이미 많은 지혜를 얻은 사람이었어요."
+
+"If his <span style="color:red">ghos</span>t has been seen..."
+
+"그의 <span style="color:blue">유령</span>이 정말 눈에 띄었다면..."
+
+"And I believe he has..."
+
+"그리고 저는 그랬다고 믿는데..."
+
+"Then he must be attempting to <span style="color:red">comm</span>unicate with us about some unfinished business."
+
+"그렇다면 끝내지 못한 어떤 일을 두고 우리와 <span style="color:blue">소통</span>하려는 것이 틀림없어요."
+
+"Perhaps he knows who <span style="color:red">kill</span>ed him."
+
+"어쩌면 누가 자기를 <span style="color:blue">죽</span>였는지 알고 있을지도 모르지요."
+
+
+'''kill,comm''' : 
+
+'''죽,소통''' :
+
+"I know this much: if you wish to find out who murdered him, you won't be able to ask his <span style="color:red">ghos</span>t."
+
+"이것만은 알아요. 누가 그를 살해했는지 알아내고 싶어도, 그의 <span style="color:blue">유령</span>에게 물어볼 수는 없을 거예요."
+
+"You see, the <span style="color:red">spir</span>it <span style="color:red">worl</span>d can not <span style="color:red">comm</span>unicate with ours directly."
+
+"있잖아요, <span style="color:blue">혼령</span>의 <span style="color:blue">세계</span>는 우리 세계와 직접 <span style="color:blue">소통</span>할 수가 없거든요."
+
+"Although his <span style="color:red">ghos</span>t can hear your questions, he'll respond by <span style="color:red">mani</span>pulating the <span style="color:red">envi</span>ronment."
+
+"그의 <span style="color:blue">유령</span>은 당신의 질문을 들을 수는 있지만, 대답은 <span style="color:blue">주변</span>의 것을 <span style="color:blue">움직</span>여서 할 거예요."
+
+
+'''mani,envi''' : 
+
+'''움직,주변''' :
+
+"Yes, you know, make him demonstrate his answers by, say, shaking a branch."
+
+"네, 말하자면, 이를테면 나뭇가지를 흔드는 식으로 답을 보여 주게 하는 거지요."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"Those creatures are dangerous. I have heard that they can tear a man to pieces."
+
+"위험한 것들이에요. 사람 하나를 갈가리 찢어 놓을 수 있다고 들었어요."
+
+"So why, then, did the <span style="color:red">garg</span>oyles not attack <span style="color:red">Stiv</span>ius as well?"
+
+"그렇다면 왜 <span style="color:blue">가고일</span>들은 <span style="color:blue">스티비우스</span>까지 덮치지 않았을까요?"
+
+"Certainly he would have tasted just as good."
+
+"그 사람도 틀림없이 똑같이 맛있었을 텐데요."
+
+
+'''tren,bell''' : 
+
+'''트렌턴,벨''' :
+
+"He is a very stiff man. I believe he may be hiding something about his past."
+
+"아주 딱딱한 사람이에요. 자기 과거에 대해 뭔가 숨기고 있는 것 같아요."
+
+
+'''yorl''' : 
+
+'''요를''' :
+
+"A nice fellow, but a bit too simple for me."
+
+"좋은 사람이지만, 제게는 좀 너무 단순해요."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+"I know something about everyone in this village. However, this man is unknown to me."
+
+"저는 이 마을 사람 누구에 대해서든 뭔가는 알고 있어요. 하지만 이 남자는 제가 모르는 사람이에요."
+
+"He never <span style="color:red">talk</span>s about his past."
+
+"자기 과거는 절대 <span style="color:blue">이야기</span>하지 않거든요."
+
+
+'''gide''' : 
+
+'''기드온''' :
+
+"He is a dear old man. Never has a mean thing to say of anyone."
+
+"정이 가는 노인이에요. 누구에 대해서도 모진 말을 하는 법이 없지요."
+
+
+'''stiv''' : 
+
+'''스티비우스''' :
+
+"A quaint little man. He has strong feelings for me."
+
+"별나고 자그마한 사람이에요. 저를 무척 마음에 두고 있지요."
+
+"I must admit, he has a cute way about him."
+
+"솔직히, 귀여운 구석이 있기는 해요."
+
+
+'''marn''' : 
+
+'''마니''' :
+
+"She has seen much pain in her life. More than even I can <span style="color:red">heal</span>. I pity her."
+
+"살면서 많은 아픔을 겪은 아이예요. 저조차 <span style="color:blue">치료</span>할 수 없을 만큼요. 가엾어요."
+
+
+'''hora''' : 
+
+'''호렌스''' :
+
+"He was once a great man. Discovered many of the herbs I use in <span style="color:red">heal</span>ing."
+
+"한때는 대단한 사람이었어요. 제가 <span style="color:blue">치료</span>에 쓰는 약초 가운데 많은 것을 그가 찾아냈지요."
+
+"He discovered something else, however: that total knowledge can corrupt totally."
+
+"하지만 그는 다른 것도 찾아냈어요. 완전한 지식은 사람을 완전히 타락시킬 수 있다는 것을요."
+
+"I don't know what drove him mad. And I don't want to know." She shudders slightly.
+
+"무엇이 그를 미치게 했는지는 몰라요. 알고 싶지도 않고요." 그녀가 살짝 몸서리친다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Return when you <span style="color:red">need</span> <span style="color:red">heal</span>ing."
+
+"<span style="color:blue">치료</span>가 <span style="color:blue">필요</span>하면 다시 와요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"It is not my place to <span style="color:red">talk</span> about that."
+
+"그건 제가 <span style="color:blue">이야기</span>할 일이 아니에요."
+
+
+[[Category:Ultima6Translation]]

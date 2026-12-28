@@ -1,0 +1,316 @@
+[[image:t_031.jpg]]
+
+
+=='''Kytyn'''<br><br>'''키틴'''==
+
+
+
+===Introduction===
+
+a slender woman wearing a leather glove on her left hand.
+
+왼손에 가죽 장갑을 낀 호리호리한 여인이다.
+
+
+
+===대화===
+
+"Hello and welcome, <Gender>!"
+
+"안녕하세요, 어서 오세요, <성별>!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Kytyn." She smiles. "Perhaps that explains why I like <span style="color:red">bird</span>s."
+
+"제 이름은 키틴이에요." 여인이 미소 짓는다. "새끼 고양이(kitten) 같은 이름이라 그런지, 제가 <span style="color:blue">새</span>를 좋아하나 봐요."
+
+
+'''glov,bird''' : 
+
+'''장갑,새''' :
+
+"I used to be a <span style="color:red">falc</span>oner."
+
+"예전에는 <span style="color:blue">매</span>사냥꾼이었어요."
+
+
+'''falc''' : 
+
+'''매''' :
+
+"That was before <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish <span style="color:red">appo</span>inted me to my current <span style="color:red">posi</span>tion."
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 저를 지금의 <span style="color:blue">자리</span>에 <span style="color:blue">임명</span>하시기 전의 일이에요."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"A true gentleman if ever I saw one."
+
+"진정한 신사라는 말이 그분만큼 어울리는 분도 없지요."
+
+
+'''job,appo,posi''' : 
+
+'''직업,임명,자리''' :
+
+"I'm the <span style="color:red">cura</span>tor of the <span style="color:red">roya</span>l <span style="color:red">muse</span>um of <span style="color:red">odd</span>ities."
+
+"<span style="color:blue">왕립</span> <span style="color:blue">희귀품</span> <span style="color:blue">박물관</span>의 <span style="color:blue">관장</span>이에요."
+
+
+'''roya,muse''' : 
+
+'''왕립,박물관''' :
+
+"It's just one of the <span style="color:red">proj</span>ects <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish has <span style="color:red">fund</span>ed to provide a <span style="color:red">bett</span>er <span style="color:red">life</span> for his people."
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 백성들의 <span style="color:blue">삶</span>을 <span style="color:blue">향상</span>시키려고 <span style="color:blue">자금</span>을 대신 <span style="color:blue">사업</span> 가운데 하나일 뿐이에요."
+
+
+'''proj,fund,bett,life''' : 
+
+'''사업,자금,향상,삶''' :
+
+"He also established the <span style="color:red">cons</span>ervatory that <span style="color:red">shar</span>es the <span style="color:red">buil</span>ding with the <span style="color:red">muse</span>um."
+
+"그분은 <span style="color:blue">박물관</span>과 <span style="color:blue">건물</span>을 <span style="color:blue">함께</span> 쓰는 <span style="color:blue">음악원</span>도 세우셨어요."
+
+"The <span style="color:red">road</span>s that span the <span style="color:red">real</span>m are his doing as well."
+
+"이 <span style="color:blue">나라</span>를 가로지르는 <span style="color:blue">도로</span>들도 그분이 하신 일이고요."
+
+
+'''cons,shar,buil''' : 
+
+'''음악원,함께,건물''' :
+
+"Sometimes I can <span style="color:red">hear</span> their <span style="color:red">musi</span>c <span style="color:red">drif</span>ting through the walls..."
+
+"가끔은 벽을 타고 <span style="color:blue">흐르</span>는 그곳의 <span style="color:blue">음악</span>이 <span style="color:blue">들리</span>곤 해요..."
+
+"Usually that <span style="color:red">nois</span>y, <span style="color:red">crac</span>kling <span style="color:red">fiel</span>d drowns it out, though."
+
+"대개는 저 <span style="color:blue">지직</span>거리는 <span style="color:blue">역장</span>의 <span style="color:blue">소음</span>에 묻혀 버리지만요."
+
+
+'''musi,drif,hear''' : 
+
+'''음악,흐르,들리''' :
+
+"It's very pretty."
+
+"참 아름다워요."
+
+
+'''road,real,netw''' : 
+
+'''도로,나라,도로망''' :
+
+"<span style="color:red">Trav</span>el is much easier these days."
+
+"요즘은 <span style="color:blue">여행</span>하기가 훨씬 수월해졌어요."
+
+
+'''trav''' : 
+
+'''여행''' :
+
+"That's for sure."
+
+"정말 그래요."
+
+
+'''cura,odd''' : 
+
+'''관장,희귀품''' :
+
+"I can tell you more about any of the <span style="color:red">exhi</span>bits you're <span style="color:red">inte</span>rested in."
+
+"<span style="color:blue">관심</span> 있는 <span style="color:blue">전시품</span>이 있으면 무엇이든 더 자세히 알려 드릴 수 있어요."
+
+
+'''exhi,inte''' : 
+
+'''전시품,관심''' :
+
+"We have the <span style="color:red">mono</span>lith, the <span style="color:red">ener</span>gy <span style="color:red">fiel</span>d, the <span style="color:red">perp</span>etual <span style="color:red">moti</span>on <span style="color:red">mach</span>ine, the <span style="color:red">bone</span>s of <span style="color:red">Zog</span>, the <span style="color:red">myst</span>ery <span style="color:red">foun</span>tain, and the <span style="color:red">drag</span>on's <span style="color:red">head</span>, <span style="color:red">wing</span>s, and <span style="color:red">egg</span>."
+
+"<span style="color:blue">모노리스</span>, <span style="color:blue">에너지</span> <span style="color:blue">역장</span>, <span style="color:blue">영구</span> <span style="color:blue">운동</span> <span style="color:blue">기계</span>, <span style="color:blue">조그</span>의 <span style="color:blue">뼈</span>, <span style="color:blue">수수께끼</span>의 <span style="color:blue">분수</span>, 그리고 <span style="color:blue">용</span>의 <span style="color:blue">머리</span>와 <span style="color:blue">날개</span>, <span style="color:blue">알</span>이 있어요."
+
+"Which one were you curious about?"
+
+"어느 것이 궁금하셨나요?"
+
+
+'''bone,zog''' : 
+
+'''뼈,조그''' :
+
+"This skeleton seems to be about ten times older than any other ever found in Britannia."
+
+"이 유골은 브리타니아에서 발견된 다른 어떤 유골보다 열 배쯤은 오래된 것 같아요."
+
+"Surely it has much to tell us about our origins, if we only knew what it meant!"
+
+"그게 무슨 뜻인지만 알 수 있다면, 우리의 기원에 대해 틀림없이 많은 걸 알려 줄 텐데요!"
+
+
+'''drag,head,wing,egg''' : 
+
+'''용,머리,날개,알''' :
+
+"Someone named '<span style="color:red">Gert</span>an' donated all those parts."
+
+"'<span style="color:blue">저탄</span>'이라는 분이 그 부위들을 전부 기증하셨어요."
+
+"I think he said something about a <span style="color:red">drag</span>on named '<span style="color:red">Frei</span>tag'."
+
+"'<span style="color:blue">프라이타크</span>'라는 <span style="color:blue">용</span> 이야기를 하셨던 것 같아요."
+
+
+'''gert,frei''' : 
+
+'''저탄,프라이타크''' :
+
+"If you want to ask <span style="color:red">Gert</span>an, I think he's in Cove."
+
+"<span style="color:blue">저탄</span>에게 물어보고 싶으시면, 아마 코브에 있을 거예요."
+
+
+'''myst,foun''' : 
+
+'''수수께끼,분수''' :
+
+"Somebody found a huge boulder with a jet of water spraying out of it."
+
+"누군가가 물줄기를 내뿜는 거대한 바위를 발견했어요."
+
+"We had it magically teleported here, buried with its surface flush with the ground, and then we <span style="color:red">buil</span>t this <span style="color:red">buil</span>ding on top of it."
+
+"그걸 마법으로 이곳에 순간이동시켜서, 윗면이 지면과 같은 높이가 되도록 묻은 다음, 그 위에 이 <span style="color:blue">건물</span>을 지었지요."
+
+"Of course we left a hole in the floor for the water to spray through."
+
+"물론 물이 솟아오를 수 있게 바닥에 구멍을 남겨 두었고요."
+
+"I often drink from it when I'm thirsty. The water is quite good, but there's something strange about it."
+
+"저도 목이 마르면 자주 마셔요. 물맛은 꽤 좋은데, 어딘가 이상한 데가 있어요."
+
+"It vanishes somehow before it hits the ground..."
+
+"어째서인지 땅에 닿기 전에 사라져 버리거든요..."
+
+
+'''perp,moti,mach,gear''' : 
+
+'''영구,운동,기계,톱니바퀴''' :
+
+"That's a very curious device. The <span style="color:red">moti</span>on of each <span style="color:red">gear</span> turns another, until eventually the movement is propagated back to the same <span style="color:red">gear</span> again."
+
+"아주 신기한 장치예요. <span style="color:blue">톱니바퀴</span> 하나하나의 <span style="color:blue">운동</span>이 다른 톱니바퀴를 돌리고, 그렇게 이어지다 마침내 그 움직임이 다시 처음의 <span style="color:blue">톱니바퀴</span>로 전해져요."
+
+"There's one thing I can't figure out."
+
+"한 가지 도무지 알 수 없는 게 있어요."
+
+"We've made plans of the device, and I can't see how they started it moving in the first place."
+
+"장치의 도면을 그려 보았는데, 애초에 만든 이들이 어떻게 이걸 움직이기 시작했는지를 모르겠어요."
+
+"None of the <span style="color:red">gear</span>s would turn unless all the others were already going."
+
+"다른 톱니바퀴들이 전부 이미 돌고 있지 않으면 어느 <span style="color:blue">톱니바퀴</span>도 돌지 않거든요."
+
+"What's worse, the <span style="color:red">moti</span>ons serve to hold the <span style="color:red">mach</span>ine together."
+
+"더 곤란한 건, 그 <span style="color:blue">운동</span>이 <span style="color:blue">기계</span>를 한데 붙들어 주고 있다는 거예요."
+
+"If the <span style="color:red">gear</span>s were still, the whole thing would fall apart! How it was built is quite a <span style="color:red">myst</span>ery."
+
+"<span style="color:blue">톱니바퀴</span>가 멈추면 전체가 산산이 흩어지고 말 거예요! 어떻게 만들었는지는 정말 <span style="color:blue">수수께끼</span>예요."
+
+
+'''ener,fiel,nois,crac''' : 
+
+'''에너지,역장,소음,지직''' :
+
+"The <span style="color:red">fiel</span>d is generated by a curious spell."
+
+"그 <span style="color:blue">역장</span>은 신기한 주문으로 만들어져요."
+
+"By some process not yet understood, it converts magical <span style="color:red">ener</span>gy into electrical <span style="color:red">ener</span>gy, producing a continuous discharge."
+
+"아직 밝혀지지 않은 어떤 과정을 거쳐 마법 <span style="color:blue">에너지</span>를 전기 <span style="color:blue">에너지</span>로 바꾸면서, 끊임없이 방전을 일으키지요."
+
+"If we understood this process better, it would probably lead to all sorts of useful applications."
+
+"이 과정을 더 잘 이해하게 되면, 아마 온갖 쓸모 있는 응용으로 이어질 거예요."
+
+
+'''mono''' : 
+
+'''모노리스''' :
+
+"I can't tell you much about that. <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish donated it to the <span style="color:red">muse</span>um, but I can't get him to talk about it."
+
+"그건 알려 드릴 게 별로 없어요. <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 <span style="color:blue">박물관</span>에 기증하셨는데, 그것에 대해서는 좀처럼 말씀을 안 하세요."
+
+"From what little he's said, I think it's an artifact from his home world."
+
+"조금 하신 말씀으로 미루어 보면, 그분 고향 세계의 유물인 것 같아요."
+
+
+'''libr,lyca''' : 
+
+'''도서관,리케움''' :
+
+"There is a great deal of knowledge available there for the serious scholar."
+
+"진지하게 공부하는 학자라면 그곳에서 방대한 지식을 얻을 수 있어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Be sure to have a look at our paintings while you're here. And come again soon..."
+
+"계신 동안 저희 그림들도 꼭 둘러보세요. 그리고 곧 또 오세요..."
+
+"We're expecting some unicorn horns, and a Klein bottle from Trinsic."
+
+"유니콘 뿔 몇 개와, 트린식에서 클라인 병이 들어올 예정이거든요."
+
+
+'''purr''' : 
+
+'''가르랑''' :
+
+She favors you with a deep, throaty <span style="color:red">purr</span> that sounds just like a cat.
+
+여인이 고양이와 똑같은, 목 깊은 곳에서 울리는 낮은 <span style="color:blue">가르랑</span> 소리를 당신에게 선사한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that. Try the <span style="color:red">libr</span>ary at the <span style="color:red">Lyca</span>eum."
+
+"그건 도와 드릴 수 없네요. <span style="color:blue">리케움</span>의 <span style="color:blue">도서관</span>에 가 보세요."
+
+
+She winks at you.
+
+여인이 당신에게 윙크한다.
+
+
+[[Category:Ultima6Translation]]

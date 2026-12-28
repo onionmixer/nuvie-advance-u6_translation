@@ -1,0 +1,267 @@
+[[image:t_128.jpg]]
+
+=='''Rudyom'''<br><br>'''루디엄'''==
+
+
+
+===Introduction===
+
+a dark, bearded man dressed in flowing white robes.
+
+치렁치렁한 흰 로브를 입은, 수염을 기른 가무잡잡한 남자다.
+
+
+
+===대화===
+
+"Greetings, mighty Avatar. For what hast thou come to my place?"
+
+"어서 오시오, 위대한 아바타. 무슨 일로 내 처소를 찾으셨소?"
+
+
+'''buy,reag''' : 
+
+'''구입,시약''' :
+
+'''If shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"My shop is closed right now."
+
+"지금은 가게를 닫았소."
+
+
+"Which of you?"
+
+"어느 분이오?"
+
+"Which of these?"
+
+"어느 것으로 하겠소?"
+
+<Reagent Name> costs # per portion."
+
+<Reagent Name>, 1회분에 금화 #냥이오."
+
+"How many dost thou want?"
+
+"얼마나 필요하오?"
+
+Rudyom hands <Character Name> the <Item Name>.
+
+루디엄이 <Character Name>에게 <Item Name>를 건넨다.
+
+
+'''Inventory sort of full''' : 
+
+'''소지품 여유가 조금밖에 없다면''' :
+
+"Thou cannot carry that much!"
+
+"그렇게 많이는 들 수 없소!"
+
+"I'll give thee #; thou dost not need the rest."
+
+"#개를 주겠소. 나머지는 그대에게 필요 없소."
+
+'''Inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+"Thou cannot carry any <Item Name>!"
+
+"<Item Name>는 하나도 들 수 없소!"
+
+
+'''Short on gold''' : 
+
+'''금화가 부족하다면''' :
+
+"Thou cannot afford that much!"
+
+"그렇게 많이 살 돈은 없구려!"
+
+"I'll give thee #; thou cannot have the rest."
+
+"#개를 주겠소. 나머지는 줄 수 없소."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"Thou cannot afford any <Item Name>!"
+
+"<Item Name>는 하나도 살 수 없구려!"
+
+
+'''lear,spel''' : 
+
+'''배우,주문''' :
+
+'''Buying spell without spellbook''' : 
+
+'''주문서 없이 주문을 사려 한다면''' :
+
+"But thou hast not a <span style="color:red">spel</span>lbook!"
+
+"하지만 그대에게는 <span style="color:blue">주문</span>서가 없지 않소!"
+
+'''Buying spell and no group member has spellbook''' : 
+
+'''주문을 사려는데 일행 누구에게도 주문서가 없다면''' :
+
+"But none of you has a <span style="color:red">spel</span>lbook!"
+
+"하지만 그대들 중 누구에게도 <span style="color:blue">주문</span>서가 없지 않소!"
+
+
+'''If have spellbook''' : 
+
+'''주문서가 있다면''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+"In which Circle does <Character Name> wish to study?"
+
+"<Character Name>는 몇 번째 서클을 공부하고 싶소?"
+
+'''If don't answer 1 - 8''' : 
+
+'''1 - 8 로 답하지 않았다면''' :
+
+"As everybody knows, there are only eight circles."
+
+"누구나 알다시피 서클은 여덟 개뿐이오."
+
+'''If no spell in that circle''' : 
+
+'''그 서클의 주문이 없다면''' :
+
+"I have no <span style="color:red">spel</span>ls of that circle."
+
+"그 서클의 <span style="color:blue">주문</span>은 가진 것이 없소."
+
+'''If character can't cast spell level''' : 
+
+'''인물이 그 단계의 주문을 쓸 수 없다면''' :
+
+"I sense that <Character Name> is only ready for the # Circle."
+
+"내가 느끼기에 <Character Name>는 제#서클까지만 준비가 되어 있소."
+
+"But such matters are not my concern..."
+
+"하지만 그런 일은 내가 상관할 바가 아니오..."
+
+"Perhaps <Character Name> is not ready for this circle."
+
+"어쩌면 <Character Name>는 이 서클을 배울 준비가 안 되었는지도 모르겠소."
+
+
+"That <span style="color:red">spel</span>l costs # gold. Interested?"
+
+"그 <span style="color:blue">주문</span>은 금화 #냥이오. 관심 있소?"
+
+'''yes'''-Rudyom hands <Character Name> a piece of rune-covered parchment.
+
+'''예'''-루디엄이 <Character Name>에게 룬 문자로 뒤덮인 양피지 한 장을 건넨다.
+
+'''yes, no gold'''-<Character Name> lacks the # gold required."
+
+'''예, 금화가 없다면'''-<Character Name>에게는 필요한 금화 #냥이 없다."
+
+
+'''book''' : 
+
+'''책''' :
+
+'''If not in shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"My shop is closed right now."
+
+"지금은 가게를 닫았소."
+
+'''If shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+'''If inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+"But thou cannot carry a <span style="color:red">spel</span>lbook!"
+
+"하지만 그대는 <span style="color:blue">주문</span>서를 들 수 없지 않소!"
+
+'''Buying spellbook''' : 
+
+'''주문서를 산다면''' :
+
+"A <span style="color:red">spel</span>lbook costs 50 gold pieces. Interested?"
+
+"<span style="color:blue">주문</span>서는 금화 50냥이오. 관심 있소?"
+
+'''no'''-"Perhaps one of thy friends then."
+
+'''아니오'''-"그렇다면 그대의 벗 가운데 한 사람은 어떻겠소."
+
+'''ye, no gold'''-"But thou cannot afford a <span style="color:red">spel</span>lbook!"
+
+'''예, 금화가 없다면'''-"하지만 그대는 <span style="color:blue">주문</span>서를 살 돈이 없지 않소!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Rudyom."
+
+"나는 루디엄이오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sell magic <span style="color:red">book</span>s and <span style="color:red">reag</span>ents, and teach <span style="color:red">spel</span>ls."
+
+"마법 <span style="color:blue">책</span>과 <span style="color:blue">시약</span>을 팔고, <span style="color:blue">주문</span>을 가르치오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May peace follow thee, Avatar."
+
+"평화가 그대와 함께하기를, 아바타."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Of that I will say nothing."
+
+"그것에 대해서는 아무 말도 하지 않겠소."
+
+
+'''If not in shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"My shop is closed right now."
+
+"지금은 가게를 닫았소."
+
+
+[[Category:Ultima6Translation]]

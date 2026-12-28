@@ -1,0 +1,1792 @@
+{
+"page": "Wisp",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_192.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Wisp'''<br><br>'''도깨비불'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a strange, glowing ball of energy.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "기묘하게 반짝이는 정기 덩어리다.",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"Again, 'you' of this plane address 'I' of the Xorinite dimension.\"",
+"lang": "en",
+"speaker": null,
+"pair": 19
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "dialogue",
+"raw": "\"또다시 이 차원의 '너'가 조리니아 차원의 '나'를 부르는군.\"",
+"lang": "ko",
+"pair_of": 17
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"By what name do 'you' wish to be addressed at this time?\"",
+"lang": "en",
+"speaker": null,
+"pair": 23
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"이번에는 '너'가 어떤 이름으로 불리기를 원하는가?\"",
+"lang": "ko",
+"pair_of": 21
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"Very well, '<Given Name>' Do 'you' have memory of previous discussions with 'myself?'\"",
+"lang": "en",
+"speaker": null,
+"pair": 27
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"알았다, '<이름>'. '너'는 '나'와 했던 지난 대화를 기억하는가?\"",
+"lang": "ko",
+"pair_of": 25
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "choice",
+"raw": "'''yes'''-\"Good. Tedious repetition should then be unnecessary on this occasion. Of what would 'you' speak?\"",
+"lang": "en",
+"speaker": null,
+"pair": 31
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "choice",
+"raw": "'''yes'''-\"좋다. 그렇다면 이번에는 지루하게 이야기를 반복할 필요가 없겠군. '너'가 하려는 이야기는 무엇인가?\"",
+"lang": "ko",
+"pair_of": 29
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "choice",
+"raw": "'''no'''-\"So be it. 'I' must often repeat information when conversing with the life of Britannia, it seems.\"",
+"lang": "en",
+"speaker": null,
+"pair": 35
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "choice",
+"raw": "'''no'''-\"그렇다면 좋다. '나'는 브리타니아의 생명체와 대화를 할 때 정보를 반복해서 말해야 하는 경우가 잦다.\"",
+"lang": "ko",
+"pair_of": 33
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"'I' do not see how each unit of life here can have different memories, different desires, but again 'I' inform Britannia that it is not so in 'my' realm.\"",
+"lang": "en",
+"speaker": null,
+"pair": 39
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"이곳 생명체들은 어떻게 각기 다른 기억과 욕구를 가질 수 있는지 '나'는 모르겠다. 다시 한 번 '나'의 세계에서는 그렇지 않다는 사실을 브리타니아에 고한다.\"",
+"lang": "ko",
+"pair_of": 37
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "dialogue",
+"raw": "\"Those which 'you' know as 'wisp' in Britannia are projections of the life of Xorinia.\"",
+"lang": "en",
+"speaker": null,
+"pair": 43
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "dialogue",
+"raw": "\"브리타니아에 알려진 '도깨비불'은 조리니아의 생명체가 투영된 것이다.\"",
+"lang": "ko",
+"pair_of": 41
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"'I' extend into many planes beside this one.\"",
+"lang": "en",
+"speaker": null,
+"pair": 47
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"'나'는 여기 말고도 여러 차원에 걸쳐 있다.\"",
+"lang": "ko",
+"pair_of": 45
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"Britannia communicates with 'me' very seldom, and is known by those of very few other planes.\"",
+"lang": "en",
+"speaker": null,
+"pair": 51
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"브리타니아가 '나'와 교신하는 일은 매우 드물고, 다른 차원의 극소수만이 그 존재를 안다.\"",
+"lang": "ko",
+"pair_of": 49
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"Every time 'I' speak with Britannia, it seems 'I' must explain 'my' nature again, as 'I' have just done.\"",
+"lang": "en",
+"speaker": null,
+"pair": 55
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"'내'가 브리타니아와 대화할 때면 언제나 '나'의 성질을 반복해서 설명해야 한다. '내'가 방금 그랬듯이 말이다.\"",
+"lang": "ko",
+"pair_of": 53
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"That is very strange.\"",
+"lang": "en",
+"speaker": null,
+"pair": 59
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"매우 이상한 일이다.\"",
+"lang": "ko",
+"pair_of": 57
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 64
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "ko_header",
+"raw": "'''이름''' : ",
+"lang": "ko",
+"pair_of": 62
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"The concept of 'name' is one 'I' still do not grasp.\"",
+"lang": "en",
+"speaker": null,
+"pair": 68
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"'나'는 아직도 '이름'이라는 개념을 이해하지 못하겠다.\" ",
+"lang": "ko",
+"pair_of": 66
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"'I' believe that when 'you' ask 'me' to use '<Given Name>' as a form of address, it has something to do with 'name.'\"",
+"lang": "en",
+"speaker": null,
+"pair": 72
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"'너'가 '나'에게 주소의 형태로 '<이름>'을 사용해 달라 부탁할 때 그게 '이름'과 관련이 있다고 이해한다.\" ",
+"lang": "ko",
+"pair_of": 70
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"When Britannia addressed me with the name 'Zog,' an attempt was made to explain.\"",
+"lang": "en",
+"speaker": null,
+"pair": 76
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"브리타니아가 '조그'라는 이름으로 '내'게 말을 걸었을 때 이를 설명하려는 시도가 있었다.\"",
+"lang": "ko",
+"pair_of": 74
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"But still 'I' do not understand.\"",
+"lang": "en",
+"speaker": null,
+"pair": 80
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"하지만 '나'는 여전히 이해하지 못한다.\"",
+"lang": "ko",
+"pair_of": 78
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "kw_header",
+"raw": "'''you''' : ",
+"lang": "en",
+"keywords": [
+"you"
+],
+"pair": 85
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "ko_header",
+"raw": "'''너''' : ",
+"lang": "ko",
+"pair_of": 83
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"'I' and 'you' are words that seem to have no meaning.\"",
+"lang": "en",
+"speaker": null,
+"pair": 89
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "dialogue",
+"raw": "\"'나'와 '너'는 아무 의미가 없어 보이는 단어다.\"",
+"lang": "ko",
+"pair_of": 87
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"'I' mimic the way 'you' use them in this language out of courtesy.\"",
+"lang": "en",
+"speaker": null,
+"pair": 93
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"'나'는 '너'가 이 언어에서 그 단어를 사용하는 방식을 예의상 따라하고 있다.\"",
+"lang": "ko",
+"pair_of": 91
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 98
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "ko_header",
+"raw": "'''직업''' : ",
+"lang": "ko",
+"pair_of": 96
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"Xorinia serves as a conduit for information between different planes.\"",
+"lang": "en",
+"speaker": null,
+"pair": 102
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"조리니아는 서로 다른 차원들 사이에 정보를 전달하는 통로 역할을 한다.\"",
+"lang": "ko",
+"pair_of": 100
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"In exchange, these planes provide information that can be used to improve Xorinia.\"",
+"lang": "en",
+"speaker": null,
+"pair": 106
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"그 교환으로 그들 차원으로부터 조리니아를 향상시키는 데에 이용될 정보를 제공받는다.\"",
+"lang": "ko",
+"pair_of": 104
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "dialogue",
+"raw": "\"Occasionally payment is accepted in the form of substance, but this is not preferred.\"",
+"lang": "en",
+"speaker": null,
+"pair": 110
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"간혹 보수를 물질의 형태로 받기도 하지만 선호되지는 않는다.\"",
+"lang": "ko",
+"pair_of": 108
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "kw_header",
+"raw": "'''cond,info,exch''' : ",
+"lang": "en",
+"keywords": [
+"cond",
+"info",
+"exch"
+],
+"pair": 115
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "ko_header",
+"raw": "'''통로,정보,교환''' : ",
+"lang": "ko",
+"pair_of": 113
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"Britannia has never participated in the interplanar exchange of information.\"",
+"lang": "en",
+"speaker": null,
+"pair": 119
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "dialogue",
+"raw": "\"브리타니아는 차원간 정보 교환에 여지껏 참여한 적이 없었다.\"",
+"lang": "ko",
+"pair_of": 117
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "dialogue",
+"raw": "\"'I' have presented a sample known in Britannian terms as a 'secret', but no further interest has been shown.\"",
+"lang": "en",
+"speaker": null,
+"pair": 123
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "dialogue",
+"raw": "\"'나'는 브리타니아 말로 '비밀'이라 알려진 본보기 정보를 제공했지만 이후로 더 이상의 관심을 보이지 않더군.\"",
+"lang": "ko",
+"pair_of": 121
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "kw_header",
+"raw": "'''subs''' : ",
+"lang": "en",
+"keywords": [
+"subs"
+],
+"pair": 128
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "ko_header",
+"raw": "'''물질''' : ",
+"lang": "ko",
+"pair_of": 126
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"Actual physical materials are so plentiful throughout the multiverse that they are of little value.\"",
+"lang": "en",
+"speaker": null,
+"pair": 132
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"\"실제 물리적 물질은 다중우주 도처에 매우 풍부하며 별로 가치가 없다.\" ",
+"lang": "ko",
+"pair_of": 130
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"Information has much greater worth.\"",
+"lang": "en",
+"speaker": null,
+"pair": 136
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"정보가 지니는 가치가 훨씬 더 크다\"",
+"lang": "ko",
+"pair_of": 134
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "kw_header",
+"raw": "'''paym,inte''' : ",
+"lang": "en",
+"keywords": [
+"paym",
+"inte"
+],
+"pair": 141
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "ko_header",
+"raw": "'''보수,관심''' : ",
+"lang": "ko",
+"pair_of": 139
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"If 'you' present a reasonably dense information source to a 'wisp' unit, arrangements will be made to transfer some suitably valuable commodity into Britannian possession.\"",
+"lang": "en",
+"speaker": null,
+"pair": 145
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"'너'가 '도깨비불' 개체에게 상당히 농밀한 정보의 원천을 제공한다면, 일부 상당한 가치를 지닌 물자를 브리타니아 소유로 양도하는 조정이 이루어질 것이다.\" ",
+"lang": "ko",
+"pair_of": 143
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "kw_header",
+"raw": "'''secr''' : ",
+"lang": "en",
+"keywords": [
+"secr"
+],
+"pair": 150
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "ko_header",
+"raw": "'''비밀''' : ",
+"lang": "ko",
+"pair_of": 148
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "dialogue",
+"raw": "\"Because of the nature of Britannian memory, 'I' now present the sample information to 'you' again.\"",
+"lang": "en",
+"speaker": null,
+"pair": 154
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "\"브리타니아 기억이 가지는 특성 때문에, 이제 '나'는 '너'에게 다시 한 번 본보기 정보를 제공하겠다.\"",
+"lang": "ko",
+"pair_of": 152
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "narration",
+"raw": "The wisp pulsates, fading from blue to white, then back to blue again.",
+"lang": "en",
+"pair": 158
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "narration",
+"raw": "도깨비불이 고동친다. 푸른 빛이 흰 색으로 옅어지더니 다시 푸른 색이 된다.",
+"lang": "ko",
+"pair_of": 156
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "narration",
+"raw": "As it does so, a scroll materializes in your hand.",
+"lang": "en",
+"pair": 162
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "narration",
+"raw": "그러는 동안 두루마리 하나가 당신의 손에 나타난다.",
+"lang": "ko",
+"pair_of": 160
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "dialogue",
+"raw": "\"This is a simple invocation of magic energy to bring about the cessation of all life.\"",
+"lang": "en",
+"speaker": null,
+"pair": 166
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "dialogue",
+"raw": "\"이 두루마리는 모든 생명을 중지시키는 힘이 담긴 간단한 마법이다.\"",
+"lang": "ko",
+"pair_of": 164
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"It is not a very useful or powerful form of magic, as it will only affect beings in the same plane where it is invoked.\"",
+"lang": "en",
+"speaker": null,
+"pair": 170
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "\"아주 유용하거나 강력한 형태의 마법은 아니다. 마법이 사용되는 차원에 속한 존재에만 영향이 있기 때문이다.\"",
+"lang": "ko",
+"pair_of": 168
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "dialogue",
+"raw": "\"Inform any 'wisp' unit if 'you' have interest in further exchange.\"",
+"lang": "en",
+"speaker": null,
+"pair": 174
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"'너'가 다른 거래에 관심이 있다면 아무 '도깨비불' 개체에 알려라.\"",
+"lang": "ko",
+"pair_of": 172
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "kw_header",
+"raw": "'''zog''' : ",
+"lang": "en",
+"keywords": [
+"zog"
+],
+"pair": 179
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "ko_header",
+"raw": "'''조그''' : ",
+"lang": "ko",
+"pair_of": 177
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "dialogue",
+"raw": "\"Once when 'I' offered sample information to Britannia, the name 'Zog' was given by the life unit that received it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 183
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"일전에 '내'가 브리타니아에 본보기 정보를 제공한 적이 있었는데, 그 정보를 받은 생명체가 내게 준 이름이 '조그'였다.\" ",
+"lang": "ko",
+"pair_of": 181
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "dialogue",
+"raw": "\"No further contact with Britannia was obtainable for some time after this.\"",
+"lang": "en",
+"speaker": null,
+"pair": 187
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "dialogue",
+"raw": "\"그 이후로 한참동안 브리타니아와 접촉하지 않았다.\"",
+"lang": "ko",
+"pair_of": 185
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "dialogue",
+"raw": "\"Perhaps misuse of the sample information was responsible.\"",
+"lang": "en",
+"speaker": null,
+"pair": 191
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "dialogue",
+"raw": "\"아마 그 본보기 정보를 잘못 사용했기 때문일 것이다.\"",
+"lang": "ko",
+"pair_of": 189
+},
+{
+"n": 192,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 196
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "ko_header",
+"raw": "'''작별''' : ",
+"lang": "ko",
+"pair_of": 194
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "dialogue",
+"raw": "\"'I' find it unusual that 'you' find it so important to inform 'me' of the imminent cessation of proximity between one unit of Britannian life and one of Xorinite.\"",
+"lang": "en",
+"speaker": null,
+"pair": 200
+},
+{
+"n": 199,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 200,
+"kind": "dialogue",
+"raw": "\"브리타니아의 개체와 조리니아 개체의 근접을 갑자기 중단시키겠다고 '내'게 통보하는 일이 '네'게 왜 중요한지 '나'는 잘 모르겠다.\" ",
+"lang": "ko",
+"pair_of": 198
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "dialogue",
+"raw": "\"Nonetheless, in accordance with 'your' custom:",
+"lang": "en",
+"speaker": null,
+"pair": 204
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "dialogue",
+"raw": "\"하지만 '네' 관습을 따르도록 하겠다.\"",
+"lang": "ko",
+"pair_of": 202
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "dialogue",
+"raw": "\"Goodbye, '<Given Name>'\"",
+"lang": "en",
+"speaker": null,
+"pair": 208
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "dialogue",
+"raw": "\"잘 가라, '<이름>'.\"",
+"lang": "ko",
+"pair_of": 206
+},
+{
+"n": 209,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 213
+},
+{
+"n": 212,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 213,
+"kind": "ko_header",
+"raw": "'''그 외''' : ",
+"lang": "ko",
+"pair_of": 211
+},
+{
+"n": 214,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 215,
+"kind": "dialogue",
+"raw": "\"The vagaries of the language 'you' speak are quite beyond 'me.'\"",
+"lang": "en",
+"speaker": null,
+"pair": 217
+},
+{
+"n": 216,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 217,
+"kind": "dialogue",
+"raw": "\"'네'가 말한 그 엉뚱한 언어는 '내'가 전혀 이해할 수 없다.\"",
+"lang": "ko",
+"pair_of": 215
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "dialogue",
+"raw": "\"Perhaps another line of inquiry would prove more 'fruitful.'\"",
+"lang": "en",
+"speaker": null,
+"pair": 221
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "dialogue",
+"raw": "\"아무래도 다른 질문이 더 '가치' 있을 것 같군.\"",
+"lang": "ko",
+"pair_of": 219
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 224,
+"kind": "cond_header",
+"raw": "'''If have book of lost mantras''' : ",
+"lang": "en",
+"pair": 226
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "ko_header",
+"raw": "'''잊혀진 만트라의 서를 가지고 있다면''' : ",
+"lang": "ko",
+"pair_of": 224
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "dialogue",
+"raw": "\"The volume 'you' bear with the symbol pattern representing the sounds 'The Book of Lost Mantras' is a prime source of high density information.\"",
+"lang": "en",
+"speaker": null,
+"pair": 230
+},
+{
+"n": 229,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 230,
+"kind": "dialogue",
+"raw": "\"'너'의 수중에 있는 '잊혀진 만트라의 서'라 읽히는 상징 문양을 지닌 그 책은 고밀도 정보의 주요 원천이다.\"",
+"lang": "ko",
+"pair_of": 228
+},
+{
+"n": 231,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 232,
+"kind": "dialogue",
+"raw": "\"Do 'you' wish to 'me' to locate a client who is willing to make an exchange for it at this time?\"",
+"lang": "en",
+"speaker": null,
+"pair": 234
+},
+{
+"n": 233,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 234,
+"kind": "dialogue",
+"raw": "\"'너'는 지금 '내'가 그것을 교환할 의사가 있는 구매자를 찾아보기를 원하는가?\"",
+"lang": "ko",
+"pair_of": 232
+},
+{
+"n": 235,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 236,
+"kind": "choice",
+"raw": "'''no'''-\"The ways of Britannia are strange indeed.\"",
+"lang": "en",
+"speaker": null,
+"pair": 238
+},
+{
+"n": 237,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 238,
+"kind": "choice",
+"raw": "'''no'''-\"브리타니아의 방식은 참으로 이상하군.\"",
+"lang": "ko",
+"pair_of": 236
+},
+{
+"n": 239,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 240,
+"kind": "choice",
+"raw": "'''yes'''-For a few moments, the wisp pulses, saying nothing.",
+"lang": "en",
+"speaker": null,
+"pair": 242
+},
+{
+"n": 241,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 242,
+"kind": "choice",
+"raw": "'''yes'''-잠시동안 도깨비불이 아무 말 없이 고동친다.",
+"lang": "ko",
+"pair_of": 240
+},
+{
+"n": 243,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 244,
+"kind": "dialogue",
+"raw": "\"It is done,\" the wisp says at last, \"Rklbwm have expressed desire to possess this information.\"",
+"lang": "en",
+"speaker": null,
+"pair": 246
+},
+{
+"n": 245,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 246,
+"kind": "dialogue",
+"raw": "마침내 도깨비불이 말한다. \"찾았다. Rklbwm라는 개체가 이 정보의 소유를 원한다고 의사를 표시해 왔다.\"",
+"lang": "ko",
+"pair_of": 244
+},
+{
+"n": 247,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 248,
+"kind": "dialogue",
+"raw": "\"Hoping, no doubt, for a bargain, Rklbwm have offered a small quantity of the substance 'gold' in lieu of the customary useful information.\"",
+"lang": "en",
+"speaker": null,
+"pair": 250
+},
+{
+"n": 249,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 250,
+"kind": "dialogue",
+"raw": "\"거래를 희망하며 Rklbwm 개체는 통상적인 유용한 정보 대신 '금'이라는 물질 소량과 교환할 것을 제안하였다.\"",
+"lang": "ko",
+"pair_of": 248
+},
+{
+"n": 251,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 252,
+"kind": "dialogue",
+"raw": "\"But surely 'you' wish 'me' to arrange for Rklbwm to provide information of value to 'you.'\"",
+"lang": "en",
+"speaker": null,
+"pair": 254
+},
+{
+"n": 253,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 254,
+"kind": "dialogue",
+"raw": "\"하지만 '너'는 분명 Rklbwm 개체로부터 '네'게 가치 있는 정보를 제공받도록 '내'가 조정해주기를 원할 것이다.\"",
+"lang": "ko",
+"pair_of": 252
+},
+{
+"n": 255,
+"kind": "blank",
+"raw": " "
+},
+{
+"n": 256,
+"kind": "dialogue",
+"raw": "\"Am 'I' correct to assume this?\"",
+"lang": "en",
+"speaker": null,
+"pair": 258
+},
+{
+"n": 257,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 258,
+"kind": "dialogue",
+"raw": "\"'나'의 예상이 맞는가?\"",
+"lang": "ko",
+"pair_of": 256
+},
+{
+"n": 259,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 260,
+"kind": "choice",
+"raw": "'''yes'''-\"Then so be it. Here is useful information from the Rklbwm:\"",
+"lang": "en",
+"speaker": null,
+"pair": 262
+},
+{
+"n": 261,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 262,
+"kind": "choice",
+"raw": "'''yes'''-\"그렇다면 좋다. Rklbwm 개체가 전하는 유용한 정보는 다음과 같다.\"",
+"lang": "ko",
+"pair_of": 260
+},
+{
+"n": 263,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 264,
+"kind": "narration",
+"raw": "'If a substance with a partially reflective surface is positioned so that its third index of refraction matches the wavelength coefficient of the output of a polarized light source, and the resulting beam is focused on an ionized crystal suspended in a unipolar magnetic field, matter can be converted into useful electromagnetic radiation at an efficiency rate of 96 to 98 percent, depending on the desired output frequency.'*",
+"lang": "en",
+"pair": 266
+},
+{
+"n": 265,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 266,
+"kind": "narration",
+"raw": "'부분적 반사면을 지닌 물체를 3차 굴절률과 출력된 편광원 파장계수가 일치하도록 위치시키고, 거기서 나오는 광선을 단극 자기장 내에서 전리된 결정에 집중시키면, 출력 주파수에 따라 96-98퍼센트 효율로 물질을 유용한 전자기 복사선으로 변환시킬 수 있다.'*",
+"lang": "ko",
+"pair_of": 264
+},
+{
+"n": 267,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 268,
+"kind": "dialogue",
+"raw": "\"It was a pleasure doing business with you.\"",
+"lang": "en",
+"speaker": null,
+"pair": 270
+},
+{
+"n": 269,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 270,
+"kind": "dialogue",
+"raw": "\"'너'와 거래하게 되어 즐거웠다.\"",
+"lang": "ko",
+"pair_of": 268
+},
+{
+"n": 271,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 272,
+"kind": "choice",
+"raw": "'''no'''-\"Very well.\"",
+"lang": "en",
+"speaker": null,
+"pair": 274
+},
+{
+"n": 273,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 274,
+"kind": "choice",
+"raw": "'''no'''-\"알았다.\"",
+"lang": "ko",
+"pair_of": 272
+},
+{
+"n": 275,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 276,
+"kind": "dialogue",
+"raw": "\"'You' have not sent enough life units to transport much substance, but it is 'your' decision to make.\"",
+"lang": "en",
+"speaker": null,
+"pair": 278
+},
+{
+"n": 277,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 278,
+"kind": "dialogue",
+"raw": "\"'너'는 다량의 물체를 수송하기에 충분한 생명체를 보내지 않았다. 하지만 그 결정은 '네'가 한 것이다.\"",
+"lang": "ko",
+"pair_of": 276
+},
+{
+"n": 279,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 280,
+"kind": "narration",
+"raw": "The wisp glows just a trifle brighter for a moment, and suddenly everyone notices that their packs have grown heavier.",
+"lang": "en",
+"pair": 282
+},
+{
+"n": 281,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 282,
+"kind": "narration",
+"raw": "도깨비불이 잠시동안 아주 약간 더 밝게 이글거린다. 순간 모두는 자신의 배낭이 무거워졌다는 사실을 알아차린다.",
+"lang": "ko",
+"pair_of": 280
+},
+{
+"n": 283,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 284,
+"kind": "dialogue",
+"raw": "\"It was a pleasure doing business with you.\"",
+"lang": "en",
+"speaker": null,
+"pair": 286
+},
+{
+"n": 285,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 286,
+"kind": "dialogue",
+"raw": "\"'너'와 거래하게 되어 즐거웠다.\"",
+"lang": "ko",
+"pair_of": 284
+},
+{
+"n": 287,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 288,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

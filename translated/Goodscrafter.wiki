@@ -1,0 +1,177 @@
+[[image:t_172.jpg]]
+
+
+=='''Goodscrafter'''<br><br>'''잡화 장인'''==
+
+
+
+===Introduction===
+
+a quiet, listless gargoyle.
+
+조용하고 기운 없는 가고일이다.
+
+
+
+===대화===
+
+'''Learned Gargish, not submitted''' :
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+"Oh, the False Prophet," the gargoyle says calmly.
+
+"아, 거짓 예언자." 가고일이 담담하게 말한다.
+
+"To suppose that you have come to kill me as well. All right."
+
+"그대가 나도 죽이러 왔으리라 짐작함. 좋음."
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+"An-bal-sil-fer," the gargoyle says calmly. "Sum in-korp i. Vers."
+
+"An-bal-sil-fer." 가고일이 담담하게 말한다. "Sum in-korp i. Vers."
+
+The gargoyle silently awaits his fate.
+
+가고일은 말없이 자신의 운명을 기다린다.
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To ask why you disturb me again, False Prophet."
+
+"어째서 또 나를 귀찮게 하는지 물음, 거짓 예언자여."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"To see the Amulet of Submission."
+
+"복종의 부적을 봄."
+
+"To suppose, then, that my world has been saved."
+
+"그렇다면 나의 세계는 구원받았으리라 짐작함."
+
+"But to feel that salvation has come <span style="color:red">too</span> <span style="color:red">late</span>."
+
+"하지만 구원이 <span style="color:blue">너무</span> <span style="color:blue">늦</span>게 왔다고 느낌."
+
+
+'''too,late''' : 
+
+'''너무,늦''' :
+
+"To refuse to discuss my <span style="color:red">grie</span>f with the being who caused it."
+
+"나의 <span style="color:blue">슬픔</span>을, 그것을 일으킨 자와 이야기하고 싶지 않음."
+
+
+'''grie''' : 
+
+'''슬픔''' :
+
+"Surely to know what pain you have caused by stealing the Codex?"
+
+"경전을 훔쳐 그대가 어떤 아픔을 일으켰는지는 분명 알 것임."
+
+"To not believe that you care. To believe, in fact, that you enjoy causing <span style="color:red">suff</span>ering."
+
+"그대가 마음을 쓴다고는 믿지 않음. 사실 그대는 <span style="color:blue">고통</span>을 일으키기를 즐긴다고 믿음."
+
+
+'''suff,no,help''' : 
+
+'''고통,아니오,도움''' :
+
+"To not believe that you would do anything to <span style="color:red">help</span>."
+
+"그대가 <span style="color:blue">도움</span>이 될 일을 하리라고는 믿지 않음."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To not have a name."
+
+"이름이 없음."
+
+"To have nothing at all now..."
+
+"이제는 아무것도 없음..."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To be a <span style="color:red">good</span>scrafter."
+
+"<span style="color:blue">잡화</span> 장인임."
+
+"Though to have no reason to make <span style="color:red">good</span>s now."
+
+"하지만 이제는 <span style="color:blue">잡화</span>를 만들 까닭이 없음."
+
+
+'''good,buy''' : 
+
+'''잡화,구입''' :
+
+"To invite you to take what you want."
+
+"원하는 것을 가져가기를 청함."
+
+
+'''fami''' : 
+
+'''가족''' :
+
+"To have lost my entire <span style="color:red">fami</span>ly in the <span style="color:red">cata</span>clysms."
+
+"<span style="color:blue">대격변</span> 때 나의 <span style="color:blue">가족</span>을 모두 잃었음."
+
+
+'''cata''' : 
+
+'''대격변''' :
+
+"To wish not to speak of it."
+
+"그 이야기는 하고 싶지 않음."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"To wait here for you to return to kill me."
+
+"그대가 나를 죽이러 돌아오기를 여기서 기다리겠음."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+To not care about <Last Input>."
+
+<입력>에는 마음 쓰지 않음."
+
+"To not care about anything now."
+
+"이제는 아무것에도 마음 쓰지 않음."
+
+
+[[Category:Ultima6Translation]]

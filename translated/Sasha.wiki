@@ -1,0 +1,291 @@
+[[image:t_126.jpg]]
+
+
+=='''Sasha'''<br><br>'''사샤'''==
+
+
+
+===Introduction===
+
+a pretty young nurse with violet eyes.
+
+보랏빛 눈을 한 어여쁜 젊은 간호사다.
+
+
+
+===대화===
+
+"<span style="color:red">Leav</span>e these <span style="color:red">men</span> <span style="color:red">alon</span>e! Can't you see they <span style="color:red">need</span> to <span style="color:red">rest</span>?"
+
+"이 <span style="color:blue">사람들</span>을 <span style="color:blue">가만히</span> <span style="color:blue">내버려</span> 두세요! <span style="color:blue">휴식</span>이 <span style="color:blue">필요</span>한 게 안 보이나요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Sasha."
+
+"제 이름은 사샤예요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">tend</span> the <span style="color:red">sick</span>. I know how to <span style="color:red">heal</span>, <span style="color:red">cure</span>, and <span style="color:red">resu</span>rrect."
+
+"저는 <span style="color:blue">병자</span>를 <span style="color:blue">간호</span>해요. <span style="color:blue">치료</span>하고, <span style="color:blue">해독</span>하고, <span style="color:blue">부활</span>시키는 법을 알지요."
+
+
+'''rest,need,alon,leav,slee''' : 
+
+'''휴식,필요,가만히,내버려,잠''' :
+
+"Aye, these <span style="color:red">men</span>'s <span style="color:red">woun</span>ds <span style="color:red">need</span> <span style="color:red">time</span> to <span style="color:red">heal</span>."
+
+"네, 이 <span style="color:blue">사람들</span>의 <span style="color:blue">상처</span>가 <span style="color:blue">치료</span>되려면 <span style="color:blue">시간</span>이 <span style="color:blue">필요</span>해요."
+
+
+'''woun,time,tend,sick''' : 
+
+'''상처,시간,간호,병자''' :
+
+"Thou hast kept me from my duties long enough. Away with thee!"
+
+"그대는 제 일을 이미 충분히 오래 방해했어요. 이제 그만 가세요!"
+
+
+'''heal''' : 
+
+'''치료''' :
+
+"More <span style="color:red">woun</span>ded? I'll do what I can."
+
+"<span style="color:blue">상처</span> 입은 사람이 또 있나요? 할 수 있는 만큼은 해 볼게요."
+
+The poor nurse seems weary beyond words.
+
+가엾은 간호사는 말로 다 할 수 없이 지쳐 보인다.
+
+'''Not wounded, Avatar solo''' : 
+
+'''다치지 않았고 아바타 혼자라면''' :
+
+"Don't waste my <span style="color:red">time</span>! Thou art not <span style="color:red">woun</span>ded!"
+
+"제 <span style="color:blue">시간</span>을 낭비하게 하지 마세요! 그대는 <span style="color:blue">상처</span>를 입지 않았잖아요!"
+
+"'Tis hard enough <span style="color:red">tend</span>ing to those truly <span style="color:red">sick</span>. Begone!"
+
+"정말로 아픈 <span style="color:blue">병자</span>들을 <span style="color:blue">간호</span>하는 것만으로도 벅차요. 썩 가세요!"
+
+'''Not wounded, Avatar in party''' : 
+
+'''다치지 않았고 아바타에게 일행이 있다면''' :
+
+Don't waste my <span style="color:red">time</span>! None of you are <span style="color:red">woun</span>ded!"
+
+제 <span style="color:blue">시간</span>을 낭비하게 하지 마세요! 그대들 중에 <span style="color:blue">상처</span> 입은 사람은 아무도 없잖아요!"
+
+"'Tis hard enough <span style="color:red">tend</span>ing to those truly <span style="color:red">sick</span>. Begone!"
+
+"정말로 아픈 <span style="color:blue">병자</span>들을 <span style="color:blue">간호</span>하는 것만으로도 벅차요. 썩 가세요!"
+
+
+'''If injured''' : 
+
+'''부상당했다면''' :
+
+"Which of you?"
+
+"어느 분인가요?"
+
+"I see thy injury, <Character Name>."
+
+"그대의 부상이 보이네요, <Character Name>."
+
+"Wilt thou make an offering of 40 gold?"
+
+"금화 40냥을 봉헌하겠어요?"
+
+'''yes'''-Sasha approaches <Character Name> and binds the <span style="color:red">woun</span>ds.
+
+'''예'''-사샤가 <Character Name>에게 다가가 <span style="color:blue">상처</span>를 싸맨다.
+
+'''no'''-"If thou wilt not pay, I cannot <span style="color:red">heal</span> thee."
+
+'''아니오'''-"값을 치르지 않겠다면 <span style="color:blue">치료</span>해 줄 수 없어요."
+
+'''yes, but no gold, low karma'''-"I'm sorry. Without an offering I cannot <span style="color:red">heal</span> thee."
+
+'''예, 그러나 금화가 없고 카르마가 낮다면'''-"미안해요. 봉헌 없이는 <span style="color:blue">치료</span>해 줄 수 없어요."
+
+'''yes, but no gold, high karma'''-"Thou art poor, but thy cause is just."
+
+'''예, 그러나 금화가 없고 카르마가 높다면'''-"그대는 가난하지만, 그대의 대의는 정당하군요."
+
+"I will <span style="color:red">heal</span> thee without payment."
+
+"값을 받지 않고 <span style="color:blue">치료</span>해 줄게요."
+
+
+Sasha approaches <Character Name> and binds the <span style="color:red">woun</span>ds.
+
+사샤가 <Character Name>에게 다가가 <span style="color:blue">상처</span>를 싸맨다.
+
+"Is there aught else I can do for thee?"
+
+"달리 더 도와줄 일이 있나요?"
+
+
+'''cure''' : 
+
+'''해독''' :
+
+"Poison? Yes, I can <span style="color:red">cure</span> that. Let me see..."
+
+"독인가요? 네, 그건 <span style="color:blue">해독</span>할 수 있어요. 어디 봐요..."
+
+'''Not poisoned, solo''' : 
+
+'''중독되지 않았고 혼자라면''' :
+
+"Don't waste my <span style="color:red">time</span>! Thou art not poisoned!"
+
+"제 <span style="color:blue">시간</span>을 낭비하게 하지 마세요! 그대는 중독되지 않았잖아요!"
+
+"'Tis hard enough <span style="color:red">tend</span>ing to those truly <span style="color:red">sick</span>. Begone!"
+
+"정말로 아픈 <span style="color:blue">병자</span>들을 <span style="color:blue">간호</span>하는 것만으로도 벅차요. 썩 가세요!"
+
+'''Not poisoned, in group''' : 
+
+'''중독되지 않았고 일행이 있다면''' :
+
+"Don't waste my <span style="color:red">time</span>! None of you are poisoned!"
+
+"제 <span style="color:blue">시간</span>을 낭비하게 하지 마세요! 그대들 중에 중독된 사람은 아무도 없잖아요!"
+
+"'Tis hard enough <span style="color:red">tend</span>ing to those truly <span style="color:red">sick</span>. Begone!"
+
+"정말로 아픈 <span style="color:blue">병자</span>들을 <span style="color:blue">간호</span>하는 것만으로도 벅차요. 썩 가세요!"
+
+
+'''If poisoned''' : 
+
+'''중독되었다면''' :
+
+"I sense that thou art poisoned, <Character Name>."
+
+"그대가 중독된 것이 느껴지네요, <Character Name>."
+
+"Wilt thou make an offering of 15 gold?"
+
+"금화 15냥을 봉헌하겠어요?"
+
+'''yes'''-Sasha grabs a vial and pours it down <Character Name>'s throat.
+
+'''예'''-사샤가 약병 하나를 집어 그 약을 <Character Name>의 목에 흘려 넣는다.
+
+<Character Name> feels much better.
+
+<Character Name>는 한결 나아진 기분이다.
+
+'''no'''-"If thou wilt not pay, I cannot <span style="color:red">cure</span> thee."
+
+'''아니오'''-"값을 치르지 않겠다면 <span style="color:blue">해독</span>해 줄 수 없어요."
+
+'''yes, but no gold, karma low'''-"I'm sorry. Without an offering I cannot <span style="color:red">cure</span> thee."
+
+'''예, 그러나 금화가 없고 카르마가 낮다면'''-"미안해요. 봉헌 없이는 <span style="color:blue">해독</span>해 줄 수 없어요."
+
+'''yes, but no gold, karma high'''-"Thou art poor, but thy cause is just."
+
+'''예, 그러나 금화가 없고 카르마가 높다면'''-"그대는 가난하지만, 그대의 대의는 정당하군요."
+
+"I will <span style="color:red">cure</span> thee without payment."
+
+"값을 받지 않고 <span style="color:blue">해독</span>해 줄게요."
+
+
+Sasha grabs a vial and pours it down <Character Name>'s throat.
+
+사샤가 약병 하나를 집어 그 약을 <Character Name>의 목에 흘려 넣는다.
+
+<Character Name> feels much better.
+
+<Character Name>는 한결 나아진 기분이다.
+
+
+'''resu''' : 
+
+'''부활''' :
+
+Your question seems almost like a blow to the woman.
+
+당신의 물음은 그 여인에게 거의 한 대 얻어맞은 것만큼이나 아픈 듯하다.
+
+"Nay, I cannot. I no longer have the <span style="color:red">ener</span>gy, or the <span style="color:red">reag</span>ents."
+
+"아니요, 할 수 없어요. 제게는 이제 <span style="color:blue">기력</span>도, <span style="color:blue">시약</span>도 남아 있지 않아요."
+
+"It has been a <span style="color:red">dark</span>, <span style="color:red">dark</span> day indeed."
+
+"참으로 <span style="color:blue">암울</span>하고도 <span style="color:blue">암울</span>한 하루였어요."
+
+"I am sorry that I cannot help you, but we all <span style="color:red">grie</span>ve <span style="color:red">toda</span>y."
+
+"도와주지 못해 미안해요. 하지만 <span style="color:blue">오늘</span>은 우리 모두가 <span style="color:blue">슬픔</span>에 잠겨 있어요."
+
+
+'''ener,reag''' : 
+
+'''기력,시약''' :
+
+"I have aided many <span style="color:red">toda</span>y."
+
+"<span style="color:blue">오늘</span> 많은 이들을 도왔어요."
+
+"These <span style="color:red">men</span> are the last; they are beyond the help of all save <span style="color:red">time</span> itself."
+
+"이 <span style="color:blue">사람들</span>이 마지막이에요. 이제 <span style="color:blue">시간</span> 말고는 그 무엇도 이들을 도울 수 없어요."
+
+
+'''men,grie,toda,dark''' : 
+
+'''사람들,슬픔,오늘,암울''' :
+
+"These soldiers are the only survivors of an attempt to free the <span style="color:red">Shri</span>ne of <span style="color:red">Comp</span>assion."
+
+"이 병사들은 <span style="color:blue">동정</span>의 <span style="color:blue">성소</span>를 되찾으려던 시도에서 살아남은 유일한 이들이에요."
+
+
+'''shri,comp''' : 
+
+'''성소,동정''' :
+
+"Show thy <span style="color:red">comp</span>assion now and let them <span style="color:red">slee</span>p."
+
+"지금 그대의 <span style="color:blue">동정</span>심을 보여 주세요. 이들이 <span style="color:blue">잠</span>들게 두세요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye."
+
+"안녕히 가세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"그건 도와줄 수 없어요."
+
+
+[[Category:Ultima6Translation]]

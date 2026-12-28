@@ -1,0 +1,189 @@
+[[image:t_118.jpg]]
+
+
+=='''Shawn'''<br><br>'''숀'''==
+
+
+
+===Introduction===
+
+a charismatic man with an engaging smile.
+
+호감 가는 미소를 띤, 사람을 끄는 매력이 있는 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Welcome back, stranger." He winks at you.
+
+"또 오셨군요, 나그네 양반." 그가 당신에게 눈을 찡긋한다.
+
+'''Initial Visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome." He makes a sweeping gesture with his hat.
+
+"어서 오세요." 그가 모자를 들어 크게 휘두르며 인사한다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Shaw</span>n, friend."
+
+"<span style="color:blue">숀</span>이에요, 친구."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which: <span style="color:red">ham</span>, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, or <span style="color:red">rati</span>ons?"
+
+"어느 걸로 드릴까요? <span style="color:blue">햄</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 아니면 <span style="color:blue">휴대식량</span>?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sell <span style="color:red">ham</span>, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, and <span style="color:red">rati</span>ons."
+
+"<span style="color:blue">햄</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 그리고 <span style="color:blue">휴대식량</span>을 팔아요."
+
+
+'''ham''' : 
+
+'''햄''' :
+
+"It'll cost you 5 gold for the <span style="color:red">ham</span>. Interested?"
+
+"<span style="color:blue">햄</span>은 금화 5냥이에요. 드시겠어요?"
+
+'''no'''-"Very well..."
+
+'''아니오'''-"알겠어요..."
+
+'''yes'''-"Which of you?"
+
+'''예'''-"어느 분이세요?"
+
+
+'''yes, full'''-"You can't carry it, <Character Name>."
+
+'''예, 소지품 여유가 없다면'''-"그건 들고 갈 수가 없겠는데요, <Character Name>."
+
+'''yes'''-"Excellent!" After accepting the gold, <NPC Name> serves <Character Name> the <span style="color:red">ham</span>.
+
+'''예'''-"아주 좋아요!" 금화를 받은 뒤, <NPC Name>가 <Character Name>에게 <span style="color:blue">햄</span>을 내준다.
+
+'''yes, no gold'''-"How were you looking to pay for the meal? Eh?"
+
+'''예, 금화가 없다면'''-"식사 값은 무엇으로 치르실 생각이었어요? 네?"
+
+
+'''mead, ale, wine''' : 
+
+'''벌꿀술,맥주,포도주''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"Very well..."
+
+"알겠어요..."
+
+<NPC Name> smiles at <Character Name> and says, "That will cost you # gold. Interested?"
+
+<NPC Name>가 <Character Name>에게 미소 지으며 말한다. "그건 금화 #냥이에요. 드시겠어요?"
+
+'''no'''-"Very well..."
+
+'''아니오'''-"알겠어요..."
+
+'''yes, full'''-"You can't carry it, <Character Name>."
+
+'''예, 소지품 여유가 없다면'''-"그건 들고 갈 수가 없겠는데요, <Character Name>."
+
+'''yes'''-"Fine!" After accepting <Character Name>'s gold, <NPC Name> hands over the purchase.
+
+'''예'''-"좋아요!" <Character Name>의 금화를 받은 뒤, <NPC Name>가 산 물건을 건넨다.
+
+'''yes, not enough gold'''-"You don't have enough gold, <Character Name>."
+
+'''예, 금화가 부족하다면'''-"금화가 모자라네요, <Character Name>."
+
+
+'''rati''' : 
+
+'''휴대식량''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"Very well..."
+
+"알겠어요..."
+
+<NPC Name> looks at <Character Name> and says, "It'll cost you 4 gold for each <span style="color:red">rati</span>on. How many do you want?"
+
+<NPC Name>가 <Character Name>를 보며 말한다. "<span style="color:blue">휴대식량</span>은 하나에 금화 4냥이에요. 몇 개 드릴까요?"
+
+'''too many'''"Come now, that's a little much, don't you think?"
+
+'''너무 많다면'''"에이, 그건 좀 많다고 생각하지 않으세요?"
+
+'''no'''-<NPC Name> frowns at <Character Name> and says, "That was a good price."
+
+'''아니오'''-<NPC Name>가 <Character Name>를 보고 얼굴을 찌푸리며 말한다. "좋은 값이었는데요."
+
+'''yes, full'''-"You haven't any room in your pack, <Character Name>."
+
+'''예, 소지품 여유가 없다면'''-"짐에 빈자리가 하나도 없네요, <Character Name>."
+
+'''yes, not enough gold'''-"Mutton <span style="color:red">rati</span>ons cost more gold than you have, <Character Name>."
+
+'''예, 금화가 부족하다면'''-"양고기 <span style="color:blue">휴대식량</span> 값이 가지신 금화보다 많네요, <Character Name>."
+
+'''yes'''-He hands <Character Name> # mutton <span style="color:red">rati</span>on\s.
+
+'''예'''-그가 <Character Name>에게 양고기 <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+
+'''shaw''' : 
+
+'''숀''' :
+
+"That's it."
+
+"네, 바로 그거예요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"I'm glad you stopped by." He gives you a firm handshake.
+
+"들러 주셔서 반가웠어요." 그가 당신의 손을 힘주어 잡고 악수한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I'm sorry. Perhaps you could ask someone else."
+
+"미안해요. 다른 사람에게 물어보시면 어떨까요."
+
+
+[[Category:Ultima6Translation]]

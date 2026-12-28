@@ -1,0 +1,225 @@
+{
+"page": "Matt",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_014.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Matt'''<br><br>'''매트'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "narration",
+"raw": "a gaunt fellow, with eyes that take in everything and reveal nothing.",
+"lang": "en",
+"pair": 9
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "속내를 가늠할 수 없는 수척한 남자가 당신을 뚫어져라 쳐다본다.<br><br>",
+"lang": "ko",
+"pair_of": 7
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "narration",
+"raw": "When you address him, the man replies with gestures that appear to be some kind of sign language.",
+"lang": "en",
+"pair": 15
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "narration",
+"raw": "당신이 말을 걸자 남자는 일종의 수화처럼 보이는 몸짓으로 대꾸한다. ",
+"lang": "ko",
+"pair_of": 13
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "narration",
+"raw": "When he sees that you can't understand him, he shrugs his shoulders and returns to his duties.",
+"lang": "en",
+"pair": 19
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "narration",
+"raw": "당신이 이해하지 못하자 남자는 어깨를 으쓱하고 자기 일을 하러 돌아간다.",
+"lang": "ko",
+"pair_of": 17
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "cond_header",
+"raw": "'''If Dupre in party''' : ",
+"lang": "en",
+"pair": 23
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "ko_header",
+"raw": "'''듀프레가 일행에 있다면''' :",
+"lang": "ko",
+"pair_of": 21
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "narration",
+"raw": "Dupre puts his hand on your shoulder and whispers,",
+"lang": "en",
+"pair": 27
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "narration",
+"raw": "듀프레가 당신의 어깨를 손으로 짚고 속삭인다.",
+"lang": "ko",
+"pair_of": 25
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"Matt here had a most unfortunate accident as a child, and it left him deaf and dumb.",
+"lang": "en",
+"speaker": null,
+"pair": 31
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"매트 이 사람은 어렸을 때 불행한 사고를 당해서 농아가 되었다네.",
+"lang": "ko",
+"pair_of": 29
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "I'd suggest you ask his wife instead, <Avatar Name>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 35
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "그 사람의 아내에게 대신 물어보게나, <이름>.\"<br><br>",
+"lang": "ko",
+"pair_of": 33
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

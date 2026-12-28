@@ -1,0 +1,283 @@
+[[image:t_032.jpg]]
+
+
+=='''Maldric'''<br><br>'''말드릭'''==
+
+
+
+===Introduction===
+
+a bare chested, muscular man, his body gleaming with sweat.
+
+웃통을 벗은 근육질의 남자로, 온몸이 땀으로 번들거린다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Excuse me a moment." He pulls a napkin from his belt and mops at his brow. "Now, what were you saying?"
+
+"잠깐 실례하겠소." 남자가 허리춤에서 냅킨을 뽑아 이마를 훔친다. "자, 뭐라고 하셨소?"
+
+"Wait a minute," he interrupts, "I recognize you... You're the <span style="color:red">Avat</span>ar! I've always wanted to meet you."
+
+"잠깐만," 남자가 말을 끊는다. "당신 얼굴을 알아보겠소... 당신은 <span style="color:blue">아바타</span>구려! 늘 한번 만나 보고 싶었소."
+
+'''female''' :
+
+'''여자라면''' :
+
+From the day I first saw your portrait, I knew you must be the most beautiful woman in all Britannia."
+
+당신의 초상화를 처음 본 그날부터, 브리타니아 제일의 미인이 틀림없다고 생각했소."
+
+'''male''' : 
+
+'''남자라면''' :
+
+You're the greatest hero in all the land."
+
+당신은 이 땅 제일의 영웅이오."
+
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+'''female''' : 
+
+'''여자라면''' :
+
+"Oh, <Gender> <span style="color:red">Avat</span>ar, 'tis an unexpected pleasure to see you again!"
+
+"오, <성별> <span style="color:blue">아바타</span>, 이렇게 다시 뵙다니 뜻밖의 기쁨이오!"
+
+'''male''' : 
+
+'''남자라면''' :
+
+"Hey, my old buddy <Avatar Name>! Good to see you again."
+
+"어이, 내 오랜 벗 <이름>! 다시 보니 반갑구려."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Maldric, I am. <span style="color:red">Once</span> Maldric the <span style="color:red">boar</span> <span style="color:red">hunt</span>er, now Maldric the <span style="color:red">cook</span>."
+
+"말드릭이라 하오. <span style="color:blue">한때</span>는 <span style="color:blue">멧돼지</span> <span style="color:blue">사냥</span>꾼 말드릭, 지금은 <span style="color:blue">요리</span>사 말드릭이오."
+
+
+'''once,boar,hunt''' : 
+
+'''한때,멧돼지,사냥''' :
+
+"Aye, I used to live in the <span style="color:red">fore</span>st and <span style="color:red">hunt</span> wild <span style="color:red">boar</span>s."
+
+"그렇소, 예전에는 <span style="color:blue">숲</span>에 살면서 야생 <span style="color:blue">멧돼지</span>를 <span style="color:blue">사냥</span>했소."
+
+"But one day I <span style="color:red">pres</span>ented a <span style="color:red">roas</span>t <span style="color:red">boar</span> as a <span style="color:red">gift</span> to his <span style="color:red">maje</span>sty, and he <span style="color:red">like</span>d it so much he hired me as his <span style="color:red">cook</span>."
+
+"그런데 어느 날 <span style="color:blue">폐하</span>께 <span style="color:blue">멧돼지</span> <span style="color:blue">구이</span>를 <span style="color:blue">선물</span>로 <span style="color:blue">진상</span>했더니, 어찌나 <span style="color:blue">좋아</span>하시던지 나를 <span style="color:blue">요리</span>사로 고용하셨소."
+
+
+'''maje''' : 
+
+'''폐하''' :
+
+"Yes, <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish himself."
+
+"그렇소, 바로 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span> 말이오."
+
+
+'''fore''' : 
+
+'''숲''' :
+
+"Those were good times. But I'm <span style="color:red">happ</span>y here."
+
+"그때가 좋았지. 하지만 나는 여기서도 <span style="color:blue">행복</span>하오."
+
+
+'''pres,gift,roas,like''' : 
+
+'''진상,선물,구이,좋아''' :
+
+"The <span style="color:red">secr</span>et is in the <span style="color:red">spic</span>es. It's an old <span style="color:red">fami</span>ly <span style="color:red">reci</span>pe."
+
+"<span style="color:blue">비밀</span>은 <span style="color:blue">향신료</span>에 있소. 예부터 내려온 <span style="color:blue">집안</span>의 <span style="color:blue">조리법</span>이오."
+
+
+'''secr,fami,reci''' : 
+
+'''비밀,집안,조리법''' :
+
+"I'll never tell.
+
+"절대 알려 줄 수 없소.
+
+'''female'''
+
+'''여자라면'''
+
+Though for one so sweet, I must say I'm tempted."
+
+하지만 이토록 고운 분이 물으시니, 솔직히 마음이 흔들리는구려."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">cook</span> for all those who live in the <span style="color:red">cast</span>le, and for any <span style="color:red">gues</span>ts who <span style="color:red">dine</span> with <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish as well."
+
+"나는 <span style="color:blue">성</span>에 사는 모든 이들, 그리고 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>와 <span style="color:blue">식사</span>하는 <span style="color:blue">손님</span>들을 위해 <span style="color:blue">요리</span>하오."
+
+"'Tis sastisfying work, yet at times I <span style="color:red">wish</span> I could <span style="color:red">trav</span>el with one such as you..."
+
+"보람 있는 일이오. 하지만 가끔은 당신 같은 분과 함께 <span style="color:blue">여행</span>해 봤으면 하는 <span style="color:blue">바람</span>도 있소..."
+
+
+'''gues,dine''' : 
+
+'''손님,식사''' :
+
+"<span style="color:red">Lord</span> <span style="color:red">Brit</span>ish has many <span style="color:red">frie</span>nds."
+
+"<span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께는 <span style="color:blue">친구</span>가 많으시오."
+
+
+'''cast''' : 
+
+'''성''' :
+
+"A fancier home than any of my <span style="color:red">fami</span>ly ever lived in. Yet I still miss my simple hut in the <span style="color:red">fore</span>st."
+
+"우리 <span style="color:blue">집안</span> 누구도 살아 보지 못한 호화로운 집이오. 그래도 나는 <span style="color:blue">숲</span> 속의 소박한 오두막이 여전히 그립소."
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"I <span style="color:red">wish</span> it were still there, so I could <span style="color:red">invi</span>te you to come <span style="color:red">spen</span>d an <span style="color:red">even</span>ing by the <span style="color:red">fire</span>place with me...
+
+"그 오두막이 아직 남아 있었으면 하는 게 내 <span style="color:blue">바람</span>이오. 그랬다면 <span style="color:blue">벽난로</span> 곁에서 함께 <span style="color:blue">저녁</span>을 <span style="color:blue">보내</span>자고 당신을 <span style="color:blue">초대</span>했을 텐데...
+
+
+'''spen,even,fire,invi''' : 
+
+'''보내,저녁,벽난로,불,초대''' :
+
+"There's <span style="color:red">fire</span> enough in my <span style="color:red">kitc</span>hen, but 'tis no <span style="color:red">plac</span>e for <span style="color:red">roma</span>nce."
+
+"내 <span style="color:blue">부엌</span>에도 <span style="color:blue">불</span>이야 넉넉하지만, <span style="color:blue">낭만</span>을 나눌 <span style="color:blue">곳</span>은 못 되오."
+
+
+'''kitc,plac,roma,trav,wish,join,warr''' : 
+
+'''부엌,곳,낭만,여행,바람,합류,전사''' :
+
+"I shouldn't even speak of such things."
+
+"이런 말은 입에 올리지도 말았어야 했소."
+
+"After all, you are the <span style="color:red">Avat</span>ar, and I but a lowly <span style="color:red">cook</span>. Please forgive me."
+
+"어쨌거나 당신은 <span style="color:blue">아바타</span>이고, 나는 한낱 미천한 <span style="color:blue">요리</span>사일 뿐이니. 부디 용서하시오."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"He's a good man. <span style="color:red">Like</span>s plenty of <span style="color:red">pepp</span>er in his <span style="color:red">stew</span>."
+
+"좋은 분이시오. <span style="color:blue">스튜</span>에 <span style="color:blue">후추</span>를 듬뿍 넣는 걸 <span style="color:blue">좋아</span>하시지."
+
+
+'''pepp,stew''' : 
+
+'''후추,스튜''' :
+
+"<span style="color:red">Spic</span>e puts some <span style="color:red">vari</span>ety in <span style="color:red">life</span>, is what I always say."
+
+"<span style="color:blue">향신료</span>가 <span style="color:blue">삶</span>에 <span style="color:blue">변화</span>를 준다, 그게 내가 늘 하는 말이오."
+
+
+'''spic''' : 
+
+'''향신료''' :
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"You're a pretty <span style="color:red">spic</span>y little number yourself!"
+
+"당신이야말로 <span style="color:blue">향신료</span>처럼 톡 쏘는 아가씨구려!"
+
+
+'''spic,vari,life,frie,hear,adve,peop,happ''' : 
+
+'''향신료,변화,삶,친구,소문,모험,사람,행복''' :
+
+"Yes indeed."
+
+"그렇고말고."
+
+
+'''avat''' : 
+
+'''아바타''' :
+
+"I've <span style="color:red">hear</span>d about all of your <span style="color:red">adve</span>ntures. I <span style="color:red">wish</span> I were a <span style="color:red">warr</span>ior too, and not just a <span style="color:red">cook</span>!"
+
+"당신의 <span style="color:blue">모험</span>은 전부 <span style="color:blue">소문</span>으로 들었소. 나도 한낱 <span style="color:blue">요리</span>사가 아니라 <span style="color:blue">전사</span>였으면 하는 <span style="color:blue">바람</span>이오!"
+
+
+'''cook''' : 
+
+'''요리''' :
+
+"I <span style="color:red">like</span> having a job where I can make <span style="color:red">peop</span>le <span style="color:red">happ</span>y."
+
+"나는 <span style="color:blue">사람</span>들을 <span style="color:blue">행복</span>하게 해 줄 수 있는 이 일을 <span style="color:blue">좋아</span>하오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"See you later. And next time you <span style="color:red">dine</span> with his <span style="color:red">maje</span>sty, I'll <span style="color:red">cook</span> you something special."
+
+"또 봅시다. 다음에 <span style="color:blue">폐하</span>와 <span style="color:blue">식사</span>하실 때는, 특별한 걸 <span style="color:blue">요리</span>해 드리겠소."
+
+'''If female''' : 
+
+'''여자라면''' :
+
+He seems about to say more, with a hopeful look in his eyes.
+
+남자는 기대에 찬 눈빛으로, 무언가 더 말하려는 듯하다.
+
+But then he turns away without speaking.
+
+하지만 이내 아무 말 없이 돌아선다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Funny you should mention that... It reminds me of my <span style="color:red">secr</span>et <span style="color:red">reci</span>pe for <span style="color:red">roas</span>t <span style="color:red">boar</span>."
+
+"마침 그 얘기를 하시다니 묘하구려... 내 <span style="color:blue">멧돼지</span> <span style="color:blue">구이</span>의 <span style="color:blue">비밀</span> <span style="color:blue">조리법</span>이 생각나오."
+
+
+[[Category:Ultima6Translation]]

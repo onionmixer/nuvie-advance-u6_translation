@@ -1,0 +1,179 @@
+[[image:t_055.jpg]]
+
+
+=='''Le'nard'''<br><br>'''르나르'''==
+
+
+
+===Introduction===
+
+a short, fat, rosy-cheeked man with long hair covering his eyes.
+
+긴 머리카락이 눈을 덮은, 키 작고 뚱뚱하며 볼이 발그레한 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"He--hello, <Gender>. Nice to see thee again."
+
+"아--안녕하세요, <성별>. 다시 뵈어서 반갑습니다."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+The man seems afraid of you. "Wh-what do you want?"
+
+남자는 당신을 무서워하는 듯하다. "무-무슨 일이시죠?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+As faint as a whisper comes the word "Le'nard."
+
+속삭임처럼 희미하게 한마디가 들려온다. "르나르."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm a <span style="color:red">tail</span>or, <Gender>."
+
+"저는 <span style="color:blue">재봉사</span>입니다, <성별>."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+He looks around, then waves goodbye.
+
+그는 주위를 둘러본 다음, 손을 흔들어 작별한다.
+
+
+'''sell,thre''' : 
+
+'''판매,팔,실''' :
+
+'''No thread''' : 
+
+'''실이 없다면''' :
+
+"But - but none of you has any <span style="color:red">thre</span>ad to <span style="color:red">sell</span>."
+
+"하지만 - 하지만 여러분 중에는 <span style="color:blue">팔</span> <span style="color:blue">실</span>을 가지신 분이 없는데요."
+
+'''Have thread''' : 
+
+'''실이 있다면''' :
+
+"Which of you?"
+
+"어느 분이시죠?"
+
+<NPC Name> turns to <Character Name>, and says "Will you take 8 gold for that <span style="color:red">thre</span>ad?"
+
+<NPC Name>가 <Character Name>를 돌아보며 말한다. "그 <span style="color:blue">실</span>을 금화 8냥에 주시겠어요?"
+
+'''yes'''-"Good, good." He hands <Character Name> 8 gold pieces and takes the <span style="color:red">thre</span>ad.
+
+'''예'''-"좋아요, 좋아요." 그가 <Character Name>에게 금화 8냥을 건네고 <span style="color:blue">실</span>을 받는다.
+
+'''no'''-"Oh. Okay."
+
+'''아니오'''-"아. 알겠습니다."
+
+
+'''buy,tail''' : 
+
+'''구입,사,재봉사''' :
+
+"I sew <span style="color:red">pant</span>s, <span style="color:red">tuni</span>cs and <span style="color:red">dres</span>ses, <Gender>. I use a lot of <span style="color:red">thre</span>ad."
+
+"저는 <span style="color:blue">바지</span>와 <span style="color:blue">튜닉</span>, <span style="color:blue">드레스</span>를 짓습니다, <성별>. <span style="color:blue">실</span>을 많이 쓰지요."
+
+
+'''pant,tuni,dres''' : 
+
+'''바지,튜닉,드레스''' :
+
+"Who?"
+
+"어느 분이요?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Oh, sorry. I thought thou wanted to <span style="color:red">buy</span> something."
+
+"아, 죄송합니다. 뭔가 <span style="color:blue">사</span>시려는 줄 알았어요."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+'''full'''-"I'm sorry, but I really don't think <Character Name> can carry that."
+
+'''소지품 여유가 없다면'''-"죄송하지만, <Character Name>께서 그걸 들고 가시기는 정말 어려울 것 같아요."
+
+'''No gold'''-"I'm sorry, but I really don't think <Character Name> can afford that."
+
+'''금화가 없다면'''-"죄송하지만, <Character Name>께서 그 값을 치르시기는 정말 어려울 것 같아요."
+
+'''Have gold'''-"That costs #. Do you still want it?"
+
+'''금화가 있다면'''-"그건 #입니다. 그래도 사시겠어요?"
+
+'''yes'''-<NPC Name> takes <Character Name>'s gold and hands over the purchase.
+
+'''예'''-<NPC Name>가 <Character Name>의 금화를 받고 산 물건을 건넨다.
+
+'''no, first times'''-"I'm sorry! That's still too expensive, isn't it? Here, I'll <span style="color:red">sell</span> it for # gold, okay?"
+
+'''아니오, 처음 몇 번'''-"죄송합니다! 그래도 너무 비싸죠? 저, 금화 #냥에 <span style="color:blue">팔</span>게요, 괜찮으시죠?"
+
+'''no, last time'''-"I'm terribly sorry, but I can't <span style="color:red">sell</span> it for less!"
+
+'''아니오, 마지막'''-"정말 죄송하지만, 그보다 싸게는 <span style="color:blue">팔</span> 수가 없어요!"
+
+
+'''ball,plan,silk,bag''' : 
+
+'''열기구,설계도,비단,자루''' :
+
+'''Don't have plans''' : 
+
+'''설계도가 없다면''' :
+
+"I'm not sure what you mean."
+
+"무슨 말씀이신지 잘 모르겠어요."
+
+'''Have plans''' : 
+
+'''설계도가 있다면''' :
+
+"I wouldn't know where to begin. Ask Marissa in Paws."
+
+"어디서부터 손을 대야 할지 모르겠어요. 포즈의 마리사에게 물어보세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+He stands still for a moment and then shrugs.
+
+그는 잠시 가만히 서 있다가 어깨를 으쓱한다.
+
+
+[[Category:Ultima6Translation]]

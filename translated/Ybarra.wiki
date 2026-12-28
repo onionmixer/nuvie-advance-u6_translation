@@ -1,0 +1,224 @@
+[[image:t_185.jpg]]
+
+
+=='''Ybarra'''<br><br>'''이바라'''==
+
+
+
+===Introduction===
+
+a sunken-faced, starving man, dressed in rags.
+
+넝마를 걸친, 볼이 푹 꺼지고 굶주린 남자다.
+
+
+
+===대화===
+
+'''subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Thou art back!"
+
+"돌아왔구려!"
+
+"Please, please! <span style="color:red">Give</span> me some <span style="color:red">food</span>!"
+
+"제발, 제발! <span style="color:blue">먹을 것</span> 좀 <span style="color:blue">주</span>시오!"
+
+'''initial visit''' : 
+
+'''첫 방문시''' :
+
+It takes a few moments for the man to notice you.
+
+남자가 당신을 알아차리기까지 잠시 시간이 걸린다.
+
+"Hu--humans!"
+
+"사--사람들이다!"
+
+"Please, you must help me!" he says weakly.
+
+"제발, 날 좀 도와주시오!" 그가 힘없이 말한다.
+
+"I need <span style="color:red">food</span>, badly!"
+
+"<span style="color:blue">먹을 것</span>이 필요하오, 절실히!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Ybarra. Ybarra's my name."
+
+"이바라. 이바라가 내 이름이오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Lost here, no job now."
+
+"여기서 길을 잃었소, 이젠 직업도 없소."
+
+"I used to sail under Captain Hawkins on the Empire."
+
+"예전에는 호킨스 선장 밑에서 엠파이어 호를 탔소."
+
+"We had <span style="color:red">food</span> then!"
+
+"그때는 <span style="color:blue">먹을 것</span>이 있었소!"
+
+"But those days are gone...."
+
+"하지만 그 시절은 가 버렸소...."
+
+
+'''food''' : 
+
+'''먹을 것''' :
+
+"Yes, <span style="color:red">food</span>! The last thing I ate was my <span style="color:red">belt</span>."
+
+"그렇소, <span style="color:blue">먹을 것</span>! 마지막으로 먹은 건 내 <span style="color:blue">허리띠</span>였소."
+
+"And that was three weeks ago."
+
+"그것도 3주 전 일이오."
+
+"If only you could <span style="color:red">give</span> me some <span style="color:red">food</span>..."
+
+"그대가 <span style="color:blue">먹을 것</span>을 좀 <span style="color:blue">주</span>기만 한다면..."
+
+
+'''belt''' : 
+
+'''허리띠''' :
+
+"Not very tasty, but it was filling."
+
+"맛은 별로였지만, 배는 찼소."
+
+
+'''give,spar''' : 
+
+'''주,나눠''' :
+
+'''If have food''' : 
+
+'''먹을 것을 가지고 있다면''' :
+
+"Thunff fou," Ybarra says, stuffing the <span style="color:red">food</span> into his mouth.
+
+"고맙흐오," 이바라가 <span style="color:blue">먹을 것</span>을 입에 욱여넣으며 말한다.
+
+"After finishing the offered meal, however, Ybarra still seemes starved."
+
+"하지만 내어 준 음식을 다 먹고 나서도 이바라는 여전히 굶주려 보인다."
+
+'''If don't have food''' : 
+
+'''먹을 것이 없다면''' :
+
+"Suddenly, you realize that you have no <span style="color:red">food</span> to <span style="color:red">give</span> him!
+
+"문득 당신은 그에게 <span style="color:blue">주</span>려 해도 <span style="color:blue">먹을 것</span>이 하나도 없다는 것을 깨닫는다!
+
+"No <span style="color:red">food</span>?" he asks. "Then thou art doomed too!"
+
+"<span style="color:blue">먹을 것</span>이 없소?" 그가 묻는다. "그럼 그대도 끝장이오!"
+
+
+'''map,piec''' : 
+
+'''지도,조각''' :
+
+"<span style="color:red">Map</span>? <span style="color:red">Map</span>. <span style="color:red">Map</span>."
+
+"<span style="color:blue">지도</span>? <span style="color:blue">지도</span>. <span style="color:blue">지도</span>."
+
+'''If have map''' : 
+
+'''지도를 가지고 있다면''' :
+
+"You already got it from me."
+
+"그건 이미 그대가 나한테서 가져갔소."
+
+'''If don't have map''' : 
+
+'''지도를 가지고 있지 않다면''' :
+
+"Oh, the <span style="color:red">map</span>. Yes, I still have that."
+
+"아, 그 <span style="color:blue">지도</span>. 그렇소, 아직 갖고 있소."
+
+"I couldn't eat it."
+
+"그건 먹을 수가 없었소."
+
+"It ought to be worth some <span style="color:red">food</span>, surely?"
+
+"그거라면 <span style="color:blue">먹을 것</span> 얼마쯤 값은 되지 않겠소?"
+
+'''yes'''-"He hands you the <span style="color:red">map</span> <span style="color:red">piec</span>e and rubs his hands, eagerly awaiting his <span style="color:red">food</span>."
+
+'''예'''-"그가 당신에게 <span style="color:blue">지도</span> <span style="color:blue">조각</span>을 건네고는 두 손을 비비며 <span style="color:blue">먹을 것</span>을 애타게 기다린다."
+
+'''no'''-"You must! I'll die! Just a little bit of <span style="color:red">food</span> for the <span style="color:red">map</span>?" "His last shred of hope torn away from him, the withered man leaps at you, screaming "<span style="color:red">Food</span>! <span style="color:red">Food</span>!"
+
+'''아니오'''-"주어야 하오! 난 죽소! <span style="color:blue">지도</span>를 줄 테니 <span style="color:blue">먹을 것</span>을 아주 조금만?" "마지막 한 가닥 희망마저 빼앗기자, 그 말라빠진 남자는 "<span style="color:blue">먹을 것</span>! <span style="color:blue">먹을 것</span>!" 하고 비명을 지르며 당신에게 달려든다.
+
+
+'''join''' : 
+
+'''합류''' :
+
+Leave here? No!"
+
+여길 떠나라고? 안 되오!"
+
+"I've almost gotten the tunnels figured out!"
+
+"이 굴들을 거의 다 파악했단 말이오!"
+
+"Just a few more days and I'll be free!"
+
+"며칠만 더 있으면 난 자유요!"
+
+"But I must have <span style="color:red">food</span>!"
+
+"하지만 <span style="color:blue">먹을 것</span>이 있어야 하오!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Don't go! I need <span style="color:red">food</span>... <span style="color:red">food</span>..."
+
+"가지 마시오! <span style="color:blue">먹을 것</span>이 필요하오... <span style="color:blue">먹을 것</span>이..."
+
+"Can I have a little before you go?"
+
+"가기 전에 조금만 줄 수 없겠소?"
+
+'''no'''-"The man collapses, the last of his energy gone."
+
+'''아니오'''-"남자는 마지막 기운마저 다해 쓰러진다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Huh?"
+
+"뭐요?"
+
+
+[[Category:Ultima6Translation]]

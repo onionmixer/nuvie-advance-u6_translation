@@ -1,0 +1,235 @@
+[[image:t_053.jpg]]
+
+
+=='''Peer'''<br><br>'''피어'''==
+
+
+
+===Introduction===
+
+a tall, muscled man with a wide grin.
+
+활짝 웃고 있는 키 크고 근육질인 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+He squints at you. "We've met, haven't we?"
+
+그가 눈을 가늘게 뜨고 당신을 본다. "우리 전에 만난 적 있죠, 그렇죠?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello," he says, lumbering over to you and extending a large hand.
+
+"안녕하세요." 그가 육중한 걸음으로 다가와 커다란 손을 내밀며 말한다.
+
+"What can I do for ya?"
+
+"뭘 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Peer</span>."
+
+"<span style="color:blue">피어</span>요."
+
+
+'''peer''' : 
+
+'''피어''' :
+
+"My <span style="color:red">fath</span>er was a <span style="color:red">sail</span>or, but couldn't spell." He laughs out loud.
+
+"<span style="color:blue">아버지</span>가 <span style="color:blue">뱃사람</span>이었는데, 철자를 잘 몰랐거든요." 그가 큰 소리로 웃는다.
+
+
+'''sail,fath''' : 
+
+'''뱃사람,항해,아버지''' :
+
+"And his <span style="color:red">fath</span>er before him."
+
+"그 <span style="color:blue">아버지</span>의 아버지도 뱃사람이었고요."
+
+
+'''buy, job''' : 
+
+'''구입,직업''' :
+
+'''If bought all vessels''' : 
+
+'''선박을 모두 샀다면''' :
+
+"You bought my last craft!"
+
+"마지막 남은 배까지 손님이 사 가셨잖아요!"
+
+'''If vessels remain''' : 
+
+'''선박이 남아 있다면''' :
+
+"I sell <span style="color:red">ship</span>s and <span style="color:red">skif</span>fs."
+
+"<span style="color:blue">배</span>하고 <span style="color:blue">쪽배</span>를 팔아요."
+
+'''If only ships remain''' : 
+
+'''배만 남아 있다면''' :
+
+"I sell <span style="color:red">ship</span>s''' : 
+
+"<span style="color:blue">배</span>를 팔아요''' :
+
+'''If only skiffs remain''' : 
+
+'''쪽배만 남아 있다면''' :
+
+"I sell <span style="color:red">skif</span>fs''' : 
+
+"<span style="color:blue">쪽배</span>를 팔아요''' :
+
+
+'''ship''' : 
+
+'''배''' :
+
+'''If bought all ships''' : 
+
+'''배를 모두 샀다면''' :
+
+"Sorry, I sold you my last <span style="color:red">ship</span>."
+
+"미안해요, 마지막 <span style="color:blue">배</span>는 손님한테 팔았어요."
+
+'''If ships available''' : 
+
+'''배가 남아 있다면''' :
+
+"Which of you?"
+
+"어느 분이 사실 거죠?"
+
+<NPC Name> turns to <Character Name>. "It'll cost you # gold for the deed. Interested?"
+
+<NPC Name>가 <Character Name>를 돌아본다. "증서 값으로 금화 #냥이 들어요. 사시겠어요?"
+
+'''yes, full'''-"You look pretty full to me, <Character Name>."
+
+'''예, 소지품 여유가 없다면'''-"짐이 꽉 찬 것 같은데요, <Character Name>."
+
+'''yes, avatar solo, no gold'''-"Thou hast not enough gold."
+
+'''예, 아바타 혼자이고 금화가 없다면'''-"금화가 모자라네요."
+
+'''yes, avatar in party, no gold'''-"Thy party hast not enough gold."
+
+'''예, 아바타가 일행과 함께이고 금화가 없다면'''-"일행의 금화가 모자라네요."
+
+'''yes, avatar in party, group gold'''-Your party takes up a collection to purchase the vessel.
+
+'''예, 아바타가 일행과 함께이고 일행의 금화를 모은다면'''-당신의 일행이 돈을 추렴해 그 선박을 산다.
+
+'''yes'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the deed.
+
+'''예'''-"아주 좋아요!" 금화를 받은 뒤, <NPC Name>가 <Character Name>에게 증서를 건넨다.
+
+"<span style="color:red">Sail</span> her straight."
+
+"곧게 <span style="color:blue">항해</span>하세요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"You'll ne'er find a better craft."
+
+"이보다 나은 배는 절대 못 구할 거예요."
+
+
+'''skif''' : 
+
+'''쪽배''' :
+
+'''If bought all skiffs''' : 
+
+'''쪽배를 모두 샀다면''' :
+
+"Sorry, I sold you my last <span style="color:red">skif</span>f."
+
+"미안해요, 마지막 <span style="color:blue">쪽배</span>는 손님한테 팔았어요."
+
+'''If skiffs available''' : 
+
+'''쪽배가 남아 있다면''' :
+
+"Which of you?"
+
+"어느 분이 사실 거죠?"
+
+<NPC Name> turns to <Character Name>. "It'll cost you # gold for the deed. Interested?"
+
+<NPC Name>가 <Character Name>를 돌아본다. "증서 값으로 금화 #냥이 들어요. 사시겠어요?"
+
+'''yes, full'''-"You look pretty full to me, <Character Name>."
+
+'''예, 소지품 여유가 없다면'''-"짐이 꽉 찬 것 같은데요, <Character Name>."
+
+'''yes, avatar solo, no gold'''-"Thou hast not enough gold."
+
+'''예, 아바타 혼자이고 금화가 없다면'''-"금화가 모자라네요."
+
+'''yes, avatar in party, no gold'''-"Thy party hast not enough gold."
+
+'''예, 아바타가 일행과 함께이고 금화가 없다면'''-"일행의 금화가 모자라네요."
+
+'''yes, avatar in party, group gold'''-Your party takes up a collection to purchase the vessel.
+
+'''예, 아바타가 일행과 함께이고 일행의 금화를 모은다면'''-당신의 일행이 돈을 추렴해 그 선박을 산다.
+
+'''yes'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the deed.
+
+'''예'''-"아주 좋아요!" 금화를 받은 뒤, <NPC Name>가 <Character Name>에게 증서를 건넨다.
+
+"<span style="color:red">Sail</span> her straight."
+
+"곧게 <span style="color:blue">항해</span>하세요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"You'll ne'er find a better craft."
+
+"이보다 나은 배는 절대 못 구할 거예요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"So long friend." He lumbers back to his work.
+
+"잘 가요, 친구." 그가 육중한 걸음으로 일터로 돌아간다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That's a puzzler."
+
+"그거 어려운 문제네요."
+
+
+[[Category:Ultima6Translation]]

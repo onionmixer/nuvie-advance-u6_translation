@@ -1,0 +1,211 @@
+[[image:t_051.jpg]]
+
+
+=='''Arvin'''<br><br>'''아빈'''==
+
+
+
+===Introduction===
+
+a tavernkeeper.
+
+선술집 주인이다.
+
+
+
+===대화===
+
+'''If cooking''' : 
+
+'''요리 중이라면''' :
+
+The man looks up from his cooking. "Aye, hello there."
+
+남자가 요리하다 말고 고개를 든다. "아, 어서 오슈."
+
+"'Fraid I can't talk now. I have to cook tonight's supper/tomorrow's lunch."
+
+"미안하지만 지금은 얘기할 틈이 없수. 오늘 저녁거리/내일 점심거리를 만들어야 해서 말이오."
+
+"Come back when it's ready and have some!"
+
+"다 되거든 다시 와서 좀 드슈!"
+
+'''If not cooking''' : 
+
+'''요리 중이 아니라면''' :
+
+"Welcome to the Sword and Keg."
+
+"검과 술통에 잘 오셨수."
+
+"Anything else I can do for you?"
+
+"뭐 더 해 드릴 건 없수?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I be Arvin, mate."
+
+"난 아빈이우, 친구."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+Which, <span style="color:red">roll</span>s, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, or <span style="color:red">rati</span>ons?"
+
+어느 걸로 하겠수? <span style="color:blue">롤빵</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 아니면 <span style="color:blue">휴대식량</span>?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+I sell <span style="color:red">roll</span>s, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, and <span style="color:red">rati</span>ons."
+
+<span style="color:blue">롤빵</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 그리고 <span style="color:blue">휴대식량</span>을 팔고 있수."
+
+
+'''roll''' : 
+
+'''롤빵''' :
+
+"Which of you?"
+
+"어느 분이우?"
+
+"That'll be 2 crowns, okay?"
+
+"금화 2냥인데, 괜찮겠수?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''예, 금화가 없다면'''-"금화가 좀 생기거든 다시 오슈."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''예, 공간이 없다면'''-"그걸 넣어 갈 자리가 없잖수."
+
+'''yes'''-<NPC Name> gives <Character Name> the <span style="color:red">roll</span>s.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <span style="color:blue">롤빵</span>을 건넨다.
+
+"They're good with butter, ya know."
+
+"버터를 곁들이면 맛이 좋다우."
+
+
+'''mead,ale,wine''' : 
+
+'''벌꿀술,맥주,포도주''' :
+
+"Which of you?"
+
+"어느 분이우?"
+
+"That'll be # crowns. All right?"
+
+"금화 #냥이오. 괜찮겠수?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''예, 금화가 없다면'''-"금화가 좀 생기거든 다시 오슈."
+
+'''yes, full'''-"You don't have room to carry it."
+
+'''예, 소지품 여유가 없다면'''-"그걸 넣어 갈 자리가 없잖수."
+
+'''yes'''-"All right." <NPC Name> gives <Character Name> the <Item Name>.
+
+'''예'''-"좋수." <NPC Name>가 <Character Name>에게 <Item Name>을 건넨다.
+
+"Enjoy the drink, matey."
+
+"맛있게 드슈, 친구."
+
+'''no'''-
+
+'''아니오'''-
+
+
+'''rati''' : 
+
+'''휴대식량''' :
+
+"Which of you?"
+
+"어느 분이우?"
+
+"<span style="color:red">Rati</span>ons are 4 gold apiece. How many do you want?"
+
+"<span style="color:blue">휴대식량</span>은 하나에 금화 4냥이오. 몇 개나 드리우?"
+
+'''no room''' : 
+
+'''공간이 없다면''' :
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+<NPC Name>가 <Character Name>를 바라본다. "배낭에 빈자리가 하나도 없잖수."
+
+'''no gold''' : 
+
+'''금화가 없다면''' :
+
+"Come back when you have some gold."
+
+"금화가 좀 생기거든 다시 오슈."
+
+'''Enough gold/room''' : 
+
+'''금화와 공간이 충분하다면''' :
+
+<NPC Name> hands the <span style="color:red">rati</span>ons to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 <span style="color:blue">휴대식량</span>을 건넨다.
+
+'''Short on gold/room for desired amount''' : 
+
+'''원하는 만큼 살 금화나 공간이 부족하다면''' :
+
+He hands <Character Name> # mutton <span style="color:red">rati</span>on(s).
+
+그가 <Character Name>에게 양고기 <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+"That's all you can carry."
+
+"들고 갈 수 있는 건 그게 다요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"That's all you can afford."
+
+"살 수 있는 건 그게 다요."
+
+
+'''no,bye''' : 
+
+'''아니오,작별''' :
+
+"See you later."
+
+"또 봅시다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와 드릴 수가 없수."
+
+
+[[Category:Ultima6Translation]]

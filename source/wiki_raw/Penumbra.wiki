@@ -1,0 +1,195 @@
+[[image:t_041.jpg]]
+
+
+==Penumbra==
+
+
+
+===Introduction===
+
+a small, inscrutable woman, cloaked in shadows.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+"Ah, hello Avatar. I was wondering when you would get here."
+
+'''Subsequent visits''' : 
+
+"I see you have yet to fulfill your destiny."
+
+
+'''name''' : 
+
+"I am the one known as @Penumbra."
+
+
+'''penu''' : 
+
+"I am the daughter of the eclipse."
+
+
+'''job''' : 
+
+"I am a fortune teller."
+
+
+'''fort,tell''' : 
+
+"Yes, I can foretell your future for you."
+
+
+'''fore,futu''' : 
+
+"I require a small donation for my services."
+
+How much do you give her?
+
+'''Too much'''-You don't have that much.
+
+'''no gold'''-"So be it."
+
+'''Give gold'''-She holds her hands out on either side of her crystal ball, not quite touching it, and closes her eyes.
+
+After a time, she speaks.
+
+"The future looks dark. All is unclear."
+
+"Some more gold would shed further light on your destiny..."
+
+How much do you give her?
+
+'''Too much'''-You don't have that much.
+
+'''no gold'''-"So be it."
+
+'''Give gold'''-"Though all is dark, I see a light at the end of the tunnel."
+
+"Quickly - more coins before I lose the thread of this vision!"
+
+How much do you give her?
+
+'''Too much'''-You don't have that much.
+
+'''no gold'''-"So be it."
+
+'''Give gold'''-"Much conflict lies before you. Your end..."
+
+"I cannot see it. More gold is needed."
+
+How much do you give her?
+
+'''Too much'''-You don't have that much.
+
+'''no gold'''-"So be it."
+
+'''Give gold'''-"You shall travel throughout the land before you are through."
+
+"A few more coins and all should be clear."
+
+How much do you give her?
+
+'''Too much'''-You don't have that much.
+
+'''no gold'''-"So be it."
+
+'''Give gold'''-"You will journey into the depths of the earth..."
+
+"Strange creatures will you face..."
+
+"I can almost see the end now."
+
+How much do you give her?
+
+'''Too much'''-You don't have that much.
+
+'''no gold'''-"So be it."
+
+'''Give gold'''-"You and your companions will face terrible choices..."
+
+"You will need powerful magic to prevail..."
+
+"Wait... There is some barrier before me."
+
+"Give me just one more coin and I think I can break through it."
+
+How much do you give her?
+
+'''Too much'''-You don't have that much.
+
+'''no gold'''-"So be it."
+
+'''Give gold'''-"Yes, now all is made clear to me!"
+
+"I see a great Vortex."
+
+"There is a violet lens that is crucial to your quest. It is broken, and must be made whole."
+
+"But one lens is not enough! A blue lens is needed as well."
+
+"You must have two lenses, else all is for naught."
+
+She opens her eyes. "I can see no more for now. Leave me, that I might rest."
+
+
+'''beyv''' : 
+
+"Yes he was a terribly honest fellow."
+
+"Alas, though, he lacked the virtue of tact."
+
+"He told the truth once too often, and those he spoke of did not appreciate it."
+
+"He's buried in the catacombs under Moonglow now, pushing up daffodils."
+
+"Even virtue has its price."
+
+
+'''daff''' : 
+
+"Yes, daffodils."
+
+
+'''hone''' : 
+
+"I can tell you of both the rune and the mantra."
+
+
+'''rune''' : 
+
+"'Twas buried with Beyvin, rest his shade."
+
+
+'''mant''' : 
+
+"For five gold coins I can use my powers to divine the mantra for you. Shall I do this?"
+
+'''no'''-"It is a small price for so profound a word."
+
+'''yes, no gold'''-"Your ambitions outreach your means."
+
+'''yes'''-She closes her eyes in concentration. For long minutes you wait.
+
+'''If Dupre in party''' : 
+
+"What are we waiting for!" whispers Dupre.
+
+"She's doubtless fallen asleep, and you've wasted good money for nothing..."
+
+Finally Penumbra opens her eyes again. "The word you seek is 'ahm.'"
+
+
+'''bye''' : 
+
+"Your destiny awaits."
+
+
+'''other''' : 
+
+"You must seek the answer to that elsewhere."
+
+
+[[Category:Ultima6Translation]]

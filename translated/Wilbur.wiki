@@ -1,0 +1,150 @@
+[[image:t_027.jpg]]
+
+
+=='''Wilbur'''<br><br>'''윌버'''==
+
+
+
+===Introduction===
+
+a thin, dark-haired man with a nervous smile.
+
+불안한 미소를 띤, 마르고 검은 머리의 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, my friend/s! What can I do for you!"
+
+"또 오셨군요, 친구분/친구분들! 무엇을 도와 드릴까요!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Greetings, traveler/s! What can I do for thee this <Time of Day>?"
+
+"어서 오세요, 여행자분/여행자분들! 이 <시간>에 무엇을 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name's Wilbur, <Gender>."
+
+"제 이름은 윌버입니다, <성별>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I work here at the stables, taking care of the <span style="color:red">hors</span>es."
+
+"여기 마구간에서 <span style="color:blue">말</span>을 돌보는 일을 합니다."
+
+"You can <span style="color:red">buy</span> one if you'd like."
+
+"원하시면 한 마리 <span style="color:blue">구입</span>하실 수 있어요."
+
+
+'''ed,smit,talk''' : 
+
+'''에드,스미스,말하''' :
+
+"A <span style="color:red">talk</span>ing <span style="color:red">hors</span>e? Ridiculous! Who told you that?"
+
+"<span style="color:blue">말하</span>는 <span style="color:blue">말</span>이라고요? 터무니없는 소리! 누가 그런 말을 했습니까?"
+
+He seems more nervous than before.
+
+그는 아까보다 더 불안해 보인다.
+
+
+'''hors''' : 
+
+'''말''' :
+
+"Aye, if you wish to <span style="color:red">buy</span> one, just say the word."
+
+"네, 한 마리 <span style="color:blue">구입</span>하고 싶으시면 말씀만 하세요."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+'''Solo, already have a horse''' :
+
+'''혼자이고 이미 말이 있다면''' :
+
+"But thou already hast a <span style="color:red">hors</span>e!"
+
+"하지만 이미 <span style="color:blue">말</span>이 있으시잖아요!"
+
+'''In party, all have horses''' : 
+
+'''일행이 있고 모두 말이 있다면''' :
+
+"But all of you are already on <span style="color:red">hors</span>es!"
+
+"하지만 모두 이미 <span style="color:blue">말</span>을 타고 계시잖아요!"
+
+'''Character is horseless''' : 
+
+'''말이 없는 인물이 있다면''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"Aye, <Character Name>, thou hast need of a <span style="color:red">hors</span>e."
+
+"네, <Character Name>, <span style="color:blue">말</span>이 필요하시군요."
+
+'''No gold'''-"But thou canst not afford one!"
+
+'''금화가 없다면'''-"하지만 살 돈이 없으시잖아요!"
+
+'''Have gold'''-"My price is # gold pieces, no less. Interested?"
+
+'''금화가 있다면'''-"값은 금화 #냥이고, 그 밑으로는 안 됩니다. 사시겠습니까?"
+
+'''yes'''-"Good!" <NPC Name> takes <Character Name>'s gold, and hands over the reins of a fine <span style="color:red">hors</span>e.
+
+'''예'''-"좋습니다!" <NPC Name>가 <Character Name>의 금화를 받고 멋진 <span style="color:blue">말</span>의 고삐를 건넨다.
+
+'''no'''-"Perhaps some other time then."
+
+'''아니오'''-"그럼 다음 기회에 오세요."
+
+"How about one of thy friends/thy friend?"
+
+"친구분들 중 한 분은/친구분은 어떠세요?"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back again!"
+
+"또 오세요!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon, <Gender>?"
+
+"뭐라고 하셨습니까, <성별>?"
+
+
+[[Category:Ultima6Translation]]

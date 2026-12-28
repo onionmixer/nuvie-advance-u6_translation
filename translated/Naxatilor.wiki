@@ -1,0 +1,430 @@
+[[image:t_168.jpg]]
+
+=='''Naxatilor'''<br><br>'''낙사틸러'''==
+
+
+
+===Introduction===
+
+a dark, rough-skinned gargoyle.
+
+피부가 거칠고 검은 가고일이다.
+
+
+
+===대화===
+
+'''Learned Gargish, not submitted''' : 
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+The venerable gargoyle does not acknowledge your presence.
+
+덕망 높은 가고일은 당신이 있는 것을 알은체도 하지 않는다.
+
+"To have nothing to say to you, False Prophet!"
+
+"그대에게 할 말이 없음, 거짓 예언자여!"
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To greet you again, <Avatar Name>."
+
+"다시 인사함, <이름>."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"To greet you, <Avatar Name>, Avatar of the Underworld."
+
+"인사함, <이름>, 지하세계의 아바타여."
+
+"To see the Amulet of Submission around your neck."
+
+"그대의 목에 걸린 복종의 부적을 봄."
+
+"To consider your acceptance of this both noble and wise."
+
+"그것을 받아들인 그대의 결정을 고귀하고도 현명하다고 여김."
+
+
+'''If karma low''' :
+
+'''카르마가 낮다면''' :
+
+"To observe by your aura that such honorable deeds are rare for you."
+
+"그대의 기운을 보니 그런 명예로운 행동이 그대에게는 드문 일임을 앎."
+
+"To not be surprised, then, that you are <span style="color:red">fate</span>d to <span style="color:red">dest</span>roy a <span style="color:red">worl</span>d."
+
+"그렇다면 그대가 한 <span style="color:blue">세계</span>를 <span style="color:blue">파괴</span>할 <span style="color:blue">운명</span>이라는 것도 놀랍지 않음."
+
+'''If karma low''' : 
+
+'''카르마가 낮다면''' :
+
+"To observe by your aura that you are not a being of evil."
+
+"그대의 기운을 보니 그대가 악한 존재가 아님을 앎."
+
+"To regret for your sake, then, that you are <span style="color:red">fate</span>d to <span style="color:red">dest</span>roy a <span style="color:red">worl</span>d."
+
+"그렇다면 그대가 한 <span style="color:blue">세계</span>를 <span style="color:blue">파괴</span>할 <span style="color:blue">운명</span>이라는 것을 그대를 위해 안타깝게 여김."
+
+'''If karma high''' : 
+
+'''카르마가 높다면''' :
+
+"To observe by your aura that you are truly a being of honor."
+
+"그대의 기운을 보니 그대가 참으로 명예로운 존재임을 앎."
+
+"To be surprised, then, that you are <span style="color:red">fate</span>d to <span style="color:red">dest</span>roy a <span style="color:red">worl</span>d."
+
+"그렇다면 그대가 한 <span style="color:blue">세계</span>를 <span style="color:blue">파괴</span>할 <span style="color:blue">운명</span>이라는 것이 놀라움."
+
+
+'''scho,valk''' : 
+
+'''학자,발카데시''' :
+
+"To have spoken to <span style="color:red">Scho</span>lar <span style="color:red">Valk</span>adesh?"
+
+"<span style="color:blue">학자</span> <span style="color:blue">발카데시</span>와 이야기했는지 물음."
+
+"Then surely to know what harm you have caused my <span style="color:red">worl</span>d!"
+
+"그렇다면 그대가 나의 <span style="color:blue">세계</span>에 어떤 해를 끼쳤는지 분명히 알 것임!"
+
+"To have no <span style="color:red">choi</span>ce but to <span style="color:red">retu</span>rn the <span style="color:red">Code</span>x!"
+
+"그대에게는 <span style="color:blue">경전</span>을 <span style="color:blue">돌려</span>주는 것 말고 다른 <span style="color:blue">선택</span>이 없음!"
+
+
+'''fate,dest,worl''' : 
+
+'''운명,파괴,세계''' :
+
+"To have wreaked great havoc in this land by your theft of the <span style="color:red">Code</span>x!"
+
+"그대는 <span style="color:blue">경전</span>을 훔쳐 이 땅에 큰 재앙을 불러왔음!"
+
+"To have no <span style="color:red">choi</span>ce but to <span style="color:red">retu</span>rn it!"
+
+"그대에게는 그것을 <span style="color:blue">돌려</span>주는 것 말고 다른 <span style="color:blue">선택</span>이 없음!"
+
+
+'''choi,retu''' : 
+
+'''선택,돌려,돌아''' :
+
+"To see only two alternatives: to <span style="color:red">retu</span>rn the <span style="color:red">Code</span>x, or to give up your life."
+
+"길은 둘뿐이라고 봄. <span style="color:blue">경전</span>을 <span style="color:blue">돌려</span>주거나, 그대의 목숨을 내놓거나."
+
+
+'''sacr''' : 
+
+'''희생''' :
+
+"Hss...Yes, to know of the three meanings of that word."
+
+"흐스... 그러함, 그 말의 세 가지 뜻을 앎."
+
+"To ask to which type of <span style="color:red">sacr</span>ifice you refer: <span style="color:red">self</span>, <span style="color:red">othe</span>rs or <span style="color:red">item</span>s of <span style="color:red">valu</span>e?"
+
+"그대가 말하는 <span style="color:blue">희생</span>이 어느 것인지 물음. <span style="color:blue">자신</span>인지, <span style="color:blue">타인</span>인지, <span style="color:blue">가치</span> 있는 <span style="color:blue">물건</span>인지."
+
+
+'''self''' : 
+
+'''자신''' :
+
+"To admire your willingness to <span style="color:red">sacr</span>ifice your life for the good of my <span style="color:red">peop</span>le."
+
+"나의 <span style="color:blue">종족</span>을 위해 그대의 목숨을 <span style="color:blue">희생</span>하려는 마음을 높이 삼."
+
+"But to doubt that that is the meaning of the prophecy."
+
+"하지만 그것이 예언의 뜻인지는 의심스러움."
+
+
+'''othe''' : 
+
+'''타인''' :
+
+"What?!"
+
+"뭐라고?!"
+
+"To suggest that you can atone for your misdeed by bathing in the blood of <span style="color:red">othe</span>rs?!"
+
+"<span style="color:blue">타인</span>의 피로 몸을 씻어 그대의 잘못을 갚을 수 있다는 말인지 물음?!"
+
+'''If karma low''' : 
+
+'''카르마가 낮다면''' :
+
+"To find such thoughts well in keeping with the blackness of your aura!"
+
+"그런 생각은 그대의 기운의 검은빛과 잘 어울린다고 여김!"
+
+'''If karma high''' : 
+
+'''카르마가 높다면''' :
+
+"To find such thoughts unworthy of your honorable aura!"
+
+"그런 생각은 그대의 명예로운 기운에 걸맞지 않다고 여김!"
+
+
+'''valu,item''' : 
+
+'''가치,물건''' :
+
+"To know of only one <span style="color:red">item</span> of true <span style="color:red">valu</span>e--the <span style="color:red">Code</span>x itself."
+
+"참으로 <span style="color:blue">가치</span> 있는 <span style="color:blue">물건</span>은 하나밖에 모름. 바로 <span style="color:blue">경전</span>임."
+
+"Surely not to <span style="color:red">dest</span>roy the <span style="color:red">Code</span>x!?"
+
+"설마 <span style="color:blue">경전</span>을 <span style="color:blue">파괴</span>하겠다는 것은 아닐 것임!?"
+
+
+'''vort,ritu,retu''' : 
+
+'''소용돌이,의식,돌려,돌아''' :
+
+"To direct you to go to the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge, south of here."
+
+"이곳 남쪽에 있는 <span style="color:blue">지식</span>의 <span style="color:blue">전당</span>으로 가기를."
+
+"There to read the Book of <span style="color:red">Ritu</span>al."
+
+"거기서 <span style="color:blue">의식</span>의 책을 읽기를."
+
+"There also to get the <span style="color:red">Vort</span>ex <span style="color:red">Lens</span>!"
+
+"거기서 <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>도 가져오기를!"
+
+"Then to <span style="color:red">retu</span>rn here, where I will tell you what must be done!"
+
+"그런 다음 이곳으로 <span style="color:blue">돌아</span>오기를. 무엇을 해야 하는지는 그때 내가 일러 주겠음!"
+
+
+'''both,peop''' : 
+
+'''양쪽,종족''' :
+
+"To be able to see the <span style="color:red">Vort</span>ex from <span style="color:red">both</span> sides of the <span style="color:red">worl</span>d!"
+
+"<span style="color:blue">세계</span>의 <span style="color:blue">양쪽</span>에서 <span style="color:blue">소용돌이</span>를 볼 수 있음!"
+
+"To benefit <span style="color:red">both</span> races equally if the <span style="color:red">Code</span>x is <span style="color:red">retu</span>rned there!"
+
+"<span style="color:blue">경전</span>을 그곳으로 <span style="color:blue">돌려</span>보내면 <span style="color:blue">양쪽</span> 종족이 똑같이 혜택을 누림!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be called Naxatilor."
+
+"낙사틸러라 불림."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To be a seer, mystic advisor to my <span style="color:red">peop</span>le."
+
+"선견자이며, 나의 <span style="color:blue">종족</span>에게 신비의 일을 조언하는 이임."
+
+"But to be unable to avert what is written in the Book of Prophecies."
+
+"하지만 예언의 책에 적힌 일을 막을 힘은 없음."
+
+
+'''lens,huma,seco''' : 
+
+'''렌즈,인간,두 번째''' :
+
+"To be sure to show the <span style="color:red">huma</span>n <span style="color:red">lens</span>maker the <span style="color:red">Vort</span>ex <span style="color:red">Lens</span>."
+
+"<span style="color:blue">인간</span> <span style="color:blue">렌즈</span> 장인에게 <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>를 꼭 보여 주기를."
+
+"Also to be sure to tell the <span style="color:red">huma</span>n <span style="color:red">lens</span>maker that his <span style="color:red">lens</span> must be concave!"
+
+"또한 <span style="color:blue">인간</span> <span style="color:blue">렌즈</span> 장인에게 그가 만들 <span style="color:blue">렌즈</span>는 오목해야 한다고 꼭 말하기를!"
+
+"To be most important--concave!"
+
+"무엇보다 중요함. 오목해야 함!"
+
+
+'''code''' : 
+
+'''경전''' :
+
+"To know not where the <span style="color:red">Code</span>x is."
+
+"<span style="color:blue">경전</span>이 어디에 있는지는 모름."
+
+"But to remember that Captain Bolesh just <span style="color:red">retu</span>rned from the <span style="color:red">Code</span>x!"
+
+"하지만 볼레시 대장이 막 <span style="color:blue">경전</span>이 있는 곳에서 <span style="color:blue">돌아</span>왔음을 기억함!"
+
+"To suggest you seek him. To try the healer's house to the north."
+
+"그를 찾아보기를 권함. 북쪽에 있는 치료사의 집에 가 보기를."
+
+
+'''hall,know''' : 
+
+'''전당,지식''' :
+
+"To find the <span style="color:red">Vort</span>ex <span style="color:red">Lens</span> in the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge, south of here."
+
+"<span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>는 이곳 남쪽에 있는 <span style="color:blue">지식</span>의 <span style="color:blue">전당</span>에 있음."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If sent to Hall of Knowledge''' : 
+
+'''지식의 전당으로 보냈다면''' :
+
+"Farewell! To <span style="color:red">retu</span>rn when you have visited the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge!"
+
+"잘 가기를! <span style="color:blue">지식</span>의 <span style="color:blue">전당</span>에 다녀온 뒤에 <span style="color:blue">돌아</span>오기를!"
+
+'''If not sent to Hall of Knowledge''' : 
+
+'''지식의 전당으로 보내지 않았다면''' :
+
+"Farewell, <Avatar Name>. To <span style="color:red">retu</span>rn when there is more we can discuss."
+
+"잘 가기를, <이름>. 더 의논할 일이 생기면 <span style="color:blue">돌아</span>오기를."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+To have no time to discuss that."
+
+그것을 의논할 시간이 없음."
+
+
+'''lens''' : 
+
+'''렌즈''' :
+
+'''If have broken lens''' : 
+
+'''깨진 렌즈를 가지고 있다면''' :
+
+"Yes, to see that the <span style="color:red">Vort</span>ex <span style="color:red">Lens</span> is no longer whole."
+
+"그러함, <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>가 이제 온전하지 않음을 봄."
+
+"To go to the <span style="color:red">lens</span>maker, whose house is northeast of here."
+
+"<span style="color:blue">렌즈</span> 장인에게 가기를. 그의 집은 이곳 북동쪽에 있음."
+
+"To get the <span style="color:red">lens</span> repaired there!"
+
+"거기서 <span style="color:blue">렌즈</span>를 고치기를!"
+
+"Then to <span style="color:red">retu</span>rn here with the whole <span style="color:red">lens</span>!"
+
+"그런 다음 온전한 <span style="color:blue">렌즈</span>를 가지고 이곳으로 <span style="color:blue">돌아</span>오기를!"
+
+'''If don't have lens''' : 
+
+'''렌즈를 가지고 있지 않다면''' :
+
+"To require the <span style="color:red">Vort</span>ex <span style="color:red">Lens</span>, foolish <span style="color:red">huma</span>n!"
+
+"<span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>가 필요함, 어리석은 <span style="color:blue">인간</span>이여!"
+
+"To waste no more time!"
+
+"더는 시간을 허비하지 말기를!"
+
+"To go to the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge and get the <span style="color:red">lens</span>!"
+
+"<span style="color:blue">지식</span>의 <span style="color:blue">전당</span>으로 가서 <span style="color:blue">렌즈</span>를 가져오기를!"
+
+"To bring it to me personally, Avatar!"
+
+"그것을 나에게 직접 가져오기를, 아바타여!"
+
+'''If have fixed lens''' : 
+
+'''고친 렌즈를 가지고 있다면''' :
+
+"Good, to see that you have the <span style="color:red">Vort</span>ex <span style="color:red">Lens</span>."
+
+"좋음, 그대가 <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>를 가지고 있음을 봄."
+
+"To have read the Book of <span style="color:red">Ritu</span>al as well?"
+
+"<span style="color:blue">의식</span>의 책도 읽었는지 물음."
+
+'''no'''-"Then to go to the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge and do so!"
+
+'''아니오'''-"그렇다면 <span style="color:blue">지식</span>의 <span style="color:blue">전당</span>으로 가서 읽기를!"
+
+'''yes'''-"Good. To be unable to reverse the <span style="color:red">ritu</span>al myself."
+
+'''예'''-"좋음. 나 스스로는 그 <span style="color:blue">의식</span>을 되돌릴 수 없음."
+
+"But to know that the <span style="color:red">Code</span>x itself will say how to <span style="color:red">retu</span>rn it to the <span style="color:red">Vort</span>ex."
+
+"하지만 <span style="color:blue">경전</span>을 <span style="color:blue">소용돌이</span>로 <span style="color:blue">돌려</span>보내는 방법은 <span style="color:blue">경전</span>이 스스로 말해 줄 것임을 앎."
+
+"To know also that you will need a <span style="color:red">seco</span>nd <span style="color:red">lens</span>."
+
+"그대에게 <span style="color:blue">두 번째</span> <span style="color:blue">렌즈</span>가 필요하리라는 것도 앎."
+
+"To require a <span style="color:red">huma</span>n-crafted <span style="color:red">lens</span>, so that your <span style="color:red">peop</span>le may also see the <span style="color:red">Code</span>x."
+
+"<span style="color:blue">인간</span>이 만든 <span style="color:blue">렌즈</span>가 필요함. 그래야 그대의 <span style="color:blue">종족</span>도 <span style="color:blue">경전</span>을 볼 수 있음."
+
+
+"To be utterly without hope in the face of such ignorance."
+
+"이런 무지 앞에서는 아무런 희망도 품을 수 없음."
+
+"To refuse to converse with a daemon."
+
+"악마와는 말을 섞지 않겠음."
+
+
+"Perhaps to have another alternative..."
+
+"어쩌면 다른 길이 있을지도 모름..."
+
+"Yes! To <span style="color:red">retu</span>rn the <span style="color:red">Code</span>x to the <span style="color:red">Vort</span>ex!"
+
+"그러함! <span style="color:blue">경전</span>을 <span style="color:blue">소용돌이</span>로 <span style="color:blue">돌려</span>보내는 것임!"
+
+"To then be available to <span style="color:red">both</span> our <span style="color:red">peop</span>les!"
+
+"그러면 우리 <span style="color:blue">양쪽</span> <span style="color:blue">종족</span> 모두가 볼 수 있게 됨!"
+
+
+[[Category:Ultima6Translation]]

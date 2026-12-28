@@ -1,0 +1,963 @@
+{
+"page": "Dupre",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_002.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Dupre''' <br><br> '''듀프레'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a ruggedly handsome man, wearing a gleaming suit of armor.<br>",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "번쩍이는 갑옷 차림의 사나이는 야성미를 풍긴다. <br><br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"Yes, <Avatar Name>?\"",
+"lang": "en",
+"speaker": null,
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"왜 그러나, <이름>?\"",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 22
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 20
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"It's Dupre - sounds like dew pray, remember?\"",
+"lang": "en",
+"speaker": null,
+"pair": 26
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"듀프레일세, 듀-프-레. 잊은 겐가?\"",
+"lang": "ko",
+"pair_of": 24
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 31
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "ko_header",
+"raw": "'''직업''' :",
+"lang": "ko",
+"pair_of": 29
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Why, <span style=\"color:red\">ques</span>ting, of course! We've been on many a <span style=\"color:red\">ques</span>t together, you and I.\"",
+"lang": "en",
+"speaker": null,
+"pair": 35
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"그야 당연히 <span style=\"color:blue\">탐험</span>이지! 자네와 난 이제껏 많은 <span style=\"color:blue\">탐험</span>을 함께 해 왔지 않은가.\"",
+"lang": "ko",
+"pair_of": 33
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "kw_header",
+"raw": "'''ques''' : ",
+"lang": "en",
+"keywords": [
+"ques"
+],
+"pair": 40
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "ko_header",
+"raw": "'''탐험''' :",
+"lang": "ko",
+"pair_of": 38
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"Yes, you've gone on some really fine ones.\"",
+"lang": "en",
+"speaker": null,
+"pair": 44
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"그래. 자네가 맡았던 일들은 정말 근사했지.\"",
+"lang": "ko",
+"pair_of": 42
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"When you're not around I have to settle for <span style=\"color:red\">resc</span>uing <span style=\"color:red\">dams</span>els, <span style=\"color:red\">find</span>ing <span style=\"color:red\">grai</span>ls, and the like.\"",
+"lang": "en",
+"speaker": null,
+"pair": 48
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"자네가 없는 동안 나는 <span style=\"color:blue\">아가씨</span> <span style=\"color:blue\">구출</span>이나 <span style=\"color:blue\">성배</span> 찾기 따위의 일을 해야 하는데 말일세.\"",
+"lang": "ko",
+"pair_of": 46
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "kw_header",
+"raw": "'''resc,dams''' : ",
+"lang": "en",
+"keywords": [
+"resc",
+"dams"
+],
+"pair": 53
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "ko_header",
+"raw": "'''아가씨,구출''' :",
+"lang": "ko",
+"pair_of": 51
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"It could be worse.\"",
+"lang": "en",
+"speaker": null,
+"pair": 57
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"그나마 다행이지.\"",
+"lang": "ko",
+"pair_of": 55
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"Some of them are pretty <span style=\"color:red\">eage</span>r to show their <span style=\"color:red\">grat</span>itude, if you <span style=\"color:red\">know</span> what I <span style=\"color:red\">mean</span>...\"",
+"lang": "en",
+"speaker": null,
+"pair": 61
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"일부 아가씨들은 <span style=\"color:blue\">고마움</span>을 꽤나 <span style=\"color:blue\">격렬</span>하게 표시하려 하거든. 무슨 뜻인지 알지?\"",
+"lang": "ko",
+"pair_of": 59
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "kw_header",
+"raw": "'''eage,grat,know,mean''' : ",
+"lang": "en",
+"keywords": [
+"eage",
+"grat",
+"know",
+"mean"
+],
+"pair": 66
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "ko_header",
+"raw": "'''고마움,격렬''' :",
+"lang": "ko",
+"pair_of": 64
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"Wink wink, nudge nudge, say no more...\"",
+"lang": "en",
+"speaker": null,
+"pair": 70
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"(찡긋)(찡긋)(쿡)(쿡) 그만 하지...\"",
+"lang": "ko",
+"pair_of": 68
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "kw_header",
+"raw": "'''find,grai''' : ",
+"lang": "en",
+"keywords": [
+"find",
+"grai"
+],
+"pair": 75
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "ko_header",
+"raw": "'''성배''' :",
+"lang": "ko",
+"pair_of": 73
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "dialogue",
+"raw": "\"That's right.\"",
+"lang": "en",
+"speaker": null,
+"pair": 79
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"그렇다니까.\"",
+"lang": "ko",
+"pair_of": 77
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:red\">Lord</span> <span style=\"color:red\">British</span> likes to keep grails around to use at his <span style=\"color:red\">banq</span>uets, but he's always losing them.\"",
+"lang": "en",
+"speaker": null,
+"pair": 83
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">로드</span> <span style=\"color:blue\">브리티시</span>께서 <span style=\"color:red\">연회</span>에 쓸 성배를 모아 두길 좋아하시거든. 그런데 허구한 날 잃어버리신다네.\"",
+"lang": "ko",
+"pair_of": 81
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "kw_header",
+"raw": "'''lord,brit,banq''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit",
+"banq"
+],
+"pair": 88
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "ko_header",
+"raw": "'''로드,브리티시,연회''' :",
+"lang": "ko",
+"pair_of": 86
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "\"He'll throw us a fine feast if you can deal with the <span style=\"color:red\">garg</span>oyle <span style=\"color:red\">inva</span>sion somehow.\"",
+"lang": "en",
+"speaker": null,
+"pair": 92
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "\"자네가 저 <span style=\"color:blue\">가고일</span> <span style=\"color:blue\">침공</span>만 처리해 준다면 그분께서 성대한 잔치를 열어 주시겠지.\"",
+"lang": "ko",
+"pair_of": 90
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "kw_header",
+"raw": "'''garg,inva''' : ",
+"lang": "en",
+"keywords": [
+"garg",
+"inva"
+],
+"pair": 97
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "ko_header",
+"raw": "'''가고일,침공''' :",
+"lang": "ko",
+"pair_of": 95
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "\"They may be the toughest threat we've ever faced.",
+"lang": "en",
+"speaker": null,
+"pair": 101
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"우리가 이제껏 맞섰던 그 어떤 적들보다도 위협적인 상대일 거야.\"",
+"lang": "ko",
+"pair_of": 99
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "kw_header",
+"raw": "'''join''' : ",
+"lang": "en",
+"keywords": [
+"join"
+],
+"pair": 106
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "ko_header",
+"raw": "'''합류''' :",
+"lang": "ko",
+"pair_of": 104
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "dialogue",
+"raw": "\"I've been with you since the start of this <span style=\"color:red\">ques</span>t, haven't I?\"",
+"lang": "en",
+"speaker": null,
+"pair": 110
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "dialogue",
+"raw": "\"지금 이 <span style=\"color:blue\">탐험</span>의 시작부터 자네와 함께 한 게 아니었던가?\"",
+"lang": "ko",
+"pair_of": 108
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "kw_header",
+"raw": "'''leav''' : ",
+"lang": "en",
+"keywords": [
+"leav"
+],
+"pair": 115
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "ko_header",
+"raw": "'''방출''' :",
+"lang": "ko",
+"pair_of": 113
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:red\">Lord</span> <span style=\"color:red\">British</span> gave me strict orders not to leave your side until this <span style=\"color:red\">ques</span>t is complete.\"",
+"lang": "en",
+"speaker": null,
+"pair": 119
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">로드</span> <span style=\"color:blue\">브리티시</span>께서 이 <span style=\"color:blue\">탐험</span>이 끝날 때까지 자네 곁을 떠나지 말라고 엄명을 내리셨네.\"",
+"lang": "ko",
+"pair_of": 117
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "dialogue",
+"raw": "\"Besides, you know how I hate to miss a good <span style=\"color:red\">ques</span>t.\"",
+"lang": "en",
+"speaker": null,
+"pair": 123
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "dialogue",
+"raw": "\"그런 이유가 아니라도 멋진 <span style=\"color:blue\">탐험</span>의 기회를 놓치는 건 내가 싫어서 말이야.\"",
+"lang": "ko",
+"pair_of": 121
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "kw_header",
+"raw": "'''duck''' : ",
+"lang": "en",
+"keywords": [
+"duck"
+],
+"pair": 128
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "ko_header",
+"raw": "'''오리''' :",
+"lang": "ko",
+"pair_of": 126
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"Please, let's not talk about ducks...\"",
+"lang": "en",
+"speaker": null,
+"pair": 132
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"부탁이니 오리 이야기는 하지 말게...\"",
+"lang": "ko",
+"pair_of": 130
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 137
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 135
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "dialogue",
+"raw": "\"Yes, enough chit chat. Let's go find some action!\"",
+"lang": "en",
+"speaker": null,
+"pair": 141
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "\"그래. 잡담은 이쯤 하고 이제 행동을 취해 보세나!\"",
+"lang": "ko",
+"pair_of": 139
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 146
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 144
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "dialogue",
+"raw": "\"Ask Iolo about that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 150
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "dialogue",
+"raw": "\"이올로에게 물어 보게나.\"<br><br>",
+"lang": "ko",
+"pair_of": 148
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

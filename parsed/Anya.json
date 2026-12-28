@@ -1,0 +1,2461 @@
+{
+"page": "Anya",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_015.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Anya'''<br><br>'''앤야'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "narration",
+"raw": "a buxom woman who looks hard working, yet contented.",
+"lang": "en",
+"pair": 9
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "건강미 넘치는 여자는 고된 일 가운데 만족스러운 표정이다.<br><br>",
+"lang": "ko",
+"pair_of": 7
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "cond_header",
+"raw": "'''Not working''' : ",
+"lang": "en",
+"pair": 15
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "ko_header",
+"raw": "'''업무 시간이 아니라면''' :",
+"lang": "ko",
+"pair_of": 13
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"I'm sorry, <Gender>, but I've just an hour to myself today.\"",
+"lang": "en",
+"speaker": null,
+"pair": 19
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "dialogue",
+"raw": "\"죄송합니다, <성별>. 이제야 겨우 제 시간을 가지게 되었거든요.\"",
+"lang": "ko",
+"pair_of": 17
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"I'll gladly talk with thee later.\"",
+"lang": "en",
+"speaker": null,
+"pair": 23
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"나중에 기꺼이 말상대가 되어 드리지요.\"",
+"lang": "ko",
+"pair_of": 21
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "cond_header",
+"raw": "'''Working''' : ",
+"lang": "en",
+"pair": 27
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "ko_header",
+"raw": "'''업무 시간이라면''' :",
+"lang": "ko",
+"pair_of": 25
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"Good [Time of Day], <Gender>, and welcome to the Blue Boar Tavern. Art thou here for business or pleasure?\"",
+"lang": "en",
+"speaker": null,
+"pair": 31
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"상쾌한 [시간]이군요, <성별>. 푸른 멧돼지 선술집에 잘 오셨습니다. 용무가 있으신가요? 아니면 즐기러 오셨나요?\"",
+"lang": "ko",
+"pair_of": 29
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "cond_header",
+"raw": "'''Previous purchase''' : ",
+"lang": "en",
+"pair": 35
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "ko_header",
+"raw": "'''물건을 구입했다면''' :",
+"lang": "ko",
+"pair_of": 33
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"Anything else I can do for thee?\"",
+"lang": "en",
+"speaker": null,
+"pair": 39
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"다른 필요한 건 없으시고요?\"",
+"lang": "ko",
+"pair_of": 37
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 44
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 42
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"I am Anya.\"",
+"lang": "en",
+"speaker": null,
+"pair": 48
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"앤야라고 합니다.\"",
+"lang": "ko",
+"pair_of": 46
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "kw_header",
+"raw": "'''gyps''' : ",
+"lang": "en",
+"keywords": [
+"gyps"
+],
+"pair": 53
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "ko_header",
+"raw": "'''집시''' :",
+"lang": "ko",
+"pair_of": 51
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"They pass by Britain occasionally. I believe they travel on the <span style=\"color:red\">King</span>'s <span style=\"color:red\">Way</span>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 57
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"때때로 브리튼에 들르지요. <span style=\"color:blue\">왕의 길</span>을 따라 여행한다고 알고 있습니다.\"",
+"lang": "ko",
+"pair_of": 55
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "kw_header",
+"raw": "'''king,way''' : ",
+"lang": "en",
+"keywords": [
+"king",
+"way"
+],
+"pair": 62
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "ko_header",
+"raw": "'''왕의,길''' :",
+"lang": "ko",
+"pair_of": 60
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"The <span style=\"color:red\">King</span>'s <span style=\"color:red\">Way</span> is the oldest road in Britain.\"",
+"lang": "en",
+"speaker": null,
+"pair": 66
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"왕의 길은 브리튼에서 가장 유서 깊은 도로랍니다.\"",
+"lang": "ko",
+"pair_of": 64
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "kw_header",
+"raw": "'''job,work''' : ",
+"lang": "en",
+"keywords": [
+"job",
+"work"
+],
+"pair": 71
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "ko_header",
+"raw": "'''직업,일터''' :",
+"lang": "ko",
+"pair_of": 69
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"I run this tavern to <span style=\"color:red\">supp</span>ort my <span style=\"color:red\">fami</span>ly. The hours are long, but my <span style=\"color:red\">husb</span>and offers what help he can.\"",
+"lang": "en",
+"speaker": null,
+"pair": 75
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"이 선술집으로 저희 <span style=\"color:blue\">가족</span>을 <span style=\"color:blue\">부양</span>합니다. 일하는 시간이 길지만 <span style=\"color:blue\">남편</span>이 열심히 도와 주니까요.\"",
+"lang": "ko",
+"pair_of": 73
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "dialogue",
+"raw": "\"We make enough to pay for my <span style=\"color:red\">daug</span>hter's schooling, so 'tis all worthwhile.\"",
+"lang": "en",
+"speaker": null,
+"pair": 79
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">딸</span>의 학비를 조달하기에는 충분한 벌이가 되니까 나름 괜찮습니다.\"",
+"lang": "ko",
+"pair_of": 77
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "kw_header",
+"raw": "'''fami,supp''' : ",
+"lang": "en",
+"keywords": [
+"fami",
+"supp"
+],
+"pair": 84
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "ko_header",
+"raw": "'''가족,부양''' :",
+"lang": "ko",
+"pair_of": 82
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"My <span style=\"color:red\">husb</span>and <span style=\"color:red\">Matt</span>, and my <span style=\"color:red\">daug</span>hter <span style=\"color:red\">Aria</span>na.\"",
+"lang": "en",
+"speaker": null,
+"pair": 88
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">남편 매트</span>와 <span style=\"color:blue\">딸 아리아나</span>가 있습니다.\"",
+"lang": "ko",
+"pair_of": 86
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "kw_header",
+"raw": "'''husb,matt''' : ",
+"lang": "en",
+"keywords": [
+"husb",
+"matt"
+],
+"pair": 93
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "ko_header",
+"raw": "'''남편,매트''' :",
+"lang": "ko",
+"pair_of": 91
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "\"He had an <span style=\"color:red\">acci</span>dent as a child which left him <span style=\"color:red\">deaf</span> and <span style=\"color:red\">dumb</span>, but I love him all the same.\"",
+"lang": "en",
+"speaker": null,
+"pair": 97
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">남편</span>은 어릴 때 <span style=\"color:blue\">사고</span>를 당해 <span style=\"color:blue\">농아</span>가 되었지만, <span style=\"color:blue\">남편</span>에 대한 제 사랑은 한결같답니다.\"",
+"lang": "ko",
+"pair_of": 95
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "dialogue",
+"raw": "\"I only <span style=\"color:red\">wish</span> he could hear our <span style=\"color:red\">daug</span>hter play, just once.\"",
+"lang": "en",
+"speaker": null,
+"pair": 101
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "dialogue",
+"raw": "\"다만, <span style=\"color:blue\">딸</span>의 연주를 한 번만이라도 들을 수 있다면 하는 <span style=\"color:blue\">바람</span> 뿐입니다.\"",
+"lang": "ko",
+"pair_of": 99
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"But 'twill ne'er come to pass. He lives in a world of eternal <span style=\"color:red\">sile</span>nce.\"",
+"lang": "en",
+"speaker": null,
+"pair": 105
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"하지만 그런 일은 절대 일어나지 않겠지요. <span style=\"color:blue\">남편</span>은 영원한 <span style=\"color:blue\">침묵</span>의 세계에 살고 있으니까요.\"",
+"lang": "ko",
+"pair_of": 103
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "kw_header",
+"raw": "'''acci,deaf,dumb,wish,sile''' :",
+"lang": "en",
+"keywords": [
+"acci",
+"deaf",
+"dumb",
+"wish",
+"sile"
+],
+"pair": 110
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "ko_header",
+"raw": "'''사고,농아,바람,침묵''' :",
+"lang": "ko",
+"pair_of": 108
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "dialogue",
+"raw": "Her face brightens suddenly. \"You have the look of one who practices the art of magic.\"",
+"lang": "en",
+"speaker": null,
+"pair": 114
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "여자의 얼굴이 순간 밝아진다. \"당신 모습을 보니 마법을 부리시는 것 같군요.\"",
+"lang": "ko",
+"pair_of": 112
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"Perhaps thou couldst find some spell that might restore my <span style=\"color:red\">husb</span>and's hearing!\"",
+"lang": "en",
+"speaker": null,
+"pair": 118
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"어쩌면 제 <span style=\"color:blue\">남편</span>의 청력을 회복시키는 주문을 찾으실 수 있을 지도 모르겠네요!\"",
+"lang": "ko",
+"pair_of": 116
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"I know 'tis a lot to ask, but wilt thou try?\"",
+"lang": "en",
+"speaker": null,
+"pair": 122
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "\"힘든 부탁이란 건 알지만, 노력해 주시겠어요?\"",
+"lang": "ko",
+"pair_of": 120
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "choice",
+"raw": "'''yes'''-\"Oh, thank you, <Gender>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 126
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "choice",
+"raw": "'''예'''-\"아아, 감사합니다, <성별>.\"",
+"lang": "ko",
+"pair_of": 124
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "choice",
+"raw": "'''no'''-Her look of hope changes to one of sorrow as she looks down at the floor to hide her embarrassment.",
+"lang": "en",
+"speaker": null,
+"pair": 130
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "choice",
+"raw": "'''아니오'''-여자의 표정에서 희망이 슬픔으로 바뀐다. 당황한 기색을 감추느라 여자는 고개를 숙인다.",
+"lang": "ko",
+"pair_of": 128
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"I'm sorry to have bothered thee,\" she says. \"I'm sure thou hast more important things to do.\"",
+"lang": "en",
+"speaker": null,
+"pair": 134
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"번거롭게 해드려서 죄송합니다. 분명 당신에게는 더 중요한 일들이 많으시겠지요.\"",
+"lang": "ko",
+"pair_of": 132
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "kw_header",
+"raw": "'''daug,aria''' : ",
+"lang": "en",
+"keywords": [
+"daug",
+"aria"
+],
+"pair": 139
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "ko_header",
+"raw": "'''딸,아리아나''' :",
+"lang": "ko",
+"pair_of": 137
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:red\">Aria</span>na is the light of my life. Seems she had scarce learned to walk when she first showed a gift for <span style=\"color:red\">musi</span>c.\"",
+"lang": "en",
+"speaker": null,
+"pair": 143
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">아리아나</span>는 제 삶의 빛입니다. 걸음마를 떼기도 전에 <span style=\"color:blue\">음악</span>에 대한 재능을 보였지요.\"",
+"lang": "ko",
+"pair_of": 141
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"She studies now with the <span style=\"color:red\">bard</span>s at the <span style=\"color:red\">Cons</span>ervatory.\"",
+"lang": "en",
+"speaker": null,
+"pair": 147
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"지금은 <span style=\"color:blue\">음악 학교</span>에서 <span style=\"color:blue\">음유시인</span>들과 함께 공부하고 있습니다.\"",
+"lang": "ko",
+"pair_of": 145
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "kw_header",
+"raw": "'''musi,bard,cons''' : ",
+"lang": "en",
+"keywords": [
+"musi",
+"bard",
+"cons"
+],
+"pair": 152
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "ko_header",
+"raw": "'''음악,음유시인,학교''' :",
+"lang": "ko",
+"pair_of": 150
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "\"Bless their hearts for teaching her well. She'll be no tavern wench when she grows older.\"",
+"lang": "en",
+"speaker": null,
+"pair": 156
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "dialogue",
+"raw": "\"제 딸이 좋은 교육을 받게 된 걸 고맙게 생각해요. 커서 술집 여급이 되는 일은 없겠지요.\"",
+"lang": "ko",
+"pair_of": 154
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"Perhaps she'll even be court <span style=\"color:red\">musi</span>cian to Lord British some day...\"",
+"lang": "en",
+"speaker": null,
+"pair": 160
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"어쩌면 나중에 로드 브리티시의 궁정 음악가가 될 지도 모르고요...\"",
+"lang": "ko",
+"pair_of": 158
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "kw_header",
+"raw": "'''mant''' : ",
+"lang": "en",
+"keywords": [
+"mant"
+],
+"pair": 165
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "ko_header",
+"raw": "'''만트라''' :",
+"lang": "ko",
+"pair_of": 163
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"Thou shouldst ask my <span style=\"color:red\">daug</span>hter of that. Methinks the <span style=\"color:red\">bard</span>s have taught her of it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 169
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">딸</span>에게 물어 보세요. 분명 <span style=\"color:blue\">음유시인</span>들이 가르쳐 주었을 거에요.\"",
+"lang": "ko",
+"pair_of": 167
+},
+{
+"n": 170,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "kw_header",
+"raw": "'''rune,comp,perm,borr''' : ",
+"lang": "en",
+"keywords": [
+"rune",
+"comp",
+"perm",
+"borr"
+],
+"pair": 174
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "ko_header",
+"raw": "'''동정,룬,허락''' :",
+"lang": "ko",
+"pair_of": 172
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "cond_header",
+"raw": "'''Already have permission''' : ",
+"lang": "en",
+"pair": 178
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "ko_header",
+"raw": "'''이미 허락을 받았다면''' :",
+"lang": "ko",
+"pair_of": 176
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "dialogue",
+"raw": "\"I already gave thee my <span style=\"color:red\">perm</span>ission to <span style=\"color:red\">borr</span>ow the <span style=\"color:red\">rune</span>!\"",
+"lang": "en",
+"speaker": null,
+"pair": 182
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">룬</span>을 빌려도 좋다고 이미 <span style=\"color:blue\">허락</span>해 드렸는데요!\"",
+"lang": "ko",
+"pair_of": 180
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "dialogue",
+"raw": "\"Do thou be careful not to lose the stone or let any harm befall it. <span style=\"color:red\">Aria</span>na would never forgive herself.\"",
+"lang": "en",
+"speaker": null,
+"pair": 186
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "dialogue",
+"raw": "\"잃어버리거나 손상이 가지 않도록 각별히 조심하세요. 그랬다가는 <span style=\"color:blue\">아리아나</span>가 심하게 자신을 책망할 테니까요.\"",
+"lang": "ko",
+"pair_of": 184
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "cond_header",
+"raw": "'''No permission''' : ",
+"lang": "en",
+"pair": 190
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "ko_header",
+"raw": "'''허락을 받지 않았다면''' :",
+"lang": "ko",
+"pair_of": 188
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "cond_header",
+"raw": "'''If haven't asked Ariana for rune''' : ",
+"lang": "en",
+"pair": 194
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "ko_header",
+"raw": "'''아직 아리아나에게 룬을 요청하지 않았다면''' :",
+"lang": "ko",
+"pair_of": 192
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "dialogue",
+"raw": "\"Ah, twas the proudest moment of my life when they awarded my dear little <span style=\"color:red\">Aria</span>na the <span style=\"color:red\">Rune</span> of <span style=\"color:red\">Comp</span>assion.\"",
+"lang": "en",
+"speaker": null,
+"pair": 198
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "dialogue",
+"raw": "\"아, 제 어린 <span style=\"color:blue\">딸</span>에게 <span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">룬</span>이 수여되었을 때가 제 생애에서 가장 자랑스러웠던 순간이었지요.\"",
+"lang": "ko",
+"pair_of": 196
+},
+{
+"n": 199,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 200,
+"kind": "dialogue",
+"raw": "\"They said she was the most promising student they'd ever had at the <span style=\"color:red\">Cons</span>ervatory.\"",
+"lang": "en",
+"speaker": null,
+"pair": 202
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "dialogue",
+"raw": "\"지금껏 <span style=\"color:blue\">음악 학교</span>를 다녔던 학생들 가운데 제 딸이 가장 장래가 촉망된다 하더군요.\"",
+"lang": "ko",
+"pair_of": 200
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "dialogue",
+"raw": "\"I'm sure she would show thee the <span style=\"color:red\">rune</span>, if thou wouldst care to see it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 206
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "dialogue",
+"raw": "\"당신께서 원하신다면 분명 <span style=\"color:blue\">아리아나</span>가 <span style=\"color:blue\">룬</span>을 보여줄 겁니다.\"",
+"lang": "ko",
+"pair_of": 204
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "cond_header",
+"raw": "'''If asked Ariana for rune''' :",
+"lang": "en",
+"pair": 210
+},
+{
+"n": 209,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 210,
+"kind": "ko_header",
+"raw": "'''아리아나에게 룬을 요청했다면''' :",
+"lang": "ko",
+"pair_of": 208
+},
+{
+"n": 211,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 212,
+"kind": "dialogue",
+"raw": "\"Thou dost wish to <span style=\"color:red\">borr</span>ow the <span style=\"color:red\">Rune</span> of <span style=\"color:red\">Comp</span>assion from my <span style=\"color:red\">daug</span>hter?\"",
+"lang": "en",
+"speaker": null,
+"pair": 214
+},
+{
+"n": 213,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 214,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">딸</span>이 가진 <span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">룬</span>을 빌리고 싶으시다고요?\"",
+"lang": "ko",
+"pair_of": 212
+},
+{
+"n": 215,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 216,
+"kind": "narration",
+"raw": "She pauses a while in thought.",
+"lang": "en",
+"pair": 218
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "narration",
+"raw": "여자는 잠시 생각에 잠긴다.",
+"lang": "ko",
+"pair_of": 216
+},
+{
+"n": 219,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 220,
+"kind": "dialogue",
+"raw": "\"Very well--thou dost have an honest face. I grant thee my <span style=\"color:red\">perm</span>ission.\"",
+"lang": "en",
+"speaker": null,
+"pair": 222
+},
+{
+"n": 221,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 222,
+"kind": "dialogue",
+"raw": "\"좋습니다. 당신은 정직한 얼굴을 하고 있군요. <span style=\"color:blue\">허락</span>해 드리지요.\"",
+"lang": "ko",
+"pair_of": 220
+},
+{
+"n": 223,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 224,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 225,
+"kind": "kw_header",
+"raw": "'''plea''' : ",
+"lang": "en",
+"keywords": [
+"plea"
+],
+"pair": 227
+},
+{
+"n": 226,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 227,
+"kind": "ko_header",
+"raw": "'''즐기러''' :",
+"lang": "ko",
+"pair_of": 225
+},
+{
+"n": 228,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 229,
+"kind": "cond_header",
+"raw": "'''First time''' : ",
+"lang": "en",
+"pair": 231
+},
+{
+"n": 230,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 231,
+"kind": "ko_header",
+"raw": "'''첫 방문이라면''' :",
+"lang": "ko",
+"pair_of": 229
+},
+{
+"n": 232,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 233,
+"kind": "dialogue",
+"raw": "\"Good! Perhaps thou might stay and talk with me a while, before I'm back about my <span style=\"color:red\">work</span>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 235
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "dialogue",
+"raw": "\"좋아요! 그럼 제가 <span style=\"color:blue\">일터</span>로 돌아가기 전까지 잠시 이야기나 나누어 보실까요.\"",
+"lang": "ko",
+"pair_of": 233
+},
+{
+"n": 236,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 237,
+"kind": "cond_header",
+"raw": "'''Subsequent times''' :",
+"lang": "en",
+"pair": 239
+},
+{
+"n": 238,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 239,
+"kind": "ko_header",
+"raw": "'''처음이 아니라면''' :",
+"lang": "ko",
+"pair_of": 237
+},
+{
+"n": 240,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 241,
+"kind": "dialogue",
+"raw": "\"'Tis good to talk with thee again. Things have been slow around here since the <span style=\"color:red\">gyps</span>ies left.\"",
+"lang": "en",
+"speaker": null,
+"pair": 243
+},
+{
+"n": 242,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 243,
+"kind": "dialogue",
+"raw": "\"다시 이야기하게 되어 반갑네요. 여기는 <span style=\"color:blue\">집시</span>들이 떠난 이후로 한산했답니다.\"",
+"lang": "ko",
+"pair_of": 241
+},
+{
+"n": 244,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 245,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 246,
+"kind": "kw_header",
+"raw": "'''cake''' : ",
+"lang": "en",
+"keywords": [
+"cake"
+],
+"pair": 248
+},
+{
+"n": 247,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 248,
+"kind": "ko_header",
+"raw": "'''케이크''' :",
+"lang": "ko",
+"pair_of": 246
+},
+{
+"n": 249,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 250,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null,
+"pair": 252
+},
+{
+"n": 251,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 252,
+"kind": "dialogue",
+"raw": "\"어느 분께요?\"",
+"lang": "ko",
+"pair_of": 250
+},
+{
+"n": 253,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 254,
+"kind": "dialogue",
+"raw": "<NPC Name> asks <Character Name>, \"It'll be 8 gold for the cake. Is that alright?\"",
+"lang": "en",
+"speaker": null,
+"pair": 256
+},
+{
+"n": 255,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 256,
+"kind": "dialogue",
+"raw": "<NPC Name>가 <Character Name>에게 묻는다. \"케이크 하나에 금화 8냥입니다. 괜찮으신가요?\"",
+"lang": "ko",
+"pair_of": 254
+},
+{
+"n": 257,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 258,
+"kind": "choice",
+"raw": "'''yes, no gold'''-\"I'm sorry, but you don't have enough gold.\"",
+"lang": "en",
+"speaker": null,
+"pair": 260
+},
+{
+"n": 259,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 260,
+"kind": "choice",
+"raw": "'''예, 돈이 없다면'''-\"유감스럽지만 돈이 부족하시군요.\"",
+"lang": "ko",
+"pair_of": 258
+},
+{
+"n": 261,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 262,
+"kind": "choice",
+"raw": "'''yes, no room'''-\"You don't have room to carry it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 264
+},
+{
+"n": 263,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 264,
+"kind": "choice",
+"raw": "'''예, 공간이 없다면'''-\"케이크를 넣을 공간이 없으시군요.\"",
+"lang": "ko",
+"pair_of": 262
+},
+{
+"n": 265,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 266,
+"kind": "choice",
+"raw": "'''yes'''-<NPC Name> gives <Character Name> the cake.",
+"lang": "en",
+"speaker": null,
+"pair": 268
+},
+{
+"n": 267,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 268,
+"kind": "choice",
+"raw": "'''예'''-<NPC Name>가 <Character Name>에게 케이크를 건네 준다.",
+"lang": "ko",
+"pair_of": 266
+},
+{
+"n": 269,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 270,
+"kind": "dialogue",
+"raw": "\"I hope thou dost enjoy it!\"",
+"lang": "en",
+"speaker": null,
+"pair": 272
+},
+{
+"n": 271,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 272,
+"kind": "dialogue",
+"raw": "\"맛있게 드세요!\"",
+"lang": "ko",
+"pair_of": 270
+},
+{
+"n": 273,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 274,
+"kind": "choice",
+"raw": "'''no'''-'''mead,ale,wine''' : \"Which of you?\"",
+"lang": "en",
+"speaker": null,
+"pair": 276
+},
+{
+"n": 275,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 276,
+"kind": "choice",
+"raw": "'''아니오'''-'''벌꿀술,맥주,포도주''' : \"어느 분께요?\"",
+"lang": "ko",
+"pair_of": 274
+},
+{
+"n": 277,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 278,
+"kind": "dialogue",
+"raw": "\"That'll be # crowns, <Character Name>. Wouldst thou like some?\"",
+"lang": "en",
+"speaker": null,
+"pair": 280
+},
+{
+"n": 279,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 280,
+"kind": "dialogue",
+"raw": "\"금화 #냥 되겠습니다, <Character Name>. 드릴까요?\"",
+"lang": "ko",
+"pair_of": 278
+},
+{
+"n": 281,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 282,
+"kind": "choice",
+"raw": "'''yes, no gold'''-\"I'm sorry, but you don't have enough gold.\"",
+"lang": "en",
+"speaker": null,
+"pair": 284
+},
+{
+"n": 283,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 284,
+"kind": "choice",
+"raw": "'''예, 돈이 없다면'''-\"유감스럽지만 돈이 부족하시군요.\"",
+"lang": "ko",
+"pair_of": 282
+},
+{
+"n": 285,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 286,
+"kind": "choice",
+"raw": "'''yes, no room'''-\"You don't have room to carry it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 288
+},
+{
+"n": 287,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 288,
+"kind": "choice",
+"raw": "'''예, 공간이 없다면'''-\"물건을 넣을 공간이 없으시군요.\"",
+"lang": "ko",
+"pair_of": 286
+},
+{
+"n": 289,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 290,
+"kind": "choice",
+"raw": "'''yes'''-\"Fine!\" After accepting <Character Name>'s gold, <NPC Name> hands over the purchase.",
+"lang": "en",
+"speaker": null,
+"pair": 292
+},
+{
+"n": 291,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 292,
+"kind": "choice",
+"raw": "'''예'''-\"좋아요!\" <Character Name>의 돈을 받은 <NPC Name>가 물건을 건네 준다.",
+"lang": "ko",
+"pair_of": 290
+},
+{
+"n": 293,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 294,
+"kind": "dialogue",
+"raw": "\"Enjoy your <Item Name>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 296
+},
+{
+"n": 295,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 296,
+"kind": "dialogue",
+"raw": "\"<Item Name>입니다. 맛있게 드세요.\"",
+"lang": "ko",
+"pair_of": 294
+},
+{
+"n": 297,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 298,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 299,
+"kind": "kw_header",
+"raw": "'''rati''' : ",
+"lang": "en",
+"keywords": [
+"rati"
+],
+"pair": 301
+},
+{
+"n": 300,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 301,
+"kind": "ko_header",
+"raw": "'''휴대식량''' :",
+"lang": "ko",
+"pair_of": 299
+},
+{
+"n": 302,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 303,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null,
+"pair": 305
+},
+{
+"n": 304,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 305,
+"kind": "dialogue",
+"raw": "\"어느 분께요?\"",
+"lang": "ko",
+"pair_of": 303
+},
+{
+"n": 306,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 307,
+"kind": "dialogue",
+"raw": "\"My price is 4 gold for each ration. How many do you want, <Character Name>?\"",
+"lang": "en",
+"speaker": null,
+"pair": 309
+},
+{
+"n": 308,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 309,
+"kind": "dialogue",
+"raw": "\"휴대식량 하나에 금화 4냥입니다. 얼마나 필요하신가요, <Character Name>?\"",
+"lang": "ko",
+"pair_of": 307
+},
+{
+"n": 310,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 311,
+"kind": "cond_header",
+"raw": "'''No room''' : ",
+"lang": "en",
+"pair": 313
+},
+{
+"n": 312,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 313,
+"kind": "ko_header",
+"raw": "'''공간이 없다면''' :",
+"lang": "ko",
+"pair_of": 311
+},
+{
+"n": 314,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 315,
+"kind": "dialogue",
+"raw": "\"You haven't any room in your pack.\"",
+"lang": "en",
+"speaker": null,
+"pair": 317
+},
+{
+"n": 316,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 317,
+"kind": "dialogue",
+"raw": "\"배낭이 꽉 찼군요.\"",
+"lang": "ko",
+"pair_of": 315
+},
+{
+"n": 318,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 319,
+"kind": "cond_header",
+"raw": "'''No gold''' : ",
+"lang": "en",
+"pair": 321
+},
+{
+"n": 320,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 321,
+"kind": "ko_header",
+"raw": "'''돈이 없다면''' :",
+"lang": "ko",
+"pair_of": 319
+},
+{
+"n": 322,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 323,
+"kind": "dialogue",
+"raw": "\"I'm sorry, but you don't have enough gold.\"",
+"lang": "en",
+"speaker": null,
+"pair": 325
+},
+{
+"n": 324,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 325,
+"kind": "dialogue",
+"raw": "\"유감스럽지만 돈이 부족하시군요.\"",
+"lang": "ko",
+"pair_of": 323
+},
+{
+"n": 326,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 327,
+"kind": "cond_header",
+"raw": "'''Can afford/carry some''' : ",
+"lang": "en",
+"pair": 329
+},
+{
+"n": 328,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 329,
+"kind": "ko_header",
+"raw": "'''돈과 공간이 충분하다면''' :",
+"lang": "ko",
+"pair_of": 327
+},
+{
+"n": 330,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 331,
+"kind": "narration",
+"raw": "<NPC Name> hands the rations to <Character Name>.",
+"lang": "en",
+"pair": 333
+},
+{
+"n": 332,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 333,
+"kind": "narration",
+"raw": "<NPC Name>가 <Character Name>에게 휴대식량을 건넨다.",
+"lang": "ko",
+"pair_of": 331
+},
+{
+"n": 334,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 335,
+"kind": "narration",
+"raw": "She hands <Character Name> # mutton ration(s).",
+"lang": "en",
+"pair": 337
+},
+{
+"n": 336,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 337,
+"kind": "narration",
+"raw": "여자는 <Character Name>에게 #인분의 양고기 휴대식량을 건넨다.",
+"lang": "ko",
+"pair_of": 335
+},
+{
+"n": 338,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 339,
+"kind": "cond_header",
+"raw": "'''Can only carry some''' : ",
+"lang": "en",
+"pair": 341
+},
+{
+"n": 340,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 341,
+"kind": "ko_header",
+"raw": "'''공간이 부족하다면''' :",
+"lang": "ko",
+"pair_of": 339
+},
+{
+"n": 342,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 343,
+"kind": "dialogue",
+"raw": "\"That's all you can carry.\"",
+"lang": "en",
+"speaker": null,
+"pair": 345
+},
+{
+"n": 344,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 345,
+"kind": "dialogue",
+"raw": "\"그만큼밖에 못 가져가시겠네요.\"",
+"lang": "ko",
+"pair_of": 343
+},
+{
+"n": 346,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 347,
+"kind": "cond_header",
+"raw": "'''Can only afford some''' : ",
+"lang": "en",
+"pair": 349
+},
+{
+"n": 348,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 349,
+"kind": "ko_header",
+"raw": "'''돈이 부족하다면''' :",
+"lang": "ko",
+"pair_of": 347
+},
+{
+"n": 350,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 351,
+"kind": "dialogue",
+"raw": "\"That's all you can afford.\"",
+"lang": "en",
+"speaker": null,
+"pair": 353
+},
+{
+"n": 352,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 353,
+"kind": "dialogue",
+"raw": "\"그만큼밖에 못 사시겠네요.\"",
+"lang": "ko",
+"pair_of": 351
+},
+{
+"n": 354,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 355,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 357
+},
+{
+"n": 356,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 357,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 355
+},
+{
+"n": 358,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 359,
+"kind": "dialogue",
+"raw": "\"Come back any time.\"",
+"lang": "en",
+"speaker": null,
+"pair": 361
+},
+{
+"n": 360,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 361,
+"kind": "dialogue",
+"raw": "\"언제든지 또 오세요.\"",
+"lang": "ko",
+"pair_of": 359
+},
+{
+"n": 362,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 363,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en",
+"pair": 365
+},
+{
+"n": 364,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 365,
+"kind": "ko_header",
+"raw": "'''혹은''' :",
+"lang": "ko",
+"pair_of": 363
+},
+{
+"n": 366,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 367,
+"kind": "dialogue",
+"raw": "\"Well, 'tis time I was back about my <span style=\"color:red\">work</span>. Dishes to wash, food to cook, drinks to serve...\"",
+"lang": "en",
+"speaker": null,
+"pair": 369
+},
+{
+"n": 368,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 369,
+"kind": "dialogue",
+"raw": "\"이런, 이제 <span style=\"color:blue\">일터</span>로 돌아가야 할 시간이네요. 설거지하랴 요리하랴 음식 나르랴...\"",
+"lang": "ko",
+"pair_of": 367
+},
+{
+"n": 370,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 371,
+"kind": "dialogue",
+"raw": "\"I thank thee for stopping by to brighten my day with thy conversation. Do thou come again.\"",
+"lang": "en",
+"speaker": null,
+"pair": 373
+},
+{
+"n": 372,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 373,
+"kind": "dialogue",
+"raw": "\"여기 들러 이야기를 나눠 주시니 제 하루가 환해졌군요. 또 들러 주세요.\"",
+"lang": "ko",
+"pair_of": 371
+},
+{
+"n": 374,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 375,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 376,
+"kind": "kw_header",
+"raw": "'''buy,sell,busi''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"sell",
+"busi"
+],
+"pair": 378
+},
+{
+"n": 377,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 378,
+"kind": "ko_header",
+"raw": "'''구입,판매,거래''' :",
+"lang": "ko",
+"pair_of": 376
+},
+{
+"n": 379,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 380,
+"kind": "dialogue",
+"raw": "\"Wouldst thou like ale, mead, wine, rations, or perhaps a cake?\"",
+"lang": "en",
+"speaker": null,
+"pair": 382
+},
+{
+"n": 381,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 382,
+"kind": "dialogue",
+"raw": "\"맥주나 벌꿀술, 포도주 좋아하세요? 아니면 휴대식량이나 케이크를 드릴까요?\"",
+"lang": "ko",
+"pair_of": 380
+},
+{
+"n": 383,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 384,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 385,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 387
+},
+{
+"n": 386,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 387,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 385
+},
+{
+"n": 388,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 389,
+"kind": "dialogue",
+"raw": "\"I cannot help thee with that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 391
+},
+{
+"n": 390,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 391,
+"kind": "dialogue",
+"raw": "\"무슨 말씀이신지 모르겠네요.\"<br><br>",
+"lang": "ko",
+"pair_of": 389
+},
+{
+"n": 392,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 393,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

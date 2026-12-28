@@ -1,0 +1,230 @@
+[[image:t_141.jpg]]
+
+
+=='''Sin'Vraal'''<br><br>'''신브랄'''==
+
+
+
+===Introduction===
+
+the daemon Sin'Vraal.
+
+악마 신브랄이다.
+
+
+
+===대화===
+
+"Good <Time of Day>, <Gender>. What seek you?"
+
+"좋은 <시간>이오, <성별>. 무엇을 찾으시오?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Sin'Vraal."
+
+"나는 신브랄이오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"No job, <Gender>. I am <span style="color:red">free</span> to <span style="color:red">wand</span>er where I wish."
+
+"직업은 없소, <성별>. 나는 <span style="color:blue">자유</span>로이 가고 싶은 곳을 <span style="color:blue">떠돌</span> 수 있소."
+
+
+'''free,wand''' : 
+
+'''자유,떠돌''' :
+
+"Among my <span style="color:red">peop</span>le, those who can <span style="color:red">fly</span> rule."
+
+"내 <span style="color:blue">동족</span> 사이에서는 <span style="color:blue">비행</span>할 수 있는 자들이 다스리오."
+
+"Though I have wings, I cannot <span style="color:red">fly</span>. So I was a slave."
+
+"나는 날개가 있으나 <span style="color:blue">비행</span>하지 못하오. 그래서 노예였소."
+
+"Here I am <span style="color:red">free</span>!"
+
+"여기서 나는 <span style="color:blue">자유</span>요!"
+
+
+'''peop,demo,your''' : 
+
+'''동족,악마,그대''' :
+
+"I am not a daemon, though humans think so."
+
+"나는 악마가 아니오. 인간들은 그리 생각하지만."
+
+"I am a <span style="color:red">garg</span>oyle."
+
+"나는 <span style="color:blue">가고일</span>이오."
+
+
+'''garg,ran,away''' : 
+
+'''가고일,도망''' :
+
+"I fled here to the Underworld because I was not <span style="color:red">free</span> among the <span style="color:red">garg</span>oyles."
+
+"<span style="color:blue">가고일</span>들 사이에서는 <span style="color:blue">자유</span>롭지 못했기에 이곳 지하세계로 달아났소."
+
+
+'''book,prop,mari''' : 
+
+'''책,예언,머라이어''' :
+
+"The <span style="color:red">Book</span> of <span style="color:red">Prop</span>hecies says that the False <span style="color:red">Prop</span>het will come to destroy the <span style="color:red">garg</span>oyle race."
+
+"<span style="color:blue">예언</span>의 <span style="color:blue">책</span>에 따르면 거짓 <span style="color:blue">예언</span>자가 와서 <span style="color:blue">가고일</span> 종족을 멸망시킨다고 하오."
+
+"Only the <span style="color:red">sacr</span>ifice of the False <span style="color:red">Prop</span>het will save us."
+
+"오직 거짓 <span style="color:blue">예언</span>자의 <span style="color:blue">희생</span>만이 우리를 구할 것이오."
+
+
+'''read''' : 
+
+'''읽''' :
+
+"Because I could not <span style="color:red">fly</span>, I was never taught to <span style="color:red">read</span>."
+
+"<span style="color:blue">비행</span>하지 못했기에, 아무도 내게 글 <span style="color:blue">읽</span>는 법을 가르쳐 주지 않았소."
+
+
+'''sacr''' : 
+
+'''희생''' :
+
+"<span style="color:red">Sacr</span>ifice means many things in my language."
+
+"내 언어에서 <span style="color:blue">희생</span>은 여러 가지를 뜻하오."
+
+"You should seek out a <span style="color:red">garg</span>oyle scholar to learn more."
+
+"더 알고 싶다면 <span style="color:blue">가고일</span> 학자를 찾아가 보시오."
+
+"Travel the other side of the world, and you should be able to find one."
+
+"세상의 반대편을 여행하면 한 명쯤 찾을 수 있을 것이오."
+
+"You can go down through Hythloth to get to the realm of <span style="color:red">garg</span>oyles."
+
+"히슬로스를 통해 내려가면 <span style="color:blue">가고일</span>의 영역에 이를 수 있소."
+
+
+'''fly''' : 
+
+'''비행''' :
+
+"There are two kinds of <span style="color:red">garg</span>oyles: winged ones and wingless ones."
+
+"<span style="color:blue">가고일</span>에는 두 부류가 있소. 날개 있는 자와 날개 없는 자요."
+
+"Wingless ones are mute and unintelligent. They do all the manual labor."
+
+"날개 없는 자들은 말을 못 하고 지능이 낮소. 육체노동은 모두 그들이 하오."
+
+"Winged ones are smart, and do all the planning and leading."
+
+"날개 있는 자들은 영리하며, 계획하고 이끄는 일을 모두 맡소."
+
+"Being able to <span style="color:red">fly</span> is, to them, a sign of <span style="color:red">inte</span>lligence."
+
+"그들에게 <span style="color:blue">비행</span>할 수 있다는 것은 곧 <span style="color:blue">지능</span>의 표시요."
+
+"Even the <span style="color:red">Temp</span>le can only be reached by air."
+
+"<span style="color:blue">신전</span>조차 하늘로만 갈 수 있소."
+
+
+'''inte''' : 
+
+'''지능''' :
+
+"Yes, a strange concept this."
+
+"그렇소, 기이한 생각이오."
+
+"Yet as some in Minoc can tell you, <span style="color:red">fly</span>ing can be achieved by anyone."
+
+"하지만 미녹의 몇몇 사람이 알려 줄 수 있듯이, <span style="color:blue">비행</span>은 누구든 해낼 수 있는 일이오."
+
+
+'''temp''' : 
+
+'''신전''' :
+
+"The great <span style="color:red">Temp</span>le of Singularity held the Codex."
+
+"위대한 단일성의 <span style="color:blue">신전</span>에 경전이 있었소."
+
+"The <span style="color:red">Temp</span>le is the most holy <span style="color:red">garg</span>oyle place."
+
+"<span style="color:blue">신전</span>은 <span style="color:blue">가고일</span>에게 가장 신성한 곳이오."
+
+"A human could learn much by traveling there."
+
+"인간도 그곳에 가 보면 많은 것을 배울 수 있을 것이오."
+
+"But you could never get to the <span style="color:red">temp</span>le."
+
+"하지만 그대는 결코 <span style="color:blue">신전</span>에 갈 수 없을 것이오."
+
+"Not only is it deep below the surface, but it can only be reached by <span style="color:red">fly</span>ing."
+
+"지표 아래 깊은 곳에 있을 뿐 아니라, <span style="color:blue">비행</span>으로만 갈 수 있기 때문이오."
+
+"And you cannot <span style="color:red">fly</span> any more than I can."
+
+"그리고 그대 역시 나와 마찬가지로 <span style="color:blue">비행</span>할 수 없소."
+
+
+'''pira''' : 
+
+'''해적''' :
+
+"Yes, I once met a <span style="color:red">pira</span>te here in the desert."
+
+"그렇소, 예전에 이곳 사막에서 <span style="color:blue">해적</span> 한 사람을 만난 적이 있소."
+
+"He seemed to be hunting me, but he got dragged off by the <span style="color:red">ants</span>!"
+
+"나를 사냥하려는 듯했으나, <span style="color:blue">개미</span>들에게 끌려가 버렸소!"
+
+
+'''ants''' : 
+
+'''개미''' :
+
+"The great desert <span style="color:red">ants</span> build huge mounds, and are very dangerous!"
+
+"거대한 사막 <span style="color:blue">개미</span>들은 엄청난 둔덕을 쌓으며, 몹시 위험하오!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May <span style="color:red">your</span> persistence and precision lead to success, <Gender>!"
+
+"<span style="color:blue">그대</span>의 끈기와 정확함이 성공으로 이어지기를 바라오, <성별>!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I know nothing of <Last Input>, <Gender>."
+
+"<입력>에 대해서는 아는 바가 없소, <성별>."
+
+
+[[Category:Ultima6Translation]]

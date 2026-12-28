@@ -1,0 +1,321 @@
+[[image:t_65.jpg]]
+
+
+=='''Tara'''<br><br>'''타라'''==
+
+
+
+===Introduction===
+
+a kindly old woman.
+
+인자한 노부인이다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome to my place of <span style="color:red">heal</span>ing, Avatar."
+
+"나의 <span style="color:blue">치료</span>소에 잘 왔어요, 아바타."
+
+"I hope thou needest not my services!"
+
+"그대에게 내 손길이 필요하지 않기를 바라요!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Welcome again, noble Avatar."
+
+"다시 잘 왔어요, 고귀한 아바타."
+
+"I hope this visit is for pleasure, not business!"
+
+"이번 걸음은 볼일이 아니라 즐거움 때문이기를 바라요!"
+
+
+'''heal''' : 
+
+'''치료''' :
+
+'''If healthy, solo''' : 
+
+'''혼자이고 건강하다면''' :
+
+"But thou art well!"
+
+"하지만 그대는 멀쩡한걸요!"
+
+'''If healthy, party''' : 
+
+'''일행이 있고 모두 건강하다면''' :
+
+"But all of you are well!"
+
+"하지만 그대들 모두 멀쩡한걸요!"
+
+'''Injured''' : 
+
+'''부상당했다면''' :
+
+"Which of you?"
+
+"어느 분인가요?"
+
+"I see thy injury, <Character Name>."
+
+"그대의 상처가 보이네요, <Character Name>."
+
+"Wilt thou make an offering of 30 gold?"
+
+"금화 30냥을 봉헌하겠어요?"
+
+'''yes'''-Tara approaches <Character Name> and binds the wounds.
+
+'''예'''-타라가 <Character Name>에게 다가가 상처를 싸맨다.
+
+'''no'''-"If thou wilt not pay, I cannot <span style="color:red">heal</span> thee."
+
+'''아니오'''-"값을 치르지 않겠다면 <span style="color:blue">치료</span>해 줄 수 없어요."
+
+'''yes, no gold, low karma'''-"I'm sorry. Without an offering I cannot <span style="color:red">heal</span> thee."
+
+'''예, 금화가 없고 카르마가 낮다면'''-"미안해요. 봉헌 없이는 <span style="color:blue">치료</span>해 줄 수 없어요."
+
+'''yes, no gold, high karma'''-"Thou art poor, but thy cause is just."
+
+'''예, 금화가 없고 카르마가 높다면'''-"그대는 가난하지만, 그대의 대의는 정당하군요."
+
+"I will <span style="color:red">heal</span> thee without payment."
+
+"값을 받지 않고 <span style="color:blue">치료</span>해 줄게요."
+
+Sasha approaches <Character Name> and binds the wounds.
+
+사샤가 <Character Name>에게 다가가 상처를 싸맨다.
+
+"Is there aught else I can do for thee?"
+
+"달리 더 도와줄 일이 있나요?"
+
+
+'''cure''' : 
+
+'''해독''' :
+
+'''If healthy, solo''' : 
+
+'''혼자이고 건강하다면''' :
+
+"But thou art well!"
+
+"하지만 그대는 멀쩡한걸요!"
+
+'''If healthy, party''' : 
+
+'''일행이 있고 모두 건강하다면''' :
+
+"But all of you are well!"
+
+"하지만 그대들 모두 멀쩡한걸요!"
+
+'''Poisoned''' : 
+
+'''중독되었다면''' :
+
+"Which of you?"
+
+"어느 분인가요?"
+
+"I see thy injury, <Character Name>."
+
+"그대의 상처가 보이네요, <Character Name>."
+
+"Wilt thou make an offering of 10 gold?"
+
+"금화 10냥을 봉헌하겠어요?"
+
+'''yes'''-Tara grabs a vial and pours it down <Character Name>'s throat.
+
+'''예'''-타라가 약병 하나를 집어 그 약을 <Character Name>의 목에 흘려 넣는다.
+
+<Character Name> feels much better.
+
+<Character Name>는 한결 나아진 기분이다.
+
+'''no'''-"If thou wilt not pay, I cannot <span style="color:red">heal</span> thee."
+
+'''아니오'''-"값을 치르지 않겠다면 <span style="color:blue">치료</span>해 줄 수 없어요."
+
+'''yes, no gold, low karma'''-"I'm sorry. Without an offering I cannot <span style="color:red">heal</span> thee."
+
+'''예, 금화가 없고 카르마가 낮다면'''-"미안해요. 봉헌 없이는 <span style="color:blue">치료</span>해 줄 수 없어요."
+
+'''yes, no gold, high karma'''-"Thou art poor, but thy cause is just."
+
+'''예, 금화가 없고 카르마가 높다면'''-"그대는 가난하지만, 그대의 대의는 정당하군요."
+
+"I will <span style="color:red">heal</span> thee without payment."
+
+"값을 받지 않고 <span style="color:blue">치료</span>해 줄게요."
+
+Tara grabs a vial and pours it down <Character Name>'s throat.
+
+타라가 약병 하나를 집어 그 약을 <Character Name>의 목에 흘려 넣는다.
+
+<Character Name> feels much better.
+
+<Character Name>는 한결 나아진 기분이다.
+
+
+'''resu''' : 
+
+'''부활''' :
+
+'''Party alive''' : 
+
+'''일행이 모두 살아 있다면''' :
+
+"But gladly can I say that none of your party is dead!"
+
+"하지만 기쁘게도 그대의 일행 중에 죽은 이는 아무도 없다고 말할 수 있어요!"
+
+'''Party member dead''' : 
+
+'''일행 중에 죽은 이가 있다면''' :
+
+"Oh! I see that <Character Name> carries a fallen comrade!"
+
+"저런! <Character Name>가 쓰러진 동료를 데리고 있군요!"
+
+"Wilt thou make an offering of 400 gold?"
+
+"금화 400냥을 봉헌하겠어요?"
+
+'''no'''-"Then there is naught I can do save grieve with thee."
+
+'''아니오'''-"그렇다면 그대와 함께 슬퍼하는 것 말고는 내가 해 줄 수 있는 일이 없어요."
+
+'''yes, no gold'''-"That isn't enough money."
+
+'''예, 금화가 없다면'''-"그 돈으로는 모자라요."
+
+"Thou art # gold piece(s) short."
+
+"금화 #냥이 모자라요."
+
+'''yes'''-Your party takes up a collection for their fallen comrade.
+
+'''예'''-당신의 일행이 쓰러진 동료를 위해 돈을 모은다.
+
+Tara lays hands upon the corpse...
+
+타라가 시신에 손을 얹는다...
+
+"Doman..."
+
+"Doman..."
+
+"thixus..."
+
+"thixus..."
+
+"anretu!"
+
+"anretu!"
+
+And the dead live again!
+
+그리고 죽은 이가 다시 살아난다!
+
+'''If have another corpse''' : 
+
+'''시신이 또 있다면''' :
+
+"I see that <Character Name> carries another slain friend."
+
+"<Character Name>가 목숨을 잃은 벗을 또 한 명 데리고 있군요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Tara."
+
+"내 이름은 타라예요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm the <span style="color:red">heal</span>er for this town."
+
+"나는 이 마을의 <span style="color:blue">치료</span>사예요."
+
+"I've cared for the <span style="color:red">unfi</span>t here for threescore years!"
+
+"예순 해 동안 이곳의 <span style="color:blue">병약</span>한 이들을 돌봐 왔답니다!"
+
+
+'''unfi''' : 
+
+'''병약''' :
+
+"Those who need <span style="color:red">heal</span>ing, curing, or to be <span style="color:red">resu</span>rrected."
+
+"<span style="color:blue">치료</span>나 해독이 필요한 이들, 아니면 <span style="color:blue">부활</span>해야 하는 이들이지요."
+
+
+'''mant,sacr''' : 
+
+'''만트라,희생''' :
+
+"'Cah,' that is the word of <span style="color:red">sacr</span>ifice."
+
+"'Cah', 그것이 <span style="color:blue">희생</span>의 말이에요."
+
+
+'''bye,no''' : 
+
+'''작별,아니오''' :
+
+"Farewell!"
+
+"잘 가요!"
+
+
+'''yes''' : 
+
+'''예''' :
+
+"What can I do for thee?"
+
+"무엇을 도와줄까요?"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I don't understand <Last Input>."
+
+"<입력>이 무슨 말인지 모르겠어요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"I beg thy pardon?"
+
+"뭐라고 했나요?"
+
+
+[[Category:Ultima6Translation]]

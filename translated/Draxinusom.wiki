@@ -1,0 +1,207 @@
+[[image:t_167.jpg]]
+
+=='''Draxinusom'''<br><br>'''드락시누좀'''==
+
+
+
+===Introduction===
+
+a large, winged gargoyle of regal bearing.
+
+왕다운 풍모를 지닌, 날개 달린 커다란 가고일이다.
+
+
+
+===대화===
+
+'''Not learned Gargish, not submitted''' : 
+
+'''가고일어를 배우지 않았고 복종하지 않았다면''' :
+
+The gargoyle screams, "An-bal-sil-fer! Klep lem! Por-aylem ter-ort ka!"
+
+가고일이 고함친다. "An-bal-sil-fer! Klep lem! Por-aylem ter-ort ka!"
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+"To be honored by your presence, noble <Avatar Name>. To feel sorrow that matters of state prevent conversation."
+
+"고귀한 <이름>, 그대가 와 주어 영광임. 나랏일 때문에 이야기를 나눌 수 없어 애석함."
+
+"To summon you when proper time for your <span style="color:red">sacr</span>ifice has come."
+
+"그대가 <span style="color:blue">희생</span>될 알맞은 때가 오면 그대를 부르겠음."
+
+
+'''Learned Gargish, with Beh Lem''' : 
+
+'''가고일어를 배웠고 베 렘과 함께라면''' :
+
+"To refrain from slaying you only because of the presence of the child, False Prophet!"
+
+"거짓 예언자여, 오직 아이가 곁에 있기에 그대를 죽이지 않고 참음!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To demand to know why you have returned here, False Prophet!"
+
+"거짓 예언자여, 어째서 이곳에 돌아왔는지 밝히기를 요구함!"
+
+
+'''Intial visit''' : 
+
+'''첫 방문시''' :
+
+"To express astonishment at your audacity, False Prophet!"
+
+"거짓 예언자여, 그대의 대담함에 경악함!"
+
+
+'''surr,sacr'''
+
+'''항복,희생'''
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be named Draxinusom, leader of our race."
+
+"나의 종족의 지도자, 드락시누좀이라 불림."
+
+'''If not submitted''' : 
+
+'''복종하지 않았다면''' :
+
+"To demand to know why you have come before me!"
+
+"어째서 내 앞에 왔는지 밝히기를 요구함!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To be the leader of our race. To have little time to waste chatting with the False Prophet!"
+
+"나의 종족의 지도자임. 거짓 예언자와 잡담으로 허비할 시간은 거의 없음!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Flee, False Prophet! To seize you for <span style="color:red">sacr</span>ifice the instant my army returns from the Underworld!"
+
+"달아나라, 거짓 예언자여! 나의 군대가 지하세계에서 돌아오는 즉시 그대를 붙잡아 <span style="color:blue">희생</span> 제물로 삼겠음!"
+
+
+'''seer,scho,sacr,talk,valk,naxa''' : 
+
+'''선견자,학자,희생,대화,발카데시,낙사틸러''' :
+
+The gargoyle shows you a crystal amulet dangling from a leather cord.
+
+가고일이 가죽끈에 매달린 수정 부적을 당신에게 보여 준다.
+
+"Hsss....To consent to wear this?"
+
+"쉬이이....이것을 걸기로 동의하는지 물음."
+
+'''no'''-"Begone, False Prophet! To seize you for <span style="color:red">sacr</span>ifice the instant my army returns from the Underworld!"
+
+'''아니오'''-"물러가라, 거짓 예언자여! 나의 군대가 지하세계에서 돌아오는 즉시 그대를 붙잡아 <span style="color:blue">희생</span> 제물로 삼겠음!"
+
+'''yes''' : 
+
+'''예''' :
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+Trusted Dupre whispers frantically to you, "You mustn't! It's some sort of magical trap!"
+
+믿음직한 듀프레가 당신에게 다급하게 속삭인다. "안 되네! 저건 무슨 마법 함정일세!"
+
+The gargoyle waits impatiently for an answer. "Yes or no, False Prophet?"
+
+가고일이 조바심을 내며 대답을 기다린다. "예인가, 아니오인가, 거짓 예언자여?"
+
+'''no'''-"To be necessary for surrender! To ask again for your acceptance of this."
+
+'''아니오'''-"항복에 반드시 필요한 것임! 이것을 받아들일지 다시 물음."
+
+'''yes'''-"To be suspicious of thy motives..."
+
+'''예'''-"그대의 속셈이 의심스러움..."
+
+Your answer: 
+
+당신의 대답:
+
+The gargoyle hands you the amulet, and you slip the leather loop over your head.
+
+가고일이 부적을 건네고, 당신은 가죽 고리를 머리 위로 넘겨 목에 건다.
+
+"To surprise me with the nobility of your deed. To no longer be a threat to my people."
+
+"그대 행동의 고결함에 놀람. 그대는 더 이상 나의 백성에게 위협이 아님."
+
+"To bid you to travel among my people, <span style="color:red">talk</span> to them, learn our ways."
+
+"나의 백성 사이를 다니며 그들과 <span style="color:blue">대화</span>하고 우리의 방식을 배우기를 청함."
+
+"To inform you when the time of your <span style="color:red">sacr</span>ifice has come."
+
+"그대가 <span style="color:blue">희생</span>될 때가 오면 알리겠음."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"To have known it all along!"
+
+"처음부터 알고 있었음!"
+
+"To be a fool for trusting the False Prophet for a moment!"
+
+"한순간이라도 거짓 예언자를 믿은 내가 어리석었음!"
+
+
+"To be here to surrender?"
+
+"항복하러 이곳에 온 것인지 물음."
+
+'''yes'''-"To be willing to die to save my people?"
+
+'''예'''-"나의 백성을 구하기 위해 기꺼이 죽을 것인지 물음."
+
+'''no'''-"To grow impatient with your babbling!"
+
+'''아니오'''-"그대의 횡설수설에 인내심이 바닥나고 있음!"
+
+"To grant me your life?"
+
+"그대의 목숨을 내게 내어 주겠다는 것인지 물음."
+
+'''yes'''-"Why?"
+
+'''예'''-"어째서?"
+
+"To ignore the rhetoric of the False Prophet!"
+
+"거짓 예언자의 미사여구는 무시하겠음!"
+
+"To warn you of imminent attack!"
+
+"공격이 임박했음을 경고함!"
+
+
+[[Category:Ultima6Translation]]

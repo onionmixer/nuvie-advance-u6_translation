@@ -1,0 +1,225 @@
+[[image:t_105.jpg]]
+
+
+=='''Dorin'''<br><br>'''도린'''==
+
+
+
+===Introduction===
+
+a plump older woman with an apron about her waist.
+
+허리에 앞치마를 두른 통통한 노부인이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Oh, good, you've come back. Perhaps for some <span style="color:red">pie</span>?" She smiles broadly.
+
+"아이고, 잘됐네요, 다시 왔군요. <span style="color:blue">파이</span> 생각이 나서 왔나요?" 그녀가 활짝 웃는다.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello," she says in a scratchy yet firm voice. "What can I do for ye?"
+
+"어서 와요," 그녀가 까슬까슬하면서도 단단한 목소리로 말한다. "뭘 도와줄까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Dori</span>n...and yours?"
+
+"<span style="color:blue">도린</span>이에요...댁은요?"
+
+"That's nice."
+
+"좋은 이름이네요."
+
+
+'''moth''' : 
+
+'''어머니''' :
+
+"She was a wonderful cook. Taught me all I know."
+
+"솜씨가 아주 좋은 요리사셨지요. 내가 아는 건 전부 그분께 배웠어요."
+
+
+'''dori''' : 
+
+'''도린''' :
+
+"It was my <span style="color:red">moth</span>er's name."
+
+"우리 <span style="color:blue">어머니</span> 이름이었어요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"At the moment, only <span style="color:red">Meri</span> and I are here, so I guess I must conduct the <span style="color:red">busi</span>ness."
+
+"지금은 여기 <span style="color:blue">메리</span>하고 나 둘뿐이라, <span style="color:blue">장사</span>는 내가 봐야겠네요."
+
+
+'''shee,busi''' : 
+
+'''양치기,장사''' :
+
+"We are shepherds. We <span style="color:red">sell</span> <span style="color:red">wool</span>."
+
+"우리는 양치기예요. <span style="color:blue">양모</span>를 <span style="color:blue">팔</span>지요."
+
+
+'''timo''' : 
+
+'''티모시''' :
+
+"He and I like to care for the less fortunate people in town. I like him alot."
+
+"그이와 나는 마을의 어려운 사람들을 돌보는 걸 좋아해요. 난 그이가 참 좋아요."
+
+
+'''shor,mort''' : 
+
+'''땅딸보,모튜드''' :
+
+"Old <span style="color:red">Shor</span>ty, eh? He's actually quite a nice little man."
+
+"<span style="color:blue">땅딸보</span> 영감 말이군요? 알고 보면 꽤 괜찮은 작은 양반이에요."
+
+
+'''mari''' : 
+
+'''마리사''' :
+
+"A bit caught up in herself, but likable."
+
+"자기한테 좀 빠져 있긴 해도, 정이 가는 사람이에요."
+
+
+'''arbe''' : 
+
+'''아르베스''' :
+
+"Poor little guy. He's afraid of the dark, or so I'm told."
+
+"가엾은 친구예요. 어둠을 무서워한대요, 내가 듣기로는요."
+
+
+'''gris''' : 
+
+'''그리슨''' :
+
+"He has the best flour in all the land."
+
+"온 나라에서 가장 좋은 밀가루를 가진 사람이에요."
+
+
+'''meri''' : 
+
+'''메리''' :
+
+"She's my little angel. If you see her around here, tell her I have errands to run."
+
+"우리 꼬마 천사지요. 이 근처에서 그 애를 보거든 내가 볼일이 있다고 전해 줘요."
+
+
+'''hend''' : 
+
+'''헨들''' :
+
+She winces at his name. "He is a hard worker, but sometimes his smell is quite strong."
+
+그의 이름이 나오자 그녀가 얼굴을 찡그린다. "부지런한 일꾼이긴 한데, 가끔 냄새가 꽤 심해요."
+
+
+'''uber''' : 
+
+'''우버몬''' :
+
+"I like to go on walks with Uby. He has such an interesting life."
+
+"난 우비와 산책하는 걸 좋아해요. 참 흥미로운 삶을 사는 사람이거든요."
+
+
+'''pie''' : 
+
+'''파이''' :
+
+"Oh, dear, I'm afraid you just missed the last piece."
+
+"아이고 저런, 마지막 조각이 방금 막 떨어졌지 뭐예요."
+
+"But I'm baking another, and I'll be sure to save you a slice!"
+
+"하지만 하나 더 굽고 있으니, 꼭 한 조각 남겨 둘게요!"
+
+
+"Yes, I'm baking the nicest shepherd's <span style="color:red">pie</span> right now."
+
+"그럼요, 지금 아주 맛있는 양치기 <span style="color:blue">파이</span>를 굽고 있어요."
+
+"It's not done yet, but you can have a slice as soon as it is!"
+
+"아직 다 되진 않았지만, 다 되는 대로 한 조각 줄게요!"
+
+
+'''buy,sell,wool''' : 
+
+'''구입,팔,양모''' :
+
+"Which of you?"
+
+"어느 분이 살 건가요?"
+
+"We charge 5 gold for a bale of <span style="color:red">wool</span>. Would you like some?"
+
+"<span style="color:blue">양모</span> 한 꾸러미에 금화 5냥을 받아요. 좀 줄까요?"
+
+'''yes, but full'''-"You look pretty full to me."
+
+'''예, 그러나 소지품 여유가 없다면'''-"내 보기엔 짐이 꽉 찬 것 같은데요."
+
+'''yes'''-"Very good." After accepting <Character Name>'s gold, <NPC Name> hands over the <span style="color:red">wool</span>.
+
+'''예'''-"좋아요." <Character Name>의 금화를 받고 나서 <NPC Name>가 <span style="color:blue">양모</span>를 건넨다.
+
+'''yes, no money'''-"I'm sorry, but you don't seem to have enough money."
+
+'''예, 돈이 없다면'''-"미안하지만 돈이 모자라는 것 같네요."
+
+'''no'''-"It was a pleasure doing <span style="color:red">busi</span>ness with you."
+
+'''아니오'''-"댁과 <span style="color:blue">장사</span>해서 즐거웠어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+She wipes her hand on her apron, and then waves it at you.
+
+그녀가 앞치마에 손을 닦고는 당신에게 그 손을 흔든다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry, don't know about any <Last Input>."
+
+"미안하지만 <입력> 같은 건 모르겠네요."
+
+
+[[Category:Ultima6Translation]]

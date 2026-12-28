@@ -1,0 +1,280 @@
+[[image:t_71.jpg]]
+
+
+=='''James'''<br><br>'''제임스'''==
+
+
+
+===Introduction===
+
+a young lad.
+
+앳된 청년이다.
+
+
+
+===대화===
+
+"A good <Time of Day> to you, <Gender>."
+
+"좋은 <시간>이구먼유, <성별>."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Is there more I can do for thee?"
+
+"더 해 드릴 일이 있남유?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"What can I do for thee?"
+
+"뭘 해 드릴까유?"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Be more specific, <Gender>."
+
+"좀 더 콕 집어서 말씀해 주셔유, <성별>."
+
+"Me master 'as quite a large inventory."
+
+"우리 스승님이 갖춰 두신 물건이 꽤 많어유."
+
+"Dost thou want <span style="color:red">arms</span> or <span style="color:red">armo</span>r?"
+
+"<span style="color:blue">무기</span>를 찾으셔유, <span style="color:blue">갑옷</span>을 찾으셔유?"
+
+
+'''arms''' : 
+
+'''무기''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to me shop when it's open!"
+
+"가게 열었을 때 와 주셔유!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이셔유?"
+
+"Which item?"
+
+"어느 물건이유?"
+
+"That <Item Name> costs # gold."
+
+"그 <Item Name> 값은 금화 #냥이구먼유."
+
+"Interested, <Character Name>?"
+
+"사실 거여유, <Character Name>?"
+
+'''yes, but full'''-"But 'twould make thee o'erburdened, <Character Name>!"
+
+'''예, 그러나 소지품 여유가 없다면'''-"근디 그러믄 짐이 너무 무거워질 거여유, <Character Name>!"
+
+'''yes'''-"Excellent!"
+
+'''예'''-"좋아유!"
+
+After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+<Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, no gold'''-"But thou hast not enough gold, <Character Name>!"
+
+'''예, 금화가 없다면'''-"근디 금화가 모자라유, <Character Name>!"
+
+'''no'''-"What else can I do for thee?"
+
+'''아니오'''-"달리 뭘 해 드릴까유?"
+
+
+'''armo''' : 
+
+'''갑옷''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to me shop when it's open!"
+
+"가게 열었을 때 와 주셔유!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이셔유?"
+
+"Which item?"
+
+"어느 물건이유?"
+
+"That <Item Name> costs # gold."
+
+"그 <Item Name> 값은 금화 #냥이구먼유."
+
+"Interested, <Character Name>?"
+
+"사실 거여유, <Character Name>?"
+
+'''yes, but full'''-"But 'twould make thee o'erburdened, <Character Name>!"
+
+'''예, 그러나 소지품 여유가 없다면'''-"근디 그러믄 짐이 너무 무거워질 거여유, <Character Name>!"
+
+'''yes'''-"Excellent!"
+
+'''예'''-"좋아유!"
+
+After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+<Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, no gold'''-"But thou hast not enough gold, <Character Name>!"
+
+'''예, 금화가 없다면'''-"근디 금화가 모자라유, <Character Name>!"
+
+'''no'''-"What else can I do for thee?"
+
+'''아니오'''-"달리 뭘 해 드릴까유?"
+
+
+'''sell''' : 
+
+'''판매''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to me shop when it's open!"
+
+"가게 열었을 때 와 주셔유!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''No items for sale''' : 
+
+'''팔 물건이 없다면''' :
+
+"Sorry, none of you has anything I need."
+
+"죄송허지만 지한테 필요한 물건을 가진 분이 없네유."
+
+'''Items for sale''' : 
+
+'''팔 물건이 있다면''' :
+
+"Aye, <Character Name> has something of interest..."
+
+"그류, <Character Name>한테 눈이 가는 물건이 있네유..."
+
+'''Multiple characters''' : 
+
+'''인물이 여럿이라면''' :
+
+"Which of you?"
+
+"어느 분이셔유?"
+
+"Which item?"
+
+"어느 물건이유?"
+
+"Will you take # gold for that <Item Name>, <Character Name>?"
+
+"그 <Item Name>, 금화 #냥에 파실래유, <Character Name>?"
+
+'''no, if Avatar selling'''-"Perhaps some other time, then."
+
+'''아니오, 아바타가 파는 것이라면'''-"그럼 다음 기회에 하쥬."
+
+'''no. if party member selling'''-"Perhaps something else then?"
+
+'''아니오. 일행이 파는 것이라면'''-"그럼 다른 물건은 어떠셔유?"
+
+'''yes'''-"Done!" <NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>.
+
+'''예'''-"됐어유!" <NPC Name>가 <Character Name>에게 금화 #냥을 건네고 <Item Name>를 받는다.
+
+"What else can I do for thee?"
+
+"달리 뭘 해 드릴까유?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm just the <span style="color:red">appr</span>entice, but if you want to <span style="color:red">buy</span> or <span style="color:red">sell</span> somethin' I can help ya."
+
+"지는 그냥 <span style="color:blue">견습생</span>이지만유, 뭘 <span style="color:blue">구입</span>하시든 <span style="color:blue">판매</span>하시든 지가 도와 드릴 수 있어유."
+
+
+'''appr''' : 
+
+'''견습생''' :
+
+"Me master went off to fight the gargoyles."
+
+"우리 스승님은 가고일이랑 싸우러 떠나셨어유."
+
+"'E ain't been 'eard from since."
+
+"그 뒤로는 통 소식이 없구먼유."
+
+"I'm just mindin' the place 'til 'e gets back."
+
+"지는 스승님 돌아오실 때까지 가게만 보고 있는 거여유."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Me name's James, <Gender>."
+
+"지 이름은 제임스여유, <성별>."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good <Time of Day> to ya, and I 'ope ye come back soon!"
+
+"좋은 <시간> 보내셔유. 얼른 또 오셨으믄 좋겄네유!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon, <Gender>?"
+
+"뭐라고 하셨어유, <성별>?"
+
+
+[[Category:Ultima6Translation]]

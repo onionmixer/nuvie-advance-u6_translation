@@ -1,0 +1,383 @@
+[[image:t_169.jpg]]
+
+
+=='''Valkadesh'''<br><br>'''발카데시'''==
+
+
+
+===Introduction===
+
+a tall, thin, winged gargoyle.
+
+키가 크고 마른, 날개 달린 가고일이다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Greetings, <span style="color:red">frie</span>nd '<Avatar Name>."
+
+"인사함, <span style="color:blue">친구</span> <이름>."
+
+"To see you have done the <span style="color:red">hono</span>rable thing."
+
+"그대가 <span style="color:blue">명예</span>로운 일을 했음을 봄."
+
+"To have earned much respect from my people by doing this!"
+
+"그 일로 나의 종족에게서 큰 존경을 얻었음!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To hope your travels have brought you wisdom?"
+
+"그대의 여정이 그대에게 지혜를 가져다주었기를 바라며 물음."
+
+'''yes'''-"To wish to hear about it!"
+
+'''예'''-"그 이야기를 듣고 싶음!"
+
+'''no'''-"To regret that, and to wish to aid you."
+
+'''아니오'''-"그것을 안타깝게 여기며, 그대를 돕고 싶음."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"To offer greetings, False <span style="color:red">Prop</span>het."
+
+"인사를 건넴, 거짓 <span style="color:blue">예언</span>자여."
+
+"To have waited long for you to return to this side of the world."
+
+"그대가 세계의 이쪽으로 돌아오기를 오래 기다렸음."
+
+"To believe that the Book of <span style="color:red">Prop</span>hecies is wrong."
+
+"<span style="color:blue">예언</span>의 책이 틀렸다고 믿음."
+
+"To believe that I can reason with you, persuade you to spare my people."
+
+"그대와 이치를 따져 이야기할 수 있고, 나의 종족을 살려 주도록 설득할 수 있다고 믿음."
+
+"To wish to address you <span style="color:red">hono</span>rably: To ask your name?"
+
+"그대를 <span style="color:blue">명예</span>롭게 부르고 싶음. 그대의 이름을 물음."
+
+
+"Noble '<Given Name>, to see that you are a being of <span style="color:red">hono</span>r and respect."
+
+"고귀한 <이름>, 그대가 <span style="color:blue">명예</span>와 존중을 아는 존재임을 봄."
+
+"To not betray that <span style="color:red">hono</span>r - to return the <span style="color:red">Code</span>x!"
+
+"그 <span style="color:blue">명예</span>를 저버리지 말기를. <span style="color:blue">경전</span>을 돌려주기를!"
+
+"To save my people from the <span style="color:red">prop</span>hecy!"
+
+"나의 종족을 <span style="color:blue">예언</span>에서 구하기를!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be called Valkadesh Wis-lem, Valkadesh the Scholar."
+
+"발카데시 위스렘(Wis-lem), 곧 학자 발카데시라 불림."
+
+"To have been given a <span style="color:red">part</span>ial name. To have yet to achieve <span style="color:red">full</span> <span style="color:red">hono</span>r."
+
+"<span style="color:blue">부분</span> 이름을 받았음. 아직 <span style="color:blue">온전한</span> <span style="color:blue">명예</span>에는 이르지 못함."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To be a Scholar. To be seeking a way to avert the <span style="color:red">prop</span>hecy."
+
+"학자임. <span style="color:blue">예언</span>을 피할 길을 찾고 있음."
+
+
+'''part,full,hono''' : 
+
+'''부분,온전한,명예''' :
+
+"To be greatly <span style="color:red">hono</span>red by even a <span style="color:red">part</span>ial name."
+
+"<span style="color:blue">부분</span> 이름만으로도 큰 <span style="color:blue">명예</span>로 여김."
+
+"To be customary among my people to give names only to those most worthy."
+
+"가장 자격 있는 이에게만 이름을 주는 것이 나의 종족의 관습임."
+
+
+'''prop''' : 
+
+'''예언''' :
+
+"To be written in the Book of <span style="color:red">Prop</span>hecies that you would destroy our world."
+
+"그대가 우리의 세계를 파괴하리라고 <span style="color:blue">예언</span>의 책에 적혀 있음."
+
+"To also be written that only the <span style="color:red">sacr</span>ifice of the False <span style="color:red">Prop</span>het would save us."
+
+"거짓 <span style="color:blue">예언</span>자의 <span style="color:blue">희생</span>만이 우리를 구하리라고도 적혀 있음."
+
+
+'''code''' : 
+
+'''경전''' :
+
+"To believe that it is not too late."
+
+"아직 늦지 않았다고 믿음."
+
+"To beg you to return the <span style="color:red">Code</span>x."
+
+"<span style="color:blue">경전</span>을 돌려주기를 간청함."
+
+"Avert the <span style="color:red">prop</span>hecy! Save your life, and my people's lives as well!"
+
+"<span style="color:blue">예언</span>을 피하기를! 그대의 목숨도, 나의 종족의 목숨도 구하기를!"
+
+
+'''sacr''' : 
+
+'''희생''' :
+
+"To be the only alternative to returning the <span style="color:red">Code</span>x."
+
+"<span style="color:blue">경전</span>을 돌려주는 것 말고는 그 길뿐임."
+
+"Without the <span style="color:red">Code</span>x, to have no <span style="color:red">choi</span>ce but to <span style="color:red">sacr</span>ifice your life!"
+
+"<span style="color:blue">경전</span>이 없다면 그대의 목숨을 <span style="color:blue">희생</span>하는 것 말고 다른 <span style="color:blue">선택</span>이 없음!"
+
+
+'''choi''' : 
+
+'''선택''' :
+
+"Wait! To know that <span style="color:red">sacr</span>ifice has three meanings: of self, of others and of valuables."
+
+"기다리기를! <span style="color:blue">희생</span>에는 세 가지 뜻이 있음을 앎. 자신의 희생, 타인의 희생, 귀한 것의 희생임."
+
+"Perhaps to <span style="color:red">find</span> a better <span style="color:red">answ</span>er in one of those other meanings."
+
+"어쩌면 그 다른 뜻 가운데 하나에서 더 나은 <span style="color:blue">답</span>을 <span style="color:blue">찾</span>을 수 있을지도 모름."
+
+
+'''find,answ''' : 
+
+'''찾,답''' :
+
+"To be unable to help more."
+
+"더는 도울 수 없음."
+
+"To suggest you seek out <span style="color:red">Naxa</span>tilor himself for further enlightenment."
+
+"더 깊은 깨우침을 얻으려면 <span style="color:blue">낙사틸러</span>를 직접 찾아가기를 권함."
+
+
+'''naxa,seer''' : 
+
+'''낙사틸러,선견자''' :
+
+"To learn much from <span style="color:red">Naxa</span>tilor, the wisest gargoyle."
+
+"가장 지혜로운 가고일인 <span style="color:blue">낙사틸러</span>에게서 많은 것을 배움."
+
+"To <span style="color:red">find</span> his chambers just to the northeast of the Hall of Knowledge."
+
+"그의 거처는 지식의 전당 바로 북동쪽에서 <span style="color:blue">찾</span>을 수 있음."
+
+"To suggest you go there and ask him of <span style="color:red">sacr</span>ifice."
+
+"그곳에 가서 그에게 <span style="color:blue">희생</span>에 대해 묻기를 권함."
+
+
+'''drax,lead,inqu''' : 
+
+'''드락시누좀,지도자,심문관''' :
+
+"To go to <span style="color:red">Drax</span>inusom, the <span style="color:red">Inqu</span>isitor and <span style="color:red">lead</span>er of my race."
+
+"<span style="color:blue">심문관</span>이자 나의 종족의 <span style="color:blue">지도자</span>인 <span style="color:blue">드락시누좀</span>에게 가기를."
+
+"To <span style="color:red">find</span> his chambers just to the northwest of the Hall of Knowledge."
+
+"그의 거처는 지식의 전당 바로 북서쪽에서 <span style="color:blue">찾</span>을 수 있음."
+
+"To <span style="color:red">surr</span>ender to him, that you may travel <span style="color:red">free</span>ly in our land."
+
+"그에게 <span style="color:blue">항복</span>하기를. 그러면 우리의 땅을 <span style="color:blue">자유</span>로이 다닐 수 있음."
+
+
+'''free''' : 
+
+'''자유''' :
+
+"To know that the moons are not properly aligned yet for the ritual."
+
+"의식을 치르기에는 아직 달들이 제대로 늘어서지 않았음을 앎."
+
+"To assure you that you will not be <span style="color:red">sacr</span>ificed for many weeks."
+
+"그대가 여러 주 동안은 <span style="color:blue">희생</span>되지 않을 것임을 장담함."
+
+"To assure you further that <span style="color:red">surr</span>ender is the only way you can travel among my people."
+
+"또한 <span style="color:blue">항복</span>만이 그대가 나의 종족 사이를 다닐 수 있는 유일한 길임을 장담함."
+
+
+'''surr''' : 
+
+'''항복''' :
+
+'''If surrendered''' : 
+
+'''항복했다면''' :
+
+"To have done the <span style="color:red">hono</span>rable thing and now be respected and unfeared by my people."
+
+"그대는 <span style="color:blue">명예</span>로운 일을 했고, 이제 나의 종족은 그대를 존중하며 두려워하지 않음."
+
+'''If not surrendered''' :  
+
+'''항복하지 않았다면''' :
+
+"To travel to the <span style="color:red">Inqu</span>isitor."
+
+"<span style="color:blue">심문관</span>에게 가기를."
+
+"To tell the <span style="color:red">Inqu</span>isitor that you <span style="color:red">surr</span>ender."
+
+"<span style="color:blue">심문관</span>에게 그대가 <span style="color:blue">항복</span>한다고 말하기를."
+
+"Then to be no longer a threat, and no longer be feared."
+
+"그러면 그대는 더는 위협이 아니며, 더는 두려움의 대상도 아님."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If surrendered''' : 
+
+'''항복했다면''' :
+
+"May your precision and persistence lead to success!"
+
+"그대의 정밀함과 끈기가 성공으로 이어지기를!"
+
+'''If not surrendered''' : 
+
+'''항복하지 않았다면''' :
+
+As you turn to leave, the gargoyle stops you.
+
+당신이 떠나려고 돌아서자 가고일이 당신을 불러 세운다.
+
+"Wait," he calls. "To be feared and hated by all gargoyles."
+
+"기다리기를." 그가 부른다. "그대는 모든 가고일이 두려워하고 미워하는 이임."
+
+"To be unsafe for you right now, False <span style="color:red">Prop</span>het."
+
+"지금은 그대에게 안전하지 않음, 거짓 <span style="color:blue">예언</span>자여."
+
+"To <span style="color:red">surr</span>ender is only <span style="color:red">answ</span>er."
+
+"<span style="color:blue">항복</span>만이 유일한 <span style="color:blue">답</span>임."
+
+"To <span style="color:red">surr</span>ender to <span style="color:red">Inqu</span>isitor."
+
+"<span style="color:blue">심문관</span>에게 <span style="color:blue">항복</span>하기를."
+
+"Then to be no longer a threat, and then not to be feared by my people!"
+
+"그러면 그대는 더는 위협이 아니며, 나의 종족도 그대를 두려워하지 않음!"
+
+"To <span style="color:red">surr</span>ender to the <span style="color:red">Inqu</span>isitor, and then to be <span style="color:red">free</span> to look for the solution."
+
+"<span style="color:blue">심문관</span>에게 <span style="color:blue">항복</span>하기를. 그러면 <span style="color:blue">자유</span>로이 해결책을 찾아다닐 수 있음."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"To be confused by your accent."
+
+"그대의 억양이 알아듣기 어려움."
+
+"To ask what <Last Input> means?"
+
+"<입력>이 무슨 뜻인지 물음."
+
+
+'''If not learned Gargish''' : 
+
+'''가고일어를 배우지 않았다면''' :
+
+"I human <span style="color:red">frie</span>nd. Walk talk you."
+
+"나 인간 <span style="color:blue">친구</span>. 그대와 걷고 말함."
+
+
+'''frie''' : 
+
+'''친구''' :
+
+"<span style="color:red">Capt</span>ain <span style="color:red">John</span> gargoyle <span style="color:red">frie</span>nd. <span style="color:red">Capt</span>ain <span style="color:red">John</span> speak."
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span> 가고일 <span style="color:blue">친구</span>. <span style="color:blue">존</span> <span style="color:blue">선장</span> 말함."
+
+
+'''capt,john''' : 
+
+'''선장,존''' :
+
+"Must <span style="color:red">Capt</span>ain <span style="color:red">John</span> go. Only he speak. Must go!"
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span>한테 가야 함. 오직 그 말함. 가야 함!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"In a thick accent, the gargoyle croaks, "I bad with human language."
+
+"억센 억양으로 가고일이 쉰 목소리를 낸다. "나 인간 말 서투름."
+
+"With <span style="color:red">Capt</span>ain <span style="color:red">John</span> must to speak."
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span> 함께 말해야 함."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Want much to talk."
+
+"말 많이 하고 싶음."
+
+"<span style="color:red">Capt</span>ain <span style="color:red">John</span> speak; <span style="color:red">Capt</span>ain <span style="color:red">John</span> go!"
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span> 말함. <span style="color:blue">존</span> <span style="color:blue">선장</span>한테 가기!"
+
+
+[[Category:Ultima6Translation]]

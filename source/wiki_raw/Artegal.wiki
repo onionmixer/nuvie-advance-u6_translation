@@ -1,0 +1,31 @@
+[[image:t_123.jpg]]
+
+
+==Artegal==
+
+
+
+===Introduction===
+
+a heavily scarred man with a look of agony on his face.
+
+
+
+===대화===
+
+"The pain, the pain... Will it never stop?"
+
+'''bye''' : 
+
+"Too many... There were too many of them..."
+
+'''-or-''' : 
+
+"My head is pounding like a drum..."
+
+'''-or-''' : 
+
+"Oh, the pain!"
+
+
+[[Category:Ultima6Translation]]

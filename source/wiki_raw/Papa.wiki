@@ -1,0 +1,122 @@
+[[image:t_143.jpg]]
+
+
+==Papa==
+
+
+
+===Introduction===
+
+a huge male cyclops.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+"Hoh, hoh. You back!"
+
+'''If brought fish''' : 
+
+"You bring good fish."
+
+"Bring more?"
+
+'''no'''-"No fish?" The cyclops seems sad.
+
+'''yes'''-"Hoh! You bring fish?"
+
+'''yes, but no fish'''-"Get fish!"
+
+'''Initial visit''' : 
+
+"Who you?"
+
+
+'''name''' : 
+
+"Me cyclops."
+
+"Tiny one say me 'Papa.'"
+
+
+'''tiny,one''' : 
+
+"Find him on shore."
+
+"One-eye little one die long ago."
+
+"Female want little one, so keep tiny one."
+
+"Not strong like one-eye little one."
+
+
+'''job''' : 
+
+"Live here! Eat, hunt!"
+
+
+'''cell''' : 
+
+"Cellar no go. Locked."
+
+
+'''lock,key''' : 
+
+'''If cyclops has key''' : 
+
+"Got key. Want key?"
+
+'''yes'''-"Want fish!"
+
+"Use pole, get fish."
+
+"Want key, bring fish!"
+
+'''no'''-"Why ask no want?"
+
+
+'''Subsequent times, no fish''' : 
+
+"Where fish? No smell fish."
+
+'''Subsequent times, have fish''' :
+
+"Good fish! Good friend!"
+
+'''Subsequent times, no key, have fish''' : 
+
+"Good fish! Here, key."
+
+The cyclops hands you a large, rusted key.
+
+
+'''If cyclops doesn't have key''' : 
+
+"No got key."
+
+
+'''big,bloc,blac,cube''' : 
+
+"Mine. In cellar. No get!"
+
+
+'''fish''' : 
+
+"Fish good."
+
+"Like eat much fish!"
+
+
+'''bye''' : 
+
+"Come back, bring more fish!"
+
+
+'''other''' : 
+
+"What mean <Last Input>?"
+
+
+[[Category:Ultima6Translation]]

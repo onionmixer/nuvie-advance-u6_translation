@@ -1,0 +1,338 @@
+[[image:t_049.jpg]]
+
+
+=='''Culham'''<br><br>'''컬럼'''==
+
+
+
+===Introduction===
+
+a small man in a handsome vest made of seashells.
+
+조개껍데기로 만든 멋진 조끼를 입은 자그마한 남자다.
+
+
+
+===대화===
+
+'''Brawling''' : 
+
+'''난투 중이라면''' :
+
+"It's fighting time. Talking's for later."
+
+"지금은 싸울 때랍니다. 얘기는 나중에 하지요."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Why, hullo there, <Gender>. And who might ye be?"
+
+"아니, 어서 오세요, <성별>. 그런데 뉘신지요?"
+
+'''Gave name''' : 
+
+'''이름을 댔다면''' :
+
+"Well met, <Gender> <Last Input>. Let me <span style="color:red">tell</span> ye a <span style="color:red">tale</span>."
+
+"반갑습니다, <입력> <성별>. <span style="color:blue">이야기</span> 하나 <span style="color:blue">들려</span> 드리지요."
+
+'''Didn't give name''' : 
+
+'''이름을 대지 않았다면''' :
+
+"Oho, that be a name in need of a <span style="color:red">stor</span>y."
+
+"오호, 그건 <span style="color:blue">이야기</span>가 하나 필요한 이름이군요."
+
+'''Subsequent visits, gave name''' : 
+
+'''이후 방문시, 이름을 댔다면''' :
+
+"Why, hullo there, <Avatar Name>. Have I told ye the one about the <span style="color:red">gyps</span>ies?"
+
+"아니, 어서 오세요, <이름>. 제가 <span style="color:blue">집시</span>들 얘기를 해 드린 적이 있던가요?"
+
+'''yes'''-"Oh. Perhaps a <span style="color:red">song</span>, then."
+
+'''예'''-"아. 그럼 <span style="color:blue">노래</span>나 한 곡 할까요."
+
+'''no'''-"Now there's a <span style="color:red">tale</span>."
+
+'''아니오'''-"그거야말로 들을 만한 <span style="color:blue">이야기</span>지요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Culham's me name, <Gender>."
+
+"컬럼이 제 이름이랍니다, <성별>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"When <span style="color:red">spir</span>its be low, I <span style="color:red">play</span> <span style="color:red">tune</span>s to bring <span style="color:red">chee</span>r."
+
+"다들 <span style="color:blue">넋</span>을 놓고 처져 있을 때면, 제가 <span style="color:blue">곡</span>을 <span style="color:blue">연주</span>해 <span style="color:blue">흥</span>을 돋우지요."
+
+
+'''spir''' : 
+
+'''넋''' :
+
+"Once I <span style="color:red">hear</span>d a <span style="color:red">haun</span>ting melody..."
+
+"한번은 <span style="color:blue">귀신</span>에 홀린 듯 잊히지 않는 가락을 <span style="color:blue">들</span>은 적이 있지요..."
+
+"...in <span style="color:red">Old</span> <span style="color:red">Magi</span>ncia." He laughs.
+
+"...<span style="color:blue">옛</span> <span style="color:blue">마진시아</span>에서 말입니다." 그가 웃는다.
+
+
+'''old,magi,haun''' : 
+
+'''옛,마진시아,귀신''' :
+
+"Well, it used to be a ghost town."
+
+"뭐, 거긴 한때 유령 마을이었으니까요."
+
+He laughs and <span style="color:red">play</span>s a little <span style="color:red">tune</span> on his lute.
+
+그는 웃으며 류트로 짧은 <span style="color:blue">곡</span>을 <span style="color:blue">연주</span>한다.
+
+
+'''chee,mant''' : 
+
+'''흥,만트라''' :
+
+"The <span style="color:red">Mant</span>ra of Valour bringeth great <span style="color:red">chee</span>r."
+
+"용맹의 <span style="color:blue">만트라</span>는 큰 <span style="color:blue">흥</span>을 불러온답니다."
+
+"I'm not a great <span style="color:red">sing</span>er, but I love to <span style="color:red">play</span> a <span style="color:red">song</span> of valour."
+
+"제가 대단한 <span style="color:blue">노래</span>꾼은 못 되지만, 용맹의 <span style="color:blue">노래</span>를 <span style="color:blue">연주</span>하는 건 아주 좋아하지요."
+
+"It makes me <span style="color:red">sing</span>."
+
+"그러면 저도 절로 <span style="color:blue">노래</span>가 나온답니다."
+
+
+'''sing,song''' : 
+
+'''노래''' :
+
+"I'll <span style="color:red">sing</span>, though I'd rather <span style="color:red">play</span>."
+
+"<span style="color:blue">노래</span>야 하겠습니다만, 저는 <span style="color:blue">연주</span>하는 쪽이 더 좋답니다."
+
+
+'''gyps,hear,tell,tale,stor''' : 
+
+'''집시,들,들려,이야기''' :
+
+"Would ye really like to <span style="color:red">hear</span> a <span style="color:red">stor</span>y?"
+
+"정말로 <span style="color:blue">이야기</span>를 <span style="color:blue">들</span>어 보시겠습니까?"
+
+'''no'''-"Well, not everyone likes <span style="color:red">gyps</span>y <span style="color:red">tale</span>s, I suppose."
+
+'''아니오'''-"뭐, 누구나 <span style="color:blue">집시</span> <span style="color:blue">이야기</span>를 좋아하는 건 아니겠지요."
+
+'''yes'''-"I call this <span style="color:red">stor</span>y..."
+
+'''예'''-"이 <span style="color:blue">이야기</span>의 제목은..."
+
+"Arturosis"
+
+"아르투로시스"
+
+"Two <span style="color:red">gyps</span>ies come to Trinsic, hungry as usual."
+
+"<span style="color:blue">집시</span> 둘이 트린식에 옵니다. 늘 그렇듯 배를 곯으면서요."
+
+"One goes out and gathers a poisonous weed from the swamps."
+
+"하나는 밖으로 나가 늪에서 독초를 뜯어 옵니다."
+
+"The other sneaks into town and puts the plant into the trough of a horse."
+
+"다른 하나는 마을에 숨어들어 그 풀을 어느 말의 여물통에 넣지요."
+
+"Well, poor horse doesn't know better."
+
+"뭐, 가엾은 말이 뭘 알겠습니까."
+
+"He eats the stuff, swells up and takes ill."
+
+"그걸 먹고는 몸이 퉁퉁 부어 병이 나 버립니다."
+
+"The owner, Immanuelle, doesn't know what to do."
+
+"주인인 임마누엘은 어찌할 바를 모르지요."
+
+"Along come the <span style="color:red">gyps</span>ies. 'Aiee!' they cry."
+
+"그때 <span style="color:blue">집시</span>들이 나타납니다. '아이고!' 하고 외치지요."
+
+"'Yonder nag hath contracted 'Arturosis.'"
+
+"'저 말이 '아르투로시스'에 걸렸구려."
+
+"Unless it be immediately removed, the rest shall catch the same fatal disease.'"
+
+"당장 치우지 않으면 나머지 말들도 똑같이 죽을병에 걸리고 말 거요.'"
+
+"Immanuelle decides to sacrifice the diseased one and the <span style="color:red">gyps</span>ies agree heartily."
+
+"임마누엘은 병든 말을 희생시키기로 마음먹고, <span style="color:blue">집시</span>들도 기꺼이 맞장구를 칩니다."
+
+"'For but a few coins,' say the <span style="color:red">gyps</span>ies,' we will lead it away and bury it far from here.'"
+
+"'동전 몇 닢만 주시면,' <span style="color:blue">집시</span>들이 말합니다. '우리가 끌고 가서 여기서 먼 곳에 묻어 드리리다.'"
+
+"Immanuelle is too happy to hand them the doomed animal's bridle, plus ten coins."
+
+"임마누엘은 그저 기뻐하며 죽을 운명인 말의 고삐에 동전 열 닢까지 얹어 건넵니다."
+
+"So the <span style="color:red">gyps</span>ies make a great kettle of horse stew and bury the rest."
+
+"그리하여 <span style="color:blue">집시</span>들은 말고기 스튜를 큰 솥 가득 끓이고 나머지는 땅에 묻습니다."
+
+"A great feast is held 'mongst <span style="color:red">gyps</span>ykind."
+
+"<span style="color:blue">집시</span>들 사이에 성대한 잔치가 벌어지지요."
+
+"Meanwhile, Immanuelle thanks virtue that the equine epidemic was caught early on!"
+
+"한편 임마누엘은 말 돌림병을 일찍 잡아냈다며 미덕에 감사를 올린답니다!"
+
+"'Tis a true <span style="color:red">stor</span>y, my friend."
+
+"이건 진짜 있었던 <span style="color:blue">이야기</span>랍니다, 친구."
+
+
+'''play,tune''' : 
+
+'''연주,곡''' :
+
+The pub is filled with the sound of <span style="color:red">sing</span>ing.
+
+술집이 <span style="color:blue">노래</span> 소리로 가득 찬다.
+
+Culham <span style="color:red">sing</span>s for you.
+
+컬럼이 당신을 위해 <span style="color:blue">노래</span>한다.
+
+
+"It seemed like such an easy climb 
+
+"오르기 참 쉬워 보이던 길
+
+I crawled upon the Serpent's Spine 
+
+뱀의 등뼈를 기어올랐네
+
+I hadn't even time to blanch 
+
+얼굴 하얗게 질릴 새도 없이
+
+When down there came an avalanche!"
+
+저 위에서 눈사태가 쏟아졌네!"
+
+
+"And then my <span style="color:red">mant</span>ra came to mind 
+
+"그때 내 <span style="color:blue">만트라</span>가 떠올랐지
+
+'Tho boulders bounced and passed with speed. 
+
+바위들 튀어 올라 쏜살같이 스쳐 가도.
+
+My frozen fingers gripped to rock 
+
+얼어붙은 손가락은 바위를 움켜쥐었네
+
+As sliding snow swept loose my feet."
+
+쓸려 가는 눈에 두 발이 떠밀릴 때."
+
+
+"<span style="color:red">Sing</span> 'ra,' my friends, <span style="color:red">sing</span> 'ra.' 
+
+"<span style="color:blue">노래</span>하라 'ra', 벗들이여, <span style="color:blue">노래</span>하라 'ra'.
+
+'Tis a <span style="color:red">song</span> to make thee strong 
+
+그대를 굳세게 해 줄 <span style="color:blue">노래</span>라네
+
+When the mountains be high 
+
+산은 드높고
+
+And the ground be far..."
+
+땅은 까마득히 멀 때..."
+
+
+"...<span style="color:red">Sing</span> 'ra,' my friends, <span style="color:red">sing</span> 'ra'!"
+
+"...<span style="color:blue">노래</span>하라 'ra', 벗들이여, <span style="color:blue">노래</span>하라 'ra'!"
+
+
+'''rune,mous,rat,naug,noma''' : 
+
+'''룬,생쥐,쥐,말썽꾼,노만''' :
+
+"Ah, yes. That's quite a <span style="color:red">stor</span>y, too."
+
+"아, 그렇지요. 그것도 꽤 대단한 <span style="color:blue">이야기</span>랍니다."
+
+"<span style="color:red">Naug</span>hty <span style="color:red">Noma</span>an dropped the <span style="color:red">Rune</span> of Valor, and the <span style="color:red">rat</span> carried it off."
+
+"<span style="color:blue">말썽꾼</span> <span style="color:blue">노만</span>이 용맹의 <span style="color:blue">룬</span>을 떨어뜨렸는데, 그걸 <span style="color:blue">쥐</span>가 물고 가 버렸지요."
+
+He laughs loudly.
+
+그가 큰 소리로 웃는다.
+
+'''If bar full''' : 
+
+'''술집이 가득 찼다면''' :
+
+Too loudly. Stelnar and Jerris begin to argue over whether it was a <span style="color:red">rat</span> or a <span style="color:red">mous</span>e.
+
+너무 큰 소리로. 스텔나르와 제리스가 그게 <span style="color:blue">쥐</span>였는지 <span style="color:blue">생쥐</span>였는지를 두고 말다툼을 시작한다.
+
+Once again a brawl breaks out!
+
+또다시 난투가 벌어진다!
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May we meet again soon, friend."
+
+"곧 다시 만나기를 바랍니다, 친구."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry, I cannot help ye with that."
+
+"미안하지만 그건 도와 드릴 수 없군요."
+
+
+[[Category:Ultima6Translation]]

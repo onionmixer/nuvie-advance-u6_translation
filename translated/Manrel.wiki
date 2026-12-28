@@ -1,0 +1,205 @@
+[[image:t_040.jpg]]
+
+
+=='''Manrel'''<br><br>'''맨렐'''==
+
+
+
+===Introduction===
+
+a pipe-smoking gentleman with the symbol of the Codex tattooed on his forehead.
+
+이마에 경전의 문양을 문신으로 새긴, 파이프를 문 신사다.
+
+
+
+===대화===
+
+"Greetings to you, <Gender>."
+
+"반갑소, <성별>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Manrel."
+
+"내 이름은 맨렐이라오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm a <span style="color:red">wood</span>worker. I also <span style="color:red">dabb</span>le in <span style="color:red">alch</span>emy from time to time."
+
+"나는 <span style="color:blue">목수</span>라오. 이따금 <span style="color:blue">취미</span> 삼아 <span style="color:blue">연금술</span>도 좀 만지고."
+
+
+'''wood''' : 
+
+'''목수''' :
+
+"I make furniture, cabinets, walking sticks, and the like."
+
+"가구며 장식장, 지팡이 같은 것들을 만든다오."
+
+"Perhaps I can make something for you someday."
+
+"언젠가 당신에게도 뭔가 만들어 줄 날이 있을지 모르겠구려."
+
+
+'''alch,dabb''' : 
+
+'''연금술,취미''' :
+
+"I'm trying to learn how to make healing potions, but I don't have the formula right yet."
+
+"치료 물약 만드는 법을 익히려는 중인데, 아직 제조법을 제대로 맞추지 못했다오."
+
+"I did stumble across a wicked recipe for <span style="color:red">red</span> <span style="color:red">mead</span>, though."
+
+"그러다 우연히 기막힌 <span style="color:blue">붉은</span> <span style="color:blue">벌꿀술</span> 만드는 법을 찾아내기는 했지만."
+
+
+'''red,mead''' : 
+
+'''붉은,벌꿀술''' :
+
+"Alas, there's little call for my brew in this town, with the <span style="color:red">Blue</span> <span style="color:red">Bott</span>le serving <span style="color:red">Fras</span>ier's <span style="color:red">Foll</span>y."
+
+"아쉽게도 이 마을에서는 내 술을 찾는 이가 별로 없다오. <span style="color:blue">푸른</span> <span style="color:blue">병</span>에서 '<span style="color:blue">프레이저</span>의 <span style="color:blue">객기</span>'를 내놓으니 말이오."
+
+
+'''blue,bott''' : 
+
+'''푸른,병''' :
+
+"A fine establishment."
+
+"훌륭한 가게지."
+
+
+'''fras,foll''' : 
+
+'''프레이저,객기''' :
+
+"One of the finest <span style="color:red">liba</span>tions you'll find anywhere."
+
+"어디를 가도 손꼽힐 만큼 훌륭한 <span style="color:blue">약주</span>라오."
+
+
+'''liba''' : 
+
+'''약주''' :
+
+"<span style="color:red">Liba</span>tion or liability - take your pick."
+
+"<span style="color:blue">약주</span>가 되느냐 독주가 되느냐 - 골라잡으시오."
+
+
+'''tatt,code,symb''' : 
+
+'''문신,경전,문양''' :
+
+"I went drinking with some friends the night we heard of the discovery of the <span style="color:red">Code</span>x."
+
+"<span style="color:blue">경전</span>을 발견했다는 소식을 들은 날 밤에 친구 몇과 술을 마시러 갔다오."
+
+"When I woke up the next morning, I had this <span style="color:red">tatt</span>oo..."
+
+"이튿날 아침에 깨어 보니 이 <span style="color:blue">문신</span>이 있더구려..."
+
+
+'''beyv,lock,key,door,cryp''' : 
+
+'''베이빈,자물쇠,열쇠,문,묘실''' :
+
+'''Have key''' : 
+
+'''열쇠가 있다면''' :
+
+"I hope you got a chance to deliver the <span style="color:red">flow</span>ers."
+
+"<span style="color:blue">꽃</span>은 잘 놓아 주고 왔기를 바라오."
+
+'''Don't have key''' : 
+
+'''열쇠가 없다면''' :
+
+"Oh, have you been to visit my cousin's grave?"
+
+"오, 내 사촌의 무덤에 다녀온 거요?"
+
+'''no'''-"My mistake."
+
+'''아니오'''-"내가 착각했구려."
+
+'''yes'''-He looks at you suspiciously. "You wouldn't be wanting the <span style="color:red">key</span> to his <span style="color:red">cryp</span>t, would you?"
+
+'''예'''-그가 당신을 수상쩍다는 듯 바라본다. "설마 그 <span style="color:blue">묘실</span> <span style="color:blue">열쇠</span>를 달라는 건 아니겠소?"
+
+'''no'''-"Well, alright then."
+
+'''아니오'''-"음, 그럼 됐소."
+
+'''yes, full'''-"You're carrying too much right now. Come back for it later."
+
+'''예, 소지품 여유가 없다면'''-"지금은 짐이 너무 많구려. 나중에 다시 가지러 오시오."
+
+'''yes,not full'''-"Well, perhaps you have your reasons... Okay, you can have the <span style="color:red">key</span>."
+
+'''예, 소지품 여유가 있다면'''-"글쎄, 당신에게도 사정이 있겠지... 좋소, <span style="color:blue">열쇠</span>를 가져가시오."
+
+"But you have to take these <span style="color:red">flow</span>ers and leave them there."
+
+"다만 이 <span style="color:blue">꽃</span>을 가져가서 거기 놓아 두어야 하오."
+
+
+'''flow''' : 
+
+'''꽃''' :
+
+"<span style="color:red">Daff</span>odils were always his favorites... It's too bad I couldn't find any."
+
+"그 친구는 늘 <span style="color:blue">수선화</span>를 제일 좋아했는데... 구하지 못한 것이 아쉽구려."
+
+
+'''daff''' : 
+
+'''수선화''' :
+
+"Yes, <span style="color:red">daff</span>odils."
+
+"그렇소, <span style="color:blue">수선화</span>."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Take care, my dear. I hope I'll see you again soon."
+
+"몸조심하시오, 내 벗. 곧 다시 보게 되기를 바라오."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"It was a pleasure speaking with you."
+
+"이야기 나눠서 즐거웠소."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와줄 수가 없구려."
+
+
+[[Category:Ultima6Translation]]

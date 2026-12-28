@@ -1,0 +1,213 @@
+[[image:t_107.jpg]]
+
+
+=='''Hendle'''<br><br>'''헨들'''==
+
+
+
+===Introduction===
+
+a man whose pungent smell greets you before he can.
+
+인사보다 코를 찌르는 냄새가 먼저 당신을 맞는 남자다.
+
+
+
+===대화===
+
+"Well, hello there, friend/stranger
+
+"이야, 어서 와, 친구/낯선 양반
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Back for more <span style="color:red">meat</span>?"
+
+"<span style="color:blue">고기</span> 더 사러 왔어?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Come for some <span style="color:red">meat</span>?"
+
+"<span style="color:blue">고기</span> 사러 왔어?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Hend</span>le the <span style="color:red">Slau</span>ghterman."
+
+"<span style="color:blue">도축</span>꾼 <span style="color:blue">헨들</span>이야."
+
+
+'''hend,slau''' : 
+
+'''헨들,도축''' :
+
+"Yep."
+
+"그래."
+
+
+'''job''' : 
+
+'''직업''' :
+
+'''If at work''' : 
+
+'''일하는 중이라면''' :
+
+"As ya can see, I <span style="color:red">slau</span>ghter the beef and pork which you can then <span style="color:red">buy</span>."
+
+"보다시피 내가 소랑 돼지를 <span style="color:blue">도축</span>하지. 그럼 댁이 그걸 <span style="color:blue">사</span>는 거고."
+
+'''If in pub''' : 
+
+'''술집에 있다면''' :
+
+"I <span style="color:red">slau</span>ghter beef and pork."
+
+"소랑 돼지를 <span style="color:blue">도축</span>해."
+
+"Makes me a bit unpopular 'ere in the pub!" he laughs.
+
+"그래서 여기 술집에선 인기가 좀 없지!" 그가 웃는다.
+
+
+'''buy,meat''' : 
+
+'''사,고기''' :
+
+'''If at pub''' : 
+
+'''술집에 있다면''' :
+
+"Strewth! If I carried it around with me, I'd be even more unpopular!"
+
+"맙소사! 그걸 들고 다녔다간 인기가 더 떨어질걸!"
+
+He laughs, then continues, "Nay, friend, come to my shop later."
+
+그가 웃고는 말을 잇는다. "아니야, 친구, 나중에 내 가게로 와."
+
+"I'll fix ya up then."
+
+"그때 제대로 챙겨 줄게."
+
+'''If at work''' : 
+
+'''일하는 중이라면''' :
+
+"Which of you?"
+
+"누가 살 거야?"
+
+'''None selected''' : 
+
+'''선택하지 않았다면''' :
+
+"Whatever."
+
+"뭐, 좋을 대로."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+1. Ham
+
+1. 햄
+
+2. Bacon
+
+2. 베이컨
+
+3. Pork Chops
+
+3. 돼지 등심
+
+4. Brisket
+
+4. 양지머리
+
+5. Steak
+
+5. 스테이크
+
+6. Ribs
+
+6. 갈비
+
+"Which item?"
+
+"어느 걸로 할 거야?"
+
+'''None selected''' : 
+
+'''선택하지 않았다면''' :
+
+"Whatever."
+
+"뭐, 좋을 대로."
+
+'''Item selected''' : 
+
+'''물건을 선택했다면''' :
+
+<span style="color:red">Hend</span>le smiles at <Character Name>, "That will cost you # gold. Interested?"
+
+<span style="color:blue">헨들</span>이 <Character Name>에게 미소 짓는다. "그건 금화 #냥이야. 살 거야?"
+
+'''no'''-"Whatever."
+
+'''아니오'''-"뭐, 좋을 대로."
+
+'''yes, but full'''-"You look pretty full to me, <Character Name>."
+
+'''예, 그러나 소지품 여유가 없다면'''-"내 보기엔 짐이 꽉 찼는데, <Character Name>."
+
+'''yes'''-"Excellent!" After accepting <Character Name>'s gold, <NPC Name> hands over the food.
+
+'''예'''-"좋았어!" <Character Name>의 금화를 받고 나서 <NPC Name>가 음식을 건넨다.
+
+'''yes, not enough gold'''-"You don't have enough gold, <Character Name>."
+
+'''예, 금화가 부족하다면'''-"금화가 모자라는데, <Character Name>."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Be careful out there."
+
+"밖에선 조심해."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+'''If at work''' : 
+
+'''일하는 중이라면''' :
+
+He stops chopping and scratches his chin. "Say what?"
+
+그가 칼질을 멈추고 턱을 긁는다. "뭐라고?"
+
+'''If at pub''' : 
+
+'''술집에 있다면''' :
+
+He takes a swig from his mug and asks, "What d'ya mean?"
+
+그가 잔을 한 모금 들이켜고 묻는다. "그게 무슨 소리야?"
+
+
+[[Category:Ultima6Translation]]

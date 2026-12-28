@@ -1,0 +1,189 @@
+[[image:t_157.jpg]]
+
+
+=='''De Hugh'''<br><br>'''드 휴'''==
+
+
+
+===Introduction===
+
+a commanding presence: a tall warrior in black armor.
+
+위압적인 풍채의, 검은 갑옷을 입은 키 큰 전사다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+He stands and bows to you.
+
+그가 일어나 당신에게 절한다.
+
+"<Gender>. Art thou a <span style="color:red">warr</span>ior?"
+
+"<성별>. 그대는 <span style="color:blue">전사</span>요?"
+
+'''no'''-"Then why hast thou come to Serpent's Hold?"
+
+'''아니오'''-"그렇다면 어찌하여 서펜트 홀드에 왔소?"
+
+'''yes'''-"Good! I seek <span style="color:red">cour</span>ageous <span style="color:red">warr</span>iors to <span style="color:red">acco</span>mpany me."
+
+'''예'''-"좋소! 나와 <span style="color:blue">동행</span>할 <span style="color:blue">용감</span>한 <span style="color:blue">전사</span>들을 찾고 있소."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Who wants to know?"
+
+"묻는 이가 누구요?"
+
+"Well, `<Last Input>, I am Baron de Hugh."
+
+"좋소, `<입력>, 나는 드 휴 남작이오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am a <span style="color:red">merc</span>enary now."
+
+"지금은 <span style="color:blue">용병</span>이오."
+
+
+'''join,merc''' : 
+
+'''합류,가입,용병''' :
+
+"First I shall gather an <span style="color:red">army</span>."
+
+"먼저 <span style="color:blue">군대</span>를 모을 것이오."
+
+
+'''army,warr,acco''' : 
+
+'''군대,전사,동행''' :
+
+"I plan to build my reputation as a great fighter."
+
+"위대한 전사로 명성을 쌓을 작정이오."
+
+"My <span style="color:red">army</span> and I will kill the mighty daemon Sin'Vraal!"
+
+"나와 내 <span style="color:blue">군대</span>가 강대한 악마 신브랄을 죽일 것이오!"
+
+
+'''demo,daem,kill,sin,'vra,vraa''' : 
+
+'''악마,죽임,신브랄''' :
+
+"He is a malevolent creature, lord over numerous servants who crawl about the <span style="color:red">dese</span>rt."
+
+"악의에 찬 괴물로, <span style="color:blue">사막</span>을 기어 다니는 수많은 부하를 거느린 우두머리요."
+
+
+'''dese''' : 
+
+'''사막''' :
+
+"It is on the north-eastern tip of Britannia. Look it up on a map."
+
+"브리타니아의 북동쪽 끝에 있소. 지도에서 찾아보시오."
+
+
+'''cour''' : 
+
+'''용감''' :
+
+"It is foolish to be <span style="color:red">cour</span>ageous unless one is backed by a well-trained force of fighters."
+
+"잘 훈련된 전사들의 병력이 뒤를 받쳐 주지 않는데 <span style="color:blue">용감</span>하게 구는 것은 어리석은 짓이오."
+
+"Or unless one happens to be the <span style="color:red">Avat</span>ar, I imagine."
+
+"아니면 마침 <span style="color:blue">아바타</span>이기라도 하든가. 내 생각엔 그렇소."
+
+
+'''avat''' : 
+
+'''아바타''' :
+
+"I heard at the <span style="color:red">guil</span>d that the <span style="color:red">Avat</span>ar was in town!"
+
+"<span style="color:blue">조합</span>에서 듣자니 <span style="color:blue">아바타</span>가 마을에 와 있다 하오!"
+
+
+'''guil,orde''' : 
+
+'''조합,기사단''' :
+
+"<span style="color:red">Koro</span>nada says I will be considered for membership when I have done something noteworthy."
+
+"<span style="color:blue">코라나다</span>의 말로는, 내가 눈에 띄는 공을 세우면 가입을 고려해 주겠다 하오."
+
+"Have ye ever done aught worthy of note?"
+
+"그대는 눈여겨볼 만한 일을 해 본 적이 있소?"
+
+'''no'''-"Well, actually, neither have I!"
+
+'''아니오'''-"뭐, 실은 나도 없소!"
+
+'''yes'''-"Then surely <span style="color:red">Koro</span>nada has heard of ye.  Tell him your name and he may invite ye to <span style="color:red">join</span> the <span style="color:red">Silv</span>er <span style="color:red">Serp</span>ent <span style="color:red">guil</span>d."
+
+'''예'''-"그렇다면 <span style="color:blue">코라나다</span>도 틀림없이 그대의 이름을 들었을 것이오.  그에게 이름을 대면 <span style="color:blue">은빛</span> <span style="color:blue">뱀</span> <span style="color:blue">조합</span>에 <span style="color:blue">가입</span>하라고 청할지도 모르오."
+
+
+'''koro''' : 
+
+'''코라나다''' :
+
+"He is firm but fair.  He does not wish to see any unworthy person bear the <span style="color:red">Silv</span>er <span style="color:red">Serp</span>ent <span style="color:red">blaz</span>on."
+
+"엄격하지만 공정한 사람이오.  자격 없는 자가 <span style="color:blue">은빛</span> <span style="color:blue">뱀</span> <span style="color:blue">문장</span>을 지니는 꼴을 보려 하지 않소."
+
+
+'''silv,serp''' : 
+
+'''은빛,뱀''' :
+
+"I believe the <span style="color:red">silv</span>er <span style="color:red">serp</span>ent is a quick and highly venomous creature."
+
+"<span style="color:blue">은빛</span> <span style="color:blue">뱀</span>은 날래고 독이 아주 강한 짐승이라 알고 있소."
+
+
+'''blaz''' : 
+
+'''문장''' :
+
+"A <span style="color:red">blaz</span>on is a shield marking, such as a <span style="color:red">serp</span>ent."
+
+"<span style="color:blue">문장</span>이란 방패에 넣는 무늬요. 이를테면 <span style="color:blue">뱀</span> 같은 것이오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good luck, <Gender>."
+
+"행운을 비오, <성별>."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That I cannot help ye with."
+
+"그건 내가 도울 수 없소."
+
+
+[[Category:Ultima6Translation]]

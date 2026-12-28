@@ -1,0 +1,198 @@
+[[image:t_039.jpg]]
+
+
+=='''Aganar'''<br><br>'''아가나르'''==
+
+
+
+===Introduction===
+
+a gentleman with an air of leadership about him.
+
+지도자다운 풍모를 지닌 신사다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Good <Time of Day>, Avatar. Is there ought else I can aid thee with?"
+
+"좋은 <시간>일세, 아바타. 내가 더 도울 일이 있는가?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Thou art the Avatar! I saw thy portrait in Lord British's castle."
+
+"자네가 바로 아바타로군! 로드 브리티시의 성에서 자네 초상화를 보았네."
+
+"If there be any assistance I can offer, thou needst but ask it."
+
+"내가 도울 수 있는 일이 있거든 말만 하게."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Lord Aganar of <span style="color:red">Moon</span>glow."
+
+"나는 <span style="color:blue">문글로우</span>의 영주 아가나르일세."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I keep things running smoothly here. 'Tis not difficult in a town of such <span style="color:red">hone</span>sty."
+
+"이곳 일이 순조롭게 돌아가도록 살피고 있네. 이토록 <span style="color:blue">정직</span>한 마을에서는 어려운 일도 아니지."
+
+
+'''moon''' : 
+
+'''문글로우''' :
+
+"Verily, 'tis a fine town. Hast thou ever thought of moving here?"
+
+"참으로 좋은 마을이지. 이곳으로 옮겨 와 살 생각은 해 본 적 없는가?"
+
+'''no'''-"Thou wouldst not regret it."
+
+'''아니오'''-"후회하지 않을 걸세."
+
+'''yes'''-"There's good <span style="color:red">fish</span>ing off our shores, and plenty of <span style="color:red">merr</span>iment to be found over at the <span style="color:red">Blue</span> <span style="color:red">Bott</span>le."
+
+'''예'''-"우리 앞바다는 <span style="color:blue">낚시</span>가 잘되고, <span style="color:blue">푸른</span> <span style="color:blue">병</span>에 가면 <span style="color:blue">흥겨움</span>도 넘쳐난다네."
+
+
+'''fish''' : 
+
+'''낚시''' :
+
+"Aye, indeed."
+
+"암, 그렇고말고."
+
+
+'''blue,bott,merr''' : 
+
+'''푸른,병,흥겨움''' :
+
+"Thou wilt see much <span style="color:red">drin</span>king at the <span style="color:red">Blue</span> <span style="color:red">Bott</span>le <span style="color:red">Tave</span>rn, and <span style="color:red">sing</span>ing, and <span style="color:red">reve</span>lry, and <span style="color:red">tell</span>ing of <span style="color:red">tale</span>s."
+
+"<span style="color:blue">푸른</span> <span style="color:blue">병</span> <span style="color:blue">선술집</span>에 가면 실컷 보게 될 걸세. <span style="color:blue">술</span> 마시고, <span style="color:blue">노래</span>하고, <span style="color:blue">잔치</span>를 벌이고, <span style="color:blue">이야기</span>꽃을 피우는 모습을 말이야."
+
+"But mostly <span style="color:red">drin</span>king."
+
+"그래도 대개는 <span style="color:blue">술</span> 마시는 거지만."
+
+
+'''drin,sing,reve,tell,tale,tave''' : 
+
+'''술,노래,잔치,이야기,선술집''' :
+
+"If thou art curious, why not go pay a visit?"
+
+"궁금하거든 한번 들러 보지 그러나?"
+
+"Thou cannot miss it - 'tis the biggest building in town."
+
+"못 찾을 리 없네 - 마을에서 제일 큰 건물이니."
+
+
+'''hone''' : 
+
+'''정직''' :
+
+"<span style="color:red">Hone</span>sty is the virtue we prize most highly here in <span style="color:red">Moon</span>glow."
+
+"<span style="color:blue">정직</span>은 이곳 <span style="color:blue">문글로우</span>에서 가장 귀하게 여기는 미덕일세."
+
+"We are closest to the <span style="color:red">Shri</span>ne of <span style="color:red">Hone</span>sty, and indeed, the <span style="color:red">Rune</span> of <span style="color:red">Hone</span>sty was entrusted into my <span style="color:red">care</span> some years ago."
+
+"우리는 <span style="color:blue">정직</span>의 <span style="color:blue">성소</span>에서 가장 가깝고, 실제로 <span style="color:blue">정직</span>의 <span style="color:blue">룬</span>도 몇 해 전 내게 맡겨져 내가 <span style="color:blue">보관</span>하게 되었지."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"'Tis north of here, on <span style="color:red">Dagg</span>er <span style="color:red">Isle</span>."
+
+"여기서 북쪽, <span style="color:blue">단검</span> <span style="color:blue">섬</span>에 있네."
+
+
+'''dagg,isle''' : 
+
+'''단검,섬''' :
+
+"Aye, just a ways to the north."
+
+"그래, 북쪽으로 조금만 가면 되네."
+
+
+'''rune,care''' : 
+
+'''룬,보관''' :
+
+"I had it once, but I entrusted it to <span style="color:red">Beyv</span>in's <span style="color:red">care</span>, as he is the most <span style="color:red">hone</span>st man I know."
+
+"한때는 내가 갖고 있었네만, <span style="color:blue">베이빈</span>에게 <span style="color:blue">보관</span>을 맡겼네. 내가 아는 가장 <span style="color:blue">정직</span>한 사람이니까."
+
+"He lives with <span style="color:red">Penu</span>mbra."
+
+"그는 <span style="color:blue">페넘브라</span>와 함께 산다네."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"<span style="color:red">Penu</span>mbra might be able to help you with that."
+
+"그 일이라면 <span style="color:blue">페넘브라</span>가 도와줄 수 있을 걸세."
+
+
+'''penu''' : 
+
+'''페넘브라''' :
+
+"I can't imagine what <span style="color:red">Beyv</span>in sees in her!"
+
+"<span style="color:blue">베이빈</span>이 그 여자의 어디가 좋다는 건지 도무지 모르겠단 말일세!"
+
+
+'''beyv''' : 
+
+'''베이빈''' :
+
+"Haven't seen him around lately. <span style="color:red">Penu</span>mbra should be able to <span style="color:red">tell</span> you where to find him."
+
+"요즘은 통 보이질 않더군. 어디 가면 만날 수 있는지는 <span style="color:blue">페넘브라</span>가 <span style="color:blue">이야기</span>해 줄 걸세."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Until next we meet, then."
+
+"그럼 다음에 또 보세."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Well you might ask..."
+
+"그런 걸 물을 만도 하네만..."
+
+
+[[Category:Ultima6Translation]]

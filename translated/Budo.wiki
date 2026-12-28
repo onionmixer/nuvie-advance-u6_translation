@@ -1,0 +1,351 @@
+[[image:t_115.jpg]]
+
+=='''Budo'''<br><br>'''부도'''==
+
+
+
+===Introduction===
+
+a chubby, jovial merchant.
+
+통통하고 명랑한 상인이다.
+
+
+
+===대화===
+
+"Good <Time of Day>! I bet you've come back to pick up that <span style="color:red">orre</span>ry you ordered."
+
+"좋은 <시간>! 주문해 둔 <span style="color:blue">오러리</span> 찾으러 다시 온 거지? 틀림없어."
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+"Don't be ridiculous! This is the first time we've ever been in your shop!" says Dupre.
+
+"말도 안 되는 소리 말게! 우리가 자네 가게에 온 건 이번이 처음일세!" 듀프레가 말한다.
+
+"Oh, I'm sorry. I must have thought you were somebody you aren't.
+
+"아, 미안. 너를 네가 아닌 딴 사람으로 착각했나 봐.
+
+'''If Dupre not in party''' : 
+
+'''듀프레가 일행에 없다면''' :
+
+"I'm afraid it still hasn't arrived."
+
+"아쉽지만 아직 안 왔어."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Do you need to <span style="color:red">buy</span> some supplies?"
+
+"물건 좀 <span style="color:blue">구입</span>하려고?"
+
+'''no'''-"Then it must be Thursday--or possibly Tuesday."
+
+'''아니오'''-"그럼 오늘은 목요일인가 보군--아니면 화요일이거나."
+
+"I never seem to <span style="color:red">sell</span> anything on Tuesdays."°Y"What can I do you for?"
+
+"화요일에는 어째 통 <span style="color:blue">팔</span>리는 게 없더라고." "내가 뭘 해 주면 될까?"
+
+'''yes'''-"Which, <span style="color:red">torc</span>hes, <span style="color:red">oil</span>, <span style="color:red">lock</span>picks, <span style="color:red">gem</span>s, <span style="color:red">back</span>packs, <span style="color:red">bags</span>, <span style="color:red">shov</span>els, or <span style="color:red">powd</span>er <span style="color:red">keg</span>s?"
+
+'''예'''-"어느 걸로? <span style="color:blue">횃불</span>, <span style="color:blue">기름</span>, <span style="color:blue">자물쇠</span> 따개, <span style="color:blue">보석</span>, <span style="color:blue">배낭</span>, <span style="color:blue">자루</span>, <span style="color:blue">삽</span>, 아니면 <span style="color:blue">화약</span><span style="color:blue">통</span>?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Why, it's Budo, I believe. That's what it was last week."
+
+"어, 부도일 거야, 아마. 지난주에는 그랬거든."
+
+"Some call me 'the <span style="color:red">Den</span>', but I don't think that's my name."
+
+"나를 '<span style="color:blue">덴</span>'이라고 부르는 사람도 있는데, 그게 내 이름은 아닌 것 같아."
+
+
+'''den''' : 
+
+'''덴''' :
+
+"I think someone told me that was <span style="color:red">Nick</span>'s name."
+
+"그건 <span style="color:blue">닉</span>의 이름이라고 누가 그랬던 것 같은데."
+
+
+'''nick''' : 
+
+'''닉''' :
+
+"I've never met him, myself."
+
+"나는 한 번도 만나 본 적이 없어."
+
+
+'''orre''' : 
+
+'''오러리''' :
+
+"I don't know what it is, but I've got one on order."
+
+"그게 뭔지는 모르지만, 하나 주문해 놨어."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Oh, I <span style="color:red">sell</span> <span style="color:red">this</span> and <span style="color:red">that</span>."
+
+"아, <span style="color:blue">이것</span>도 <span style="color:blue">팔</span>고 <span style="color:blue">저것</span>도 <span style="color:blue">팔</span>아."
+
+"I'm not sure what '<span style="color:red">this</span>' and '<span style="color:red">that</span>' are, but I <span style="color:red">sell</span> a lot of them!"
+
+"'<span style="color:blue">이것</span>'하고 '<span style="color:blue">저것</span>'이 뭔지는 잘 모르겠지만, 아무튼 많이 <span style="color:blue">팔</span>아!"
+
+"People give me <span style="color:red">mone</span>y for them, that is."
+
+"그러니까, 사람들이 그걸 받고 나한테 <span style="color:blue">돈</span>을 준다는 말이야."
+
+
+'''mone''' : 
+
+'''돈''' :
+
+"It's not as <span style="color:red">swee</span>t as <span style="color:red">hone</span>y, but you can trade one for the other."
+
+"<span style="color:blue">꿀</span>만큼 <span style="color:blue">달콤</span>하진 않지만, 하나를 다른 하나로 바꿀 수는 있지."
+
+
+'''swee,hone''' : 
+
+'''달콤,꿀''' :
+
+"I like <span style="color:red">hone</span>y."
+
+"난 <span style="color:blue">꿀</span>이 좋아."
+
+
+'''thie,guil,belt''' : 
+
+'''도둑,조합,허리띠''' :
+
+'''If joined guild''' : 
+
+'''조합에 가입했다면''' :
+
+"To keep the <span style="color:red">guil</span>d safe, each member only knows the names of two others."
+
+"<span style="color:blue">조합</span>의 안전을 위해, 회원은 저마다 다른 회원 둘의 이름만 알아."
+
+"You're safer not knowing more about the <span style="color:red">guil</span>d than you have to, believe me..."
+
+"<span style="color:blue">조합</span>에 대해서는 꼭 알아야 할 것 말고는 모르는 편이 안전해. 내 말 믿어..."
+
+
+'''If have <span style="color:red">belt</span>'''
+
+'''<span style="color:blue">허리띠</span>를 가지고 있다면'''
+
+He glances about quickly, to make sure nobody else is listening.
+
+그가 듣는 사람이 아무도 없는지 재빨리 주위를 살핀다.
+
+In a low voice he says, "Congratulations, and welcome to the <span style="color:red">guil</span>d."
+
+그가 낮은 목소리로 말한다. "축하해. <span style="color:blue">조합</span>에 들어온 걸 환영하지."
+
+"I can offer you the standard member's discount on all supplies now."
+
+"이제부터는 모든 물건에 회원 기본 할인을 해 줄 수 있어."
+
+"Just remember, whatever you do, don't tell anyone about our <span style="color:red">guil</span>d!"
+
+"이것만은 잊지 마. 무슨 일이 있어도 우리 <span style="color:blue">조합</span> 얘기는 아무한테도 하면 안 돼!"
+
+
+'''If not joined guild or have belt''' : 
+
+'''조합에 가입하지 않았고 허리띠도 없다면''' :
+
+A startling change comes over his features.
+
+그의 얼굴에 놀라운 변화가 일어난다.
+
+Suddenly the good-natured bumbler that stood before you has been transformed into a shrewd, sharp, dangerous looking man.
+
+방금까지 눈앞에 서 있던 사람 좋은 얼간이가 순식간에 빈틈없고 날카로운, 위험해 보이는 사내로 바뀌어 있다.
+
+He leans forward staring straight into your eyes as he asks "Who sent you?"
+
+그가 몸을 앞으로 기울여 당신의 눈을 똑바로 들여다보며 묻는다. "누가 보냈지?"
+
+"Uh-huh. Well... Were you hoping to join?"
+
+"그래그래. 흠... 가입하고 싶어서 온 거야?"
+
+'''no'''-"Then just remember this. I don't take kindly to anyone spreading secrets around."
+
+'''아니오'''-"그럼 이것만 기억해 둬. 난 비밀을 떠벌리고 다니는 자를 곱게 봐주지 않아."
+
+"If you were to tell anyone I'm involved with the <span style="color:red">guil</span>d, well..."
+
+"내가 <span style="color:blue">조합</span>과 엮여 있다고 누구한테든 말했다간, 글쎄..."
+
+"Let's just say accidents can happen to anyone--even the Avatar."
+
+"사고는 누구에게나 일어날 수 있다고만 해 두지--아바타라 해도 말이야."
+
+"Now get out of my shop."
+
+"이제 내 가게에서 나가."
+
+'''yes'''-"All right, maybe you've got what it takes. We'll see."
+
+'''예'''-"좋아, 너한테 자질이 있을지도 모르지. 두고 보자고."
+
+"To be a member of the <span style="color:red">thie</span>ves' <span style="color:red">guil</span>d, you have to get your own <span style="color:red">belt</span>."
+
+"<span style="color:blue">도둑</span> <span style="color:blue">조합</span>의 회원이 되려면 자기 <span style="color:blue">허리띠</span>를 직접 구해야 해."
+
+"Now we have a limited membership, so there's only so many <span style="color:red">belt</span>s in the world."
+
+"그런데 우리는 회원 수가 정해져 있어서, 세상에 있는 <span style="color:blue">허리띠</span>도 딱 그만큼뿐이야."
+
+"If you want one of them, you have to 'retire' a member of the <span style="color:red">guil</span>d."
+
+"그중 하나를 갖고 싶으면 <span style="color:blue">조합</span> 회원 하나를 '은퇴'시켜야 하지."
+
+"Lucky for you, it just happens there's a member we'd like to see 'retired' soon."
+
+"너한테는 운 좋게도, 마침 우리가 조만간 '은퇴'시키고 싶은 회원이 하나 있어."
+
+"Her hideout is deep below Britain, in the sewers. You'd best watch out for the rats down there!"
+
+"그 여자의 은신처는 브리튼 땅속 깊숙이, 하수도 안에 있어. 거기선 쥐를 조심하는 게 좋을 거야!"
+
+"One last thing... It would be an embarassment for the <span style="color:red">guil</span>d to have bodies turning up inconveniently."
+
+"마지막으로 하나... 곤란한 데서 시체가 나오면 <span style="color:blue">조합</span>으로서는 망신스러운 일이야."
+
+"So don't get too violent unless you have to."
+
+"그러니 꼭 그래야 할 때가 아니면 너무 거칠게 굴지 마."
+
+"I'll talk to you when you get back."
+
+"돌아오면 그때 얘기하지."
+
+
+'''buy,sell,this,that''' : 
+
+'''구입,팔,이것,저것''' :
+
+"Which, <span style="color:red">torc</span>hes, <span style="color:red">oil</span>, <span style="color:red">lock</span>picks, <span style="color:red">gem</span>s, <span style="color:red">back</span>packs, <span style="color:red">bags</span>, <span style="color:red">shov</span>els, or <span style="color:red">powd</span>er <span style="color:red">keg</span>s?"
+
+"어느 걸로? <span style="color:blue">횃불</span>, <span style="color:blue">기름</span>, <span style="color:blue">자물쇠</span> 따개, <span style="color:blue">보석</span>, <span style="color:blue">배낭</span>, <span style="color:blue">자루</span>, <span style="color:blue">삽</span>, 아니면 <span style="color:blue">화약</span><span style="color:blue">통</span>?"
+
+'''torc,oil,lock,gem,back,bags,shov,powd,keg''' : 
+
+'''횃불,기름,자물쇠,보석,배낭,자루,삽,화약,통''' :
+
+"Which of you?"
+
+"누가 살 거야?"
+
+<NPC Name> looks at <Character Name>, "It'll cost you # gold for each <Item Name>, how many do you want?"
+
+<NPC Name>가 <Character Name>를 바라본다. "<Item Name> 하나에 금화 #냥이야. 몇 개 줄까?"
+
+'''Large number'''-"Come now, that's a little much don't you think?"
+
+'''너무 많다면'''-"이봐, 그건 좀 많다고 생각하지 않아?"
+
+'''no'''-<NPC Name> frowns at <Character Name>, "That was a good price."
+
+'''아니오'''-<NPC Name>가 <Character Name>를 보며 얼굴을 찌푸린다. "좋은 값이었는데."
+
+'''Inventory full'''-<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+'''소지품 여유가 없다면'''-<NPC Name>가 <Character Name>를 바라본다. "짐에 빈자리가 하나도 없잖아."
+
+'''Not enough gold'''-"I think you have less gold than you thought."
+
+'''금화가 부족하다면'''-"금화가 네 생각보다 적은 것 같은데."
+
+'''Bought item'''-He hands <Character Name> # <Item name>
+
+'''구입했다면'''-그가 <Character Name>에게 <Item name> #개를 건넨다
+
+"There you go."
+
+"자, 여기."
+
+'''If can't afford full amount''' : 
+
+'''전부 살 돈이 없다면''' :
+
+"That's all you can carry."
+
+"들 수 있는 건 그게 전부야."
+
+'''If can't carry full amount''' : 
+
+'''전부 들 수 없다면''' :
+
+"That's all you can afford."
+
+"살 수 있는 건 그게 전부야."
+
+
+'''bye'''
+
+'''작별'''
+
+'''Asked about guild''' : 
+
+'''조합에 대해 물었다면''' :
+
+He winks at you. "The <span style="color:red">guil</span>d is behind you, as long as you keep our secret."
+
+그가 당신에게 눈을 찡긋한다. "우리 비밀만 지켜 주면, <span style="color:blue">조합</span>이 네 뒤를 봐줄 거야."
+
+'''Didn't ask about guild''' : 
+
+'''조합에 대해 묻지 않았다면''' :
+
+"Ta ta for now."
+
+"그럼 안녕, 또 보자고."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+'''Asked about guild''' : 
+
+'''조합에 대해 물었다면''' :
+
+"<Last Input>? It seems to me I knew something about that, but I'm having trouble with my remembering."
+
+"<입력>? 그거 내가 뭔가 알았던 것 같긴 한데, 기억해 내는 게 영 말썽이네."
+
+'''Didn't ask about guild''' : 
+
+'''조합에 대해 묻지 않았다면''' :
+
+He leans even closer, transfixing you with his gaze.
+
+그가 더욱 가까이 몸을 기울이며, 눈빛으로 당신을 꼼짝 못 하게 붙든다.
+
+
+[[Category:Ultima6Translation]]

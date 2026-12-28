@@ -1,0 +1,108 @@
+[[image:t_181.jpg]]
+
+
+=='''Sinjen'''<br><br>'''신젠'''==
+
+
+
+===Introduction===
+
+a long haired, raggedy man in stocks.
+
+형틀에 매인, 머리가 길고 행색이 남루한 남자다.
+
+
+
+===대화===
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Sinjen the <span style="color:red">warr</span>ior."
+
+"난 <span style="color:blue">전사</span> 신젠이에요."
+
+
+'''warr''' : 
+
+'''전사''' :
+
+"Well, these days I'm more into <span style="color:red">stoc</span>ks."
+
+"글쎄요, 요즘은 <span style="color:blue">형틀</span> 쪽에 더 깊이 빠져 있지요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"<span style="color:red">Leno</span>ra said I should <span style="color:red">stay</span> in these <span style="color:red">stoc</span>ks for a while and <span style="color:red">make</span> <span style="color:red">sure</span> they <span style="color:red">work</span> <span style="color:red">prop</span>erly."
+
+"<span style="color:blue">레노라</span>가 나더러 한동안 이 <span style="color:blue">형틀</span>에 <span style="color:blue">머물</span>면서 이게 <span style="color:blue">제대로</span> <span style="color:blue">작동</span>하는지 <span style="color:blue">확인</span>해 보라고 했어요."
+
+
+'''stoc,make,sure,work,prop,stay''' : 
+
+'''형틀,확인,작동,제대로,머물''' :
+
+"I didn't really do anything wrong. I told them to go ahead and put me here anyway, so I could get a different <span style="color:red">pers</span>pective on <span style="color:red">life</span>."
+
+"딱히 잘못한 건 없어요. 그래도 내가 그냥 여기 매어 두라고 했지요. <span style="color:blue">삶</span>을 다른 <span style="color:blue">관점</span>에서 볼 수 있게요."
+
+
+'''pers''' : 
+
+'''관점''' :
+
+"Normally we stumble around through <span style="color:red">life</span> on our own. But here I can stand still and watch it go by all around me."
+
+"보통 우리는 저마다 제힘으로 <span style="color:blue">삶</span>을 비틀비틀 헤쳐 가잖아요. 하지만 여기서는 가만히 서서 삶이 사방으로 흘러가는 걸 지켜볼 수 있어요."
+
+
+'''life''' : 
+
+'''삶''' :
+
+"The meaning of <span style="color:red">life</span>? I'm still trying to figure it out myself."
+
+"<span style="color:blue">삶</span>의 의미요? 그건 나도 아직 알아내려는 중이에요."
+
+
+'''leno''' : 
+
+'''레노라''' :
+
+"<span style="color:red">Just</span>ice may be a <span style="color:red">virt</span>ue, but I think she carries it too far."
+
+"<span style="color:blue">정의</span>가 <span style="color:blue">미덕</span>일지는 몰라도, 그분은 그걸 너무 지나치게 밀고 나가는 것 같아요."
+
+
+'''just,virt''' : 
+
+'''정의,미덕''' :
+
+"I prefer <span style="color:red">Mand</span>rake's <span style="color:red">vers</span>ion of the <span style="color:red">eigh</span>t <span style="color:red">virt</span>ues."
+
+"난 <span style="color:blue">맨드레이크</span> <span style="color:blue">판</span> <span style="color:blue">여덟</span> <span style="color:blue">미덕</span>이 더 좋아요."
+
+
+'''mand,vers,eigh''' : 
+
+'''맨드레이크,판,여덟''' :
+
+"You should ask him about it sometime."
+
+"언제 한번 그 사람한테 물어보세요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back and chat again sometime. I'll be right here..."
+
+"언제 또 와서 얘기나 해요. 난 바로 여기 있을 테니까요..."
+
+
+[[Category:Ultima6Translation]]

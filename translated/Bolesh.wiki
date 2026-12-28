@@ -1,0 +1,192 @@
+[[image:t_165.jpg]]
+
+
+=='''Bolesh'''<br><br>'''볼레시'''==
+
+
+
+===Introduction===
+
+a strong, winged gargoyle warrior. He is sorely wounded.
+
+날개 달린 건장한 가고일 전사다. 심하게 다쳤다.
+
+
+
+===대화===
+
+'''Not learned Gargish, not submitted''' : 
+
+'''가고일어를 배우지 않았고 복종하지 않았다면''' :
+
+The gargoyle struggles to sit up.
+
+가고일이 몸을 일으켜 앉으려 애쓴다.
+
+He shouts, "An-bal-sil-fer! Agra-lem! Agra-lem!"
+
+그가 외친다. "An-bal-sil-fer! Agra-lem! Agra-lem!"
+
+The gargoyle collapses, exhausted.
+
+가고일이 기진맥진하여 쓰러진다.
+
+'''Learned Gargish, not submitted''' : 
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+The gargoyle struggles to sit up.
+
+가고일이 몸을 일으켜 앉으려 애쓴다.
+
+He shouts, "The False Prophet! Guards! Guards!"
+
+그가 외친다. "거짓 예언자다! 경비병! 경비병!"
+
+The gargoyle collapses, outraged but exhausted.
+
+가고일이 격분했으나 기진맥진하여 쓰러진다.
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+The gargoyle struggles to sit up.
+
+가고일이 몸을 일으켜 앉으려 애쓴다.
+
+"The False Prophet!"
+
+"거짓 예언자!"
+
+"But to wear the Amulet of Submission?"
+
+"하지만 복종의 부적을 걸고 있는 것인지 물음."
+
+"Then to express awe at your honor and courage."
+
+"그렇다면 그대의 명예와 용기에 경외를 표함."
+
+"Greetings again, honored one."
+
+"다시 인사함, 영예로운 이여."
+
+
+'''name''' : 
+
+'''이름''' :
+
+To be named Bolesh Us-agra-lem, Bolesh the Troop-<span style="color:red">Lead</span>er."
+
+볼레시 우스-아그라-렘, 곧 부대 <span style="color:blue">지휘</span>관 볼레시라 불림."
+
+
+'''job,lead''' : 
+
+'''직업,지휘''' :
+
+"To <span style="color:red">lead</span> what remains of our <span style="color:red">forc</span>es into battle."
+
+"우리의 남은 <span style="color:blue">병력</span>을 <span style="color:blue">지휘</span>해 전투에 나섬."
+
+"To have recently returned from a mission to your side of the world."
+
+"그대들 쪽 세계로 떠났던 임무에서 최근 돌아왔음."
+
+"To have tried to reach the <span style="color:red">Code</span>x."
+
+"<span style="color:blue">경전</span>에 닿으려 했음."
+
+
+'''code''' : 
+
+'''경전''' :
+
+"To have had victory between our claws, but to have been thwarted on the verge of success!"
+
+"승리를 발톱 사이에 쥐었으나, 성공을 눈앞에 두고 가로막혔음!"
+
+"To have encountered an impervious <span style="color:red">forc</span>e <span style="color:red">fiel</span>d around the <span style="color:red">Code</span>x."
+
+"<span style="color:blue">경전</span>을 둘러싼 뚫을 수 없는 <span style="color:blue">역장</span>과 마주쳤음."
+
+
+'''forc,fiel''' : 
+
+'''병력,역장''' :
+
+"To know that such a <span style="color:red">fiel</span>d surrounded the <span style="color:red">Code</span>x when my people possessed it."
+
+"나의 종족이 <span style="color:blue">경전</span>을 지니고 있던 때에도 그런 <span style="color:blue">역장</span>이 <span style="color:blue">경전</span>을 둘러싸고 있었음을 앎."
+
+"To remember that only those on <span style="color:red">sacr</span>ed <span style="color:red">ques</span>ts for wisdom could pass."
+
+"지혜를 구하는 <span style="color:blue">신성</span>한 <span style="color:blue">탐험</span>에 나선 이들만 지나갈 수 있었음을 기억함."
+
+
+'''sacr,ques''' : 
+
+'''신성,탐험''' :
+
+"To receive a <span style="color:red">sacr</span>ed <span style="color:red">ques</span>t at the <span style="color:red">Temp</span>le of <span style="color:red">Sing</span>ularity."
+
+"<span style="color:blue">신성</span>한 <span style="color:blue">탐험</span>은 <span style="color:blue">단일성</span>의 <span style="color:blue">신전</span>에서 받음."
+
+"But to be uncertain whether a human's request would be answered there."
+
+"하지만 인간의 청에도 그곳에서 응답이 있을지는 확신하지 못함."
+
+
+'''temp,sing''' : 
+
+'''신전,단일성''' :
+
+"To find the <span style="color:red">temp</span>le in the mountains to the north."
+
+"<span style="color:blue">신전</span>은 북쪽 산맥에 있음."
+
+"To need to <span style="color:red">fly</span> to get there, though!"
+
+"하지만 그곳에 가려면 <span style="color:blue">날</span>아야 함!"
+
+
+'''fly''' : 
+
+'''날''' :
+
+"Yes, to be accessible only to the superior winged gargoyles."
+
+"그러함, 우월한 날개 달린 가고일만 갈 수 있는 곳임."
+
+"To be totally unreachable by land-bound worker gargoyles!"
+
+"땅에 묶인 일꾼 가고일은 결코 닿을 수 없음!"
+
+"To suppose that it is totally unreachable by land-bound humans as well."
+
+"땅에 묶인 인간 또한 결코 닿을 수 없으리라 짐작함."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, False Prophet."
+
+"안녕히, 거짓 예언자여."
+
+"To honor my people with your sacrifice."
+
+"그대의 희생은 나의 종족에게 영예가 됨."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+Weakly, the gargoyle says, "What?"
+
+힘없이, 가고일이 말한다. "무엇이라고?"
+
+
+[[Category:Ultima6Translation]]

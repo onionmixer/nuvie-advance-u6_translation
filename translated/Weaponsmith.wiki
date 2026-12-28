@@ -1,0 +1,468 @@
+[[image:t_174.jpg]]
+
+
+=='''Weaponsmith'''<br><br>'''무기 장인'''==
+
+
+
+===Introduction===
+
+a young, nervous-looking gargoyle.
+
+젊고 불안해 보이는 가고일이다.
+
+
+
+===대화===
+
+'''Learned Gargish, not submitted''' : 
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+"The False Prophet!" the gargoyle screams. "Guards! Guards!"
+
+"거짓 예언자다!" 가고일이 비명을 지른다. "경비병! 경비병!"
+
+'''Not learned Gargish, not submitted''' : 
+
+'''가고일어를 배우지 않았고 복종하지 않았다면''' :
+
+"An-bal-sil-fer!" the gargoyle screams. "Agra-lem! Agra-Lem!"
+
+"An-bal-sil-fer!" 가고일이 비명을 지른다. "Agra-lem! Agra-Lem!"
+
+Suddenly realizing that he is holding a <span style="color:red">weap</span>on, the gargoyle attacks!
+
+문득 자신이 <span style="color:blue">무기</span>를 들고 있음을 깨달은 가고일이 공격해 온다!
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To ask how I can help you, noble one."
+
+"어떻게 도울 수 있을지 물음, 고귀한 이여."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"The False Prophet!"
+
+"거짓 예언자!"
+
+"To thank you for your upcoming sacrifice."
+
+"그대가 곧 치를 희생에 감사함."
+
+"To greatly respect your nobility and courage."
+
+"그대의 고귀함과 용기를 깊이 존경함."
+
+
+'''buy,sell''' : 
+
+'''구입,판매''' :
+
+"To not understand what that means."
+
+"그것이 무슨 뜻인지 이해하지 못함."
+
+"To create these items for the use of <span style="color:red">all</span>."
+
+"이것들은 <span style="color:blue">모두</span>가 쓰도록 만드는 것임."
+
+
+'''all''' : 
+
+'''모두''' :
+
+"To give these <span style="color:red">ware</span>s to any gargoyle who has need of them."
+
+"이 <span style="color:blue">물건</span>들은 필요한 가고일이라면 누구에게나 줌."
+
+"To invite you to look around at my <span style="color:red">ware</span>s as well."
+
+"그대도 나의 <span style="color:blue">물건</span>들을 둘러보기를 청함."
+
+"To ask if any of them interest you?"
+
+"그 가운데 흥미를 끄는 것이 있는지 물음."
+
+
+'''ware''' : 
+
+'''물건''' :
+
+"To have but a few items available."
+
+"내놓을 수 있는 것이 몇 가지뿐임."
+
+"To be far less adept than my former <span style="color:red">mast</span>er."
+
+"예전의 나의 <span style="color:blue">스승</span>보다 솜씨가 훨씬 못함."
+
+
+'''boom''' : 
+
+'''부메랑''' :
+
+'''If already given boomerang''' : 
+
+'''이미 부메랑을 받았다면''' :
+
+"To wish I had more <span style="color:red">boom</span>erangs, that I might give you another."
+
+"<span style="color:blue">부메랑</span>이 더 있다면 좋겠음. 그러면 하나 더 줄 수 있을 것임."
+
+'''If not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"To ask you to see me at my shop!"
+
+"나의 가게로 찾아와 주기를 청함!"
+
+'''If at shop, not have boomerang''' : 
+
+'''가게에 있고 부메랑이 없다면''' :
+
+"Ah, to see you admire these <span style="color:red">boom</span>erangs, the <span style="color:red">work</span> of my <span style="color:red">mast</span>er."
+
+"아, 그대가 이 <span style="color:blue">부메랑</span>들에 감탄하는 것을 봄. 나의 <span style="color:blue">스승</span>의 <span style="color:blue">작품</span>임."
+
+"To regret being unable to create <span style="color:red">boom</span>erangs myself."
+
+"나 스스로는 <span style="color:blue">부메랑</span>을 만들지 못해 안타까움."
+
+"To have only a few left in stock, but to offer you one."
+
+"남은 것이 몇 개뿐이지만, 그대에게 하나를 주겠음."
+
+Do you accept the gift?
+
+선물을 받겠는가?
+
+'''yes, but already given boomerang'''-The gargoyle nods. "Yes, to see that you already have enough <span style="color:red">weap</span>ons."
+
+'''예, 그러나 이미 부메랑을 받았다면'''-가고일이 고개를 끄덕인다. "그러함, 그대에게 이미 <span style="color:blue">무기</span>가 넉넉함을 봄."
+
+'''yes, if Shamino in party'''-As you take the <span style="color:red">boom</span>erang, Shamino speaks.
+
+'''예, 샤미노가 일행에 있다면'''-당신이 <span style="color:blue">부메랑</span>을 받아 들자 샤미노가 말한다.
+
+"Aye, 'tis a most interesting <span style="color:red">weap</span>on, <Name>."
+
+"그래, 이거 아주 흥미로운 <span style="color:blue">무기</span>인걸, <Name>."
+
+"Perhaps when our quest is through I can study its use."
+
+"탐험이 끝나면 쓰는 법을 연구해 볼 수 있겠지."
+
+'''yes, if Shamino not in party''' : 
+
+'''예, 샤미노가 일행에 없다면''' :
+
+The gargoyle hands you a <span style="color:red">boom</span>erang.
+
+가고일이 당신에게 <span style="color:blue">부메랑</span>을 건넨다.
+
+'''no'''-The gargoyle speaks. "To ask if anything else interests you?"
+
+'''아니오'''-가고일이 말한다. "달리 흥미를 끄는 것이 있는지 물음."
+
+
+'''zu,ylem''' : 
+
+'''주,일렘''' :
+
+'''If already give zu ylem dust''' : 
+
+'''이미 주 일렘 가루를 받았다면''' :
+
+"To regret that I have such a small supply of <span style="color:red">zu</span> <span style="color:red">ylem</span> dust."
+
+"<span style="color:blue">주</span> <span style="color:blue">일렘</span> 가루가 이토록 조금밖에 없어 안타까움."
+
+'''If not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"To ask that you see me at my shop!"
+
+"나의 가게로 찾아와 주기를 청함!"
+
+'''If never given dust''' : 
+
+'''가루를 받은 적이 없다면''' :
+
+"Yes, to be a very interesting <span style="color:red">weap</span>on."
+
+"그러함, 아주 흥미로운 <span style="color:blue">무기</span>임."
+
+"To knock out even a large animal with just a single pouch of this powder!"
+
+"이 가루 한 주머니만으로 큰 짐승도 기절시킴!"
+
+"To be used most often by hunters, to avoid harming the meat."
+
+"고기를 상하게 하지 않으려는 사냥꾼들이 가장 많이 씀."
+
+"Unfortunately, to make this powder from <span style="color:red">plan</span>ts that can no longer be found."
+
+"안타깝게도 이 가루는 이제 찾을 수 없는 <span style="color:blue">식물</span>로 만듦."
+
+"Here, to offer you one."
+
+"자, 그대에게 하나를 주겠음."
+
+Do you accept the gift?
+
+선물을 받겠는가?
+
+'''yes'''-He hands you a small pouch. "To hope you find it useful."
+
+'''예'''-그가 당신에게 작은 주머니를 건넨다. "쓸모가 있기를 바람."
+
+'''no'''-The gargoyle nods. "To understand your reluctance."
+
+'''아니오'''-가고일이 고개를 끄덕인다. "그대가 꺼리는 것을 이해함."
+
+"To know the dangers of <span style="color:red">zu</span> <span style="color:red">ylem</span> dust to the untrained user."
+
+"익숙하지 않은 이가 쓰면 <span style="color:blue">주</span> <span style="color:blue">일렘</span> 가루가 위험함을 앎."
+
+
+'''good''' : 
+
+'''잡화''' :
+
+"To consider him a discredit to the race!"
+
+"그는 종족의 수치라고 여김!"
+
+"Most of all, to consider him a <span style="color:red">dish</span>onor to my late <span style="color:red">mast</span>er!"
+
+"무엇보다도, 세상을 떠난 나의 <span style="color:blue">스승</span>에게 <span style="color:blue">불명예</span>가 된다고 여김!"
+
+
+'''dish''' : 
+
+'''불명예''' :
+
+To cheapen <span style="color:red">all</span> our loss, <span style="color:red">all</span> our grief, by his self-pity."
+
+그는 자기 연민으로 우리 <span style="color:blue">모두</span>의 상실, 우리 <span style="color:blue">모두</span>의 슬픔을 값싸게 만듦."
+
+"To have lost my <span style="color:red">mast</span>er, like a father to me."
+
+"나는 아버지와도 같던 <span style="color:blue">스승</span>을 잃었음."
+
+"Yet to maintain control, to maintain diligence."
+
+"그럼에도 통제를 지키고, 근면을 지킴."
+
+"Most of all to maintain passion for life."
+
+"무엇보다도 삶에 대한 열정을 지킴."
+
+"To feel that the <span style="color:red">good</span>scrafter <span style="color:red">dish</span>onors us <span style="color:red">all</span> by abandoning our principles."
+
+"<span style="color:blue">잡화</span> 장인은 우리의 원리를 버림으로써 우리 <span style="color:blue">모두</span>에게 <span style="color:blue">불명예</span>를 끼친다고 느낌."
+
+"To feel that the <span style="color:red">good</span>scrafter needs a trip to the <span style="color:red">cata</span>combs."
+
+"<span style="color:blue">잡화</span> 장인은 <span style="color:blue">지하 묘지</span>에 한번 다녀와야 한다고 느낌."
+
+
+'''cata''' : 
+
+'''지하 묘지''' :
+
+"Yes, to have visited them myself once, long ago."
+
+"그러함, 오래전에 나도 한 번 그곳에 가 보았음."
+
+"To find there shrines to our three principles: control, passion and diligence."
+
+"거기에는 우리의 세 원리인 통제, 열정, 근면의 성소가 있음."
+
+"To speak with these shrines and meditate, to receive new insight."
+
+"그 성소들과 이야기하고 명상하면 새로운 깨달음을 얻음."
+
+"To not remember where the <span style="color:red">cata</span>combs are."
+
+"<span style="color:blue">지하 묘지</span>가 어디에 있는지는 기억하지 못함."
+
+"To be sent there by the <span style="color:red">Temp</span>le of <span style="color:red">Sing</span>ularity."
+
+"<span style="color:blue">단일성</span>의 <span style="color:blue">신전</span>이 나를 그곳으로 보내 주었음."
+
+
+'''temp,sing''' : 
+
+'''신전,단일성''' :
+
+"To find that to the north, in the mountains."
+
+"그것은 북쪽 산속에 있음."
+
+"To advise you to find some way to <span style="color:red">fly</span> if you wish to get there, though!"
+
+"하지만 거기에 가고 싶다면 <span style="color:blue">날</span>아갈 방법을 찾기를 권함!"
+
+
+'''fly''' : 
+
+'''날''' :
+
+"To be unable to reach the <span style="color:red">Temp</span>le on foot; to be forced to <span style="color:red">fly</span> over the mountains."
+
+"걸어서는 <span style="color:blue">신전</span>에 닿을 수 없음. 산을 <span style="color:blue">날</span>아서 넘어야만 함."
+
+
+'''snak,veno,silv''' : 
+
+'''뱀,독,은빛''' :
+
+"To be a powerful but dangerous drug!"
+
+"강력하지만 위험한 약임!"
+
+"To turn gargoyle warriors into unstoppable fighters!"
+
+"가고일 전사를 아무도 막을 수 없는 싸움꾼으로 바꿈!"
+
+"But to always be fatal after the battle ends."
+
+"하지만 전투가 끝나면 언제나 목숨을 앗아 감."
+
+"To be created by the <span style="color:red">snak</span>e <span style="color:red">char</span>mer, who lives to the southwest."
+
+"남서쪽에 사는 <span style="color:blue">뱀</span> <span style="color:blue">조련사</span>가 만듦."
+
+
+'''char''' : 
+
+'''조련사''' :
+
+"Yes, to suggest you visit him if you are interested."
+
+"그러함, 관심이 있다면 그를 찾아가 보기를 권함."
+
+"To find the <span style="color:red">snak</span>e-summoning horn a most impressive sight!"
+
+"<span style="color:blue">뱀</span>을 불러내는 뿔나팔은 참으로 볼만한 것임!"
+
+
+'''plan''' : 
+
+'''식물''' :
+
+"To create the <span style="color:red">zu</span> <span style="color:red">ylem</span> dust from <span style="color:red">plan</span>ts that can no longer be found."
+
+"<span style="color:blue">주</span> <span style="color:blue">일렘</span> 가루는 이제 찾을 수 없는 <span style="color:blue">식물</span>로 만듦."
+
+"But to know of far worse effects of the <span style="color:red">disa</span>sters."
+
+"하지만 그 <span style="color:blue">재난</span>이 남긴 훨씬 나쁜 결과들도 앎."
+
+
+'''armo,helm,belt''' : 
+
+'''갑옷,투구,허리띠''' :
+
+"To see little of interest in that item."
+
+"그런 것에는 별 흥미를 느끼지 못함."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May your long work and strength lead to success!"
+
+"그대의 오랜 수고와 힘이 성공으로 이어지기를!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be but a simple <span style="color:red">weap</span>onsmith, False Prophet."
+
+"한낱 <span style="color:blue">무기</span> 장인일 뿐임, 거짓 예언자여."
+
+"To lack a name, as is appropriate for my station."
+
+"나의 신분에 걸맞게 이름이 없음."
+
+
+'''disa''' : 
+
+'''재난''' :
+
+"Yes, surely to know of the <span style="color:red">disa</span>sters?"
+
+"그러함, 그 <span style="color:blue">재난</span>은 분명 알고 있으리라 생각함."
+
+"To have only barely survived the earthquakes after the Codex disappeared."
+
+"경전이 사라진 뒤에 일어난 지진에서 가까스로 살아남았음."
+
+
+'''job,weap,mast,work''' : 
+
+'''직업,무기,스승,작품,일''' :
+
+"To be the master <span style="color:red">weap</span>onsmith now, although to have but recently been a simple <span style="color:red">appr</span>entice."
+
+"지금은 으뜸 <span style="color:blue">무기</span> 장인임. 하지만 얼마 전까지는 한낱 <span style="color:blue">도제</span>였음."
+
+
+'''appr''' : 
+
+'''도제''' :
+
+"To greatly regret the loss of my <span style="color:red">mast</span>er, killed during the <span style="color:red">disa</span>sters."
+
+"그 <span style="color:blue">재난</span> 때 목숨을 잃은 나의 <span style="color:blue">스승</span>을 몹시 애석하게 여김."
+
+"But to carry on in the face of adversity."
+
+"하지만 역경 앞에서도 꿋꿋이 해 나감."
+
+"And certainly not to lose all passion for life, like the worthless <span style="color:red">good</span>scrafter!"
+
+"그리고 그 쓸모없는 <span style="color:blue">잡화</span> 장인처럼 삶에 대한 열정을 모두 잃는 일은 결코 없음!"
+
+
+'''join''' : 
+
+'''합류''' :
+
+"To wish I could leave on adventures..."
+
+"모험을 떠날 수 있다면 좋겠음..."
+
+"But to be dedicated to my important <span style="color:red">work</span>."
+
+"하지만 나의 중요한 <span style="color:blue">일</span>에 몸 바치고 있음."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"To know nothing of <Last Input>, being but a simple <span style="color:red">weap</span>onsmith."
+
+"<입력>에 대해서는 아무것도 모름. 한낱 <span style="color:blue">무기</span> 장인일 뿐임."
+
+
+[[Category:Ultima6Translation]]

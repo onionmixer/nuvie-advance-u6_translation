@@ -1,0 +1,230 @@
+[[image:t_75.jpg]]
+
+
+=='''Sandy'''<br><br>'''샌디'''==
+
+
+
+===Introduction===
+
+a shifty-eyed man with a strange smile. He smells of rancid grease and cooking smoke.
+
+눈을 이리저리 굴리며 묘한 웃음을 짓는 남자다. 그에게서는 찌든 기름과 음식 연기 냄새가 난다.
+
+
+
+===대화===
+
+"Hello there, <Gender>."
+
+"안녕하십니까, <성별>."
+
+'''If have egg''' : 
+
+'''알을 가지고 있다면''' :
+
+"That big, carefully wrapped bundle could only be a <span style="color:red">drag</span>on's <span style="color:red">egg</span>!"
+
+"그 크고 꼼꼼하게 싼 꾸러미는 <span style="color:blue">용</span>의 <span style="color:blue">알</span>일 수밖에 없군요!"
+
+"Will you give it to me?"
+
+"제게 주시겠습니까?"
+
+'''no'''-"I guess I cannot help you <span style="color:red">much</span>, then."
+
+'''아니오'''-"그렇다면 <span style="color:blue">많이</span>는 못 도와 드리겠군요."
+
+'''yes'''-"Now I can make Humble <span style="color:red">Pie</span>!" Overjoyed, he gives you a hug.
+
+'''예'''-"이제 겸양 <span style="color:blue">파이</span>를 만들 수 있겠군요!" 뛸 듯이 기뻐하며 그가 당신을 끌어안는다.
+
+"So, does the subject of <span style="color:red">pira</span>tes interest you?"
+
+"그래, <span style="color:blue">해적</span> 이야기에 관심이 있으십니까?"
+
+'''no'''-He shrugs. "As you wish."
+
+'''아니오'''-그가 어깨를 으쓱한다. "좋으실 대로."
+
+'''yes'''-"Well, <span style="color:red">firs</span>t, there is one in Serpent's Hold. I cannot recall her name, but she has a piece of the <span style="color:red">map</span> with her."
+
+'''예'''-"음, <span style="color:blue">첫째</span>로, 서펜트 홀드에 한 명 있습니다. 이름은 기억나지 않지만, 그 여자가 <span style="color:blue">지도</span> 조각을 하나 갖고 있지요."
+
+"Second, there is one on Dagger Isle. A hermit."
+
+"둘째로, 단검 섬에 한 명 있습니다. 은둔자지요."
+
+"Third, I know of a <span style="color:red">pira</span>te at Empath Abbey, or thereabouts. Nathaniel Moorehead was his name."
+
+"셋째로, 엠퍼스 수도원이나 그 언저리에 <span style="color:blue">해적</span>이 하나 있는 걸로 압니다. 너새니얼 무어헤드라는 이름이었지요."
+
+"The <span style="color:red">four</span>th... but then maybe I've <span style="color:red">said</span> too <span style="color:red">much</span> <span style="color:red">alre</span>ady."
+
+"<span style="color:blue">넷째</span>는... 아니, 제가 <span style="color:blue">이미</span> <span style="color:blue">말</span>을 너무 <span style="color:blue">많이</span> 한 것 같군요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Sandstone Angus."
+
+"제 이름은 샌드스톤 앵거스입니다."
+
+"Most folks call me Sandy."
+
+"대개는 샌디라고들 부르지요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I cook for <span style="color:red">Lord</span> <span style="color:red">Whit</span>saber."
+
+"<span style="color:blue">휘트세이버</span> <span style="color:blue">경</span>의 요리사입니다."
+
+"He especially likes my recipe for <span style="color:red">fish</span> in a white <span style="color:red">wine</span> <span style="color:red">sauc</span>e."
+
+"그분은 제가 만드는 흰 <span style="color:blue">포도주</span> <span style="color:blue">소스</span> <span style="color:blue">생선</span> 요리를 특히 좋아하시지요."
+
+
+'''fish,wine,sauc''' : 
+
+'''생선,포도주,소스''' :
+
+"It's my specialty!"
+
+"제 특기지요!"
+
+
+'''four,said,much,alre''' : 
+
+'''넷째,말,많이,이미''' :
+
+"Before <span style="color:red">Lord</span> <span style="color:red">Whit</span>saber came to Trinsic to be our mayor, he had another job..."
+
+"<span style="color:blue">휘트세이버</span> <span style="color:blue">경</span>은 우리 시장이 되러 트린식에 오시기 전에 다른 일을 하셨지요..."
+
+"As <span style="color:red">firs</span>t mate to Captain Hawkins himself! His real name is Alastor Gordon."
+
+"다름 아닌 호킨스 선장의 <span style="color:blue">일등</span>항해사였답니다! 본명은 앨러스터 고든이지요."
+
+
+'''map,lord,whit,map,pira''' : 
+
+'''지도,경,휘트세이버,해적''' :
+
+'''Didn't give egg''' : 
+
+'''알을 주지 않았다면''' :
+
+"Hmmm. I'd better get back to cooking... Excuse me."
+
+"흐음. 저는 요리하러 돌아가 봐야겠군요... 실례하겠습니다."
+
+He walks away mumbling, "<span style="color:red">Magi</span>ncian <span style="color:red">past</span>ry..."
+
+그가 "<span style="color:blue">마진시아</span>식 <span style="color:blue">페이스트리</span>..." 하고 중얼거리며 자리를 뜬다.
+
+
+'''pie,magi,past''' : 
+
+'''파이,마진시아,페이스트리''' :
+
+'''If gave egg''' : 
+
+'''알을 주었다면''' :
+
+"Truly it shall be a magnificent desert!"
+
+"정말이지 근사한 후식이 될 겁니다!"
+
+'''If didn't give egg''' : 
+
+'''알을 주지 않았다면''' :
+
+"I could do you a <span style="color:red">favo</span>r if you did one for me <span style="color:red">firs</span>t."
+
+"<span style="color:blue">먼저</span> 제 <span style="color:blue">부탁</span>을 하나 들어주신다면 저도 <span style="color:blue">부탁</span>을 들어 드릴 수 있지요."
+
+
+'''egg''' : 
+
+'''알''' :
+
+"Only a <span style="color:red">drag</span>on's will do."
+
+"<span style="color:blue">용</span>의 것이어야만 합니다."
+
+
+'''drag''' : 
+
+'''용''' :
+
+"There's a lair in the dungeon Destard, to the northwest."
+
+"북서쪽 데스타드 던전에 소굴이 하나 있습니다."
+
+"It's not far."
+
+"멀지 않습니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Bye."
+
+"안녕히 가십시오."
+
+
+'''favo,firs''' : 
+
+'''부탁,먼저,첫째,일등''' :
+
+"Let's see..."
+
+"어디 보자..."
+
+"'A golden orb on a crystal sea, in a box sans hinges, lid, or key.'"
+
+"'수정 바다 위에 뜬 황금 구슬, 경첩도 뚜껑도 열쇠도 없는 상자 속에 있네.'"
+
+"I'll give you one guess to this riddle."
+
+"이 수수께끼를 맞힐 기회는 한 번만 드리지요."
+
+'''egg''' : 
+
+'''알''' :
+
+"Very good!"
+
+"아주 잘하셨습니다!"
+
+'''other''' : 
+
+'''그 외''' :
+
+"It's an <span style="color:red">egg</span>, of course."
+
+"답은 물론 <span style="color:blue">알</span>(egg)이지요."
+
+"To make <span style="color:red">Magi</span>ncian <span style="color:red">past</span>ry, I require one <span style="color:red">drag</span>on's <span style="color:red">egg</span>."
+
+"<span style="color:blue">마진시아</span>식 <span style="color:blue">페이스트리</span>를 만들려면 <span style="color:blue">용</span>의 <span style="color:blue">알</span> 하나가 필요합니다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry, I can't help you with that."
+
+"죄송하지만 그건 도와 드릴 수 없군요."
+
+
+[[Category:Ultima6Translation]]

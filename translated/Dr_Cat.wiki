@@ -1,0 +1,572 @@
+[[image:t_110.jpg]]
+
+
+=='''Dr Cat'''<br><br>'''닥터 캣'''==
+
+
+
+===Introduction===
+
+an amused looking gentleman.
+
+재미있어하는 표정의 신사다.
+
+
+
+===대화===
+
+'''Taynith visiting''' : 
+
+'''테이니스가 찾아와 있다면''' :
+
+"You'll have to excuse me, but the bar's closed right now."
+
+"죄송하지만 지금은 술집 문을 닫았습니다."
+
+"<span style="color:red">Tayn</span>ith and I have a lot to talk about."
+
+"<span style="color:blue">테이니스</span>와 나눌 이야기가 많아서요."
+
+'''If closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by the <span style="color:red">Cat</span>'s Lair when I'm open for business."
+
+"영업할 때 <span style="color:blue">고양이</span> 굴로 들러 주십시오."
+
+'''If Sherry in party''' : 
+
+'''셰리가 일행에 있다면''' :
+
+"Ah, I see you've brought me a tasty little mouse to feed my <span style="color:red">pet</span>s..."
+
+"아, 우리 <span style="color:blue">애완동물</span>들 먹이로 맛있는 꼬마 생쥐를 데려오셨군요..."
+
+"Eeeeek!"
+
+"찌이이이익!"
+
+"Don't worry, I was just kidding... Any friend of Lord <span style="color:red">Brit</span>ish is a friend of mine."
+
+"걱정 마십시오, 농담이었습니다... 로드 <span style="color:blue">브리티시</span>의 친구라면 누구든 제 친구지요."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome to the <span style="color:red">Cat</span>'s Lair."
+
+"<span style="color:blue">고양이</span> 굴에 잘 오셨습니다."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Anything else I can do for you?"
+
+"또 도와 드릴 일이 있을까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name's Dr. <span style="color:red">Cat</span>."
+
+"제 이름은 닥터 <span style="color:blue">캣</span>입니다."
+
+
+'''pet,cat''' : 
+
+'''애완동물,고양이,캣''' :
+
+"If you treat my <span style="color:red">cat</span>s well, they'll treat you the same."
+
+"제 <span style="color:blue">고양이</span>들에게 잘해 주시면, 녀석들도 똑같이 잘해 줄 겁니다."
+
+
+'''buy,sell''' : 
+
+'''구입,팔''' :
+
+"Which, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, <span style="color:red">milk</span>, or <span style="color:red">mutt</span>on?"
+
+"어느 걸로 드릴까요? <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, <span style="color:blue">우유</span>, <span style="color:blue">양고기</span>가 있습니다."
+
+
+'''mead,ale,wine''' : 
+
+'''벌꿀술,맥주,포도주''' :
+
+"Which of you?"
+
+"어느 분께 드릴까요?"
+
+"That's # crowns. Want some?"
+
+"금화 #냥입니다. 드릴까요?"
+
+'''no'''-
+
+'''아니오'''-
+
+'''yes, but full'''-"You don't have room to carry it."
+
+'''예, 그러나 소지품 여유가 없다면'''-"들고 가실 자리가 없군요."
+
+'''yes, not enough gold'''-"You're a bit short on gold."
+
+'''예, 금화가 부족하다면'''-"금화가 조금 모자라시군요."
+
+'''yes'''-"Here you are." <NPC Name> gives <Character Name> the <Item Name>.
+
+'''예'''-"여기 있습니다." <NPC Name>가 <Character Name>에게 <Item Name>을 건넨다.
+
+"Drink up and enjoy, for who knows what tomorrow may bring?"
+
+"쭉 들이켜고 즐기십시오. 내일 무슨 일이 닥칠지 누가 알겠어요?"
+
+
+'''milk''' : 
+
+'''우유''' :
+
+"Which of you?"
+
+"어느 분께 드릴까요?"
+
+"<span style="color:red">Milk</span> is very good for you, and only 5 crowns for a whole bucket. Want some?"
+
+"<span style="color:blue">우유</span>는 몸에 아주 좋은 데다, 한 통 가득에 겨우 금화 5냥입니다. 드릴까요?"
+
+'''no'''-If you aren't thirsty, you could always get some to give to the <span style="color:red">cat</span>s."
+
+'''아니오'''-목이 마르지 않으시더라도, <span style="color:blue">고양이</span>들에게 줄 걸로 좀 사 가셔도 됩니다."
+
+"It's the quickest way to get on their good side."
+
+"녀석들 마음에 드는 가장 빠른 길이지요."
+
+'''yes, but full'''-"You don't have room to carry it."
+
+'''예, 그러나 소지품 여유가 없다면'''-"들고 가실 자리가 없군요."
+
+'''yes'''-<NPC Name> gives <Character Name> the <span style="color:red">milk</span>. "You have good taste, my friend."
+
+'''예'''-<NPC Name>가 <Character Name>에게 <span style="color:blue">우유</span>를 건넨다. "안목이 있으시군요, 친구."
+
+'''yes, not enough gold'''-"You're a bit short on gold."
+
+'''예, 금화가 부족하다면'''-"금화가 조금 모자라시군요."
+
+
+'''rati, mutt''' : 
+
+'''휴대식량,양고기''' :
+
+"Which of you?"
+
+"어느 분께 드릴까요?"
+
+"I <span style="color:red">sell</span> the finest <span style="color:red">mutt</span>on, and for only 3 gold per serving. How many servings do you want?"
+
+"저는 최고급 <span style="color:blue">양고기</span>를 <span style="color:blue">팔</span>지요. 그것도 1인분에 겨우 금화 3냥입니다. 몇 인분 드릴까요?"
+
+'''Inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+<NPC Name>가 <Character Name>를 바라본다. "배낭에 빈자리가 하나도 없군요."
+
+'''Not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"You're a bit short on gold."
+
+"금화가 조금 모자라시군요."
+
+'''Bought items''' : 
+
+'''물건을 샀다면''' :
+
+<NPC Name> hands the <span style="color:red">rati</span>ons to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 <span style="color:blue">휴대식량</span>을 건넨다.
+
+He hands <Character Name> # <span style="color:red">mutt</span>on <span style="color:red">rati</span>on(s).
+
+그가 <Character Name>에게 <span style="color:blue">양고기</span> <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+'''If inventory partially full''' :
+
+'''소지품 여유가 모자란다면''' :
+
+"That's all you can carry."
+
+"들고 가실 수 있는 건 그게 답니다."
+
+'''If short on gold''' : 
+
+'''금화가 모자란다면''' :
+
+"That's all you can afford."
+
+"사실 수 있는 건 그게 답니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">sell</span> <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, <span style="color:red">milk</span>, and <span style="color:red">mutt</span>on. Of course I like to chat with my <span style="color:red">patr</span>ons, and <span style="color:red">indu</span>lge in a friendly <span style="color:red">game</span> every now and then."
+
+"저는 <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, <span style="color:blue">우유</span>, <span style="color:blue">양고기</span>를 <span style="color:blue">팔</span>지요. 물론 <span style="color:blue">손님</span>들과 수다 떠는 것도 좋아하고, 이따금 친선 <span style="color:blue">게임</span> 한 판을 <span style="color:blue">즐기</span>기도 합니다."
+
+
+'''indu,game''' : 
+
+'''즐기,게임''' :
+
+"<span style="color:red">Thin</span>dle and <span style="color:red">Mort</span>ude may not agree, but I like a <span style="color:red">game</span> that provides a little <span style="color:red">inte</span>llectual <span style="color:red">chal</span>lenge."
+
+"<span style="color:blue">신들</span>과 <span style="color:blue">모튜드</span>는 생각이 다를지 몰라도, 저는 <span style="color:blue">지적</span>인 <span style="color:blue">도전</span>이 좀 되는 <span style="color:blue">게임</span>이 좋습니다."
+
+
+'''inte,chal''' : 
+
+'''지적,도전''' :
+
+"I think I've got time for a quick <span style="color:red">game</span> of Nim..."
+
+"님(Nim) <span style="color:blue">게임</span> 한 판쯤 얼른 할 시간은 있을 것 같군요..."
+
+"Would you care to wager on the outcome, just to keep things interesting?"
+
+"재미 삼아 승부에 내기를 걸어 보시겠어요?"
+
+'''no'''-"Well, maybe after you've had a few practice <span style="color:red">game</span>s."
+
+'''아니오'''-"뭐, 그럼 연습 <span style="color:blue">게임</span>을 몇 번 해 보신 다음에 하지요."
+
+'''yes'''-"Tell you what... I'm in a reckless mood. This time you can bet as much as you like."
+
+'''예'''-"이렇게 하지요... 오늘은 제가 무모해지고 싶은 기분입니다. 이번에는 걸고 싶은 만큼 거셔도 됩니다."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Excellent! How much would you like to bet?"
+
+"아주 좋습니다! 얼마를 거시겠어요?"
+
+'''If don't have enough''' : 
+
+'''그만큼 갖고 있지 않다면''' :
+
+"You don't have that much..."
+
+"그만큼은 갖고 계시지 않군요..."
+
+'''If bet more than 50 gold''' : 
+
+'''금화 50냥 넘게 걸었다면''' :
+
+"That's a little steep for a friendly <span style="color:red">game</span>. Let's just make it 50 crowns."
+
+"친선 <span style="color:blue">게임</span>치고는 좀 셉니다. 그냥 금화 50냥으로 하지요."
+
+
+"Let me just remind you of the rules, in case you don't remember."
+
+"혹시 기억나지 않으실까 봐 규칙을 다시 알려 드리지요."
+
+"We start with ten pieces." He takes some colorful glass beads out of his pocket.
+
+"열 개로 시작합니다." 그가 주머니에서 알록달록한 유리구슬을 몇 개 꺼낸다.
+
+"Each <span style="color:red">play</span>er takes turns, taking one, two or three beads out of the pile."
+
+"<span style="color:blue">판</span>을 벌인 두 사람이 번갈아 가며 더미에서 구슬을 하나나 둘, 또는 셋씩 가져갑니다."
+
+"Whoever gets the last one wins!"
+
+"마지막 구슬을 가져가는 쪽이 이깁니다!"
+
+"I'll <span style="color:red">play</span> first this time."
+
+"이번 <span style="color:blue">판</span>은 제가 먼저 하지요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"I'll let you <span style="color:red">play</span> first this time."
+
+"이번 <span style="color:blue">판</span>은 먼저 하시게 해 드리지요."
+
+There are # beads left. How many do you take?
+
+구슬이 #개 남아 있다. 몇 개를 가져가겠습니까?
+
+"I'll take # bead(s)."
+
+"저는 구슬 #개를 가져가지요."
+
+'''If Avatar loses''' : 
+
+'''아바타가 졌다면''' :
+
+"I won!"
+
+"제가 이겼습니다!"
+
+"Don't take it too hard... I've had a lot of practice."
+
+"너무 속상해하지는 마십시오... 저는 연습을 많이 했으니까요."
+
+"I'll put your money someplace safe, in case you want to come and win it back later."
+
+"돈은 안전한 곳에 넣어 두지요. 나중에 와서 도로 따 가고 싶으실지도 모르니까요."
+
+'''If Avatar wins''' : 
+
+'''아바타가 이겼다면''' :
+
+"Well done! You got the last bead."
+
+"잘하셨습니다! 마지막 구슬을 가져가셨군요."
+
+He takes some money out of a pouch and pays off your wager.
+
+그가 돈주머니에서 돈을 꺼내 내깃돈을 치른다.
+
+
+"Would you like to <span style="color:red">play</span> again?"
+
+"한 <span style="color:blue">판</span> 더 하시겠어요?"
+
+'''no'''-"<span style="color:red">Purr</span>rrhaps some other time, then."
+
+'''아니오'''-"<span style="color:blue">그르르</span>르럼 다음 기회에 하지요."
+
+
+'''thin,mort''' : 
+
+'''신들,모튜드''' :
+
+"I'm sure he'd be glad to <span style="color:red">play</span> a few rounds of <span style="color:red">flip</span>pits with you."
+
+"그 친구라면 기꺼이 당신과 <span style="color:blue">플리핏</span> 몇 <span style="color:blue">판</span>쯤 해 줄 겁니다."
+
+
+'''play,flip''' : 
+
+'''판,플리핏''' :
+
+"If only I had a copy of <span style="color:red">Snil</span>wit's Big <span style="color:red">Book</span> of <span style="color:red">Boar</span>dgame <span style="color:red">Stra</span>tegy..."
+
+"<span style="color:blue">스닐윗</span>의 큼직한 <span style="color:blue">보드</span>게임 <span style="color:blue">전략</span> <span style="color:blue">책</span>이 한 권만 있다면..."
+
+"Then I could find some really fine <span style="color:red">game</span>s to <span style="color:red">teac</span>h everyone."
+
+"그러면 모두에게 <span style="color:blue">가르치</span>기 좋은 정말 근사한 <span style="color:blue">게임</span>들을 찾아낼 수 있을 텐데요."
+
+
+'''snil,book,boar,stra,teac''' : 
+
+'''스닐윗,책,보드,전략,가르치''' :
+
+"Have you got a copy of <span style="color:red">Snil</span>wit's that you'd be willing to <span style="color:red">sell</span>?"
+
+"혹시 <span style="color:blue">스닐윗</span>을 한 권 갖고 계신데 <span style="color:blue">팔</span> 생각이 있으신가요?"
+
+'''no'''-"That's too bad. I'd pay well for it."
+
+'''아니오'''-"그거 아쉽군요. 값은 후하게 쳐 드릴 텐데요."
+
+'''yes, don't have book'''-"You must be mistaken."
+
+'''예, 책이 없다면'''-"뭔가 착각하신 모양입니다."
+
+'''yes, inventory full'''-"Put down some stuff, <Character Name>, so you can carry some gold!"
+
+'''예, 소지품 여유가 없다면'''-"짐을 좀 내려놓으십시오, <Character Name>. 그래야 금화를 들고 가시지요!"
+
+'''yes, sell book'''-"Great! This is the definitive reference on <span style="color:red">boar</span>dgames."
+
+'''예, 책을 판다면'''-"훌륭합니다! 이게 바로 <span style="color:blue">보드</span>게임의 결정판 참고서지요."
+
+He takes the <span style="color:red">book</span> and gives you/<Character Name> # gold crowns.
+
+그가 <span style="color:blue">책</span>을 받고 당신/<Character Name>에게 금화 #냥을 건넨다.
+
+
+'''patr''' : 
+
+'''손님''' :
+
+"This is a nice friendly town. All the townsfolk know each other. We get a lot of <span style="color:red">visi</span>tors, too."
+
+"여기는 살갑고 좋은 마을입니다. 마을 사람들이 다 서로 알고 지내지요. <span style="color:blue">방문</span>객도 많이 찾아옵니다."
+
+
+'''visi''' : 
+
+'''방문''' :
+
+"I chose <span style="color:red">Paw</span>s for my tavern because it's right on the <span style="color:red">King</span>'s Way, midway between <span style="color:red">Brit</span>ain and <span style="color:red">Trin</span>sic."
+
+"제가 선술집 자리로 <span style="color:blue">포즈</span>를 고른 것은, 이곳이 <span style="color:blue">브리튼</span>과 <span style="color:blue">트린식</span>의 한가운데, <span style="color:blue">왕</span>의 길 바로 위에 있기 때문이지요."
+
+"There's no better travelled spot in all <span style="color:red">Brit</span>annia, and that makes for good business."
+
+"온 <span style="color:blue">브리타니아</span>에서 여기만큼 사람이 많이 오가는 곳이 없으니, 장사가 잘될 수밖에 없습니다."
+
+
+'''paw''' : 
+
+'''포즈''' :
+
+"I like the name of the town too, of course!"
+
+"물론 마을 이름(Paws, 발바닥)도 마음에 들고요!"
+
+
+'''brit''' : 
+
+'''브리튼,브리티시,브리타니아''' :
+
+"A nice place to <span style="color:red">visi</span>t, eh?"
+
+"<span style="color:blue">방문</span>하기 좋은 곳이지요, 안 그런가요?"
+
+
+'''trin''' : 
+
+'''트린식''' :
+
+"A bit too honorable for my tastes, if you know what I mean..."
+
+"제 취향에는 좀 지나치게 명예로운 곳입니다, 무슨 말인지 아신다면요..."
+
+
+'''tayn''' : 
+
+'''테이니스''' :
+
+"<span style="color:red">Tayn</span>ith is my dearest friend. Her <span style="color:red">gyps</span>y <span style="color:red">band</span> travels the <span style="color:red">King</span>'s Way."
+
+"<span style="color:blue">테이니스</span>는 제 가장 소중한 친구입니다. 그녀의 <span style="color:blue">집시</span> <span style="color:blue">무리</span>가 <span style="color:blue">왕</span>의 길을 오가지요."
+
+"Once a <span style="color:red">week</span>, she stops in to say hello."
+
+"한 <span style="color:blue">주</span>에 한 번씩 들러서 인사를 하고 갑니다."
+
+
+'''gyps,band,pass,week''' : 
+
+'''집시,무리,지나가,주''' :
+
+"Don't get the two <span style="color:red">gyps</span>y <span style="color:red">band</span>s mixed up... <span style="color:red">Tayn</span>ith travels with <span style="color:red">Zolt</span>an."
+
+"두 <span style="color:blue">집시</span> <span style="color:blue">무리</span>를 헷갈리지 마십시오... <span style="color:blue">테이니스</span>는 <span style="color:blue">졸탄</span>과 함께 다닙니다."
+
+"The other group are a bunch of pickpockets and scallawags..."
+
+"다른 한 패는 소매치기에 건달들뿐이지요..."
+
+
+'''zolt''' : 
+
+'''졸탄''' :
+
+"Yes, <span style="color:red">Zolt</span>an, <span style="color:red">king</span> of the <span style="color:red">gyps</span>ies!"
+
+"그렇습니다, <span style="color:blue">졸탄</span>, <span style="color:blue">집시</span>들의 <span style="color:blue">왕</span>이지요!"
+
+
+'''king''' : 
+
+'''왕''' :
+
+"I guess you can call yourself <span style="color:red">king</span> of anything, if nobody comes along to dispute it..."
+
+"나서서 따지는 사람만 없다면, 무엇의 <span style="color:blue">왕</span>이라고든 자칭할 수 있는 것 아니겠어요..."
+
+
+'''duck''' : 
+
+'''오리''' :
+
+"A friend of <span style="color:red">Tayn</span>ith's, are you? Here, have one on the house." He hands you an <span style="color:red">ale</span>.
+
+"<span style="color:blue">테이니스</span>의 친구시군요? 자, 이건 가게에서 내는 겁니다." 그가 당신에게 <span style="color:blue">맥주</span> 한 잔을 건넨다.
+
+"<span style="color:red">Tayn</span>ith bet me one time I couldn't catch a <span style="color:red">duck</span> with my bare hands."
+
+"언젠가 <span style="color:blue">테이니스</span>가 제가 맨손으로는 <span style="color:blue">오리</span>를 못 잡는다는 데 내기를 걸었지요."
+
+"So I did, and had a leash made for it, so I could give it to her as a <span style="color:red">pet</span>."
+
+"그래서 잡았습니다. 그러고는 <span style="color:blue">애완동물</span>로 선물하려고 목줄까지 맞춰 줬지요."
+
+"I doubt she still has it, though. I saw <span style="color:red">Zolt</span>an eyeing it hungrily..."
+
+"하지만 아직도 데리고 있을 것 같지는 않습니다. <span style="color:blue">졸탄</span>이 군침 도는 눈으로 쳐다보는 걸 봤거든요..."
+
+
+'''purr''' : 
+
+'''그르르''' :
+
+"Very good! you <span style="color:red">purr</span> almost as well as <span style="color:red">Kyty</span>n."
+
+"아주 좋습니다! <span style="color:blue">그르르</span> 소리가 <span style="color:blue">키틴</span> 못지않으시군요."
+
+
+'''kyty''' : 
+
+'''키틴''' :
+
+"She lives in <span style="color:red">Brit</span>ain."
+
+"<span style="color:blue">브리튼</span>에 살지요."
+
+
+'''mand''' : 
+
+'''맨드레이크''' :
+
+"Are you friends of that deadbeat? He owes me for more drinks than I care to think about."
+
+"그 빈대 같은 작자의 친구분들이신가요? 그자가 저한테 밀린 술값은 생각하기도 싫을 만큼 많습니다."
+
+"The only reason I give him food and drink is because he can't sing with his mouth full!"
+
+"제가 먹을 것과 마실 것을 내주는 이유는 딱 하나, 입에 뭐가 들어 있으면 노래를 못 하기 때문이지요!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good night, sweet prince, and flights of angels tend thee to thy rest."
+
+"잘 자요, 고운 왕자님, 천사들의 날갯짓이 그대를 안식으로 데려가기를."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Meow."
+
+"야옹."
+
+
+[[Category:Ultima6Translation]]

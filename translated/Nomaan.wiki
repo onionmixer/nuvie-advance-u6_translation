@@ -1,0 +1,408 @@
+[[image:t_044.jpg]]
+
+
+=='''Nomaan'''<br><br>'''노만'''==
+
+
+
+===Introduction===
+
+a blond man with broad shoulders and a stern, unsmiling face.
+
+어깨가 넓고, 웃음기 없이 굳은 얼굴을 한 금발 남자다.
+
+
+
+===대화===
+
+'''Brawling''' :
+
+'''난투 중이라면''' :
+"Can't you see there's a lovely brawl going on? Talk to me tomorrow."
+
+"멋진 난투가 한창인 게 안 보입니까? 얘기는 내일 하십시오."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, <Gender>."°3£"I am Nomaan. What is thy name, <Gender>?"
+
+"또 뵙습니다, <성별>." "저는 노만입니다. 성함이 어떻게 되십니까, <성별>?"
+
+He bows stiffly. "Well met, <Gender>."
+
+그가 뻣뻣하게 허리를 숙인다. "만나서 반갑습니다, <성별>."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"What else can I help thee with?"
+
+"달리 도와 드릴 일이 있습니까?"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Certainly, <Gender>."
+
+"물론입니다, <성별>."
+
+"Wouldst thou like <span style="color:red">arm</span>aments or <span style="color:red">amm</span>unition?"
+
+"<span style="color:blue">무기</span>류를 원하십니까, <span style="color:blue">화살</span>류를 원하십니까?"
+
+
+'''arm''' : 
+
+'''무기''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게를 열었을 때 들러 주십시오!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분입니까?"
+
+"Which item?"
+
+"어느 물건입니까?"
+
+"That <Item Name> costs # gold."
+
+"그 <Item Name>는 금화 #냥입니다."
+
+"Interested, <Character Name>?"
+
+"사시겠습니까, <Character Name>?"
+
+'''yes, full'''-"But 'twould make thee o'erburdened, <Character Name>!"
+
+'''예, 소지품 여유가 없다면'''-"하지만 그걸 들면 짐이 너무 무거워질 겁니다, <Character Name>!"
+
+'''yes'''-"Excellent!"
+
+'''예'''-"좋습니다!"
+
+After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+<Character Name>의 금화를 받은 뒤, <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, no gold'''-"But thou hast not enough gold, <Character Name>!"
+
+'''예, 금화가 없다면'''-"하지만 금화가 모자랍니다, <Character Name>!"
+
+'''no'''-
+
+'''아니오'''-
+
+
+'''amm''' : 
+
+'''화살''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게를 열었을 때 들러 주십시오!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분입니까?"
+
+1) Arrows
+
+1) 화살
+
+2) Bolts
+
+2) 볼트
+
+"Which kind?"
+
+"어느 종류입니까?"
+
+"I only <span style="color:red">sell</span> <Item Name>s by the dozen."
+
+"<Item Name>는 열두 개 묶음으로만 <span style="color:blue">판매</span>합니다."
+
+"How many dozens do you want, <Character Name>?"
+
+"몇 묶음을 원하십니까, <Character Name>?"
+
+"Excellent!"
+
+"좋습니다!"
+
+'''Can afford/carry amount''' :
+
+'''그만큼 살 수 있고 들 수 있다면''' :
+
+After accepting <Character Name>'s gold, <NPC Name> hands over # <Item Name>s.
+
+<Character Name>의 금화를 받은 뒤, <NPC Name>가 <Item Name> #개를 건넨다.
+
+'''Can afford/not carry amount''' : 
+
+'''살 수는 있으나 그만큼 들 수 없다면''' :
+
+"Thou canst not carry that many, but I will give thee # <Item Name>s, <Character Name>."
+
+"그만큼은 들 수 없으니, <Item Name> #개를 드리겠습니다, <Character Name>."
+
+'''Can not carry any''' : 
+
+'''하나도 들 수 없다면''' :
+
+"Thou canst not carry any <Item Name>s, <Character Name>!"
+
+"<Item Name>는 하나도 들 수 없습니다, <Character Name>!"
+
+'''Can carry/not afford amount''' : 
+
+'''들 수는 있으나 그만큼 살 수 없다면''' :
+
+"Thou canst not afford that many, but I will give thee # <Item Name>s, <Character Name>."
+
+"그만큼 살 돈은 없으니, <Item Name> #개를 드리겠습니다, <Character Name>."
+
+'''Can not afford any''' : 
+
+'''하나도 살 수 없다면''' :
+
+"Thou canst not afford any <Item Name>s, <Character Name>!"
+
+"<Item Name>는 하나도 살 수 없습니다, <Character Name>!"
+
+
+'''sell''' : 
+
+'''판매''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게를 열었을 때 들러 주십시오!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''Have nothing''' : 
+
+'''팔 물건이 없다면''' :
+
+"Sorry, none of you has anything I need."
+
+"미안하지만 여러분 중 누구도 제게 필요한 물건을 갖고 있지 않습니다."
+
+'''Have item''' : 
+
+'''팔 물건이 있다면''' :
+
+"Aye, <Character Name> has something of interest..."
+
+"그렇군요, <Character Name>에게 관심 가는 물건이 있습니다..."
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Changed your mind, eh?"
+
+"마음이 바뀌었습니까?"
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"Which of you?"
+
+"어느 분입니까?"
+
+"Which item?"
+
+"어느 물건입니까?"
+
+"Will you take # gold for that <Item Name>, <Character Name>?"
+
+"그 <Item Name>, 금화 #냥에 넘기시겠습니까, <Character Name>?"
+
+'''no'''-"Perhaps some other time, then."
+
+'''아니오'''-"그럼 다음 기회에 하지요."
+
+'''No item selected'''-"Perhaps something else then?"
+
+'''물건을 선택하지 않았다면'''-"그럼 다른 물건은 어떻습니까?"
+
+'''yes'''-"Done!" <NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>
+
+'''예'''-"됐습니다!" <NPC Name>가 <Character Name>에게 금화 #냥을 건네고 <Item Name>를 받는다
+
+"Changed your mind, eh?"
+
+"마음이 바뀌었습니까?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Naug</span>hty Nomaan, they call me."
+
+"<span style="color:blue">장난꾸러기</span> 노만, 다들 저를 그렇게 부릅니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I run the <span style="color:red">arm</span>oury, <span style="color:red">buy</span>ing and <span style="color:red">sell</span>ing weapons."
+
+"<span style="color:blue">무기</span>점을 운영하며, 병기를 <span style="color:blue">구입</span>하고 <span style="color:blue">판매</span>합니다."
+
+
+'''naug''' : 
+
+'''장난꾸러기''' :
+
+"'Tis just a nickname, of course."
+
+"물론 그저 별명일 뿐입니다."
+
+You see a hint of a smile on his face.
+
+그의 얼굴에 희미한 웃음기가 보인다.
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"I won a <span style="color:red">rune</span> in a tournament once."
+
+"예전에 대회에서 <span style="color:blue">룬</span>을 하나 땄습니다."
+
+"'Tis <span style="color:red">gone</span> now, though - and there's a fine <span style="color:red">tale</span> about it!"
+
+"지금은 <span style="color:blue">분실</span>하고 없습니다만 - 거기에 얽힌 근사한 <span style="color:blue">이야기</span>가 있지요!"
+
+
+'''gone,tale''' : 
+
+'''분실,이야기''' :
+
+"I remember it as if it were yesterday..."
+
+"마치 어제 일처럼 기억납니다..."
+
+"Zellivan held a tourney and I was awarded the <span style="color:red">Rune</span> of Valour."
+
+"젤리번 님이 대회를 열었고, 제가 용맹의 <span style="color:blue">룬</span>을 받았습니다."
+
+"Afterwards, we were at the pub, celebrating."
+
+"그 뒤에 우리는 주점에서 축하하고 있었습니다."
+
+"I had drunk a full quart of ale, so my grip was a bit unsteady."
+
+"맥주를 꼬박 1쿼트나 마신 터라 손아귀가 좀 흔들렸지요."
+
+"I was showing the <span style="color:red">rune</span> around when it fell from my grasp onto the floor."
+
+"<span style="color:blue">룬</span>을 사람들에게 돌려 보이다가 그만 손에서 놓쳐 바닥에 떨어뜨렸습니다."
+
+"That's when the <span style="color:red">rat</span> ran out."
+
+"바로 그때 <span style="color:blue">쥐</span>가 튀어나왔습니다."
+
+
+'''rat''' : 
+
+'''쥐''' :
+
+"It scampered over, seized the trinket and ran back 'cross the floor."
+
+"그놈이 쪼르르 달려와 그 조그만 물건을 낚아채더니 바닥을 가로질러 도로 달아났습니다."
+
+"We all leapt at it, but the little beast was too quick."
+
+"우리 모두 덤벼들었지만, 그 작은 짐승이 워낙 날랬습니다."
+
+"It was in the <span style="color:red">hole</span> before anybody could stop it."
+
+"누가 막을 새도 없이 <span style="color:blue">구멍</span> 속으로 들어가 버렸지요."
+
+
+'''hole''' : 
+
+'''구멍''' :
+
+"It ran into a <span style="color:red">hole</span> in the west wall of the pub, carrying the <span style="color:red">rune</span>."
+
+"<span style="color:blue">룬</span>을 문 채 주점 서쪽 벽의 <span style="color:blue">구멍</span>으로 달아났습니다."
+
+"We tried everything - banging on the wall, digging, poking with a sword."
+
+"벽을 두드리고, 파 보고, 검으로 쑤셔 보고 - 온갖 수를 다 써 봤습니다."
+
+"To no avail, though. We haven't seen the <span style="color:red">rune</span> since."
+
+"하지만 소용없었습니다. 그 뒤로 <span style="color:blue">룬</span>은 본 적이 없습니다."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Go ask around in the tavern."
+
+"선술집에 가서 두루 물어보십시오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"A fine <Time of Day> to you, <Gender>."
+
+"좋은 <시간> 보내십시오, <성별>."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Hmm..."
+
+"흠..."
+
+"Nope, I fear I know nothing of that, <Gender>."
+
+"아니요, 유감이지만 그 일은 전혀 모릅니다, <성별>."
+
+
+[[Category:Ultima6Translation]]

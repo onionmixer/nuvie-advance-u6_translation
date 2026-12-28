@@ -1,0 +1,127 @@
+[[image:t_91.jpg]]
+
+=='''Quenton'''<br><br>'''쿠엔튼'''==
+
+
+
+===Introduction===
+
+a vaporous form hovering before you.
+
+눈앞에 떠 있는 안개 같은 형체다.
+
+
+
+===대화===
+
+A shiver runs up your spine as you feel a chilling draft...
+
+서늘한 바람이 스치자 등골이 오싹해진다...
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+The form is that of a man.
+
+그 형체는 남자의 모습이다.
+
+His mouth moves, yet no words can be heard...
+
+입은 움직이지만 아무 말도 들리지 않는다...
+
+
+'''murd,kill,die,dead''' : 
+
+'''살인,살해,죽음,죽은''' :
+
+You speak the word and the spectre responds by pointing a boney hand to his <span style="color:red">eye</span>.
+
+그 말을 꺼내자 유령은 앙상한 손으로 자신의 <span style="color:blue">눈</span>을 가리킨다.
+
+
+'''eye''' : 
+
+'''눈''' :
+
+A wind from behind blows your hair, covering your <span style="color:red">eye</span>s.
+
+등 뒤에서 불어온 바람에 머리카락이 흩날려 당신의 <span style="color:blue">눈</span>을 가린다.
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+A whirlpool of leaves, twigs and stones whips up around you.
+
+나뭇잎과 잔가지, 돌멩이가 당신 주위에서 세차게 소용돌이친다.
+
+Your clothing is yanked by the strong wind forcing you to grip it tightly in your hands.
+
+거센 바람이 옷자락을 잡아채는 통에 당신은 두 손으로 옷을 꽉 움켜쥔다.
+
+
+'''marn''' : 
+
+'''마니''' :
+
+A cool breeze blows through your hair.
+
+시원한 산들바람이 머리카락 사이로 불어온다.
+
+You suddenly smell the scent of a storm approaching.
+
+문득 폭풍이 다가오는 냄새가 난다.
+
+
+'''how''' : 
+
+'''어떻게''' :
+
+The ghostly image shimmers for a moment and then he points a boney finger to his neck.
+
+유령의 모습이 잠시 일렁이더니, 앙상한 손가락으로 자신의 목을 가리킨다.
+
+
+'''who''' : 
+
+'''누가''' :
+
+The spectre's arm thrusts out, pointing to the <span style="color:red">sea</span>.
+
+유령이 팔을 쭉 뻗어 <span style="color:blue">바다</span>를 가리킨다.
+
+
+'''sea''' : 
+
+'''바다''' :
+
+The spectre's arm thrusts again, this time.
+
+유령이 다시 한 번 팔을 뻗는다.
+
+This time you see it points towards the pier.
+
+이번에는 그 팔이 부두 쪽을 가리키고 있다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+A strong breeze suddenly assaults you with twigs and leaves.
+
+갑자기 거센 바람이 몰아쳐 잔가지와 나뭇잎이 당신을 때린다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+You hear no answer save the rustle of the leaves on the ground around you.
+
+발치의 낙엽이 바스락거리는 소리 말고는 아무 대답도 들리지 않는다.
+
+
+[[Category:Ultima6Translation]]

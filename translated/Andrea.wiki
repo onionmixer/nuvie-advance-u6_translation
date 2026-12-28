@@ -1,0 +1,346 @@
+[[image:t_056.jpg]]
+
+
+=='''Andrea'''<br><br>'''안드레아'''==
+
+
+
+===Introduction===
+
+an enormous woman, both in size and personality.
+
+덩치로 보나 성격으로 보나 어마어마한 여자다.
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, dears/fellah!" she screams as she strides over to you with beer mugs in her hands.
+
+"또 왔네, 자기들/형씨!" 그녀가 양손에 맥주잔을 든 채 성큼성큼 다가오며 소리를 지른다.
+
+"Welcome to the Slaughtered Lamb. What can I get you?"
+
+"도살된 어린양에 잘 왔어. 뭘 줄까?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Andr</span>ea! And yours, my fine friend?"
+
+"<span style="color:blue">안드레아</span>야! 그쪽은 이름이 뭐야, 멋진 친구?"
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"Pleased to meet you, dear."
+
+"만나서 반가워, 자기."
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"I'm very pleased to meet you," she purrs.
+
+"만나서 정말 반가워." 그녀가 나긋나긋한 목소리로 말한다.
+
+
+'''andr''' : 
+
+'''안드레아''' :
+
+"Yes. Them's who I beat at <span style="color:red">arm</span> <span style="color:red">wres</span>tling call me Miss Barlap, though. Out of respect." She laughs.
+
+"그래. 나한테 <span style="color:blue">팔</span><span style="color:blue">씨름</span>을 진 사람들은 날 바랩 양이라고 부르지만. 존경의 뜻으로 말이야." 그녀가 웃는다.
+
+
+'''arm,wres''' : 
+
+'''팔,씨름''' :
+
+'''Avatar won''' : 
+
+'''아바타가 이겼다면''' :
+
+"Alright, alright, I admit it - ya won fair an' square."
+
+"알았어, 알았다고, 인정할게. 네가 정정당당하게 이겼어."
+
+"No need to gloat about it..."
+
+"그렇다고 우쭐댈 것까진 없잖아..."
+
+'''Avatar lost''' : 
+
+'''아바타가 졌다면''' :
+
+"Now don't feel bad, sugar, lots of folks lose to <span style="color:red">Andr</span>ea!" She laughs heartily.
+
+"너무 속상해하지 마, 귀염둥이. <span style="color:blue">안드레아</span>한테 지는 사람은 수두룩하니까!" 그녀가 호탕하게 웃는다.
+
+'''Not fought yet''' : 
+
+'''아직 겨루지 않았다면''' :
+
+She looks you up and down and then feels your <span style="color:red">arm</span>. "Care for a match?"
+
+그녀가 당신을 위아래로 훑어보고는 당신의 <span style="color:blue">팔</span>을 만져 본다. "한판 붙어 볼래?"
+
+'''yes'''-"Yer on!" She grabs your <span style="color:red">arm</span> and the contest begins!
+
+'''예'''-"좋아, 덤벼!" 그녀가 당신의 <span style="color:blue">팔</span>을 움켜잡고 시합이 시작된다!
+
+"Arrghh!!!"
+
+"으으윽!!!"
+
+"Nnghhh!!!"
+
+"으그극!!!"
+
+"Unghhh!!!"
+
+"우으윽!!!"
+
+And the winner is... <Name>!!!
+
+그리고 승자는... <Name>!!!
+
+'''no'''"Well, maybe some other time, sugar..."
+
+'''아니오'''"뭐, 그럼 다음에 하자고, 귀염둥이..."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Honey, I've had many jobs in my time. But runnin' this pub is the best, 'cause I get to meet the <span style="color:red">stro</span>ngest <span style="color:red">men</span>."
+
+"자기야, 난 살면서 별별 일을 다 해 봤어. 그래도 이 술집 하는 게 제일이야. 제일 <span style="color:blue">힘</span>센 <span style="color:blue">사내</span>들을 만날 수 있거든."
+
+"I sell <span style="color:red">ribs</span>, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, and <span style="color:red">rati</span>ons."
+
+"<span style="color:blue">갈비</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 그리고 <span style="color:blue">휴대식량</span>을 팔아."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which, <span style="color:red">ribs</span>, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, or <span style="color:red">rati</span>ons?"
+
+"어느 걸로? <span style="color:blue">갈비</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 아니면 <span style="color:blue">휴대식량</span>?"
+
+
+'''ribs''' : 
+
+'''갈비''' :
+
+"Which of you?"
+
+"누구한테 줄까?"
+
+"That'll be 6 gold, okay?"
+
+"금화 6냥이야, 괜찮지?"
+
+'''yes, no gold'''-"You can't afford it, sweetie."
+
+'''예, 금화가 없다면'''-"그럴 돈이 없잖아, 이쁜이."
+
+'''yes, full'''-"You don't have room to carry it."
+
+'''예, 소지품 여유가 없다면'''-"들고 갈 자리가 없는데."
+
+'''yes'''-<NPC Name> gives <Character Name> some <span style="color:red">ribs</span>.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <span style="color:blue">갈비</span>를 좀 건넨다.
+
+
+'''mead,ale,wine''' : 
+
+'''벌꿀술,맥주,포도주''' :
+
+"Which of you?"
+
+"누구한테 줄까?"
+
+"That's # gold, okay?"
+
+"금화 #냥이야, 괜찮지?"
+
+'''yes, no gold'''-"You can't afford it, sweetie."
+
+'''예, 금화가 없다면'''-"그럴 돈이 없잖아, 이쁜이."
+
+'''yes, full'''-"You don't have room to carry it."
+
+'''예, 소지품 여유가 없다면'''-"들고 갈 자리가 없는데."
+
+'''yes'''-<NPC Name> gives <Character Name> some <Item Name>.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <Item Name>을 좀 건넨다.
+
+"That ought to hold you."
+
+"그 정도면 한동안 버틸 거야."
+
+
+'''rati''' : 
+
+'''휴대식량''' :
+
+"Which of you?"
+
+"누구한테 줄까?"
+
+"<span style="color:red">Rati</span>ons are 4 gold apiece. How many do you want?"
+
+"<span style="color:blue">휴대식량</span>은 하나에 금화 4냥이야. 몇 개 줄까?"
+
+'''Can carry 0''' : 
+
+'''하나도 들 수 없다면''' :
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+<NPC Name>가 <Character Name>를 바라본다. "배낭에 빈자리가 하나도 없잖아."
+
+'''Can afford 0''' : 
+
+'''하나도 살 수 없다면''' :
+
+"You can't afford it, sweetie."
+
+"그럴 돈이 없잖아, 이쁜이."
+
+'''Can afford/carry all''' : 
+
+'''전부 사서 들 수 있다면''' :
+
+<NPC Name> hands the <span style="color:red">rati</span>ons to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 <span style="color:blue">휴대식량</span>을 건넨다.
+
+'''Can afford/carry some''' : 
+
+'''일부만 사거나 들 수 있다면''' :
+
+She hands <Character Name> # <span style="color:red">rati</span>on(s) of mutton.
+
+그녀가 <Character Name>에게 양고기 <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+"That's all you can carry."
+
+"들고 갈 수 있는 건 그게 다야."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"That's all you can afford."
+
+"살 수 있는 건 그게 다야."
+
+
+'''stro,men''' : 
+
+'''힘,사내''' :
+
+"Look around. Here you'll find the <span style="color:red">men</span> whose lives have lead them to many dangerous places."
+
+"둘러봐. 여기엔 살다 보니 온갖 위험한 곳을 다 거쳐 온 <span style="color:blue">사내</span>들이 있으니까."
+
+Someone in a dark corner shouts "Like this pub!" and all the patrons laugh.
+
+어두운 구석에서 누군가 "이 술집 같은 데 말이지!" 하고 외치자 손님들이 모두 웃는다.
+
+
+'''Lena''' : 
+
+'''르나르''' :
+
+"A little girlie-man. But he does make some fine clothes."
+
+"계집애 같은 꼬마 사내지. 그래도 옷 하나는 잘 지어."
+
+
+'''big,ben''' : 
+
+'''빅,벤''' :
+
+"Now there's a man." She looks into a beer mug and fixes her hair.
+
+"그이야말로 진짜 남자지." 그녀가 맥주잔을 들여다보며 머리를 매만진다.
+
+"I wish he'd come into town more often."
+
+"마을에 좀 더 자주 와 주면 좋으련만."
+
+
+'''chan''' : 
+
+'''chan''' :
+
+"That old witch? She may not have hit the bottle, but I believe a few have hit her."
+
+"그 늙은 마녀? 그 여자가 술병을 입에 대진 않았을지 몰라도, 술병 몇 개가 그 여자를 때리긴 했을걸."
+
+The patrons around you chuckle.
+
+당신 주위의 손님들이 낄낄거린다.
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"I've never seen any creature that could scare me. I say if they want trouble, come in this pub!"
+
+"날 겁줄 수 있는 놈은 여태 본 적이 없어. 말썽을 부리고 싶거든 이 술집으로 오라고 해!"
+
+The <span style="color:red">men</span> around her let out a cheer and she turns, acknowledging them with a bow.
+
+주위의 <span style="color:blue">사내</span>들이 환호성을 지르자, 그녀는 돌아서서 허리 숙여 답례한다.
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"He's never been in here. Can't imagine why--it seems like his kind of establishment."
+
+"그 양반은 여기 한 번도 온 적이 없어. 왜 그런지 모르겠네--딱 그 양반 취향의 가게 같은데."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"So long. Come back when you're thirsty."
+
+"잘 가. 목마르면 또 와."
+
+"And if you see that cutie Utomo, tell him <span style="color:red">Andr</span>ea says hi."
+
+"그리고 그 귀여운 우토모를 보거든 <span style="color:blue">안드레아</span>가 안부 전하더라고 해 줘."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Ask around."
+
+"딴 사람들한테 물어봐."
+
+
+[[Category:Ultima6Translation]]

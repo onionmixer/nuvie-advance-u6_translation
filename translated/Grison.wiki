@@ -1,0 +1,276 @@
+[[image:t_104.jpg]]
+
+
+=='''Grison'''<br><br>'''그리슨'''==
+
+
+
+===Introduction===
+
+a figure covered from head to toe with flour.
+
+머리부터 발끝까지 밀가루를 뒤집어쓴 사람이다.
+
+
+
+===대화===
+
+'''If at pub''' : 
+
+'''술집에 있다면''' :
+
+"Ach, I'd like to talk with ya, but I've no time!"
+
+"아이고, 얘기는 나누고 싶소만 짬이 없구려!"
+
+"Come see me at my gristmill some other time."
+
+"언제 한번 내 방앗간으로 찾아오시오."
+
+"'Tis hard work, but it gives me plenty of time to talk!"
+
+"고된 일이지만, 얘기할 짬은 넉넉하다오!"
+
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hrmph... ptuh... hello again."
+
+"흠... 퉤... 또 보는구려."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Ptuh... ptuh... hello."
+
+"퉤... 퉤... 안녕하시오."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Gris</span>on <span style="color:red">Fair</span>fleth, at your service."
+
+"<span style="color:blue">그리슨</span> <span style="color:blue">페어플레스</span>라 하오. 뭐든 말씀하시오."
+
+
+'''gris,fair''' : 
+
+'''그리슨,그리스,페어플레스''' :
+
+"You can call me '<span style="color:red">Gris</span>' if ya prefer."
+
+"편하면 '<span style="color:blue">그리스</span>'라고 불러도 되오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"As you can see, I turn <span style="color:red">grai</span>n into <span style="color:red">flou</span>r."
+
+"보다시피 <span style="color:blue">곡물</span>을 빻아 <span style="color:blue">밀가루</span>로 만든다오."
+
+"It's a pretty demanding job...and a bit messy too."
+
+"꽤 힘든 일이오...좀 지저분하기도 하고."
+
+
+'''buy,flou''' : 
+
+'''구입,밀가루''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Suit yourself."
+
+"좋을 대로 하시오."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"I'll <span style="color:red">sell</span> you a sack of <span style="color:red">flou</span>r for 4 gold. Is that okay
+
+"<span style="color:blue">밀가루</span> 한 자루를 금화 4냥에 <span style="color:blue">팔</span>겠소. 괜찮겠소
+
+'''yes, full'''-"You look pretty full to me."
+
+'''예, 소지품 여유가 없다면'''-"짐이 꽉 찬 것 같소만."
+
+'''yes'''-"Excellent!" <NPC Name> hands over the <span style="color:red">flou</span>r.
+
+'''예'''-"좋소!" <NPC Name>가 <span style="color:blue">밀가루</span>를 건넨다.
+
+'''yes, no gold'''-"You can't afford it."
+
+'''예, 금화가 없다면'''-"그럴 돈이 없구려."
+
+'''no'''-"Suit yourself."
+
+'''아니오'''-"좋을 대로 하시오."
+
+
+'''sell,grai''' : 
+
+'''판매,팔,곡물''' :
+
+'''no grain''' : 
+
+'''곡물이 없다면''' :
+
+"I'd <span style="color:red">buy</span> some <span style="color:red">grai</span>n, if you had any."
+
+"<span style="color:blue">곡물</span>이 있다면 내가 <span style="color:blue">구입</span>하겠소만."
+
+'''have grain''' : 
+
+'''곡물이 있다면''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Suit yourself."
+
+"좋을 대로 하시오."
+
+'''Selected character has no grain''' : 
+
+'''선택한 인물에게 곡물이 없다면''' :
+
+"But ya don't have any <span style="color:red">grai</span>n!"
+
+"하지만 <span style="color:blue">곡물</span>이 없잖소!"
+
+'''Selected character has grain''' : 
+
+'''선택한 인물에게 곡물이 있다면''' :
+
+<NPC Name> turns to <Character Name>, and says "I'll pay you 3 crowns for that sack of <span style="color:red">grai</span>n, ok?"
+
+<NPC Name>가 <Character Name>를 돌아보며 말한다. "그 <span style="color:blue">곡물</span> 자루에 금화 3냥을 쳐 주겠소, 어떻소?"
+
+'''yes'''-"Done!" He hands <Character Name> 3 gold pieces and takes the sack.
+
+'''예'''-"좋소!" 그가 <Character Name>에게 금화 3냥을 건네고 자루를 받는다.
+
+'''no'''-"Suit yourself."
+
+'''아니오'''-"좋을 대로 하시오."
+
+
+'''timo''' : 
+
+'''티모시''' :
+
+"He's a good fellow. I <span style="color:red">grew</span> <span style="color:red">up</span> with him."
+
+"좋은 친구요. 나와 함께 <span style="color:blue">자라</span>난 사이라오."
+
+
+'''grew,up''' : 
+
+'''자라''' :
+
+"Yep. We were mates." He continues to wipe the dust from his eyes.
+
+"그렇소. 우린 단짝이었다오." 그는 계속 눈에 묻은 가루를 닦아 낸다.
+
+
+'''mort''' : 
+
+'''모튜드''' :
+
+"Shorty, ya mean? He's got a fair temper, I'll tell you that!"
+
+"땅딸보 말이오? 그 사람 성미가 여간 아니라오, 그건 내 장담하오!"
+
+
+'''mari''' : 
+
+'''마리사''' :
+
+"She's one with a nose to the air instead of the grindstone." He chuckles to himself.
+
+"맷돌에 코를 박고 일하는 대신 코를 하늘로 쳐들고 다니는 사람이라오." 그가 혼자 킬킬 웃는다.
+
+
+'''arbe''' : 
+
+'''아르베스''' :
+
+"Scared of his own shadow, he is."
+
+"제 그림자에도 놀라는 사람이오."
+
+
+'''dori''' : 
+
+'''도린''' :
+
+"She's baked many a pie with my <span style="color:red">flou</span>r."
+
+"내 <span style="color:blue">밀가루</span>로 파이를 숱하게 구웠다오."
+
+
+'''meri''' : 
+
+'''메리''' :
+
+"<span style="color:red">Meri</span> the wisp, eh? She's sure a cutey."
+
+"조그만 <span style="color:blue">메리</span> 말이오? 참 귀여운 아이라오."
+
+
+'''hend''' : 
+
+'''헨들''' :
+
+"One o' the nicest gents I know. Always has a good tale."
+
+"내가 아는 가장 좋은 양반 가운데 하나요. 늘 재미난 이야기가 있다오."
+
+
+'''uber''' : 
+
+'''우버몬''' :
+
+"A good, hard worker, that man. Has quite a strong grip too."
+
+"착실하고 부지런한 일꾼이오, 그 사람은. 손아귀 힘도 꽤 세다오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Well, if that's all you need, goodbye."
+
+"그럼, 볼일이 그게 다라면 잘 가시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+He sticks a finger in his ear and shakes it. "What?"
+
+그가 손가락을 귀에 넣고 흔든다. "뭐라고 했소?"
+
+
+[[Category:Ultima6Translation]]

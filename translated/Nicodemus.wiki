@@ -1,0 +1,317 @@
+[[image:t_058.jpg]]
+
+=='''Nicodemus'''<br><br>'''니코데무스'''==
+
+
+
+===Introduction===
+
+a wizened old man with a ready smile.
+
+금세 웃음을 짓는 쭈글쭈글한 노인이다.
+
+
+
+===대화===
+
+"Good <Time of Day>, Avatar. For what purpose hast thou come?"
+
+"좋은 <시간>일세, 아바타. 무슨 일로 왔는가?"
+
+
+'''buy,reag''' : 
+
+'''구입,시약''' :
+
+"Which of you?"
+
+"누구인가?"
+
+"Which of these?"
+
+"어느 것으로 하겠나?"
+
+<Item Name> costs # per portion."
+
+<Item Name>, 1회분에 금화 #냥일세."
+
+"How many dost thou want?"
+
+"얼마나 필요한가?"
+
+'''Have enough gold''' : 
+
+'''금화가 충분하다면''' :
+
+<NPC Name> hands <Character Name> the <Item Name>.
+
+<NPC Name>가 <Character Name>에게 <Item Name>를 건넨다.
+
+'''Not enough space''' :
+
+'''소지품 여유가 부족하다면''' :
+
+"Thou cannot carry that much!"
+
+"그렇게 많이는 들 수 없네!"
+
+"I'll give thee #; thou dost not need the rest."
+
+"#개를 주겠네. 나머지는 자네에게 필요 없네."
+
+'''No space''' : 
+
+'''소지품 여유가 없다면''' :
+
+"Thou cannot carry any <Item Name>!"
+
+"<Item Name>는 하나도 들 수 없네!"
+
+'''Not enough gold''' :
+
+'''금화가 부족하다면''' :
+
+"Thou cannot afford that much!"
+
+"그렇게 많이 살 돈은 없구먼!"
+
+"I'll give thee #; thou cannot have the rest."
+
+"#개를 주겠네. 나머지는 가질 수 없네."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"Thou cannot afford any <Item Name>!"
+
+"<Item Name>는 하나도 살 수 없구먼!"
+
+
+'''lear,spel''' : 
+
+'''배우,주문''' :
+
+'''If no spellbook, solo''' : 
+
+'''주문서가 없고 혼자라면''' :
+
+"But thou hast not a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네에게는 <span style="color:blue">주문</span>서가 없지 않은가!"
+
+'''If no spellbook, party''' : 
+
+'''주문서가 없고 일행이 있다면''' :
+
+"But none of you has a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네들 중 누구에게도 <span style="color:blue">주문</span>서가 없지 않은가!"
+
+'''If have spellbook''' : 
+
+'''주문서가 있다면''' :
+
+"Which of you?"
+
+"누구인가?"
+
+"In which Circle does <Character Name> wish to study?"
+
+"<Character Name>는 몇 번째 서클을 공부하고 싶은가?"
+
+'''If not 1-8''' : 
+
+'''1-8 이 아니라면''' :
+
+"As everybody knows, there are only eight circles."
+
+"누구나 알다시피 서클은 여덟 개뿐일세."
+
+'''Level higher than character''' : 
+
+'''인물의 레벨보다 높은 서클이라면''' :
+
+"I sense that <Character Name> is only ready for the # Circle."
+
+"내가 느끼기에 <Character Name>는 제#서클까지만 준비가 되어 있네."
+
+"But such matters are not my concern..."
+
+"하지만 그런 일은 내가 상관할 바가 아니지..."
+
+'''If no spells available''' :
+
+'''배울 수 있는 주문이 없다면''' :
+
+"I have no <span style="color:red">spel</span>ls of that circle."
+
+"그 서클의 <span style="color:blue">주문</span>은 가진 것이 없네."
+
+
+"Which of these?"
+
+"어느 것으로 하겠나?"
+
+"That <span style="color:red">spel</span>l costs # gold. Interested?"
+
+"그 <span style="color:blue">주문</span>은 금화 #냥일세. 관심 있는가?"
+
+'''no'''-"Perhaps <Character Name> is not ready for this circle."
+
+'''아니오'''-"어쩌면 <Character Name>는 이 서클을 배울 준비가 안 되었는지도 모르겠구먼."
+
+'''yes'''-<NPC Name> hands <Character Name> a piece of rune-covered parchment.
+
+'''예'''-<NPC Name>가 <Character Name>에게 룬 문자로 뒤덮인 양피지 한 장을 건넨다.
+
+'''yes, no gold'''-"<Character Name> lacks the # gold required."
+
+'''예, 금화가 없다면'''-"<Character Name>에게는 필요한 금화 #냥이 없구먼."
+
+
+'''book''' : 
+
+'''주문서''' :
+
+"Which of you?"
+
+"누구인가?"
+
+'''No space''' : 
+
+'''소지품 여유가 없다면''' :
+
+"But thou cannot carry a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네는 <span style="color:blue">주문</span>서를 들 수 없지 않은가!"
+
+'''Not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"But thou cannot afford a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네는 <span style="color:blue">주문</span>서를 살 돈이 없지 않은가!"
+
+"A <span style="color:red">spel</span>lbook costs 45 gold pieces. Interested?"
+
+"<span style="color:blue">주문</span>서는 금화 45냥일세. 관심 있는가?"
+
+'''no'''-"Perhaps one of thy friends then."
+
+'''아니오'''-"그렇다면 자네 벗 가운데 한 사람은 어떻겠나."
+
+'''yes'''-
+
+'''예'''-
+
+
+'''staf''' : 
+
+'''지팡이''' :
+
+"Yes, I make magical yew staves."
+
+"그렇지, 내가 마법의 주목 지팡이를 만든다네."
+
+"If thou knowest the Enchant <span style="color:red">spel</span>l, thou canst lock a <span style="color:red">spel</span>l within the <span style="color:red">staf</span>f for quick use!"
+
+"자네가 마법 부여(Enchant) <span style="color:blue">주문</span>을 안다면, <span style="color:blue">주문</span> 하나를 <span style="color:blue">지팡이</span> 안에 가두어 두었다가 재빨리 쓸 수 있지!"
+
+"A yew <span style="color:red">staf</span>f costs 100 gold pieces, but it's worth twice that!"
+
+"주목 <span style="color:blue">지팡이</span>는 금화 100냥이지만, 그 갑절의 값어치는 한다네!"
+
+"Wouldst thou like to <span style="color:red">buy</span> one?"
+
+"하나 <span style="color:blue">구입</span>하겠나?"
+
+'''no'''-"Perhaps some other time, then."
+
+'''아니오'''-"그럼 다음 기회로 하세."
+
+'''yes'''-"Which of you?"
+
+'''예'''-"누구인가?"
+
+'''no space'''-"But thou cannot carry a <span style="color:red">staf</span>f!"
+
+'''공간이 없다면'''-"하지만 자네는 <span style="color:blue">지팡이</span>를 들 수 없지 않은가!"
+
+'''no gold'''-"But thou cannot afford a <span style="color:red">staf</span>f!"
+
+'''금화가 없다면'''-"하지만 자네는 <span style="color:blue">지팡이</span>를 살 돈이 없지 않은가!"
+
+'''space and gold'''-The old man hands <Character Name> a yew <span style="color:red">staf</span>f.
+
+'''공간과 금화가 있다면'''-노인이 <Character Name>에게 주목 <span style="color:blue">지팡이</span>를 건넨다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Nicodemus."
+
+"나는 니코데무스라네."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Why, bless me, I work here!"
+
+"허허, 이런, 그야 여기서 일하지!"
+
+"I sell <span style="color:red">reag</span>ents, teach <span style="color:red">spel</span>ls, and craft magic staves."
+
+"<span style="color:blue">시약</span>을 팔고, <span style="color:blue">주문</span>을 가르치고, 마법 지팡이를 만든다네."
+
+"I also do a little <span style="color:red">expe</span>rimenting."
+
+"<span style="color:blue">실험</span>도 조금 하고 있지."
+
+
+'''expe''' : 
+
+'''실험''' :
+
+"Oh, nothing a great adventurer such as yourself would be interested in."
+
+"아, 자네처럼 위대한 모험가가 흥미를 가질 만한 것은 아니라네."
+
+
+'''hint''' : 
+
+'''힌트''' :
+
+He gets a suspicious look in his eyes.
+
+그의 눈에 의심하는 빛이 어린다.
+
+"Don't be too nosy, girlie/sonny!"
+
+"너무 꼬치꼬치 캐묻지 말게, 아가씨/젊은이!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back anytime!"
+
+"언제든 또 오게나!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Nope, nope, I won't talk about that!"
+
+"아니, 아니, 그 얘기는 안 할 걸세!"
+
+
+[[Category:Ultima6Translation]]

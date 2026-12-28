@@ -1,0 +1,581 @@
+# The engine's texts (plan 136). kind, english, files, note - see tools/lang/engine_texts.py
+# E a whole line, P a piece another may follow, W a word for a slot or a panel; {o} thing {a} person {n} number {d} direction {s} other text; \n a new line inside
+# Commands: the first word, printed as the command begins
+P	Look-	Event.cpp MapWindow.cpp		살펴보기-
+P	Talk-	Event.cpp		대화-
+P	Use-	Event.cpp KeyActions.cpp		사용-
+P	Get-	ContainerWidget.cpp DollWidget.cpp Event.cpp InventoryWidget.cpp		줍기-
+P	Move-	Event.cpp GUI_DragManager.cpp MapWindow.cpp		옮기기-
+P	Drop-	Event.cpp MapWindow.cpp		내려놓기-
+P	Cast-	Event.cpp		주문-
+P	Attack-	Event.cpp		공격-
+P	Ready-	Event.cpp		장비-
+P	Unready-	Event.cpp		장비 해제-
+P	Ready-{o}	Event.cpp		장비-{o}
+P	Unready-{o}	Event.cpp		장비 해제-{o}
+P	Rest	Event.cpp		휴식
+P	Attack with {o}-	Player.cpp		{o}\2{으로|로} 공격-
+P	Attack with bare hands-	Player.cpp		맨손으로 공격-
+P	Attack with ship cannons-	Player.cpp		함포로 공격-
+E	Save game?	Event.cpp	Y or N follows	게임을 저장할까?
+E	Restore game?	Event.cpp	Y or N follows	게임을 불러올까?
+E	Exit to DOS?	Event.cpp	Y or N follows	게임을 끝낼까?
+# What a command was given: the name follows the first word
+P	{o}			{o}
+P	{a}			{a}
+P	{d}			{d}
+P	.	Event.cpp GUI_DragManager.cpp MapWindow.cpp		.
+P	{n}		the quantity, after "How many?"	{n}
+E	{o}.			{o}.
+E	{a}.			{a}.
+E	{d}.			{d}.
+P	nothing	Event.cpp Magic.cpp U6UseCode.cpp magic.lua pickpocket.lua		없음
+E	nothing.	Event.cpp U6UseCode.cpp		없음.
+E	nothing!	DollWidget.cpp Event.cpp InventoryWidget.cpp		없음!
+E	nobody	U6UseCode.cpp		아무도 없음
+E	nobody.	Event.cpp		아무도 없음.
+E	nowhere	actor.lua telekinesis.lua		없음
+E	nowhere.	Event.cpp U6UseCode.cpp usecode.lua wind_change.lua		없음.
+E	what?	Event.cpp Keys.cpp		뭐라고?
+E	yourself.	Event.cpp		자기 자신.
+E	pass.	Event.cpp		차례를 넘긴다.
+E	none	Event.cpp enchant.lua		없음
+E	darkness.	MapWindow.cpp	Look at a dark place (new window style)	어둠.
+E	To {d}.	Event.cpp U6UseCode.cpp gate_travel.lua	the direction of a Move	옮길 곳: {d}.
+P	To	Event.cpp		옮길 곳:
+E	to {d}.		a thing dragged out of reach	{d}\2{으로|로}.
+P	into	Event.cpp	Move into a container: the container's name follows	(담기)
+P	out of	Event.cpp	Move out of a container	(꺼내기)
+P	torch	Event.cpp	Ready	횃불
+# Look
+E	Thou dost see {o}.	Event.cpp init.lua		{o}\1{이|가} 보인다.
+E	Thou dost see nothing.	Event.cpp		아무것도 보이지 않는다.
+E	Thou dost see darkness.	Event.cpp		어둠만 보인다.
+P	Thou dost see {o}	Event.cpp init.lua	a creature has no full stop; a thing's weight and power may follow	{o}\1{이|가} 보인다
+P	Thou dost see {a}	Event.cpp init.lua	a member of the party	{a}\1{이|가} 보인다
+P	. It weighs {n} stones	Event.cpp init.lua		. 무게는 {n}스톤
+P	. They weigh {n} stones	Event.cpp init.lua		. 무게는 {n}스톤
+P	, can do {n} point of damage	init.lua	after the weight, when an armour value follows	, 공격력은 {n}
+P	, can do {n} points of damage	init.lua		, 공격력은 {n}
+P	:	actor.lua	a book or a sign: its own text follows	:
+P	. It can do {n} point of damage	init.lua	one thing without a weight	. 공격력은 {n}
+P	. It can do {n} points of damage	init.lua		. 공격력은 {n}
+P	and can do {n} point of damage	init.lua	after the weight	그리고 공격력은 {n}
+P	and can do {n} points of damage	init.lua		그리고 공격력은 {n}
+P	and can absorb {n} point of damage	init.lua		그리고 방어력은 {n}
+P	and can absorb {n} points of damage	init.lua		그리고 방어력은 {n}
+E	Searching here, you find {o}.	Event.cpp U6UseCode.cpp	{o} may be a list	이곳을 뒤져 보니 {o}\1{이|가} 나왔다.
+E	Searching here, you find nothing.	Event.cpp U6UseCode.cpp		이곳을 뒤져 보니 아무것도 없다.
+P	Searching here, you find {o}	Event.cpp U6UseCode.cpp		이곳을 뒤져 보니 {o}\1{이|가} 나왔다
+P	Searching here, you find	Event.cpp U6UseCode.cpp		이곳을 뒤져 보니
+# Attack and what comes of it
+E	{a} grazed.	Actor.cpp actor.lua		{a}\1{이|가} 살짝 긁혔다.
+E	{a} grazed!	Actor.cpp		{a}\1{이|가} 살짝 긁혔다!
+E	{a} heavily wounded.	Actor.cpp actor.lua		{a}\1{이|가} 큰 상처를 입었다.
+E	{a} lightly wounded.	Actor.cpp actor.lua		{a}\1{이|가} 가벼운 상처를 입었다.
+E	{a} barely wounded.	Actor.cpp actor.lua		{a}\1{이|가} 아주 가벼운 상처를 입었다.
+E	{a} critical!	Actor.cpp actor.lua		{a}\1{이|가} 위독하다!
+E	{a} killed!	Actor.cpp U6ObjListBridge.cpp actor.lua		{a}\1{이|가} 죽었다!
+E	{a} poisoned!	actor.lua		{a}\1{이|가} 중독되었다!
+E	{a} dragged under!	actor.lua		{a}\1{이|가} 땅속으로 끌려갔다!
+E	{a} is stuck in a web!	actor.lua		{a}\1{이|가} 거미줄에 걸렸다!
+E	{a} has been robbed!	actor.lua		{a}\1{이|가} 도둑맞았다!
+E	{a} interferes!	actor.lua		{a}\1{이|가} 끼어든다!
+E	{a} yells for help!	actor.lua		{a}\1{이|가} 도와 달라고 외친다!
+E	{a} regurgitated!	actor.lua		{a}\1{이|가} 뱉어져 나왔다!
+E	{a} is charmed.	actor.lua		{a}\1{이|가} 매혹되었다.
+E	{a} is paralyzed.	paralyze.lua		{a}\1{이|가} 마비되었다.
+E	{a}:\nARGH!	actor.lua	swallowed	{a}:\n으아악!
+E	A slug dissolves {a}'s {o}!	actor.lua		민달팽이가 {a}의 {o}\1{을|를} 녹인다!
+E	A {o} has vanished!	Effect.cpp actor.lua	a ring or a cloak	{o}\1{이|가} 사라졌다!
+E	Hull Strength: {n}%	Player.cpp		선체 내구력: {n}%
+# Party, rest, food
+E	{a} fails to respond.	Event.cpp Player.cpp		{a}\1{이|가} 응답하지 않는다.
+E	{a} has healed.	TimedEvent.cpp		{a}\1{이|가} 회복했다.
+E	{a} has food.	TimedEvent.cpp create_food.lua		{a}\1{은|는} 음식이 있다.
+E	{a} has no food.	TimedEvent.cpp create_food.lua		{a}\1{은|는} 음식이 없다.
+E	{a} plays a tune.	TimedEvent.cpp		{a}\1{이|가} 한 곡 연주한다.
+E	{a} stands guard while the party rests.	TimedEvent.cpp		일행이 쉬는 동안 {a}\1{이|가} 보초를 선다.
+E	loading quick save {n}	SaveManager.cpp		빠른 저장 {n} 불러오는 중
+E	saving quick save {n}	SaveManager.cpp		빠른 저장 {n} 저장하는 중
+E	{s} not found!	SaveManager.cpp	the name of a file	{s} 파일을 찾을 수 없다!
+P	How many hours?	Event.cpp		몇 시간?
+P	Who will guard?	Event.cpp		누가 보초를 서는가?
+E	-Not while in Combat!	Party.cpp	after "Rest"	-전투 중에는 안 된다!
+E	-Can not be repaired!	Party.cpp	after "Rest"	-수리할 수 없다!
+E	-Only in the wilderness!	Party.cpp	after "Rest"	-야외에서만 된다!
+E	-Not while foes are near!	Party.cpp	after "Rest"	-적이 가까이 있으면 안 된다!
+E	-Not while others are near!	Party.cpp	after "Rest"	-다른 이가 가까이 있으면 안 된다!
+E	-Not in solo mode!	Party.cpp	after "Rest"	-단독 모드에서는 안 된다!
+E	-Not enough room!	Party.cpp	after "Rest"	-자리가 모자란다!
+E	-Dismount first!	Party.cpp	after "Rest"	-먼저 말에서 내려야 한다!
+# Use
+E	{o} is lit.	U6UseCode.cpp		{o}에 불을 붙였다.
+E	{o} is doused.	U6UseCode.cpp		{o}의 불을 껐다.
+E	{o} broken!	U6UseCode.cpp		{o}\1{이|가} 부서졌다!
+P	On {a}			대상: {a}
+P	On {o}			대상: {o}
+P	On	U6UseCode.cpp		대상:
+P	With {s}	U6UseCode.cpp enchant.lua	the spell's words	주문: {s}
+P	With	U6UseCode.cpp		주문:
+E	The time is {s}	U6UseCode.cpp		지금 시각은 {s}
+E	Shamino says, "This is the dungeon {s}."	U6UseCode.cpp		샤미노가 말한다. "여긴 {s} 던전이야."
+E	Shamino says, "This is the shrine of {s}."	Event.cpp U6UseCode.cpp		샤미노가 말한다. "여긴 {s}의 성소야."
+E	Shamino says, "This is the {s}."	U6UseCode.cpp		샤미노가 말한다. "여긴 {s}\1{이야|야}."
+E	Shamino says, "I hear something to the {d}!"	actor.lua		샤미노가 말한다. "{d}에서 무슨 소리가 들려!"
+E	Shamino says, "I hear something to the nowhere!"			샤미노가 말한다. "어딘가에서 무슨 소리가 들려!"
+P	You got food	U6UseCode.cpp	a full stop follows	음식을 얻었다
+E	You got food, but you can't carry it.			음식을 얻었지만, 들고 갈 수 없다.
+E	Switch the lever, can't close the portcullis.			레버를 당겼지만, 내리닫이 쇠창살을 닫을 수 없다.
+E	Operate the switch, can't close the portcullis.			스위치를 조작했지만, 내리닫이 쇠창살을 닫을 수 없다.
+P	Make a wish?	U6UseCode.cpp		소원을 빌겠는가?
+P	Wish for:	U6UseCode.cpp		소원:
+P	Mantra:	U6UseCode.cpp		만트라:
+E	Enter degrees followed by N, S, E or W.\n\nAt latitude=	U6UseCode.cpp	a crystal ball; the number is typed after it	각도를 쓰고 뒤에 N, S, E, W 가운데 하나를 붙인다.\n\n위도=
+P	longitude=	U6UseCode.cpp	after the latitude	경도=
+E	"Thou art not upon a Sacred Quest!\nPassage denied!"	U6UseCode.cpp		"그대는 신성한 탐험에 나선 이가 아니로다!\n지나갈 수 없다!"
+# Magic
+E	Create {n} food.	TimedEvent.cpp U6UseCode.cpp create_food.lua		음식 {n}개를 만들었다.
+E	It's an awaken potion.			깨어나는 물약이다.
+E	It's a cure potion.			해독 물약이다.
+E	It's a heal potion.			치료 물약이다.
+E	It's a poison potion.			독 물약이다.
+E	It's a sleep potion.			수면 물약이다.
+E	It's a protection potion.			보호 물약이다.
+E	It's an invisibility potion.			투명 물약이다.
+E	It's an xray vision potion.			투시 물약이다.
+E	It's an unknown potion.			알 수 없는 물약이다.
+E	It shows a charge of {s}.	detect_magic.lua	a spell's name	{s} 주문이 충전되어 있다.
+P	On whom:	U6UseCode.cpp magic.lua seance.lua		누구에게:
+P	On what:	magic.lua		무엇에:
+P	With:	enchant.lua		넣을 주문:
+P	Which object:	pickpocket.lua		어느 물건:
+P	Location:	Event.cpp hail_storm.lua magic.lua reappear.lua web.lua		위치:
+P	location:	MapWindow.cpp		위치:
+P	Direction:	U6UseCode.cpp		방향:
+P	Direction-	telekinesis.lua usecode.lua wind_change.lua		방향-
+P	Where:	U6UseCode.cpp		어디에:
+P	Where?	Event.cpp		어디에?
+P	How many?	Event.cpp		몇 개?
+P	To phase	gate_travel.lua	Gate Travel: the number is typed after it	이동할 달의 위상:
+E	mandrake root	Magic.cpp	Look at a spell: its reagents, one a line	맨드레이크 뿌리
+E	nightshade	Magic.cpp		밤그늘 버섯
+E	black pearl	Magic.cpp		흑진주
+E	blood moss	Magic.cpp		핏빛 이끼
+E	spider silk	Magic.cpp		거미줄
+E	garlic	Magic.cpp		마늘
+E	ginseng	Magic.cpp		인삼
+E	sulfurous ash	Magic.cpp		유황 재
+# The guard's arrest
+E	"Thou art under arrest!"\n\n"Wilt thou come quietly?"\n\n:	actor.lua	Y or N is typed after it	"그대를 체포한다!"\n\n"순순히 따라오겠는가?"\n\n:
+E	es\n\nThe guard strikes thee unconscious!\n\nThou dost awaken to...	actor.lua	Y stands in front of it, typed by the player: begin the translation with es\n\n	es\n\n경비병이 당신을 때려 기절시킨다!\n\n당신이 깨어난 곳은...
+E	o\n\n"Then defend thyself, rogue!"	actor.lua	N stands in front of it, typed by the player: begin the translation with o\n\n	o\n\n"그렇다면 네 몸을 지켜 보아라, 악당아!"
+# The names of places (for {s})
+W	North	actor.lua	{d}	북쪽
+W	Northeast	actor.lua	{d}	북동쪽
+W	East	actor.lua	{d}	동쪽
+W	Southeast	actor.lua	{d}	남동쪽
+W	South	actor.lua	{d}	남쪽
+W	Southwest	actor.lua	{d}	남서쪽
+W	West	actor.lua	{d}	서쪽
+W	Northwest	actor.lua	{d}	북서쪽
+W	Deceit	U6UseCode.cpp	{s} a place	디시트
+W	Despise	U6UseCode.cpp	{s} a place	디스파이즈
+W	Destard	U6UseCode.cpp	{s} a place	데스타드
+W	Wrong	U6UseCode.cpp	{s} a place	롱
+W	Covetous	U6UseCode.cpp	{s} a place	커버터스
+W	Shame	U6UseCode.cpp	{s} a place	셰임
+W	Hythloth	U6UseCode.cpp	{s} a place	히슬로스
+W	GSA	U6UseCode.cpp	{s} a place	GSA
+W	Control	U6UseCode.cpp	{s} a place	통제
+W	Passion	U6UseCode.cpp	{s} a place	열정
+W	Diligence	U6UseCode.cpp	{s} a place	근면
+W	Tomb of Kings	U6UseCode.cpp	{s} a place	왕들의 무덤
+W	Ant Mound	U6UseCode.cpp	{s} a place	개미굴
+W	Swamp Cave	U6UseCode.cpp	{s} a place	늪 동굴
+W	Spider Cave	U6UseCode.cpp	{s} a place	거미 동굴
+W	Cyclops Cave	U6UseCode.cpp	{s} a place	사이클롭스 동굴
+W	Heftimus Cave	U6UseCode.cpp	{s} a place	헤프티머스 동굴
+W	Heroes' Hole	U6UseCode.cpp	{s} a place	영웅들의 구덩이
+W	Pirate Cave	U6UseCode.cpp	{s} a place	해적 동굴
+W	Buccaneer's Cave	U6UseCode.cpp	{s} a place	버커니어스 동굴
+W	a secret door	U6UseCode.cpp	{o}	비밀 문
+W	statue	Event.cpp	{o}	조각상
+W	horse	Event.cpp	{o}	말
+W	cloak	actor.lua	{o}	망토
+W	COMMAND	InventoryView.cpp ViewManager.cpp	panel: the way of fighting, 7 cells	지휘
+W	FRONT	InventoryView.cpp ViewManager.cpp	panel: the way of fighting, 7 cells	전방
+W	REAR	InventoryView.cpp ViewManager.cpp	panel: the way of fighting, 7 cells	후방
+W	FLANK	InventoryView.cpp ViewManager.cpp	panel: the way of fighting, 7 cells	측면
+W	BERSERK	InventoryView.cpp ViewManager.cpp	panel: the way of fighting, 7 cells	광폭
+W	RETREAT	InventoryView.cpp ViewManager.cpp	panel: the way of fighting, 7 cells	후퇴
+W	ASSAULT	InventoryView.cpp ViewManager.cpp	panel: the way of fighting, 7 cells	돌격
+W	N		panel: the wind, 2 cells (C: calm)	북
+W	NE		panel: the wind, 2 cells (C: calm)	북동
+W	E		panel: the wind, 2 cells (C: calm)	동
+W	SE		panel: the wind, 2 cells (C: calm)	남동
+W	S		panel: the wind, 2 cells (C: calm)	남
+W	SW		panel: the wind, 2 cells (C: calm)	남서
+W	W		panel: the wind, 2 cells (C: calm)	서
+W	NW		panel: the wind, 2 cells (C: calm)	북서
+W	C		panel: the wind, 2 cells (C: calm)	무풍
+W	E:		panel: the weight equipped / carried, 2 cells, may stay English	장:
+W	I:		panel: the weight equipped / carried, 2 cells, may stay English	짐:
+W	STR:	ActorView.cpp	panel: 4 cells, may stay English	힘:
+W	DEX:	ActorView.cpp	panel: 4 cells, may stay English	민첩:
+W	INT:		panel: 4 cells, may stay English	지능:
+W	Magic	ActorView.cpp ViewManager.cpp	panel: 7 cells, may stay English	마력
+W	Health	ActorView.cpp ViewManager.cpp	panel: 7 cells, may stay English	체력
+W	Lev/Exp	ActorView.cpp ViewManager.cpp	panel: 7 cells, may stay English	레벨/경험
+W	Wind:	CommandBar.cpp	panel: the wind, 5 cells, N..NW follows	바람:
+X	count		how a number of things is written: {n} the number, {o} the name, {u} the unit (as {o} {n}{u})	{o} {n}{u}
+X	unit		the unit of a name that gives none of its own	개
+X	list		what stands between the things of a list	, 
+# Effect.cpp
+E	Ship broke!	Effect.cpp		배가 부서졌다!
+E	The door is blown up!	Effect.cpp U6ObjListBridge.cpp init.lua		문이 폭파되었다!
+E	It broke!	Effect.cpp Event.cpp		부서졌다!
+E	The Codex has vanished!	Effect.cpp		경전이 사라졌다!
+# Event.cpp
+E	Talking to yourself?	Event.cpp		혼잣말을 하는가?
+E	Not on screen.	Event.cpp		화면에 보이지 않는다.
+E	Not in solo mode.	Event.cpp U6UseCode.cpp		단독 모드에서는 안 된다.
+E	You hear a deep moan.	Event.cpp		깊은 신음 소리가 들린다.
+E	No response	Event.cpp		대답이 없다
+E	Funny, no response.	Event.cpp		이상하게도 대답이 없다.
+E	Can't reach it.	Event.cpp		손이 닿지 않는다.
+E	Out of range!	Event.cpp GUI_DragManager.cpp Player.cpp U6UseCode.cpp disable.lua		너무 멀다!
+E	Not while aboard ship!	Event.cpp		배에 탄 동안에는 안 된다!
+E	Not usable	Event.cpp U6UseCode.cpp usecode.lua		사용할 수 없다
+E	Not now!	Event.cpp U6UseCode.cpp		지금은 안 된다!
+E	Must be in your hand.	Event.cpp		손에 들고 있어야 한다.
+E	Can't reach it	Event.cpp MapWindow.cpp		손이 닿지 않는다
+E	Blocked.	Event.cpp UseCode.cpp		막혔다.
+E	An item can't be placed inside itself!	Event.cpp		물건을 그 물건 안에 넣을 수는 없다!
+E	You can't do that!	Event.cpp		그렇게 할 수 없다!
+E	How can a container go into itself!	Event.cpp		담는 물건을 어떻게 자기 안에 넣겠는가!
+E	not a container	Event.cpp		물건을 담는 것이 아니다
+E	Only moonstones can go into the vortex cube.	Event.cpp		소용돌이 큐브에는 월석만 넣을 수 있다.
+E	The spellbook already has this spell.	Event.cpp		주문서에 이미 있는 주문이다.
+E	Only spells can go into the spellbook.	Event.cpp		주문서에는 주문만 넣을 수 있다.
+E	Not possible!	Event.cpp		불가능하다!
+E	Not possible	Event.cpp MapWindow.cpp ObjManager.cpp magic.lua		불가능하다
+E	Failed.	Event.cpp		실패했다.
+E	Blocked	Event.cpp MapWindow.cpp magic.lua reappear.lua web.lua		막혔다
+E	Failed	Event.cpp U6UseCode.cpp magic.lua		실패
+E	This person is not around!	Event.cpp		이 사람은 근처에 없다!
+E	Magical energy prevents you from removing the amulet.	Event.cpp Script.cpp U6UseCode.cpp		마법의 힘 때문에 부적을 벗을 수 없다.
+E	Only within the party!	Event.cpp MapWindow.cpp		일행끼리만 된다!
+E	Can't carry!	Event.cpp pickpocket.lua		들 수 없다!
+E	Can't move to another person's bag.	Event.cpp		다른 사람의 자루로는 옮길 수 없다.
+E	It's too big to fit inside a container.	Event.cpp		너무 커서 안에 들어가지 않는다.
+E	You have to unready it first.	Event.cpp		먼저 장비를 해제해야 한다.
+E	Spells are not suppose to be taken out from the Spellbook.	Event.cpp		주문은 주문서에서 꺼내는 것이 아니다.
+E	The total is too heavy.	Event.cpp actor.lua		모두 합치면 너무 무겁다.
+E	No free hand	Event.cpp		빈손이 없다
+E	"Stop Thief!!!"	Event.cpp actor.lua		"도둑 잡아라!!!"
+E	Stealing!!!	Event.cpp actor.lua		도둑질!!!
+E	Not in combat mode!	Event.cpp		전투 모드에서는 안 된다!
+E	Solo mode	Event.cpp		단독 모드
+E	Party mode	Event.cpp		일행 모드
+E	Not everyone is here.	Event.cpp		모두 모이지 않았다.
+E	Not in solo mode!	Event.cpp U6UseCode.cpp		단독 모드에서는 안 된다!
+E	Not while using control cheat!	Event.cpp		조종 치트를 쓰는 동안에는 안 된다!
+E	Begin combat!	Event.cpp		전투 시작!
+E	Break off combat!	Event.cpp		전투 중단!
+E	Too heavy!	Event.cpp		너무 무겁다!
+E	Can't be readied!	Event.cpp		장비할 수 없다!
+E	No place to put!	Event.cpp		둘 자리가 없다!
+E	A torch burned out.	Event.cpp Script.cpp U6UseCode.cpp douse.lua		횃불이 다 탔다.
+E	It's locked.	ContainerWidget.cpp Event.cpp InventoryView.cpp InventoryWidget.cpp		잠겨 있다.
+E	Not while aboard balloon!	Event.cpp		열기구에 탄 동안에는 안 된다!
+P	yourself	Event.cpp		자기 자신
+E	Blocked!	Event.cpp magic.lua		막혔다!
+# Game.cpp
+E	You must first create or transfer a character.	Game.cpp		먼저 캐릭터를 만들거나 옮겨 와야 한다.
+# Magic.cpp
+E	No spellbook is readied.	Magic.cpp		주문서를 들고 있지 않다.
+E	No magic at this time!	Magic.cpp		지금은 마법을 쓸 수 없다!
+E	No spells in the spellbook!	Magic.cpp		주문서에 주문이 없다!
+E	That spell is not in thy spellbook!	Magic.cpp		그 주문은 당신의 주문서에 없다!
+E	Your level is not high enough.	Magic.cpp		레벨이 모자란다.
+E	Not enough magic points.	Magic.cpp		마력이 모자란다.
+E	No Reagents.	Magic.cpp		시약이 모자란다.
+E	Ingredients:	Magic.cpp		재료:
+E	None	Magic.cpp		없음
+# MapWindow.cpp
+E	Out of range	MapWindow.cpp		너무 멀다
+# MsgScroll.cpp
+P	you say:	MsgScroll.cpp		당신의 말:
+# Party.cpp
+E	Not while foes are near!	Party.cpp		적이 가까이 있으면 안 된다!
+# Player.cpp
+E	Hic!	Player.cpp		딸꾹!
+E	Thou canst not move without wind!	Player.cpp		바람이 없으면 움직일 수 없다!
+# TimedEvent.cpp
+E	Mealtime!	TimedEvent.cpp		식사 시간이다!
+E	You hear something!	TimedEvent.cpp		무슨 소리가 들린다!
+E	You hear something.	TimedEvent.cpp		무슨 소리가 들린다.
+# U6Actor.cpp
+E	Rear horse???	U6Actor.cpp U6UseCode.cpp		말 뒷부분은???
+E	No room!	U6Actor.cpp U6UseCode.cpp		자리가 없다!
+# actor.lua
+E	Slime divides!	actor.lua		슬라임이 갈라진다!
+E	Out of arrows!	actor.lua		화살이 떨어졌다!
+E	Out of bolts!	actor.lua		볼트가 떨어졌다!
+E	Wisp teleports!	actor.lua		도깨비불이 순간이동한다!
+E	Thy sword hath shattered!	actor.lua		당신의 검이 산산조각 났다!
+E	A wand has vanished!	actor.lua		마법봉이 사라졌다!
+E	Not possible.	ContainerWidget.cpp actor.lua		불가능하다.
+E	Acid!	actor.lua		산성 액체!
+E	Poison!	actor.lua		독!
+E	Bomb!	actor.lua		폭탄!
+E	Gas!	actor.lua		가스!
+E	An unending darkness engulfs thee...	actor.lua		끝없는 어둠이 당신을 집어삼킨다...
+E	A voice in the darkness intones, "KAL LOR!"	actor.lua		어둠 속에서 목소리가 읊조린다. "KAL LOR!"
+# init.lua
+E	PRIVATE PROPERTY	init.lua		주인 있는 물건
+E	No effect	U6Lockable.h U6UseCode.cpp clone.lua init.lua magic.lua magic_lock.lua monster_invisible.lua		효과 없음
+E	Not now	init.lua		지금은 안 된다
+E	Powder lit!	init.lua		화약에 불이 붙었다!
+# game.lua
+E	Pass!	game.lua		차례를 넘긴다!
+# detect_magic.lua
+E	potion.	detect_magic.lua		물약.
+E	It's magical.	detect_magic.lua		마법이 깃들어 있다.
+E	It's not magical.	detect_magic.lua		마법이 깃들어 있지 않다.
+# detect_trap.lua
+E	It's trapped.	detect_trap.lua		함정이 있다.
+E	No trap	detect_trap.lua		함정 없음
+# telekinesis.lua
+E	Not Possible	telekinesis.lua		불가능하다
+# unlock_magic.lua
+E	unlocked!	U6Lockable.h unlock_magic.lua		잠금이 풀렸다!
+# magic_lock.lua
+E	Can't (Un)lock an opened door	U6Lockable.h magic_lock.lua		열린 문은 잠그거나 풀 수 없다
+E	magically locked!	U6Lockable.h magic_lock.lua		마법으로 잠겼다!
+# peer.lua
+E	Done	U6UseCode.cpp peer.lua usecode.lua wizard_eye.lua xray.lua		끝났다
+# fire_field.lua
+E	Success	energy_field.lua fire_field.lua hail_storm.lua magic.lua monster_invisible.lua pickpocket.lua poison_field.lua sleep_field.lua tremor.lua		성공
+# enchant.lua
+E	It's full	enchant.lua		가득 찼다
+# wing_strike.lua
+E	No foes.	wing_strike.lua		적이 없다.
+# resurrect.lua
+E	The corpse is too old!	resurrect.lua		시체가 너무 오래되었다!
+# summon.lua
+E	Hostile daemon summoned.	summon.lua		적대적인 악마가 소환되었다.
+# magic.lua
+E	out of range	magic.lua		너무 멀다
+# KeyActions.cpp
+E	Load game!	KeyActions.cpp		게임 불러오기!
+E	Sound on	KeyActions.cpp		소리 켬
+E	Sound off	KeyActions.cpp		소리 끔
+E	Version 4.5	KeyActions.cpp		버전 4.5
+E	Can't save while using control cheat	KeyActions.cpp SaveManager.cpp		조종 치트를 쓰는 동안에는 저장할 수 없다
+E	Help on!	KeyActions.cpp		도움말 켬!
+E	Help off!	KeyActions.cpp		도움말 끔!
+# U6Lockable.h
+E	closed!	U6Lockable.h U6UseCode.cpp		닫혔다!
+E	opened!	U6Lockable.h U6UseCode.cpp		열렸다!
+E	locked!	U6Lockable.h		잠겼다!
+E	locked	U6Lockable.h U6UseCode.cpp		잠겨 있다
+# U6ObjListBridge.cpp
+E	Tangle vine killed!	U6ObjListBridge.cpp		뒤엉킨 덩굴이 죽었다!
+# SaveGame.cpp
+E	Game Loaded	SaveGame.cpp		게임을 불러왔다
+E	Game Saved	SaveGame.cpp		게임을 저장했다
+# SaveManager.cpp
+E	Can't save. You killed everyone!	SaveManager.cpp		저장할 수 없다. 당신이 모두를 죽였다!
+E	failed!	SaveManager.cpp		실패!
+# U6UseCode.cpp
+E	magically locked	U6UseCode.cpp		마법으로 잠겨 있다
+E	unlocked	U6UseCode.cpp		잠금이 풀렸다
+E	Open the passthrough.	U6UseCode.cpp		쪽문을 연다.
+E	Close the passthrough.	U6UseCode.cpp		쪽문을 닫는다.
+E	Switch the lever, you hear a noise.	U6UseCode.cpp		레버를 당기자, 무슨 소리가 들린다.
+E	Switch the lever, strange, nothing happened.	U6UseCode.cpp		레버를 당겼지만, 이상하게도 아무 일도 없다.
+E	Operate the switch, you hear a noise.	U6UseCode.cpp		스위치를 조작하자, 무슨 소리가 들린다.
+E	Operate the switch, strange, nothing happened.	U6UseCode.cpp		스위치를 조작했지만, 이상하게도 아무 일도 없다.
+E	Wrong mantra!	U6UseCode.cpp		만트라가 틀렸다!
+E	None generated!	U6UseCode.cpp		아무것도 나타나지 않았다!
+E	Silver snakes are generated!	U6UseCode.cpp		은빛 뱀들이 나타났다!
+E	No correspondent drawbridge	U6UseCode.cpp		연결된 도개교가 없다
+E	Strange, nothing happened.	U6UseCode.cpp		이상하게도 아무 일도 없다.
+E	Close the drawbridge.	U6UseCode.cpp		도개교를 올린다.
+E	Open the drawbridge.	U6UseCode.cpp		도개교를 내린다.
+E	Can't close the drawbridge.	U6UseCode.cpp		도개교를 올릴 수 없다.
+E	Can't open the drawbridge.	U6UseCode.cpp		도개교를 내릴 수 없다.
+E	Cannot be buried here!	U6UseCode.cpp		이곳에는 묻을 수 없다!
+E	buried.	U6UseCode.cpp		묻었다.
+E	You can't figure out how to use it.	U6UseCode.cpp		어떻게 쓰는 것인지 알 수 없다.
+E	a red moon gate appears.	U6UseCode.cpp		붉은 문게이트가 나타난다.
+E	You need to stand next to water.	U6UseCode.cpp		물 옆에 서야 한다.
+E	Didn't get a fish.	U6UseCode.cpp		물고기를 잡지 못했다.
+E	Got it, but can't carry it.	U6UseCode.cpp		잡았지만, 들고 갈 수 없다.
+E	Got it!	U6UseCode.cpp		잡았다!
+E	Not readied.	U6UseCode.cpp		장비하고 있지 않다.
+E	You dig a hole.	U6UseCode.cpp		구덩이를 판다.
+E	You find a water fountain.	U6UseCode.cpp		샘을 찾았다.
+E	You find a gold nugget.	U6UseCode.cpp		금덩이를 찾았다.
+E	Squeak!	U6UseCode.cpp		삑삑!
+E	You drink it.	U6UseCode.cpp		마셨다.
+E	You eat the food.	U6UseCode.cpp		음식을 먹었다.
+E	Key broke.	U6UseCode.cpp		열쇠가 부러졌다.
+E	Only next to land.	U6UseCode.cpp		육지 옆에서만 된다.
+E	A deed is required.	U6UseCode.cpp		증서가 있어야 한다.
+E	Ship not usable	U6UseCode.cpp		사용할 수 없는 배다
+E	Missing a mammoth silk bag.	U6UseCode.cpp		거대한 비단 자루가 없다.
+E	Missing a balloon basket.	U6UseCode.cpp		열기구 바구니가 없다.
+E	Missing a cauldron.	U6UseCode.cpp		가마솥이 없다.
+E	Missing a rope.	U6UseCode.cpp		밧줄이 없다.
+E	Done!	U6UseCode.cpp		다 됐다!
+E	You need a bucket.	U6UseCode.cpp		양동이가 있어야 한다.
+E	You need some milk.	U6UseCode.cpp		우유가 있어야 한다.
+E	You need a honey jar.	U6UseCode.cpp		꿀단지가 있어야 한다.
+E	The bucket of water is too heavy for you.	U6UseCode.cpp		물 양동이가 너무 무거워 들 수 없다.
+E	The bucket of milk is too heavy for you.	U6UseCode.cpp		우유 양동이가 너무 무거워 들 수 없다.
+E	Sherry says: "Eeek!!! I'm afraid of horses!"	U6UseCode.cpp		셰리가 말한다. "꺄악!!! 난 말이 무서워!"
+E	BehLem says: "Horses are for food!"	U6UseCode.cpp		베 렘이 말한다. "말은 먹는 것임!"
+E	You're already on a horse!	U6UseCode.cpp		이미 말을 타고 있다!
+E	Not boardable!	U6UseCode.cpp		탈 수 없다!
+E	You feel a breeze.	U6UseCode.cpp		산들바람이 느껴진다.
+E	You must be in party mode to enter.	U6UseCode.cpp		들어가려면 일행 모드여야 한다.
+E	You forgot the Orb of the Moons!	U6UseCode.cpp		달의 오브를 잊고 왔다!
+E	Fire!	U6UseCode.cpp		발사!
+E	No free hand to hold the torch.	U6UseCode.cpp		횃불을 들 빈손이 없다.
+E	Torch is lit.	U6UseCode.cpp		횃불에 불을 붙였다.
+E	You study the scroll!	U6UseCode.cpp		두루마리를 공부한다!
+# UseCode.cpp
+E	Out of range.	UseCode.cpp		너무 멀다.
+# ContainerWidget.cpp
+E	blocked	ContainerWidget.cpp InventoryWidget.cpp PartyView.cpp		막혔다
+# The menus of nuvie: labels (up to the buttons at their right)
+M	Audio:		25 cells	오디오:
+M	Enable music:		28 cells	음악 사용:
+M	Enable sfx:		28 cells	효과음 사용:
+M	Enable speech:		28 cells	음성 사용:
+M	Music volume:		26 cells	음악 음량:
+M	Combat changes music:		26 cells	전투 때 음악 바꾸기:
+M	Vehicle changes music:		26 cells	탈것에 타면 음악 바꾸기:
+M	Conversations stop music:		26 cells	대화할 때 음악 멈추기:
+M	Stop music on group change:		26 cells (the English is longer)	음악 종류가 바뀌면 멈추기:
+M	Sfx volume:		26 cells	효과음 음량:
+M	Scaler:		6 cells (the English is longer)	확대 필터:
+M	Scale:		27 cells	확대 배율:
+M	Fullscreen:		27 cells	전체 화면:
+M	Non-square pixels:		27 cells	직사각형 픽셀:
+M	Show roofs:		27 cells	지붕 표시:
+M	Use new actor dolls:		27 cells	장비 창에 새 인물 그림 사용:
+M	Use lighting data from map tiles:		32 cells (the English is longer)	지도 타일의 조명 정보 사용:
+M	The following require a restart:		32 cells	아래는 다시 시작해야 적용된다:
+M	Lighting mode:		25 cells	조명 방식:
+M	Use custom actor tiles:		25 cells	사용자 인물 타일 사용:
+M	Old video graphics:		25 cells	옛 그래픽 방식:
+M	Game style:		14 cells	게임 화면 방식:
+M	Party formation:		23 cells	일행 대형:
+M	Look shows private property:		28 cells	살펴볼 때 주인 있는 물건 표시:
+M	Use text gump:		28 cells	글 창 사용:
+M	Converse gump has solid bg:		28 cells	대화 창 배경 채우기:
+M	Converse gump:		22 cells	대화 창:
+M	Startup game:		13 cells	시작할 게임:
+M	Skip intro:		24 cells	도입부 건너뛰기:
+M	Show console:		24 cells	콘솔 표시:
+M	Use original cursors:		24 cells	원본 커서 사용:
+M	Interface:		15 cells	조작 범위:
+M	Dragging enabled:		28 cells	끌어 옮기기 사용:
+M	Direction selects target:		28 cells	방향으로 대상 고르기:
+M	Look on left_click:		28 cells	왼쪽 클릭으로 살펴보기:
+M	Walk with left button:		28 cells	왼쪽 단추로 걷기:
+M	Enable doubleclick:		28 cells	두 번 클릭 사용:
+M	Allow free balloon movement:		28 cells	열기구 자유 이동 허용:
+M	Doubleclick opens containers:		28 cells (the English is longer)	두 번 클릭으로 보관함 열기:
+M	Use new command bar:		28 cells	새 명령 막대 사용:
+M	Party view targeting:		28 cells	일행 창에서 대상 고르기:
+M	Enable joystick:		16 cells	조이스틱 사용:
+M	Repeat when held:		16 cells (the English is longer)	누르고 있으면 반복:
+M	Axes pair 1:		13 cells	축 쌍 1:
+M	Axes pair 2:		13 cells	축 쌍 2:
+M	Axes pair 3:		13 cells	축 쌍 3:
+M	Axes pair 4:		13 cells	축 쌍 4:
+# The menus of nuvie: buttons (all of the text inside)
+M	Load/Save Game		16 cells	불러오기/저장
+M	Video Options		16 cells	화면 설정
+M	Audio Options		16 cells	소리 설정
+M	Input Options		16 cells	입력 설정
+M	Joystick Options		16 cells	조이스틱 설정
+M	Gameplay Options		16 cells	게임 설정
+M	Cheats		16 cells	치트
+M	Back to Game		16 cells	게임으로 돌아가기
+M	Quit		16 cells	끝내기
+M	no		3 cells	아니오
+M	yes		3 cells	예
+M	Disabled		8 cells	사용 안 함
+M	Enabled		8 cells	사용
+M	none		4 cells	없음
+M	smooth		8 cells	부드럽게
+M	original		8 cells	원본
+M	default		8 cells	기본값
+M	2x only		8 cells	2배만
+M	Cancel		6 cells	취소
+M	Save		4 cells	저장
+M	Load		4 cells	불러오기
+M	Yes		4 cells	예
+M	No		4 cells	아니오
+M	original style		18 cells	원본 방식
+M	new style		18 cells	새 방식
+M	original+		18 cells	원본+
+M	original+ full map		18 cells	원본+ 전체 지도
+M	CGA		3 cells	CGA
+M	EGA		3 cells	EGA
+M	Normal		17 cells	보통
+M	U7 like		17 cells	U7처럼
+M	ignores obstacles		17 cells	장애물 무시
+M	standard		8 cells	표준
+M	column		8 cells	종대
+M	row		8 cells	횡대
+M	delta		8 cells	삼각
+M	Default		9 cells	기본값
+M	U7 Style		9 cells	U7 방식
+M	WOU Style		9 cells	WOU 방식
+M	Menu Select		14 cells	메뉴에서 선택
+M	Ultima VI		14 cells	울티마 VI
+M	Savage Empire		14 cells	새비지 엠파이어
+M	Martian Dreams		14 cells	마션 드림스
+M	Joystick 0		11 cells	조이스틱 0
+M	Joystick 1		11 cells	조이스틱 1
+M	Joystick 2		11 cells	조이스틱 2
+M	joystick 3		11 cells	조이스틱 3
+M	auto detect		11 cells	자동 감지
+M	axes pair 1		11 cells	축 쌍 1
+M	hat		11 cells	햇 스위치
+# The question before leaving, the window of the saved games
+M	Do you want to Quit		19 cells	끝내시겠습니까
+M	Day:		5 cells	날짜:
+M	Lvl:		4 cells	레벨:
+M	XP:		4 cells	경험:
+M	save		4 cells	번 저장
+M	saves		5 cells	번 저장
+# Notices over the map (from two squares left of the player to the frame)
+M	Audio enabled		14 cells	소리 켬
+M	Audio disabled		14 cells	소리 끔
+M	Music enabled		14 cells	음악 켬
+M	Music disabled		14 cells	음악 끔
+M	Sfx enabled		14 cells	효과음 켬
+M	Sfx disabled		14 cells	효과음 끔
+M	Couldn't toggle fullscreen		14 cells (the English is longer)	전체 화면 전환 실패
+# The command bar of the new style (its name under the icons)
+M	Attack		11 cells	공격
+M	Cast		11 cells	주문
+M	Talk		11 cells	대화
+M	Look		11 cells	살펴보기
+M	Get		11 cells	줍기
+M	Drop		11 cells	내려놓기
+M	Move		11 cells	옮기기
+M	Use		11 cells	사용
+M	Rest		11 cells	휴식
+M	Combat mode		11 cells	전투 모드
+M	Load/Save		10 cells	불러오기/저장
+M	Quick save		11 cells	빠른 저장
+M	Quick load		11 cells	빠른 불러오기

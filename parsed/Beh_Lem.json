@@ -1,0 +1,1546 @@
+{
+"page": "Beh_Lem",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_164.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Beh Lem=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "a small, light-skinned gargoyle.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Subsequent visits, learned Gargish''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"To ask how I can help, mighty <Avatar Name>,\" Beh Lem asks.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "cond_header",
+"raw": "'''Initial greeting, not learned Gargish''' : ",
+"lang": "en"
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "narration",
+"raw": "The gargoyle greets you enthusiastically, but you can't understand him!",
+"lang": "en"
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "narration",
+"raw": "Seeing your confusion, he switches to the human language. It's obviously a strain for him.",
+"lang": "en"
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"Hello. I little human speak.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "<Character Name> speaks. \"<Avatar Name>, let's away from here.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "dialogue",
+"raw": "\"There's naught of use this creature can tell us. Agreed?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "choice",
+"raw": "'''yes'''-The confused gargoyle waves good-bye.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "choice",
+"raw": "'''no'''-\"As you wish, <Gender>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "kw_header",
+"raw": "'''john,capt''' : ",
+"lang": "en",
+"keywords": [
+"john",
+"capt"
+]
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"Captain John friend. He come here. I wait here.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"No name. I Beh Lem.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"I wait here. Captain John come.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "kw_header",
+"raw": "'''spea,huma,litt,lang,read''' : ",
+"lang": "en",
+"keywords": [
+"spea",
+"huma",
+"litt",
+"lang",
+"read"
+]
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "Captain John teach I human speak,\" the gargoyle says haltingly.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "narration",
+"raw": "The confused gargoyle waves good-bye.",
+"lang": "en"
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "narration",
+"raw": "The gargoyle shrugs.",
+"lang": "en"
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "cond_header",
+"raw": "'''If learned Gargish''' : ",
+"lang": "en"
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"To greet you, human. To recognize you as the False Prophet!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"Good <Time of Day>, my friend. ",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "To have met Valkadesh yet?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "choice",
+"raw": "'''yes'''-\"Good! To know that he very much wanted to speak with you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "choice",
+"raw": "'''no'''-\"Oh.\" The little gargoyle seems saddened.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": " "
+},
+{
+"n": 85,
+"kind": "kw_header",
+"raw": "'''capt,john,frie''' : ",
+"lang": "en",
+"keywords": [
+"capt",
+"john",
+"frie"
+]
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"To know Captain John! To help him and Valkedesh in their work,\" the youngster says proudly.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "kw_header",
+"raw": "'''true''' : ",
+"lang": "en",
+"keywords": [
+"true"
+]
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "\"To not receive a true name until I have proved myself worthy.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"To be called Beh Lem, which means 'just one.' To have not yet received a true name.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "kw_header",
+"raw": "'''wort,prov''' : ",
+"lang": "en",
+"keywords": [
+"wort",
+"prov"
+]
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"To not deserve a name yet. But to get one someday, just like my father Valkadesh!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "cond_header",
+"raw": "'''If in party''' : ",
+"lang": "en"
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"To be here to help you, noble <Avatar Name>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "cond_header",
+"raw": "'''If not in party''' : ",
+"lang": "en"
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"To be here to wait for Captain John.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "kw_header",
+"raw": "'''fath,scho,valk''' : ",
+"lang": "en",
+"keywords": [
+"fath",
+"scho",
+"valk"
+]
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"To very much respect Valkadesh my father.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "\"To want to be a scholar someday just like him!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "kw_header",
+"raw": "'''dire''' : ",
+"lang": "en",
+"keywords": [
+"dire"
+]
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"To ask what directions were unclear?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"To wish to meet Valkadesh?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "cond_header",
+"raw": "'''If Beh Lem not in party''' : ",
+"lang": "en"
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"To go with you and guide you there!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "choice",
+"raw": "'''no'''-\"Oh.\" The little gargoyle seems saddened.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "choice",
+"raw": "'''yes'''-<br>\"To wish directions to the house of Valkadesh?",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "choice",
+"raw": "'''no'''-\"Then to not understand you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "\"To go from the entrance to Hythloth westward, following the mountains.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"Then to turn north, at the Hall of Knowledge.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"To walk east along the mountains until you come to a narrow pass.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"To find the house of Valkadesh through the pass!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "dialogue",
+"raw": "\"To see it at 40 degrees south, 65 degrees east by the sextant.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "dialogue",
+"raw": "\"But to take care! To avoid the lava pits and the Hall of Knowledge!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"To understand these directions?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "choice",
+"raw": "'''yes'''-\"Good!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "choice",
+"raw": "'''no'''-\"To ask what was unclear?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "kw_header",
+"raw": "'''join''' : ",
+"lang": "en",
+"keywords": [
+"join"
+]
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "cond_header",
+"raw": "'''If joins group''' : ",
+"lang": "en"
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "narration",
+"raw": "The little gargoyle eagerly joins your group.",
+"lang": "en"
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "cond_header",
+"raw": "'''If party full''' : ",
+"lang": "en"
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"To wish very much to join you. But to not have enough room in your party for another.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "<Character Name> speaks. \"<Avatar Name>, I'll return to the surface and let everyone know of our progress.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "narration",
+"raw": "During your absence, <Character Name> decided to head for the surface, to inform Lord British of your progress.",
+"lang": "en"
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "kw_header",
+"raw": "'''sacr''' : ",
+"lang": "en",
+"keywords": [
+"sacr"
+]
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "dialogue",
+"raw": "\"To not know much about that. But to be sure that Valkadesh would know!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "kw_header",
+"raw": "'''cont,dili,pass''' : ",
+"lang": "en",
+"keywords": [
+"cont",
+"dili",
+"pass"
+]
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "dialogue",
+"raw": "\"To be one of our guiding principles.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "kw_header",
+"raw": "'''prin''' : ",
+"lang": "en",
+"keywords": [
+"prin"
+]
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "dialogue",
+"raw": "\"To be surprised that you don't know that!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "dialogue",
+"raw": "\"To have three guiding principles - control, diligence, and passion.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "dialogue",
+"raw": "\"To be the basis of all gargoyle beliefs.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 192,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "kw_header",
+"raw": "'''fals,prop''' : ",
+"lang": "en",
+"keywords": [
+"fals",
+"prop"
+]
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "dialogue",
+"raw": "\"To be feared by everybody - everybody except me and Valkadesh, my father!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "kw_header",
+"raw": "'''guid''' : ",
+"lang": "en",
+"keywords": [
+"guid"
+]
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 202,
+"kind": "kw_header",
+"raw": "'''leav''' : ",
+"lang": "en",
+"keywords": [
+"leav"
+]
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "dialogue",
+"raw": "\"To wish to stay with you!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "dialogue",
+"raw": "\"To not leave until there is peace between our races!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 209,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "dialogue",
+"raw": "\"May (your/our) persistence and precision lead to success!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 212,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 213,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 214,
+"kind": "kw_header",
+"raw": "'''lava,pits''' : ",
+"lang": "en",
+"keywords": [
+"lava",
+"pits"
+]
+},
+{
+"n": 215,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 216,
+"kind": "dialogue",
+"raw": "\"To be in danger from the lava! To stay far away!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "kw_header",
+"raw": "'''moun''' : ",
+"lang": "en",
+"keywords": [
+"moun"
+]
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "dialogue",
+"raw": "\"To walk clockwise around the mountains from Hythloth to reach my father's house.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 224,
+"kind": "kw_header",
+"raw": "'''hous''' : ",
+"lang": "en",
+"keywords": [
+"hous"
+]
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "dialogue",
+"raw": "\"To find the house of Valkadesh my father through the pass east of the @Hall.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 229,
+"kind": "kw_header",
+"raw": "'''hall,know''' : ",
+"lang": "en",
+"keywords": [
+"hall",
+"know"
+]
+},
+{
+"n": 230,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 231,
+"kind": "dialogue",
+"raw": "\"To find the Hall of Knowledge to the south of the city.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 232,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 233,
+"kind": "cond_header",
+"raw": "'''If not spoken to Valkadesh''' : ",
+"lang": "en"
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "dialogue",
+"raw": "\"To avoid the Hall! To talk to Valkadesh first!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 236,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 237,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 238,
+"kind": "kw_header",
+"raw": "'''all,ever''' : ",
+"lang": "en",
+"keywords": [
+"all",
+"ever"
+]
+},
+{
+"n": 239,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 240,
+"kind": "cond_header",
+"raw": "'''Repeat directions''' : ",
+"lang": "en"
+},
+{
+"n": 241,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 242,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 243,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 244,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 245,
+"kind": "dialogue",
+"raw": "\"To know nothing about that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 246,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 247,
+"kind": "dialogue",
+"raw": "\"To be young. To think you should ask someone older.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 248,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 249,
+"kind": "dialogue",
+"raw": "\"To truly wish I could help you with that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 250,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 251,
+"kind": "dialogue",
+"raw": "\"To not understand what you mean by <Last Input>.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 252,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 253,
+"kind": "dialogue",
+"raw": "\"To not have enough experience to answer that.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 254,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 255,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 256,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

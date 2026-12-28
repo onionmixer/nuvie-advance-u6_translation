@@ -1,0 +1,155 @@
+[[image:t_124.jpg]]
+
+
+=='''Gertan'''<br><br>'''저탄'''==
+
+
+
+===Introduction===
+
+a burly man, who looks a little healthier than the other patients.
+
+다른 환자들보다는 조금 건강해 보이는 우람한 남자다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Good (cough) day, <Gender>. What is thy name?"
+
+"좋은 (콜록) 날일세, <성별>. 자네 이름이 무엇인가?"
+
+"I am called Gertan. My fellows and I are recovering from a <span style="color:red">fier</span>ce <span style="color:red">batt</span>le."
+
+"나는 저탄이라 하네. 나와 동료들은 <span style="color:blue">치열</span>한 <span style="color:blue">전투</span>를 치르고 몸을 추스르는 중일세."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Tis good to see thee again, <Avatar Name>."
+
+"다시 보니 반갑네, <이름>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Gertan, my friend."
+
+"저탄일세, 친구."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I lead my men into <span style="color:red">batt</span>le whenever <span style="color:red">Geof</span>frey sends me."
+
+"<span style="color:blue">제프리</span>께서 보내실 때마다 부하들을 이끌고 <span style="color:blue">전투</span>에 나서네."
+
+
+'''geof''' : 
+
+'''제프리''' :
+
+"He is the <span style="color:red">capt</span>ain of the <span style="color:red">guar</span>d."
+
+"그분은 <span style="color:blue">경비</span><span style="color:blue">대장</span>이시네."
+
+
+'''capt,guar''' : 
+
+'''대장,경비''' :
+
+"Aye."
+
+"그렇다네."
+
+
+'''fier,batt,shri,comp''' : 
+
+'''치열,전투,성소,동정''' :
+
+"We sought to liberate the <span style="color:red">Shri</span>ne of <span style="color:red">Comp</span>assion."
+
+"우리는 <span style="color:blue">동정</span>의 <span style="color:blue">성소</span>를 해방하려 했네."
+
+"My men <span style="color:red">foug</span>ht valiantly, but the <span style="color:red">garg</span>oyles were too much for us. They didst <span style="color:red">slay</span> more than half our party."
+
+"내 부하들은 용맹하게 <span style="color:blue">싸움</span>에 임했으나, <span style="color:blue">가고일</span>들은 우리에게 벅찬 상대였네. 놈들은 우리 일행 절반 넘게 <span style="color:blue">목숨</span>을 앗아 갔지."
+
+
+'''garg,slay,foug''' : 
+
+'''가고일,목숨,싸움''' :
+
+"Aye, I doubt not they were using <span style="color:red">foul</span> <span style="color:red">magi</span>c of some kind."
+
+"그렇네, 놈들이 무언가 <span style="color:blue">사악</span>한 <span style="color:blue">마법</span>을 쓰고 있었던 게 틀림없네."
+
+
+'''foul,magi''' : 
+
+'''사악,마법''' :
+
+"A <span style="color:red">moon</span>stone was upon the <span style="color:red">shri</span>ne, surrounded by a strange <span style="color:red">viol</span>et <span style="color:red">glow</span>."
+
+"<span style="color:blue">성소</span> 위에 <span style="color:blue">월석</span>이 놓여 있었는데, 기이한 <span style="color:blue">보라</span>색 <span style="color:blue">빛</span>에 둘러싸여 있었네."
+
+"I tried to get to it, but 'twas surrounded by some kind of <span style="color:red">forc</span>e <span style="color:red">fiel</span>d."
+
+"거기까지 가 보려 했지만, 무슨 <span style="color:blue">역장</span> 같은 것이 둘러싸고 있더군."
+
+
+'''moon,ston,forc,fiel,glow,viol''' : 
+
+'''월석,역장,빛,보라''' :
+
+"'Tis a matter beyond my comprehension."
+
+"내 머리로는 알 수 없는 일일세."
+
+
+'''cave,frei''' : 
+
+'''동굴,프라이타크''' :
+
+"Hast thou heard, then, of the time I <span style="color:red">slew</span> the great <span style="color:red">drag</span>on <span style="color:red">Frei</span>tag? Ah, that was a long time ago."
+
+"그렇다면 내가 위대한 <span style="color:blue">용</span> <span style="color:blue">프라이타크</span>를 <span style="color:blue">처치</span>했던 때의 이야기를 들은 겐가? 아, 그건 아주 오래전 일이지."
+
+
+'''drag,slew''' : 
+
+'''용,처치''' :
+
+"Those were the days..."
+
+"그때가 좋았지..."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May thy efforts meet with more success than mine!"
+
+"자네의 노력은 내 것보다 더 큰 성공을 거두기를 비네!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"그건 도와줄 수 없네."
+
+
+[[Category:Ultima6Translation]]

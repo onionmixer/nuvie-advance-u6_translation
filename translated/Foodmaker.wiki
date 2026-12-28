@@ -1,0 +1,262 @@
+[[image:t_175.jpg]]
+
+
+=='''Foodmaker'''<br><br>'''음식 장인'''==
+
+
+
+===Introduction===
+
+a large and boisterous gargoyle.
+
+몸집이 크고 떠들썩한 가고일이다.
+
+
+
+===대화===
+
+He carries a 'knife' large enough to be a sword!
+
+검이라 해도 될 만큼 큰 '칼'을 들고 있다!
+
+'''If learned Gargish, not submitted''' : 
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+"The False Prophet!" the gargoyle shouts. "Begone, begone!"
+
+"거짓 예언자다!" 가고일이 외친다. "물러가라, 물러가라!"
+
+'''If not learned Gargish''' : 
+
+'''가고일어를 배우지 않았다면''' :
+
+"An-bal-sil-fer!" the gargoyle shouts. "Gres por! Gres por!"
+
+"An-bal-sil-fer!" 가고일이 외친다. "Gres por! Gres por!"
+
+
+Half-jokingly, Iolo says, "We'd better do as he says."
+
+이올로가 반쯤 농담으로 말한다. "저 말대로 하는 게 좋겠습니다."
+
+"After all, we don't know what kind of <span style="color:red">meat</span> that is!"
+
+"어쨌든 저게 무슨 <span style="color:blue">고기</span>인지 알 수 없으니까요!"
+
+
+'''If learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"The False Prophet!"
+
+"거짓 예언자!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To welcome you back, False Prophet!"
+
+"다시 온 것을 환영함, 거짓 예언자여!"
+
+"To welcome you to my place of cooking."
+
+"나의 요리하는 곳에 온 것을 환영함."
+
+"To offer you the best <span style="color:red">food</span> in all the world!"
+
+"온 세계에서 가장 맛있는 <span style="color:blue">음식</span>을 그대에게 대접하겠음!"
+
+
+'''food''' : 
+
+'''음식''' :
+
+'''If not at shop''' : 
+
+'''가게에 있지 않다면''' :
+
+"To not have <span style="color:red">food</span> on me. To have you visit my shop."
+
+"지금은 <span style="color:blue">음식</span>을 지니고 있지 않음. 나의 가게로 찾아오기를."
+
+'''If at shop''' : 
+
+'''가게에 있다면''' :
+
+"Yes, yes! To offer you this finely roasted <span style="color:red">meat</span>!"
+
+"그러함, 그러함! 잘 구운 이 <span style="color:blue">고기</span>를 그대에게 대접하겠음!"
+
+With a few strokes of his huge knife, the gargoyle cuts you a slice of <span style="color:red">meat</span>.
+
+가고일이 커다란 칼을 몇 번 휘둘러 <span style="color:blue">고기</span> 한 점을 썰어 준다.
+
+Do you take the <span style="color:red">meat</span>?
+
+<span style="color:blue">고기</span>를 받겠는가?
+
+'''yes'''-You/Your party eat/eats the profferred <span style="color:red">food</span>.
+
+'''예'''-당신은/당신 일행은 내미는 <span style="color:blue">음식</span>을 먹는다.
+
+The flavor is unlike anything you've had before.
+
+지금껏 먹어 본 어떤 것과도 다른 맛이다.
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+Iolo speaks. "I wonder what sort of <span style="color:red">meat</span> this is, <Avatar Name>."
+
+이올로가 말한다. "이게 무슨 <span style="color:blue">고기</span>일까요, <이름>?"
+
+The gargoyle beams with pride. "To ask you: Is it not the best <span style="color:red">meat</span> you have ever eaten?"
+
+가고일이 자랑스러움에 얼굴이 환해진다. "그대에게 물음. 지금껏 먹어 본 <span style="color:blue">고기</span> 가운데 최고가 아닌지."
+
+'''no'''-"To be saddened by your not liking!"
+
+'''아니오'''-"그대가 좋아하지 않아 슬픔!"
+
+"To know of no finer cooker of <span style="color:red">hors</span>eflesh than myself!"
+
+"나보다 <span style="color:blue">말</span>고기를 잘 요리하는 이는 알지 못함!"
+
+
+'''hors,meat''' : 
+
+'''말,고기''' :
+
+"To be famous among all gargoyles for the quality of my <span style="color:red">hors</span>eflesh!"
+
+"나의 <span style="color:blue">말</span>고기 맛은 모든 가고일 사이에 이름이 높음!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be called <span style="color:red">Food</span>maker, not having a name yet."
+
+"<span style="color:blue">음식</span> 장인이라 불림. 아직 이름이 없음."
+
+"But to be the finest cook in the land!"
+
+"하지만 이 땅에서 가장 뛰어난 요리사임!"
+
+"To receive a name someday soon for my skill!"
+
+"나의 솜씨로 머지않아 이름을 받을 것임!"
+
+
+'''good''' : 
+
+'''잡화''' :
+
+"The <span style="color:red">good</span>scrafter? To be pathetic!" the huge gargoyle scowls.
+
+"<span style="color:blue">잡화</span> 장인 말인지 물음. 한심함!" 거대한 가고일이 얼굴을 찌푸린다.
+
+"To have self-pity, when strength and long work will give success!"
+
+"힘과 오랜 수고가 성공을 가져다주는데도 자기 연민에 빠져 있음!"
+
+"To wish to hear no more about that creature."
+
+"그자의 이야기는 더 듣고 싶지 않음."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To cook and serve <span style="color:red">food</span> for all the gargoyles who live in these parts!"
+
+"이 일대에 사는 모든 가고일을 위해 <span style="color:blue">음식</span>을 요리하고 차려 냄!"
+
+"Also to guide and instruct the <span style="color:red">wing</span>less ones in cooking chores."
+
+"또한 <span style="color:blue">날개</span> 없는 이들이 부엌일을 하도록 이끌고 가르침."
+
+
+'''wing''' : 
+
+'''날개''' :
+
+"To have to watch their every move!"
+
+"그들의 움직임 하나하나를 지켜보아야 함!"
+
+"But to acknowledge that they are vital to our society."
+
+"하지만 그들이 우리 사회에 꼭 필요하다는 것은 인정함."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"To welcome you to come back when you are hungry again!"
+
+"다시 배가 고파지면 돌아오기를. 환영하겠음!"
+
+"Wait!"
+
+"기다리기를!"
+
+"To give you some fine <span style="color:red">hors</span>eflesh to take with you on your trip!"
+
+"여정에 가져갈 좋은 <span style="color:blue">말</span>고기를 조금 주겠음!"
+
+Do you accept his gift?
+
+그의 선물을 받겠는가?
+
+'''yes'''-The chef gives you # <span style="color:red">hors</span>e chop/s.
+
+'''예'''-요리사가 당신에게 <span style="color:blue">말</span>고기 토막 #개를 건넨다.
+
+'''no'''-"Well then, to save it here for you!"
+
+'''아니오'''-"그렇다면 그대를 위해 여기 남겨 두겠음!"
+
+
+'''wine,bunc,grap,plan''' : 
+
+'''포도주,송이,포도,식물''' :
+
+"Well, yes, of course to have that as well."
+
+"아, 그러함, 물론 그것도 있음."
+
+"But to be famous for my roast <span style="color:red">hors</span>eflesh!"
+
+"하지만 나는 <span style="color:blue">말</span>고기 구이로 이름이 높음!"
+
+"To offer you some of this fine <span style="color:red">food</span>!"
+
+"이 좋은 <span style="color:blue">음식</span>을 그대에게 조금 대접하겠음!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"To not know what <Last Input> is."
+
+"<입력>이 무엇인지 모름."
+
+"But to gladly cook it for you if you tell me the recipe!"
+
+"하지만 조리법을 알려 주면 기꺼이 그대를 위해 요리하겠음!"
+
+
+[[Category:Ultima6Translation]]

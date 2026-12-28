@@ -1,0 +1,928 @@
+{
+"page": "Nan",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_012.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Nan'''<br><br>'''낸'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a nervous young bard.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "불안한 표정의 젊은 음유시인이다.<br><br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"I would <span style=\"color:red\">play</span> for thee, but I'm <span style=\"color:red\">worr</span>ied about my <span style=\"color:red\">lute</span>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"한 <span style=\"color:blue\">곡조</span> 들려 드리고 싶지만 <span style=\"color:blue\">류트</span>가 영 <span style=\"color:blue\">신경</span>이 쓰이네요.\"",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 22
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "ko_header",
+"raw": "'''이름''' : ",
+"lang": "ko",
+"pair_of": 20
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"I am Lady Nan.\"",
+"lang": "en",
+"speaker": null,
+"pair": 26
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"낸이라고 해요.\"",
+"lang": "ko",
+"pair_of": 24
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 31
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "ko_header",
+"raw": "'''직업''' :",
+"lang": "ko",
+"pair_of": 29
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"Why, making <span style=\"color:red\">musi</span>c, of course.\"",
+"lang": "en",
+"speaker": null,
+"pair": 35
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"그야 당연히 <span style=\"color:blue\">연주</span>하는 거지요.\"",
+"lang": "ko",
+"pair_of": 33
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "kw_header",
+"raw": "'''musi''' : ",
+"lang": "en",
+"keywords": [
+"musi"
+],
+"pair": 40
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "ko_header",
+"raw": "'''연주''' :",
+"lang": "ko",
+"pair_of": 38
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"With my <span style=\"color:red\">lute</span>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 44
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"제 <span style=\"color:blue\">류트</span>로요.\"",
+"lang": "ko",
+"pair_of": 42
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "kw_header",
+"raw": "'''play,worr,lute,musi''' : ",
+"lang": "en",
+"keywords": [
+"play",
+"worr",
+"lute",
+"musi"
+],
+"pair": 49
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "ko_header",
+"raw": "'''곡조,류트,신경,연주''' :",
+"lang": "ko",
+"pair_of": 47
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"Every time I pick up my <span style=\"color:red\">lute</span>, <span style=\"color:red\">spid</span>ers <span style=\"color:red\">craw</span>l out of it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 53
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">류트</span>를 집어들 때마다 안에서 <span style=\"color:blue\">거미</span>가 <span style=\"color:blue\">기어</span> 나온답니다.\"",
+"lang": "ko",
+"pair_of": 51
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"There must be <span style=\"color:red\">hund</span>reds of them <span style=\"color:red\">nest</span>ing in there!\"",
+"lang": "en",
+"speaker": null,
+"pair": 57
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">류트</span> 속에 <span style=\"color:blue\">거미</span>가 족히 <span style=\"color:blue\">수백</span> 마리는 <span style=\"color:blue\">살고</span> 있을 거에요!\"",
+"lang": "ko",
+"pair_of": 55
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "kw_header",
+"raw": "'''spid,nest,craw,hund''' : ",
+"lang": "en",
+"keywords": [
+"spid",
+"nest",
+"craw",
+"hund"
+],
+"pair": 62
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "ko_header",
+"raw": "'''거미,기어,수백,살고''' :",
+"lang": "ko",
+"pair_of": 60
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"I hate <span style=\"color:red\">spid</span>ers! They're creepy, ugly, disgusting things! Why won't they leave me alone?\"",
+"lang": "en",
+"speaker": null,
+"pair": 66
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"전 <span style=\"color:blue\">거미</span>가 싫어요! 소름 끼치게 징그러워 딱 질색이라고요! 왜 절 괴롭히지 못해 안달일까요?\"",
+"lang": "ko",
+"pair_of": 64
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "cond_header",
+"raw": "'''If Iolo in party''' : ",
+"lang": "en",
+"pair": 70
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "ko_header",
+"raw": "'''이올로가 일행에 있다면''' :",
+"lang": "ko",
+"pair_of": 68
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "Iolo says to her, \"Now, now, my dear. Have you forgotten about the <span style=\"color:red\">glov</span>es I gave you?\"",
+"lang": "en",
+"speaker": "Iolo",
+"pair": 74
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "이올로가 그녀에게 말한다. \"자, 자, 이보게. 내가 준 <span style=\"color:blue\">장갑</span>을 잊은 겐가?\"",
+"lang": "ko",
+"pair_of": 72
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"Oh, yes. Perhaps if I wore those I could <span style=\"color:red\">play</span>...\"",
+"lang": "en",
+"speaker": null,
+"pair": 78
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"아, 그렇지. 그걸 끼면 되겠네요...\"",
+"lang": "ko",
+"pair_of": 76
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "kw_header",
+"raw": "'''glov''' : ",
+"lang": "en",
+"keywords": [
+"glov"
+],
+"pair": 83
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "ko_header",
+"raw": "'''장갑''' :",
+"lang": "ko",
+"pair_of": 81
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"Iolo gave them to me for my birthday.\"",
+"lang": "en",
+"speaker": null,
+"pair": 87
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "dialogue",
+"raw": "\"이올로님께서 생일선물로 제게 주셨어요.\"",
+"lang": "ko",
+"pair_of": 85
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "kw_header",
+"raw": "'''comp''' : ",
+"lang": "en",
+"keywords": [
+"comp"
+],
+"pair": 92
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "ko_header",
+"raw": "'''동정''' :",
+"lang": "ko",
+"pair_of": 90
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"Yes, I know of the <span style=\"color:red\">Rune</span> and <span style=\"color:red\">Mant</span>ra of <span style=\"color:red\">Comp</span>assion.\"",
+"lang": "en",
+"speaker": null,
+"pair": 96
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"예, <span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">룬</span>과 <span style=\"color:blue\">만트라</span>에 대해 알고 있지요.\"",
+"lang": "ko",
+"pair_of": 94
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "kw_header",
+"raw": "'''mant''' : ",
+"lang": "en",
+"keywords": [
+"mant"
+],
+"pair": 101
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "ko_header",
+"raw": "'''만트라''' :",
+"lang": "ko",
+"pair_of": 99
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"The <span style=\"color:red\">Mant</span>ra of <span style=\"color:red\">Comp</span>assion is 'mu.' Is that a <span style=\"color:red\">spid</span>er on your shoulder?\"",
+"lang": "en",
+"speaker": null,
+"pair": 105
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">만트라</span>는 'mu'랍니다. 당신 어깨에 있는 게 <span style=\"color:blue\">거미</span>인가요?\"",
+"lang": "ko",
+"pair_of": 103
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"No, 'tis just a trick of the light.\"",
+"lang": "en",
+"speaker": null,
+"pair": 109
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"아, 빛 때문에 착각했네요.\"",
+"lang": "ko",
+"pair_of": 107
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "kw_header",
+"raw": "'''rune''' : ",
+"lang": "en",
+"keywords": [
+"rune"
+],
+"pair": 114
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "ko_header",
+"raw": "'''룬''' :",
+"lang": "ko",
+"pair_of": 112
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"'Twas given to our most promising student, young <span style=\"color:red\">Aria</span>na.\"",
+"lang": "en",
+"speaker": null,
+"pair": 118
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">아리아나</span>에게 줬어요. 장래가 매우 촉망되는 젊은 학생이지요.\"",
+"lang": "ko",
+"pair_of": 116
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "kw_header",
+"raw": "'''aria''' : ",
+"lang": "en",
+"keywords": [
+"aria"
+],
+"pair": 123
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "ko_header",
+"raw": "'''아리아나''' :",
+"lang": "ko",
+"pair_of": 121
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "\"She's very talented. She'll go far, if the <span style=\"color:red\">spid</span>ers don't get her...\"",
+"lang": "en",
+"speaker": null,
+"pair": 127
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "dialogue",
+"raw": "\"재능이 대단한 아이죠. 분명 큰 사람이 될 거에요. <span style=\"color:blue\">거미</span>가 괴롭히지만 않는다면...\"",
+"lang": "ko",
+"pair_of": 125
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 132
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 130
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"Fare thee well, and watch thy step! The <span style=\"color:red\">spid</span>ers are lurking everywhere.\"",
+"lang": "en",
+"speaker": null,
+"pair": 136
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"안녕히 가시고 발밑을 조심하세요! 사방에 <span style=\"color:blue\">거미</span>가 숨어 있답니다.\"",
+"lang": "ko",
+"pair_of": 134
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 141
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 139
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"I cannot help thee with that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 145
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"무슨 말씀이신지 모르겠어요.\"<br><br>",
+"lang": "ko",
+"pair_of": 143
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

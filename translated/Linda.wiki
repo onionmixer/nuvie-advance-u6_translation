@@ -1,0 +1,164 @@
+[[image:t_187.jpg]]
+
+
+=='''Linda'''<br><br>'''린다'''==
+
+
+
+===introduction===
+
+a rugged looking lady farmer.
+
+억세 보이는 여자 농부다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome, friend."
+
+"어서 와요, 친구."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Linda."
+
+"내 이름은 린다예요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">rais</span>e <span style="color:red">crop</span>s. If you'd like to <span style="color:red">buy</span> some <span style="color:red">grai</span>n, just say the <span style="color:red">word</span>."
+
+"<span style="color:blue">작물</span>을 <span style="color:blue">키우</span>지요. <span style="color:blue">곡물</span>을 좀 <span style="color:blue">사</span>고 싶으면 그렇다고 <span style="color:blue">말</span>만 해요."
+
+
+'''rais,crop''' : 
+
+'''키우,작물''' :
+
+"<span style="color:red">Brea</span>d, <span style="color:red">cake</span>s, <span style="color:red">pie</span>s, <span style="color:red">past</span>ries... They all have their <span style="color:red">root</span>s here."
+
+"<span style="color:blue">빵</span>, <span style="color:blue">케이크</span>, <span style="color:blue">파이</span>, <span style="color:blue">페이스트리</span>... 전부 그 <span style="color:blue">뿌리</span>가 여기 있어요."
+
+
+'''brea,cake,pie,past''' : 
+
+'''빵,케이크,파이,페이스트리''' :
+
+"<span style="color:red">Woma</span>n does not live on <span style="color:red">meat</span> alone."
+
+"<span style="color:blue">여자</span>가 <span style="color:blue">고기</span>로만 사는 건 아니지요."
+
+
+'''meat''' : 
+
+'''고기''' :
+
+"<span style="color:red">Cow</span>s and <span style="color:red">shee</span>p are much more trouble to <span style="color:red">rais</span>e than <span style="color:red">whea</span>t."
+
+"<span style="color:blue">소</span>나 <span style="color:blue">양</span>은 <span style="color:blue">밀</span>보다 <span style="color:blue">키우</span>기가 훨씬 번거로워요."
+
+
+'''cow,shee''' : 
+
+'''소,양''' :
+
+"They have their place. But not on my <span style="color:red">farm</span>."
+
+"그것들도 있을 자리가 있지요. 하지만 내 <span style="color:blue">농장</span>은 아니에요."
+
+
+'''root,rais,whea,farm''' : 
+
+'''뿌리,키우,밀,농장''' :
+
+"I was born to work the earth. It was either this, or be a <span style="color:red">grav</span>edigger..."
+
+"난 땅을 일구려고 태어났어요. 이 일이 아니면 <span style="color:blue">무덤</span> 파는 사람이 되는 수밖에 없었는데..."
+
+
+'''grav''' : 
+
+'''무덤''' :
+
+"That's not my kind of work."
+
+"그건 내게 맞는 일이 아니에요."
+
+
+'''woma''' : 
+
+'''여자''' :
+
+"Yes, men need to eat too, I suppose."
+
+"그래요, 남자도 먹기는 해야겠지요."
+
+
+'''word''' : 
+
+'''말''' :
+
+"The <span style="color:red">word</span> '<span style="color:red">grai</span>n,' silly!"
+
+"'<span style="color:blue">곡물</span>'이라는 <span style="color:blue">말</span>이요, 바보같이!"
+
+
+'''buy,grai''' : 
+
+'''사,곡물''' :
+
+"Which of you?"
+
+"어느 분이요?"
+
+"It'll cost you 2 gold for a sack of <span style="color:red">grai</span>n. Interested?"
+
+"<span style="color:blue">곡물</span> 한 자루에 금화 2냥이에요. 생각 있어요?"
+
+'''yes'''-"Here you go."
+
+'''예'''-"여기 있어요."
+
+'''yes, but full'''-"You look pretty full to me."
+
+'''예, 그러나 소지품 여유가 없다면'''-"내 보기엔 짐이 꽉 찬 것 같은데요."
+
+'''yes, but no gold'''-"Best check your coinpouch again."
+
+'''예, 그러나 금화가 없다면'''-"돈주머니를 다시 확인해 보는 게 좋겠어요."
+
+'''no'''-"Okay."
+
+'''아니오'''-"알았어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May the sun shine on you, and the rain bring you nourishment."
+
+"당신에게 햇살이 비치고, 비가 양분을 가져다주기를 빌어요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I don't know. I guess so."
+
+"모르겠어요. 그렇겠지요, 뭐."
+
+
+[[Category:Ultima6Translation]]

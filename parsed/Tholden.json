@@ -1,0 +1,872 @@
+{
+"page": "Tholden",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_008.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Tholden'''<br><br>'''톨든'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "narration",
+"raw": "a preoccupied man holding a ledger under one arm.",
+"lang": "en",
+"pair": 9
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "한쪽 옆구리에 장부를 끼고 있는 다망한 사내다.<br><br>",
+"lang": "ko",
+"pair_of": 7
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "dialogue",
+"raw": "\"Records to keep, festivals to plan, I'm so busy... But I can spare you a moment, <Gender>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 15
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"문서 기록하랴, 축제 계획 세우랴, 바쁘다 바빠... 그래도 잠시 짬을 내 드리지요, <성별>.\"",
+"lang": "ko",
+"pair_of": 13
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 20
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 18
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "dialogue",
+"raw": "\"I am Tholden von Bazillius, Chancellor to <span style=\"color:red\">Lord Brit</span>ish.\"",
+"lang": "en",
+"speaker": null,
+"pair": 24
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"톨든 폰 바질리우스, <span style=\"color:blue\">로드 브리티시</span>의 비서관입니다.\"",
+"lang": "ko",
+"pair_of": 22
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"In my <span style=\"color:red\">youn</span>ger days, I was known as 'The <span style=\"color:red\">Werecat</span> of the <span style=\"color:red\">Wine</span> <span style=\"color:red\">Cell</span>ar'...\"",
+"lang": "en",
+"speaker": null,
+"pair": 28
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">왕년</span>에는 '<span style=\"color:blue\">포도주 창고</span>의 <span style=\"color:blue\">고양이 인간</span>'이라 불렸습니다만...\"",
+"lang": "ko",
+"pair_of": 26
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "kw_header",
+"raw": "'''were,cat,wine,cell,youn''' : ",
+"lang": "en",
+"keywords": [
+"were",
+"cat",
+"wine",
+"cell",
+"youn"
+],
+"pair": 33
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "ko_header",
+"raw": "'''왕년,포도주,창고,고양이,인간''' :",
+"lang": "ko",
+"pair_of": 31
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"I could tell you stories... But there's no time for that now.\"",
+"lang": "en",
+"speaker": null,
+"pair": 37
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"거기에는 사연이 있는데... 지금은 말씀드릴 시간이 없군요.\"",
+"lang": "ko",
+"pair_of": 35
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "kw_header",
+"raw": "'''lord,brit''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit"
+],
+"pair": 42
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "ko_header",
+"raw": "'''로드,브리티시''' :",
+"lang": "ko",
+"pair_of": 40
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"A fine ruler indeed. 'Tis a pleasure to keep his kingdom running smoothly for him.\"",
+"lang": "en",
+"speaker": null,
+"pair": 46
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"훌륭한 통치자십니다. 그 분을 위해 왕국이 평온하게 돌아가도록 관리하는 것이 제 즐거움이지요.\" ",
+"lang": "ko",
+"pair_of": 44
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 51
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "ko_header",
+"raw": "'''직업''' :",
+"lang": "ko",
+"pair_of": 49
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"All the little details of governing, all the paperwork falls on my shoulders.\"",
+"lang": "en",
+"speaker": null,
+"pair": 55
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"관리 운용의 모든 세세한 부분을 결정해야지요. 문서 업무란 업무는 죄다 제 소관입니다.\"",
+"lang": "ko",
+"pair_of": 53
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"Someone must do it, and yet I miss the days when I was a carefree adventurer.\"",
+"lang": "en",
+"speaker": null,
+"pair": 59
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"누군가는 해야 할 일이지요. 하지만 아무 근심걱정 없이 모험을 다니던 옛 시절이 아직도 그립습니다.\"",
+"lang": "ko",
+"pair_of": 57
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "kw_header",
+"raw": "'''rune,mant,comp''' : ",
+"lang": "en",
+"keywords": [
+"rune",
+"mant",
+"comp"
+],
+"pair": 64
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "ko_header",
+"raw": "'''룬,만트라,동정''' :",
+"lang": "ko",
+"pair_of": 62
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"The <span style=\"color:red\">rune</span> and <span style=\"color:red\">mant</span>ra of <span style=\"color:red\">Comp</span>assion are in the keeping of the bards at the <span style=\"color:red\">Cons</span>ervatory.\"",
+"lang": "en",
+"speaker": null,
+"pair": 68
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">룬</span>과 <span style=\"color:blue\">만트라</span>는 <span style=\"color:blue\">음악원</span>의 음유시인들이 관리합니다.\"",
+"lang": "ko",
+"pair_of": 66
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"I entrusted them with the <span style=\"color:red\">rune</span> due to their <span style=\"color:red\">comp</span>assionate nature.\"",
+"lang": "en",
+"speaker": null,
+"pair": 72
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"그들에게 <span style=\"color:blue\">룬</span>을 위임했습니다. 성품이 자비로운 사람들입니다.\"",
+"lang": "ko",
+"pair_of": 70
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "\"As for the other <span style=\"color:red\">rune</span>s - they are no longer together, as they were when the <span style=\"color:red\">Code</span>x was recovered.\"",
+"lang": "en",
+"speaker": null,
+"pair": 76
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">경전</span>을 되찾은 후 다른 <span style=\"color:blue\">룬</span>들을 모두 한 곳에 모아 두었었지요. 하지만 지금은 아닙니다.\"",
+"lang": "ko",
+"pair_of": 74
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"Since then, they have become scattered throughout the land. Each was sent to a town near its shrine.\"",
+"lang": "en",
+"speaker": null,
+"pair": 80
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">룬</span>들은 뿔뿔이 흩어졌습니다. 각각은 사원에 인접한 도시로 보내졌지요.\"",
+"lang": "ko",
+"pair_of": 78
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"If thou dost ask the lords of each of these towns, they should be able to tell thee more.\"",
+"lang": "en",
+"speaker": null,
+"pair": 84
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"각 도시의 수장에게 물어보면 더 많은 이야기를 들으실 수 있습니다.\"",
+"lang": "ko",
+"pair_of": 82
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"The towns are Moonglow, Jhelom, Yew, Minoc, Trinsic, Skara Brae, and New Magincia.\"",
+"lang": "en",
+"speaker": null,
+"pair": 88
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"도시는 문글로우, 젤롬, 유, 마이녹, 트린식, 스카라브래, 뉴 마진시아가 있습니다.\"",
+"lang": "ko",
+"pair_of": 86
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "kw_header",
+"raw": "'''code''' : ",
+"lang": "en",
+"keywords": [
+"code"
+],
+"pair": 93
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "ko_header",
+"raw": "'''경전''' :",
+"lang": "ko",
+"pair_of": 91
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "\"'Tis the greatest treasure in all the realm.\"",
+"lang": "en",
+"speaker": null,
+"pair": 97
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"이 세계이 가진 가장 큰 보물이지요.\"",
+"lang": "ko",
+"pair_of": 95
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "kw_header",
+"raw": "'''cons''' : ",
+"lang": "en",
+"keywords": [
+"cons"
+],
+"pair": 102
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "ko_header",
+"raw": "'''음악원''' :",
+"lang": "ko",
+"pair_of": 100
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"'Twas founded by <span style=\"color:red\">Lord Brit</span>ish.\"",
+"lang": "en",
+"speaker": null,
+"pair": 106
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">로드 브리티시</span>께서 세우셨습니다\"",
+"lang": "ko",
+"pair_of": 104
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 111
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 109
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "cond_header",
+"raw": "'''If female''' : ",
+"lang": "en",
+"pair": 115
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "ko_header",
+"raw": "'''여자라면''' :",
+"lang": "ko",
+"pair_of": 113
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "Tholden goes down on one knee and kisses your hand. \"I hope I have been of assistance, <Gender>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 119
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "dialogue",
+"raw": "톨든이 꿇어앉아 당신의 손에 입을 맞춘다. \"도움이 되셨기를 바랍니다, <성별>.\"",
+"lang": "ko",
+"pair_of": 117
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "cond_header",
+"raw": "'''If male''' : ",
+"lang": "en",
+"pair": 123
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "ko_header",
+"raw": "'''남자라면''' :",
+"lang": "ko",
+"pair_of": 121
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "dialogue",
+"raw": "Tholden bows deeply. \"I hope I have been of assistance, <Gender>.\"",
+"lang": "en",
+"speaker": null,
+"pair": 127
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "dialogue",
+"raw": "톨든이 꾸벅 허리를 숙인다. \"도움이 되셨기를 바랍니다, <성별>.\"",
+"lang": "ko",
+"pair_of": 125
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 132
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 130
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "dialogue",
+"raw": "\"I cannot help thee with that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 136
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "dialogue",
+"raw": "\"그건 도와드릴 수가 없습니다.\"<br><br>",
+"lang": "ko",
+"pair_of": 134
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

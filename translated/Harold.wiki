@@ -1,0 +1,92 @@
+[[image:t_78.jpg]]
+
+
+=='''Harold'''<br><br>'''해럴드'''==
+
+
+
+===Introduction===
+
+a tall, muscular man with a solemn look on his face.
+
+엄숙한 표정을 한 키 크고 건장한 남자다.
+
+
+
+===대화===
+
+"Welcome, <Gender>."
+
+"어서 오십시오, <성별>."
+
+"What can I do for you?"
+
+"무엇을 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Harold."
+
+"해럴드라고 합니다."
+
+
+'''buy,hors,shoe''' : 
+
+'''구입,편자''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"It'll cost you 2 gold for the <span style="color:red">hors</span>eshoes, interested?"
+
+"<span style="color:blue">편자</span> 값은 금화 2냥입니다. 사시겠습니까?"
+
+'''yes, full'''-"You look pretty full to me."
+
+'''예, 소지품 여유가 없다면'''-"짐이 꽉 찬 것 같습니다만."
+
+'''yes'''-"Here you go."
+
+'''예'''-"여기 있습니다."
+
+'''yes, no gold'''-"Best check your coinpouch again."
+
+'''예, 금화가 없다면'''-"돈주머니를 다시 확인해 보십시오."
+
+'''no'''-"Very well."
+
+'''아니오'''-"알겠습니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"<span style="color:red">Hors</span>eshoes are my living."
+
+"<span style="color:blue">편자</span>로 먹고삽니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell."
+
+"안녕히 가십시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와 드릴 수 없습니다."
+
+
+[[Category:Ultima6Translation]]

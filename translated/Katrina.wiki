@@ -1,0 +1,263 @@
+[[image:t_97.jpg]]
+
+=='''Katrina'''<br><br>'''카트리나'''==
+
+
+
+===Introduction===
+
+the humble peasant Katrina.
+
+겸손한 농부 카트리나다.
+
+
+
+===대화===
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"I'm but a simple peasant, <Gender>."
+
+"저는 그저 평범한 농부일 뿐입니다, <성별>."
+
+"I doubt I could help in this situation."
+
+"이런 상황에서는 제가 도움이 될 것 같지 않습니다."
+
+'''If told to leave''' : 
+
+'''전에 떠나라고 했다면''' :
+
+"Good <Time of Day>, <Gender>. Wilt thou allow me to follow you again?"
+
+"좋은 <시간>입니다, <성별>. 제가 다시 따라가도 되겠습니까?"
+
+'''yes'''-"Command me to <span style="color:red">join</span> and I will, <Gender>."
+
+'''예'''-"<span style="color:blue">합류</span>하라고 명하시면 그리하겠습니다, <성별>."
+
+'''no'''-"As thou deem best, <Gender>."
+
+'''아니오'''-"뜻대로 하십시오, <성별>."
+
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Good <Time of Day>, <Gender>! I hope thou hast fared well in thy travels?"
+
+"좋은 <시간>입니다, <성별>! 여행길은 평안하셨습니까?"
+
+'''yes'''-"The land rejoices when all is well with the Avatar!"
+
+'''예'''-"아바타께서 평안하시면 온 땅이 기뻐합니다!"
+
+'''no'''-"If there is aught a <span style="color:red">humb</span>le peasant can do to help, I am yours to command."
+
+'''아니오'''-"<span style="color:blue">겸손</span>한 농부가 도울 수 있는 일이 있다면 무엇이든 명하십시오."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"<Avatar Name>! I had heard that thou hadst returned to our land, but I dared not believe it!"
+
+"<이름>! 이 땅에 돌아오셨다는 말은 들었지만, 차마 믿지 못했습니다!"
+
+"Hast thou returned to save our land from the <span style="color:red">garg</span>oyles?"
+
+"<span style="color:blue">가고일</span>에게서 이 땅을 구하러 돌아오신 겁니까?"
+
+'''yes'''-"Then surely we are saved already!"
+
+'''예'''-"그렇다면 우리는 벌써 구원받은 것이나 다름없습니다!"
+
+'''no'''-"Then perhaps the crisis is not so severe as rumor says."
+
+'''아니오'''-"그렇다면 위기가 소문만큼 심각하지는 않은가 봅니다."
+
+"If there is aught a <span style="color:red">humb</span>le peasant might do to aid thy quest, <Gender>, I am yours to command."
+
+"<span style="color:blue">겸손</span>한 농부가 탐험을 도울 수 있는 일이 있다면, <성별>, 무엇이든 명하십시오."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am called Katrina, <Gender>, as I was the last time we met."
+
+"지난번 뵈었을 때와 마찬가지로 카트리나라고 합니다, <성별>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Times have changed, <Gender>. Where once I grazed sheep, now I till the land."
+
+"세월이 변했습니다, <성별>. 예전에는 양을 쳤지만 지금은 땅을 갑니다."
+
+"All work is the same to a peasant, <Gender>."
+
+"농부에게 일이란 다 똑같습니다, <성별>."
+
+"We all do what is expected of us."
+
+"우리는 모두 주어진 몫을 할 뿐입니다."
+
+"If thou wouldst have me <span style="color:red">join</span> thy quest, thou needst but ask."
+
+"탐험에 <span style="color:blue">합류</span>하기를 바라신다면 말씀만 하십시오."
+
+
+'''join''' : 
+
+'''합류''' :
+
+'''Already in party''' : 
+
+'''이미 일행 중에 있다면''' :
+
+"Surely I misunderstand thee, <Gender>."
+
+"제가 잘못 알아들은 것 같습니다, <성별>."
+
+"Am I not already a member of thy band?"
+
+"저는 이미 일행의 한 사람이 아닙니까?"
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Since thou dost think it wise, I wilt <span style="color:red">join</span>."
+
+"그것이 현명하다고 여기시니 <span style="color:blue">합류</span>하겠습니다."
+
+"I hope I can aid thy quest."
+
+"탐험에 도움이 될 수 있기를 바랍니다."
+
+'''Party full''' : 
+
+'''일행이 다 찼다면''' :
+
+"I hesitate to deny any request thou might have."
+
+"어떤 부탁이든 거절하기가 망설여집니다."
+
+"But thou seemst to have enough companions as it is."
+
+"하지만 지금도 동료는 충분하신 듯합니다."
+
+"Mayhap if one of them left your band, thou might have more need of me."
+
+"혹 그중 한 분이 일행을 떠난다면 제가 더 필요해질지도 모르겠습니다."
+
+'''On a ship''' :
+
+'''배 위라면''' :
+
+"But <Gender>, there is no need to <span style="color:red">join</span> you here, aboard ship."
+
+"하지만 <성별>, 여기 배 위에서는 <span style="color:blue">합류</span>할 필요가 없습니다."
+
+"There is no place else to go!"
+
+"달리 갈 곳이 없지 않습니까!"
+
+"Mayhap if thou asked again ashore."
+
+"뭍에 올라 다시 말씀해 주시면 어떨까 합니다."
+
+
+'''leav''' : 
+
+'''방출,떠나''' :
+
+"Whatever thou thinkest best, <Gender>. I'll <span style="color:red">leav</span>e my equipment with thee."
+
+"좋으실 대로 하십시오, <성별>. 제 장비는 맡겨 두고 <span style="color:blue">떠나</span>겠습니다."
+
+'''On a ship''' :
+
+'''배 위라면''' :
+
+"But <Gender>, there is no place for me to go."
+
+"하지만 <성별>, 제가 갈 곳이 없습니다."
+
+"Mayhap this should wait until we are ashore."
+
+"이 일은 뭍에 오를 때까지 미루는 것이 좋겠습니다."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"The <span style="color:red">garg</span>oyles are a grave threat to the land, <Gender>."
+
+"<span style="color:blue">가고일</span>은 이 땅의 중대한 위협입니다, <성별>."
+
+"Many brave soldiers have died defending us from the invaders!"
+
+"수많은 용감한 병사들이 침략자들에게서 우리를 지키다 목숨을 잃었습니다!"
+
+
+'''humb,humi,most''' : 
+
+'''겸손,겸양,가장''' :
+
+"I am most sorry, <Gender>, but I cannot answer thy question."
+
+"정말 죄송합니다만, <성별>, 그 물음에는 답할 수가 없습니다."
+
+"'Twould be vain of me to answer truthfully, and 'twould be worse to lie."
+
+"사실대로 답하면 교만이 될 것이고, 거짓을 말하면 더 나쁜 일이 될 것입니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"May we live up to the trust placed in us."
+
+"우리가 받은 믿음에 부끄럽지 않기를 바랍니다."
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Farewell! The Avatar carries with him the hopes of all the land."
+
+"안녕히 가십시오! 아바타께서는 온 땅의 희망을 지고 가십니다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"A peasant such as myself knows little about <Last Input>, <Gender>."
+
+"저 같은 농부는 <입력>에 대해 아는 것이 거의 없습니다, <성별>."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Beg pardon, <Gender>?"
+
+"뭐라고 하셨습니까, <성별>?"
+
+
+[[Category:Ultima6Translation]]

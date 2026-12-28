@@ -1,0 +1,158 @@
+[[image:t_171.jpg]]
+
+
+=='''Snake Charmer'''<br><br>'''뱀 조련사'''==
+
+
+
+===Introduction===
+
+an old winged gargoyle.
+
+날개 달린 늙은 가고일이다.
+
+
+
+===대화===
+
+'''Not learned Gargish, not submitted''' : 
+
+'''가고일어를 배우지 않았고 복종하지 않았다면''' :
+
+The gargoyle shouts, "An-bal-sil-fer!" and flees!
+
+가고일이 "An-bal-sil-fer!" 하고 외치며 달아난다!
+
+'''Learned Gargish, not submitted''' : 
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+The gargoyle shouts, "The False Prophet!" and flees!
+
+가고일이 "거짓 예언자다!" 하고 외치며 달아난다!
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To feel honored by your visit, False Prophet."
+
+"그대의 방문을 영광으로 여김, 거짓 예언자여."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+The gargoyle seems afraid of you at first.
+
+가고일은 처음에는 당신을 두려워하는 듯하다.
+
+Then he notices the amulet around your neck.
+
+그러다 당신의 목에 걸린 부적을 알아본다.
+
+"To--to feel honored to address you, False Prophet."
+
+"그, 그대에게 말을 건네게 되어 영광으로 여김, 거짓 예언자여."
+
+"To ask what you wish of a simple <span style="color:red">snak</span>echarmer?"
+
+"한낱 <span style="color:blue">뱀</span> 조련사에게 무엇을 바라는지 물음."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"The gargoyle laughs nervously.
+
+"가고일이 불안한 듯 웃는다.
+
+"To lack a name, of course.
+
+"물론 이름이 없음.
+
+"To be called simply by my job, <span style="color:red">snak</span>echarmer."
+
+"그저 나의 직업대로 <span style="color:blue">뱀</span> 조련사라 불림."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To <span style="color:red">summ</span>on the <span style="color:red">silv</span>er <span style="color:red">snak</span>e, and to direct the young warriors in defeating it."
+
+"<span style="color:blue">은빛</span> <span style="color:blue">뱀</span>을 <span style="color:blue">불러</span>내고, 젊은 전사들이 그것을 쓰러뜨리도록 이끎."
+
+"Then to extract the <span style="color:red">veno</span>m so that I can make the <span style="color:red">batt</span>le-<span style="color:red">drug</span>."
+
+"그런 다음 <span style="color:blue">독</span>을 뽑아 <span style="color:blue">전투</span> <span style="color:blue">약</span>을 만듦."
+
+
+'''veno,batt,drug''' : 
+
+'''독,전투,약''' :
+
+"To make the <span style="color:red">drug</span> for our bravest warriors, who take it and turn into fighting daemons!"
+
+"우리의 가장 용감한 전사들을 위해 그 <span style="color:blue">약</span>을 만듦. 그들은 그것을 먹고 싸우는 악마로 변함!"
+
+"To express sorrow that the <span style="color:red">drug</span> is fatal, but to express awe and respect for the warriors' sacrifice."
+
+"그 <span style="color:blue">약</span>이 목숨을 앗아 가는 것을 슬퍼함. 하지만 전사들의 희생에 경외와 존경을 표함."
+
+
+'''snak,silv,summ,char''' : 
+
+'''뱀,은빛,불러,조련사''' :
+
+"To use the great <span style="color:red">horn</span> to <span style="color:red">summ</span>on the <span style="color:red">silv</span>er <span style="color:red">snak</span>e."
+
+"큰 <span style="color:blue">뿔나팔</span>을 써서 <span style="color:blue">은빛</span> <span style="color:blue">뱀</span>을 <span style="color:blue">불러</span>냄."
+
+"To always require many warriors to defeat the creature!"
+
+"그 짐승을 쓰러뜨리려면 언제나 많은 전사가 필요함!"
+
+
+'''horn''' : 
+
+'''뿔나팔''' :
+
+"To find the <span style="color:red">horn</span> just north of my house."
+
+"<span style="color:blue">뿔나팔</span>은 나의 집 바로 북쪽에 있음."
+
+"But to warn you never to blow the <span style="color:red">horn</span>!"
+
+"하지만 그 <span style="color:blue">뿔나팔</span>을 절대로 불지 말기를 경고함!"
+
+"To be in grave peril from the <span style="color:red">snak</span>e without a squad of warriors!"
+
+"전사 한 무리가 없으면 그 <span style="color:blue">뱀</span> 때문에 큰 위험에 빠짐!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"To express my thanks for the sacrifice you have chosen to make!"
+
+"그대가 택한 희생에 감사를 표함!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"To be but a simple <span style="color:red">snak</span>e <span style="color:red">char</span>mer, unfamiliar with matters such as that."
+
+"한낱 <span style="color:blue">뱀</span> <span style="color:blue">조련사</span>일 뿐이라 그런 일은 잘 모름."
+
+
+[[Category:Ultima6Translation]]

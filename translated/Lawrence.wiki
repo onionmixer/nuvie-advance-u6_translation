@@ -1,0 +1,387 @@
+[[image:t_77.jpg]]
+
+
+=='''Lawrence'''<br><br>'''로렌스'''==
+
+
+
+===Introduction===
+
+a small, fussy looking man.
+
+까다로워 보이는 자그마한 남자다.
+
+
+
+===대화===
+
+"Welcome to the Fool's Pair o' Dice."
+
+"'바보의 주사위 한 쌍'에 잘 오셨습니다."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Anything else I can do for you?"
+
+"더 필요한 것이 있으십니까?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"It's Lawrence."
+
+"로렌스입니다."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which, <span style="color:red">grap</span>es, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, or <span style="color:red">rati</span>ons?"
+
+"어느 것으로 하시겠습니까? <span style="color:blue">포도</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 아니면 <span style="color:blue">휴대식량</span>?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sell <span style="color:red">grap</span>es, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, and <span style="color:red">rati</span>ons."
+
+"<span style="color:blue">포도</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 그리고 <span style="color:blue">휴대식량</span>을 팝니다."
+
+
+'''grap''' : 
+
+'''포도''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"That'll be 3 gold, okay?"
+
+"금화 3냥입니다. 괜찮으십니까?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''예, 금화가 없다면'''-"금화가 생기면 다시 오십시오."
+
+'''yes, no room'''-"You don't have room to carry them."
+
+'''예, 공간이 없다면'''-"그것을 넣어 갈 자리가 없으시군요."
+
+'''yes'''-<NPC Name> gives <Character Name> some <span style="color:red">grap</span>es.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <span style="color:blue">포도</span>를 조금 건넨다.
+
+'''no'''-
+
+'''아니오'''-
+
+
+'''mead,ale,wine''' : 
+
+'''벌꿀술,맥주,포도주''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"That's # gold, okay?"
+
+"금화 #냥입니다. 괜찮으십니까?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''예, 금화가 없다면'''-"금화가 생기면 다시 오십시오."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''예, 공간이 없다면'''-"그것을 넣어 갈 자리가 없으시군요."
+
+'''yes'''-<NPC Name> gives <Character Name> some <Item Name>.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <Item Name>를 조금 건넨다.
+
+"That ought to hold you."
+
+"그 정도면 한동안은 버티실 겁니다."
+
+'''no''''-
+
+'''아니오''''-
+
+
+'''rati''' : 
+
+'''휴대식량''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"<span style="color:red">Rati</span>ons are 4 gold apiece. How many do you want?"
+
+"<span style="color:blue">휴대식량</span>은 하나에 금화 4냥입니다. 몇 개 드릴까요?"
+
+'''Pack full''' : 
+
+'''배낭이 꽉 찼다면''' :
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+<NPC Name>가 <Character Name>를 바라본다. "배낭에 빈자리가 하나도 없으시군요."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"Come back when you have some gold."
+
+"금화가 생기면 다시 오십시오."
+
+'''Can afford/carry requet''' : 
+
+'''요청한 만큼 사고 들 수 있다면''' :
+
+<NPC Name> hands the <span style="color:red">rati</span>ons to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 <span style="color:blue">휴대식량</span>을 건넨다.
+
+'''Can't afford/carry request''' : 
+
+'''요청한 만큼 사거나 들 수 없다면''' :
+
+He hands <Character Name> # <span style="color:red">rati</span>on(s) of mutton.
+
+그가 <Character Name>에게 양고기 <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+'''Inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+"That's all you can carry."
+
+"들고 가실 수 있는 건 그게 답니다."
+
+'''Short on gold''' :
+
+'''금화가 모자란다면''' :
+
+"That's all you can afford."
+
+"사실 수 있는 건 그게 답니다."
+
+
+'''no,bye''' : 
+
+'''아니오,작별''' :
+
+"Goodbye."
+
+"안녕히 가십시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와 드릴 수 없습니다."
+
+Introduction''' :
+
+Introduction''' :
+
+a small, fussy looking man.
+
+까다로워 보이는 자그마한 남자다.
+
+"Welcome to the Fool's Pair o' Dice."
+
+"'바보의 주사위 한 쌍'에 잘 오셨습니다."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Anything else I can do for you?"
+
+"더 필요한 것이 있으십니까?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"It's Lawrence."
+
+"로렌스입니다."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which, <span style="color:red">grap</span>es, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, or <span style="color:red">rati</span>ons?"
+
+"어느 것으로 하시겠습니까? <span style="color:blue">포도</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 아니면 <span style="color:blue">휴대식량</span>?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sell <span style="color:red">grap</span>es, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, and <span style="color:red">rati</span>ons."
+
+"<span style="color:blue">포도</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 그리고 <span style="color:blue">휴대식량</span>을 팝니다."
+
+
+'''grap''' : 
+
+'''포도''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"That'll be 3 gold, okay?"
+
+"금화 3냥입니다. 괜찮으십니까?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''예, 금화가 없다면'''-"금화가 생기면 다시 오십시오."
+
+'''yes, no room'''-"You don't have room to carry them."
+
+'''예, 공간이 없다면'''-"그것을 넣어 갈 자리가 없으시군요."
+
+'''yes'''-<NPC Name> gives <Character Name> some <span style="color:red">grap</span>es.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <span style="color:blue">포도</span>를 조금 건넨다.
+
+'''no'''-
+
+'''아니오'''-
+
+
+'''mead,ale,wine''' : 
+
+'''벌꿀술,맥주,포도주''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"That's # gold, okay?"
+
+"금화 #냥입니다. 괜찮으십니까?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''예, 금화가 없다면'''-"금화가 생기면 다시 오십시오."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''예, 공간이 없다면'''-"그것을 넣어 갈 자리가 없으시군요."
+
+'''yes'''-<NPC Name> gives <Character Name> some <Item Name>.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <Item Name>를 조금 건넨다.
+
+"That ought to hold you."
+
+"그 정도면 한동안은 버티실 겁니다."
+
+'''no''''-
+
+'''아니오''''-
+
+
+'''rati''' : 
+
+'''휴대식량''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"<span style="color:red">Rati</span>ons are 4 gold apiece. How many do you want?"
+
+"<span style="color:blue">휴대식량</span>은 하나에 금화 4냥입니다. 몇 개 드릴까요?"
+
+'''Pack full''' : 
+
+'''배낭이 꽉 찼다면''' :
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+<NPC Name>가 <Character Name>를 바라본다. "배낭에 빈자리가 하나도 없으시군요."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"Come back when you have some gold."
+
+"금화가 생기면 다시 오십시오."
+
+'''Can afford/carry requet''' : 
+
+'''요청한 만큼 사고 들 수 있다면''' :
+
+<NPC Name> hands the <span style="color:red">rati</span>ons to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 <span style="color:blue">휴대식량</span>을 건넨다.
+
+'''Can't afford/carry request''' : 
+
+'''요청한 만큼 사거나 들 수 없다면''' :
+
+He hands <Character Name> # <span style="color:red">rati</span>on(s) of mutton.
+
+그가 <Character Name>에게 양고기 <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+'''Inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+"That's all you can carry."
+
+"들고 가실 수 있는 건 그게 답니다."
+
+'''Short on gold''' : 
+
+'''금화가 모자란다면''' :
+
+"That's all you can afford."
+
+"사실 수 있는 건 그게 답니다."
+
+
+'''no,bye''' : 
+
+'''아니오,작별''' :
+
+"Goodbye."
+
+"안녕히 가십시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와 드릴 수 없습니다."
+
+
+[[Category:Ultima6Translation]]

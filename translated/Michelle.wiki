@@ -1,0 +1,386 @@
+[[image:t_68.jpg]]
+
+
+=='''Michelle'''<br><br>'''미셸'''==
+
+
+
+===Introduction===
+
+an industrious young woman.
+
+부지런한 젊은 여인이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Well, hello again, Avatar!"
+
+"어머, 또 오셨네요, 아바타님!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"How can I help thee this fine <Time of Day>?"
+
+"이 좋은 <시간>에 무엇을 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Michelle."
+
+"미셸이에요."
+
+"Thou needn't tell me thy name, <Avatar Name>. The Avatar is famous throughout the land!"
+
+"성함은 말씀 안 하셔도 돼요, <이름>. 아바타님은 온 나라에 이름난 분이신걸요!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I weave <span style="color:red">bask</span>ets and <span style="color:red">bee</span>hives, just like my <span style="color:red">fath</span>er and his <span style="color:red">fath</span>er before him."
+
+"<span style="color:blue">바구니</span>와 <span style="color:blue">벌통</span>을 엮어요. <span style="color:blue">아버지</span>가 그러셨고, 그분의 <span style="color:blue">아버지</span>도 그러셨듯이요."
+
+"My <span style="color:red">bask</span>ets are sold throughout Britannia!" she adds proudly.
+
+"제 <span style="color:blue">바구니</span>는 브리타니아 곳곳에서 팔린답니다!" 그녀가 자랑스럽게 덧붙인다.
+
+
+'''buy, bask, bee''' : 
+
+'''구입,바구니,벌통''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 문을 열었을 때 와 주세요!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Wouldst thou like to <span style="color:red">buy</span> one of my weavings?"
+
+"제가 엮은 물건을 하나 <span style="color:blue">구입</span>하시겠어요?"
+
+'''no'''-"All right, though I can give thou the best price in the land!"
+
+'''아니오'''-"알겠어요. 그래도 이 나라에서 제일 좋은 값에 드릴 수 있는데요!"
+
+'''yes'''-"Which of you?"
+
+'''예'''-"어느 분이신가요?"
+
+'''Custom, no plans'''-"I fear my schedule is packed."
+
+'''주문 제작, 설계도가 없다면'''-"죄송하지만 일정이 꽉 차 있어요."
+
+"I have no time to create a <span style="color:red">bask</span>et for which I have no <span style="color:red">plan</span>s."
+
+"<span style="color:blue">설계도</span>도 없는 <span style="color:blue">바구니</span>를 만들 시간은 없답니다."
+
+'''Custom, have <span style="color:red">plan</span>s'''
+
+'''주문 제작, <span style="color:blue">설계도</span>가 있다면'''
+
+'''Can't carry'''-"But it would weigh six stones!"
+
+'''들 수 없다면'''-"하지만 무게가 6스톤은 나갈 텐데요!"
+
+"Thou couldst not carry such a <span style="color:red">bask</span>et, loaded as thou art."
+
+"지금처럼 짐이 많아서는 그런 <span style="color:blue">바구니</span>를 들고 가실 수 없어요."
+
+"Lighten thy load, and then I will weave thee this <span style="color:red">bask</span>et."
+
+"짐을 덜고 오시면 이 <span style="color:blue">바구니</span>를 엮어 드릴게요."
+
+'''Can carry''' : 
+
+'''들 수 있다면''' :
+
+"Such a <span style="color:red">bask</span>et would cost 300 gold, in advance. Art thou still interested?"
+
+"그런 <span style="color:blue">바구니</span>는 금화 300냥이고, 선불이에요. 그래도 하시겠어요?"
+
+'''no'''-"I do not blame thee. 'Tis a huge undertaking!"
+
+'''아니오'''-"그러실 만도 해요. 워낙 큰일이니까요!"
+
+'''yes, no gold'''-"Thou hast not enough money for the <span style="color:red">bask</span>et."
+
+'''예, 금화가 없다면'''-"<span style="color:blue">바구니</span> 값을 치르시기엔 돈이 모자라요."
+
+"I fear I cannot afford to start such a task on a mere # gold crown(s)."
+
+"죄송하지만 겨우 금화 #냥으로는 그런 큰일을 시작할 수가 없어요."
+
+'''yes'''-Your party takes up a collection to pay for the <span style="color:red">bask</span>et.
+
+'''예'''-일행이 <span style="color:blue">바구니</span> 값을 치르려고 돈을 모은다.
+
+She begins weaving the huge <span style="color:red">bask</span>et, chatting with you as she works.
+
+그녀가 당신과 이야기를 나누며 그 커다란 <span style="color:blue">바구니</span>를 엮기 시작한다.
+
+"Hast thou found a silk weaver yet?"
+
+"비단 직조공은 벌써 찾으셨나요?"
+
+'''yes'''-"Thou art wise, then. 'Tis a huge bag this will require."
+
+'''예'''-"그럼 현명하신 거예요. 이건 아주 커다란 자루가 있어야 하거든요."
+
+'''no''' : "Well, I can see that this will require a huge silk bag."
+
+'''아니오''' : "음, 이건 커다란 비단 자루가 있어야 한다는 건 저도 알겠어요."
+
+"I know not where thou might find a silk weaver to craft it!"
+
+"그걸 만들어 줄 비단 직조공을 어디서 찾으실 수 있을지는 저도 모르겠네요!"
+
+She continues weaving the <span style="color:red">bask</span>et.
+
+그녀가 계속 <span style="color:blue">바구니</span>를 엮는다.
+
+"I do not mean to pry, but why dost thou need a <span style="color:red">ball</span>oon anyway?"
+
+"캐물으려는 건 아니지만, 그런데 <span style="color:blue">열기구</span>는 왜 필요하신 거예요?"
+
+"I'm afraid I don't understand."
+
+"죄송하지만 잘 모르겠네요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Oh, I see."
+
+"아, 그렇군요."
+
+She continues weaving the <span style="color:red">bask</span>et.
+
+그녀가 계속 <span style="color:blue">바구니</span>를 엮는다.
+
+Time passes...
+
+시간이 흐른다...
+
+More time passes...
+
+시간이 더 흐른다...
+
+"Finished!"
+
+"다 됐어요!"
+
+"It took less time than I had thought it might!"
+
+"생각했던 것보다 시간이 덜 걸렸네요!"
+
+She gives the <span style="color:red">bask</span>et to <Character Name>, who struggles under its weight.
+
+그녀가 <span style="color:blue">바구니</span>를 건네자 <Character Name>가 그 무게에 쩔쩔맨다.
+
+
+'''Buying basket/beehive''' : 
+
+'''바구니/벌통을 구입한다면''' :
+
+"How many dost thou wish?"
+
+"몇 개나 원하시나요?"
+
+"Those <Item Name> cost #1 gold apiece."
+
+"그 <Item Name>는 하나에 금화 #1냥이에요."
+
+"How many dost thou wish?"
+
+"몇 개나 원하시나요?"
+
+'''Too heavy for all''' : 
+
+'''전부 들기에는 너무 무겁다면''' :
+
+"Thou canst not carry that many!"
+
+"그렇게 많이는 못 드세요!"
+
+"I will <span style="color:red">sell</span> thee just # <Item Name>(s)."
+
+"<Item Name> #개만 <span style="color:blue">판매</span>할게요."
+
+'''Too heavy for any''' : 
+
+'''하나도 들 수 없다면''' :
+
+"But thou canst not carry any <Item Name>(s)!"
+
+"하지만 <Item Name>를 하나도 못 드시는걸요!"
+
+'''Not enough gold for all''' : 
+
+'''전부 사기에는 금화가 부족하다면''' :
+
+"Thou hast not enough gold for that many!"
+
+"그만큼 사시기엔 금화가 모자라요!"
+
+"I will <span style="color:red">sell</span> thee just # <Item Name>(s)."
+
+"<Item Name> #개만 <span style="color:blue">판매</span>할게요."
+
+'''Not enough gold for any''' : 
+
+'''하나도 살 금화가 없다면''' :
+
+"But thou canst not afford any <Item Name>s!"
+
+"하지만 <Item Name>를 살 금화가 전혀 없으신걸요!"
+
+'''Purchased''' : 
+
+'''구입했다면''' :
+
+Michelle takes <Character Name>'s money and hands over the <Item Name>(s>.
+
+미셸이 <Character Name>의 돈을 받고 <Item Name>를 건넨다.
+
+"I appreciate thy business."
+
+"이용해 주셔서 고마워요."
+
+"Is there aught else thou wouldst <span style="color:red">buy</span>?"
+
+"더 <span style="color:blue">구입</span>하실 것이 있나요?"
+
+'''no'''-"Perhaps some other time."
+
+'''아니오'''-"그럼 다음 기회에요."
+
+'''yes'''-"Enjoy thy <Item Name>"
+
+'''예'''-"<Item Name> 잘 쓰세요"
+
+
+"These <span style="color:red">bask</span>ets are sturdy and decorative."
+
+"이 <span style="color:blue">바구니</span>들은 튼튼하고 보기에도 예뻐요."
+
+"Thou'lt find no better in all Britannia for the price, a mere # gold."
+
+"겨우 금화 #냥, 이 값에 이보다 나은 건 브리타니아 어디에서도 못 구하실 거예요."
+
+
+"If thou hast need of <span style="color:red">bee</span>hives, these woven ones are the best thou'lt find!"*
+
+"<span style="color:blue">벌통</span>이 필요하시다면, 이렇게 엮어 만든 것만큼 좋은 건 못 구하실 거예요!"*
+
+"And cheap, too, at # apiece."
+
+"값도 싸답니다, 하나에 금화 #냥이니까요."
+
+
+'''sell''' : 
+
+'''판매''' :
+
+"I have all I need, and have no reason to purchase anything more."
+
+"필요한 건 다 갖추고 있어서, 더 사들일 까닭이 없어요."
+
+"But I appreciate thy offer."
+
+"그래도 말씀은 고마워요."
+
+
+'''fath,ball''' : 
+
+'''아버지,열기구''' :
+
+"<span style="color:red">Fath</span>er once told me a story of weaving a <span style="color:red">bask</span>et large enough for eight people!"
+
+"<span style="color:blue">아버지</span>가 언젠가 여덟 사람이 탈 만큼 커다란 <span style="color:blue">바구니</span>를 엮었다는 이야기를 해 주신 적이 있어요!"
+
+"He never showed me the <span style="color:red">plan</span>s, though."
+
+"하지만 그 <span style="color:blue">설계도</span>는 한 번도 보여 주지 않으셨어요."
+
+
+'''plan''' : 
+
+'''설계도''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Ask when I'm open for business!"
+
+"가게 문을 열었을 때 물어봐 주세요!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''No plans''' : 
+
+'''설계도가 없다면''' :
+
+"Yes, without accurate <span style="color:red">plan</span>s it takes far too much time to craft a <span style="color:red">bask</span>et."
+
+"네, 정확한 <span style="color:blue">설계도</span>가 없으면 <span style="color:blue">바구니</span> 하나 만드는 데 시간이 너무 많이 들어요."
+
+'''Have plans''' : 
+
+'''설계도가 있다면''' :
+
+"Then it was true! <span style="color:red">Fath</span>er did weave a <span style="color:red">bask</span>et that big!"
+
+"그럼 정말이었군요! <span style="color:blue">아버지</span>가 정말로 그렇게 큰 <span style="color:blue">바구니</span>를 엮으셨던 거예요!"
+
+"Surely I could do the same."
+
+"저라고 못 할 것 없겠죠."
+
+She studies the <span style="color:red">plan</span>s for a moment.
+
+그녀가 잠시 <span style="color:blue">설계도</span>를 살펴본다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell! I hope I've aided thy quest!"
+
+"안녕히 가세요! 제가 탐험에 보탬이 되었으면 좋겠네요!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon?"
+
+"뭐라고 하셨나요?"
+
+
+[[Category:Ultima6Translation]]

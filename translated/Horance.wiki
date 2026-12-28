@@ -1,0 +1,665 @@
+[[image:t_88.jpg]]
+
+=='''Horance'''<br><br>'''호렌스'''==
+
+
+
+===Introduction===
+
+a bent, aging man with a scraggly beard and few teeth.
+
+등이 굽고 수염이 듬성듬성하며 이가 몇 개 남지 않은, 늙어 가는 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Once they came for wanting,
+
+"한 번은 바라는 게 있어 왔고,
+
+Twice they came to see,
+
+두 번째는 보러들 왔지,
+
+If I am relenting,
+
+내가 이제 누그러져서
+
+In my mystery."
+
+내 신비를 내주나 하고."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Dogs are at my doorstep,
+
+"개들이 문간에 몰려와
+
+Yapping at my heels.
+
+발꿈치에서 깽깽 짖네.
+
+No way to ignore them.
+
+모른 척할 길이 없으니
+
+Just pretend that they are eels."
+
+그냥 뱀장어인 셈 치세."
+
+
+'''buy,reag''' : 
+
+'''구입,시약''' :
+
+The mention of business brings the senile man to his senses momentarily.
+
+장사 이야기가 나오자 노망난 남자가 잠시 제정신을 차린다.
+
+"Which of you?"
+
+"자네들 중 누구인가?"
+
+"Which of these?"
+
+"이 가운데 어느 것인가?"
+
+<Item Name> costs # per portion."
+
+<Item Name>, 1회분에 금화 #냥일세."
+
+"How many dost thou want?"
+
+"얼마나 필요한가?"
+
+'''Have enough gold''' : 
+
+'''금화가 충분하다면''' :
+
+<NPC Name> hands <Character Name> the <Item Name>.
+
+<NPC Name>가 <Character Name>에게 <Item Name>를 건넨다.
+
+'''Not enough space''' : 
+
+'''소지품 여유가 부족하다면''' :
+
+"Thou cannot carry that much!"
+
+"자네는 그만큼 들 수 없네!"
+
+"I'll give thee #; thou dost not need the rest."
+
+"#개를 주겠네. 나머지는 자네에게 필요 없네."
+
+'''No space''' :
+
+'''소지품 여유가 없다면''' :
+
+"Thou cannot carry any <Item Name>!"
+
+"<Item Name>는 하나도 들 수 없네!"
+
+'''Not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"Thou cannot afford that much!"
+
+"그만큼 살 돈은 없구먼!"
+
+"I'll give thee #; thou cannot have the rest."
+
+"#개를 주겠네. 나머지는 줄 수 없네."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"Thou cannot afford any <Item Name>!"
+
+"<Item Name>는 하나도 살 돈이 없구먼!"
+
+
+'''lear,spel''' : 
+
+'''배우,주문''' :
+
+The mention of business brings the senile man to his senses momentarily.
+
+장사 이야기가 나오자 노망난 남자가 잠시 제정신을 차린다.
+
+'''If no spellbook, solo''' : 
+
+'''주문서가 없고 혼자라면''' :
+
+"But thou hast not a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네에게는 <span style="color:blue">주문</span>서가 없지 않은가!"
+
+'''If no spellbook, party''' : 
+
+'''주문서가 없고 일행이 있다면''' :
+
+"But none of you has a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네들 누구에게도 <span style="color:blue">주문</span>서가 없지 않은가!"
+
+'''If have spellbook''' : 
+
+'''주문서가 있다면''' :
+
+"Which of you?"
+
+"자네들 중 누구인가?"
+
+"In which Circle does <Character Name> wish to study?"
+
+"<Character Name>는 몇 번째 서클을 공부하고 싶은가?"
+
+'''If not 1-8''' : 
+
+'''1-8 이 아니라면''' :
+
+"As everybody knows, there are only eight circles."
+
+"누구나 알다시피 서클은 여덟 개뿐일세."
+
+'''Level higher than character''' : 
+
+'''인물의 수준보다 높은 서클이라면''' :
+
+"I sense that <Character Name> is only ready for the # Circle."
+
+"내가 느끼기에 <Character Name>는 제#서클까지만 준비가 되어 있네."
+
+"But such matters are not my concern..."
+
+"하지만 그런 일은 내가 상관할 바 아니지..."
+
+'''If no spells available''' : 
+
+'''배울 수 있는 주문이 없다면''' :
+
+"I have no <span style="color:red">spel</span>ls of that circle."
+
+"그 서클의 <span style="color:blue">주문</span>은 가진 것이 없네."
+
+
+"Which of these?"
+
+"이 가운데 어느 것인가?"
+
+"That <span style="color:red">spel</span>l costs # gold. Interested?"
+
+"그 <span style="color:blue">주문</span>은 금화 #냥일세. 관심 있나?"
+
+'''no'''-"Perhaps <Character Name> is not ready for this circle."
+
+'''아니오'''-"어쩌면 <Character Name>는 이 서클을 배울 준비가 안 되었는지도 모르겠군."
+
+'''yes'''-<NPC Name> hands <Character Name> a piece of rune-covered parchment.
+
+'''예'''-<NPC Name>가 <Character Name>에게 룬 문자로 뒤덮인 양피지 한 장을 건넨다.
+
+'''yes, no gold'''-"<Character Name> lacks the # gold required."
+
+'''예, 금화가 없다면'''-"<Character Name>에게는 필요한 금화 #냥이 없네."
+
+
+'''magi,book,sell''' : 
+
+'''마법,책,팔''' :
+
+The mention of business brings the senile man to his senses momentarily.
+
+장사 이야기가 나오자 노망난 남자가 잠시 제정신을 차린다.
+
+"Which of you?"
+
+"자네들 중 누구인가?"
+
+'''No space''' :
+
+'''소지품 여유가 없다면''' :
+
+"But thou cannot carry a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네는 <span style="color:blue">주문</span>서를 들 수 없지 않은가!"
+
+'''Not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"But thou cannot afford a <span style="color:red">spel</span>lbook!"
+
+"하지만 자네는 <span style="color:blue">주문</span>서를 살 돈이 없지 않은가!"
+
+"A <span style="color:red">spel</span>lbook costs 50 gold pieces. Interested?"
+
+"<span style="color:blue">주문</span>서는 금화 50냥일세. 관심 있나?"
+
+'''no'''-"Perhaps one of thy friends then."
+
+'''아니오'''-"그렇다면 자네 벗 가운데 한 사람은 어떤가."
+
+'''yes'''-
+
+'''예'''-
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Names I'm always thinking,
+
+"이름이라면 늘 생각하지,
+
+Names I always see.
+
+이름이라면 늘 보인다네.
+
+Have you any inkling
+
+자네는 짐작이 좀 가는가,
+
+What they seem to mean?"
+
+그것들이 무슨 뜻 같은지?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I have nice <span style="color:red">reag</span>ents,
+
+"쓸 만한 <span style="color:blue">시약</span>이 내게 있고,
+
+Also wondrous <span style="color:red">spel</span>ls.
+
+신통한 <span style="color:blue">주문</span>도 있다네.
+
+If you need a <span style="color:red">magi</span>c <span style="color:red">book</span>,
+
+<span style="color:blue">마법</span> <span style="color:blue">책</span>이 필요하다면,
+
+Those I also <span style="color:red">sell</span>."
+
+그것도 내가 <span style="color:blue">팔</span>고 있지."
+
+
+'''hora,tubl''' : 
+
+'''호렌스,tubl''' :
+
+"That is too familiar,
+
+"그건 너무도 귀에 익은데,
+
+Could it be a friend?
+
+혹시 벗의 이름이던가?
+
+No, none is delivered,
+
+아니, 내게 온 벗은 없으니,
+
+So I must pretend."
+
+그런 척이나 해야겠네."
+
+
+'''kill,murd''' : 
+
+'''살해,살인''' :
+
+"'Step into my parlor,'
+
+"'내 응접실로 들어오시게,'
+
+Said the spider to the fly.
+
+거미가 파리에게 말했네.
+
+Perhaps if he could holler,
+
+소리라도 칠 수 있었다면,
+
+He would not have to die."
+
+죽지 않아도 됐으련만."
+
+
+'''relt,rent''' : 
+
+'''relt,rent''' :
+
+"Many are pretenders,
+
+"시늉만 하는 이는 많다네,
+
+A harmless game they play.
+
+해될 것 없는 놀이를 하지.
+
+But for the few offenders,
+
+허나 죄지은 몇몇은,
+
+Of constant night they pray."
+
+끝없는 밤을 빌고 있다네."
+
+
+'''ghos''' : 
+
+'''유령''' :
+
+He purses his lips and lets out an eery, high-pitched cry.
+
+그가 입술을 오므리더니 으스스하고 높은 울음소리를 낸다.
+
+"That is my impression.
+
+"이게 내가 낸 흉내라네.
+
+Tell me what you think.
+
+자네 생각은 어떤가.
+
+Can you <span style="color:red">lear</span>n a lesson,
+
+교훈 하나 <span style="color:blue">배우</span>겠는가,
+
+From what it has to teach?"
+
+그것이 가르치는 데서?"
+
+
+'''burm,shav''' : 
+
+'''버마,셰이브''' :
+
+"Don't stick your arm
+
+"팔을 너무 멀리
+
+Out too far.
+
+내밀지 말게.
+
+It may go home
+
+그 팔만 딴 차 타고
+
+In another car!"
+
+집에 갈라!"
+
+-- <span style="color:red">Burm</span>a <span style="color:red">Shav</span>e.
+
+-- <span style="color:blue">버마</span> <span style="color:blue">셰이브</span>.
+
+
+'''quen''' : 
+
+'''쿠엔튼''' :
+
+"Ask about a traitor,
+
+"배신자에 대해 물어보게,
+
+Ask about a love,
+
+사랑에 대해 물어보게,
+
+And if you are creative,
+
+그리고 자네가 기발하다면,
+
+Ask above the dove."
+
+비둘기 위쪽을 물어보게."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"What is truly fearsome,
+
+"참으로 무서운 것이 무엇인가,
+
+What can evil be?
+
+악이란 무엇일 수 있는가?
+
+Not all that growls is gruesome,
+
+으르렁댄다고 다 흉측하진 않고,
+
+Not all that hates has wings."
+
+미워한다고 다 날개 달리진 않았네."
+
+
+'''moon,gate,shri''' : 
+
+'''달,게이트,성소''' :
+
+"Through a glowing door,
+
+"빛나는 문을 지나서,
+
+By the full <span style="color:red">moon</span>s' light.
+
+두 보름<span style="color:blue">달</span>의 빛 아래로.
+
+For me to tell you more
+
+내가 더 일러 주려면
+
+Would take us half the night!"
+
+밤의 절반은 걸릴 걸세!"
+
+
+'''tren,bell''' : 
+
+'''트렌턴,벨''' :
+
+"He who has opinions,
+
+"제 소견을 앞세우며
+
+Thinks he knows it all,
+
+다 안다고 여기는 자,
+
+Will someday end up <span style="color:red">lear</span>ning
+
+언젠가는 <span style="color:blue">배우</span>게 되리,
+
+What comes before a fall."
+
+몰락 앞에 무엇이 오는지."
+
+
+'''yorl''' : 
+
+'''요를''' :
+
+"Simple has its moment
+
+"단순함에도 제때가 있어
+
+And often is received
+
+흔히들 더 반긴다네,
+
+Much better than the brilliant,
+
+똑똑한 이보다 훨씬 더,
+
+Who often will deceive."
+
+똑똑한 이는 곧잘 속이니."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+"Pain can run so deeply
+
+"아픔이 너무 깊이 흐르면
+
+That one becomes a mute,
+
+사람은 벙어리가 된다네,
+
+In fear of leading others
+
+남들을 이끌게 될까 두려워,
+
+Where goodness is in dispute."
+
+선함이 의심받는 그곳으로."
+
+
+'''gide''' : 
+
+'''기드온''' :
+
+"Kindness is a proverb
+
+"친절이란 하나의 속담,
+
+That all can understand,
+
+누구나 알아듣는 말이지.
+
+And those who share it with you
+
+그것을 자네와 나누는 이는
+
+Will oft be in demand."
+
+찾는 사람이 많기 마련."
+
+
+'''stiv''' : 
+
+'''스티비우스''' :
+
+"Little is the difference,
+
+"차이란 아주 작은 것,
+
+That seperates ourselves.
+
+우리 서로를 가르는 것은.
+
+Remembering this inference,
+
+이 이치를 기억하기란,
+
+Is oft a great challenge."
+
+흔히 크나큰 어려움이지."
+
+
+'''marn''' : 
+
+'''마니''' :
+
+"Love has many rivers,
+
+"사랑에는 강줄기가 많으나,
+
+Yet grief can twist them all.
+
+슬픔은 그 모두를 비틀 수 있지.
+
+Be guided by your wisdom,
+
+자네의 지혜를 길잡이 삼게,
+
+And you'll achieve the goal."
+
+그러면 목표를 이루리."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"A council has a purpose,
+
+"평의회에는 목적이 있으나,
+
+And yet it can be wrong.
+
+그래도 그릇될 수 있다네.
+
+There are no notes that singly
+
+음 하나가 저 혼자서
+
+Put the melody in a song."
+
+노래에 가락을 넣지는 못하지."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"I see that they are going,
+
+"보아하니 저들이 가는구먼,
+
+I'm sure they will return.
+
+틀림없이 돌아오겠지.
+
+For if they lack the knowing,
+
+아는 것이 모자란다면,
+
+They'll always need to <span style="color:red">lear</span>n."
+
+언제고 <span style="color:blue">배우</span>지 않을 수 없으니."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I hear you have a question.
+
+"묻고 싶은 게 있다고 들었네.
+
+I'm here to answer some.
+
+나는 몇 가지 답해 주려 여기 있지.
+
+If I may make suggestions,
+
+한마디 권해도 된다면,
+
+Please ask another one."
+
+부디 다른 것을 물어보게."
+
+
+[[Category:Ultima6Translation]]

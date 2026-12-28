@@ -1,0 +1,600 @@
+[[image:t_83.jpg]]
+
+
+=='''Gideon'''<br><br>'''기드온'''==
+
+
+
+===Introduction===
+
+a man bent over with age. An old brown tunic hangs loosely on him.
+
+나이 들어 허리가 굽은 남자다. 낡은 갈색 튜닉이 몸에 헐렁하게 걸쳐져 있다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+He looks at you, then looks over his <span style="color:red">shou</span>lder and <span style="color:red">shou</span>ts to someone behind him.
+
+그가 당신을 보더니, 어깨 너머로 뒤에 있는 누군가에게 <span style="color:blue">큰 소리</span>로 말한다.
+
+"There, I told you, <span style="color:red">Mart</span>a. New people, new food for our souls."
+
+"거 봐, 내가 그랬잖아, <span style="color:blue">마르타</span>. 새 사람들이야, 우리 영혼을 채워 줄 새 양식이라고."
+
+He turns back to you. "Welcome to the <span style="color:red">Haun</span>ting <span style="color:red">Inn</span>."
+
+그가 다시 당신 쪽으로 돌아선다. "'<span style="color:blue">귀신</span> 들린 <span style="color:blue">여관</span>'에 잘 왔네."
+
+"Come and sit, for you must have many <span style="color:red">tale</span>s."
+
+"와서 앉게나, 들려줄 <span style="color:blue">이야기</span>가 많을 테니."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Is it you, <Avatar Name>?" he says, leaning close and staring you in the eyes.
+
+"자넨가, <이름>?" 그가 바짝 다가와 당신의 눈을 들여다보며 말한다.
+
+"Of course it is! Welcome back, <span style="color:red">trav</span>eler."
+
+"그럼, 자네고말고! 잘 돌아왔네, <span style="color:blue">여행자</span>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Gideon, my friend, Gideon's what I'm called by one and all."
+
+"기드온일세, 친구. 누구나 다 나를 기드온이라 부르지."
+
+
+'''tale''' : 
+
+'''이야기''' :
+
+"Yes, let us swap stories for a while..."
+
+"그래, 한동안 서로 이야기나 주고받아 보세..."
+
+
+'''Gide''' : 
+
+'''기드온''' :
+
+"Tis an old family name meaning 'one who spreads the <span style="color:red">word</span>.'"
+
+"'<span style="color:blue">말</span>을 퍼뜨리는 자'라는 뜻의, 집안에 오래 내려온 이름이라네."
+
+"My <span style="color:red">wife</span> tells me I spread too many of them around."
+
+"<span style="color:blue">아내</span> 말로는 내가 그걸 너무 많이 퍼뜨리고 다닌다더군."
+
+
+'''lodg,room,inn''' : 
+
+'''숙박,방,여관''' :
+
+"# gold for a <span style="color:red">room</span> and a meal. Interested?"
+
+"<span style="color:blue">방</span> 하나와 식사 한 끼에 금화 #냥일세. 어떤가?"
+
+'''yes, no gold'''-I'm sorry, but we require cash in advance for our <span style="color:red">room</span>s.
+
+'''예, 금화가 없다면'''-미안하지만 우리 <span style="color:blue">방</span>은 선불로 현금을 받는다네.
+
+'''yes'''-You sleep in a comfortable bed...
+
+'''예'''-당신은 편안한 침대에서 잠든다...
+
+You wake rested and eat a large breakfast.
+
+당신은 개운하게 깨어나 푸짐한 아침을 먹는다.
+
+"Good morning, my friend."
+
+"좋은 아침일세, 친구."
+
+'''no'''-Perhaps some other time, then.
+
+'''아니오'''-그럼 다음 기회에 하세.
+
+
+'''word''' : 
+
+'''말''' :
+
+"The <span style="color:red">word</span> I spread is one of kindness to all souls!"
+
+"내가 퍼뜨리는 <span style="color:blue">말</span>은 모든 영혼에게 친절하라는 것이라네!"
+
+
+'''stra,bedr,drin,well,skif,race,samp,ware,odd,empt''' : 
+
+'''이상,침실,술,우물,쪽배,경주,맛,상품,별난,공허''' :
+
+"Yes."
+
+"그렇다네."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"My <span style="color:red">wife</span> would say it is to annoy the customers with <span style="color:red">idle</span> <span style="color:red">bant</span>er. She's dear."
+
+"<span style="color:blue">아내</span>라면 <span style="color:blue">한가</span>한 <span style="color:blue">잡담</span>으로 손님들을 귀찮게 하는 게 내 일이라고 하겠지. 참 사랑스러운 사람이야."
+
+"I have <span style="color:red">room</span>s for let."
+
+"빌려줄 <span style="color:blue">방</span>이 있다네."
+
+
+'''wife''' : 
+
+'''아내''' :
+
+"When I was a young man I visited the <span style="color:red">shri</span>ne to contemplate an <span style="color:red">empt</span>iness I felt inside."
+
+"젊은 시절, 나는 마음속에 느껴지던 <span style="color:blue">공허</span>를 깊이 생각해 보려고 <span style="color:blue">성소</span>를 찾았다네."
+
+"<span style="color:red">Mart</span>a was there, so beautiful and shy."
+
+"거기 <span style="color:blue">마르타</span>가 있었지. 참으로 아름답고 수줍은 사람이었어."
+
+"We sat in silence together for hours."
+
+"우리는 몇 시간이고 말없이 함께 앉아 있었다네."
+
+"Finally, she could take no more and turned and kissed me."
+
+"마침내 그 사람이 더는 견디지 못하고 돌아서서 내게 입을 맞췄지."
+
+A <span style="color:red">shou</span>t comes from the <span style="color:red">room</span> behind him.
+
+그의 뒤쪽 <span style="color:blue">방</span>에서 <span style="color:blue">큰 소리</span>가 들려온다.
+
+He answers, "No, <span style="color:red">Mart</span>a, our guests are not asleep yet."
+
+그가 대답한다. "아니야, <span style="color:blue">마르타</span>, 손님들은 아직 잠들지 않았어."
+
+
+'''haun''' : 
+
+'''귀신''' :
+
+"That name used to be just <span style="color:red">word</span>s."
+
+"그 이름도 예전엔 그저 <span style="color:blue">말</span>뿐이었지."
+
+"But now, with <span style="color:red">what</span> <span style="color:red">Mart</span>a <span style="color:red">saw</span>..."
+
+"하지만 이제는, <span style="color:blue">마르타</span>가 그 <span style="color:blue">무엇</span>인가를 <span style="color:blue">목격</span>하고 나니..."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"The <span style="color:red">shri</span>ne of Spirituality. It is where we go when we are troubled."
+
+"영성의 <span style="color:blue">성소</span>일세. 우리가 마음이 어지러울 때 찾는 곳이지."
+
+"You should visit it sometime."
+
+"자네도 언젠가 한번 찾아가 보게."
+
+
+'''shou,mart,what,saw''' : 
+
+'''큰 소리,마르타,무엇,목격''' :
+
+"She hasn't come out of that <span style="color:red">room</span> since she <span style="color:red">saw</span> that darn <span style="color:red">ghos</span>t in the <span style="color:red">dini</span>ng <span style="color:red">room</span> a few nights ago."
+
+"며칠 전 밤에 <span style="color:blue">식당</span>에서 그 망할 <span style="color:blue">유령</span>을 <span style="color:blue">목격</span>한 뒤로 저 <span style="color:blue">방</span>에서 나오질 않는다네."
+
+"She told me the <span style="color:red">lant</span>erns went out and a <span style="color:red">spec</span>tre drifted in front of her."
+
+"<span style="color:blue">등불</span>이 꺼지더니 <span style="color:blue">망령</span> 하나가 눈앞을 스르르 지나갔다고 하더군."
+
+"She let out such a <span style="color:red">scre</span>am that I heard her from our <span style="color:red">bedr</span>oom."
+
+"어찌나 <span style="color:blue">비명</span>을 질렀던지 우리 <span style="color:blue">침실</span>에 있던 내게까지 들렸다네."
+
+He shakes his head and glances at the <span style="color:red">room</span> behind him.
+
+그는 고개를 젓고 뒤쪽 <span style="color:blue">방</span>을 흘끗 돌아본다.
+
+
+'''ghos,dini,lant,spec,scre''' : 
+
+'''유령,식당,등불,망령,비명''' :
+
+"My <span style="color:red">Mart</span>a doesn't spook that easy. After all, she's woke up next to me all these years."
+
+"우리 <span style="color:blue">마르타</span>는 그리 쉽게 겁먹는 사람이 아니라네. 어쨌거나 그 오랜 세월 내 옆에서 눈을 떠 온 사람이니."
+
+"At first I thought maybe I should lock the <span style="color:red">cup</span>board where we keep the <span style="color:red">wine</span>."
+
+"처음엔 <span style="color:blue">포도주</span>를 넣어 두는 <span style="color:blue">찬장</span>을 잠가야 하나 싶었지."
+
+"But I don't think my <span style="color:red">Mart</span>a's been nippin'. I wish I knew <span style="color:red">what</span> she <span style="color:red">saw</span>."
+
+"하지만 우리 <span style="color:blue">마르타</span>가 몰래 홀짝거렸을 것 같지는 않네. 그 사람이 <span style="color:blue">무엇</span>을 <span style="color:blue">목격</span>했는지 알 수 있다면 좋겠구먼."
+
+
+'''cup,wine''' : 
+
+'''찬장,포도주''' :
+
+"If you've never had <span style="color:red">Stiv</span>ius' <span style="color:red">wine</span>, you're in for a treat."
+
+"<span style="color:blue">스티비우스</span>의 <span style="color:blue">포도주</span>를 아직 못 마셔 봤다면, 아주 즐거운 맛을 보게 될 걸세."
+
+
+'''hora''' : 
+
+'''호렌스''' :
+
+"He's the alchemist who lives on <span style="color:red">Iver</span>'s <span style="color:red">Roun</span>ding."
+
+"<span style="color:blue">아이버</span>의 <span style="color:blue">굽이</span>에 사는 연금술사일세."
+
+"You'll need a boat to get there though."
+
+"다만 거기 가려면 배가 있어야 하네."
+
+
+'''iver,roun''' : 
+
+'''아이버,굽이''' :
+
+"It was named after a famous pirate who beached his craft there during a storm."
+
+"폭풍 속에 그곳 뭍으로 배를 올렸던 유명한 해적의 이름을 딴 곳이라네."
+
+
+'''stiv,wine''' : 
+
+'''스티비우스,포도주''' :
+
+"He lives next door. <span style="color:red">Stra</span>nge fellow..."
+
+"옆집에 산다네. <span style="color:blue">이상</span>한 친구야..."
+
+"I think he's <span style="color:red">samp</span>led too much of his own <span style="color:red">ware</span>s."
+
+"제 <span style="color:blue">상품</span>을 너무 많이 <span style="color:blue">맛</span>본 게 아닌가 싶네."
+
+
+'''idle,bant''' : 
+
+'''한가,잡담''' :
+
+"I'm sure by now you've heard such <span style="color:red">bant</span>er about <span style="color:red">old</span> <span style="color:red">Quen</span>ton."
+
+"지금쯤이면 자네도 내 <span style="color:blue">오랜</span> 친구 <span style="color:blue">쿠엔튼</span>을 두고 하는 그런 <span style="color:blue">잡담</span>을 틀림없이 들었을 테지."
+
+"He was a dear soul." Gideon looks past you into the distance.
+
+"참 좋은 사람이었다네." 기드온이 당신 너머 먼 곳을 바라본다.
+
+"I could not <span style="color:red">beli</span>eve it was him by the <span style="color:red">well</span>." His eyes become watery.
+
+"<span style="color:blue">우물</span>가에 있던 게 그 친구라니 <span style="color:blue">믿</span>을 수가 없었네." 그의 눈가가 젖어 든다.
+
+"He lay so quiet, no sign of pain on his face, and just an <span style="color:red">amul</span>et in his bloody hand."
+
+"어찌나 고요히 누워 있던지, 얼굴엔 고통의 기색 하나 없었고, 피 묻은 손에는 <span style="color:blue">목걸이</span> 하나만 쥐여 있었지."
+
+He looks at the floor and mumbles. "<span style="color:red">Quen</span>, I miss you, <span style="color:red">old</span> <span style="color:red">mate</span>."
+
+그가 바닥을 내려다보며 중얼거린다. "<span style="color:blue">쿠엔</span>, 보고 싶네, 이 <span style="color:blue">오랜</span> <span style="color:blue">친구</span>."
+
+
+'''quen,old,mate''' : 
+
+'''쿠엔튼,쿠엔,오랜,친구''' :
+
+"We came to this island many years ago."
+
+"우리는 오래전에 이 섬으로 왔다네."
+
+"As children we'd take the boats and <span style="color:red">race</span> around the point."
+
+"어릴 적엔 배를 타고 곶을 돌아 <span style="color:blue">경주</span>를 하곤 했지."
+
+"<span style="color:red">Mart</span>a and I took care of him when <span style="color:red">Mond</span>ain's <span style="color:red">henc</span>hmen <span style="color:red">kill</span>ed his <span style="color:red">wife</span> <span style="color:red">Elis</span>abeth."
+
+"<span style="color:blue">몬데인</span>의 <span style="color:blue">부하</span>들이 그의 <span style="color:blue">아내</span> <span style="color:blue">엘리자베스</span>를 <span style="color:blue">살해</span>했을 때, <span style="color:blue">마르타</span>와 내가 그를 돌봐 주었다네."
+
+"We care for his daughter, <span style="color:red">Marn</span>ey, now. She's such a <span style="color:red">brav</span>e <span style="color:red">girl</span>." He pauses a moment then continues.
+
+"지금은 그의 딸 <span style="color:blue">마니</span>를 우리가 돌보고 있다네. 참으로 <span style="color:blue">용감</span>한 <span style="color:blue">아이</span>지." 그는 잠시 말을 멈추었다가 다시 잇는다.
+
+"Neither I nor the <span style="color:red">trav</span>elers staying here heard anything the night he was <span style="color:red">kill</span>ed."
+
+"그가 <span style="color:blue">살해</span>당한 밤, 나도 여기 묵던 <span style="color:blue">여행자</span>들도 아무 소리도 듣지 못했다네."
+
+
+'''kill''' : 
+
+'''살해''' :
+
+He looks at you a moment, then leans closer. "They say that <span style="color:red">Quen</span>ton was <span style="color:red">kill</span>ed by a Gargoyle."
+
+그가 잠시 당신을 바라보다가 몸을 가까이 기울인다. "다들 <span style="color:blue">쿠엔튼</span>이 가고일에게 <span style="color:blue">살해</span>당했다고 하더군."
+
+"I've heard these beasts eat their prey. Why did they leave <span style="color:red">Quen</span>ton alone then?"
+
+"내가 듣기로 그 짐승들은 잡은 먹이를 먹어 치운다던데. 그렇다면 어째서 <span style="color:blue">쿠엔튼</span>은 그대로 두고 갔겠나?"
+
+
+'''mond,henc''' : 
+
+'''몬데인,부하''' :
+
+"Yes, <span style="color:red">Quen</span>ton and <span style="color:red">Yorl</span> were out fishing when a few of those evil ones landed here."
+
+"그래, 그 악한 자들 몇이 이곳에 상륙했을 때 <span style="color:blue">쿠엔튼</span>과 <span style="color:blue">요를</span>은 고기잡이를 나가 있었지."
+
+"They were fleeing <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish's men and apparently thought our hamlet was safe haven."
+
+"그자들은 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>의 병사들에게 쫓기고 있었는데, 우리 마을이 안전한 피난처라고 여긴 모양일세."
+
+"They went around asking for some <span style="color:red">pers</span>on named <span style="color:red">Relt</span>hor, or <span style="color:red">Rent</span>har... something like that."
+
+"<span style="color:blue">렐소르</span>인지 <span style="color:blue">렌사르</span>인지... 뭐 그 비슷한 이름의 <span style="color:blue">사람</span>을 찾아 돌아다녔다네."
+
+
+'''elis''' : 
+
+'''엘리자베스,엘리자''' :
+
+She was an angel to view. Blonde hair, green eyes, tall slender body. <span style="color:red">Marn</span>ey could be her twin."
+
+보기만 해도 천사 같은 사람이었지. 금발에 초록 눈, 훤칠하고 날씬한 몸매. <span style="color:blue">마니</span>는 그 사람의 쌍둥이라 해도 될 걸세."
+
+"I can still see <span style="color:red">Elis</span>a's <span style="color:red">brav</span>e face as the men led her to their boat."
+
+"그자들이 배로 끌고 가던 때 <span style="color:blue">엘리자</span>의 그 <span style="color:blue">용감</span>한 얼굴이 지금도 눈에 선하다네."
+
+"They said that after she got them past their pursuers she would be freed." He hides his face in his hands.
+
+"추격자들을 따돌리게 해 주고 나면 풀어 주겠다고 그자들은 말했지." 그가 두 손에 얼굴을 묻는다.
+
+"Our <span style="color:red">beli</span>efs held us <span style="color:red">stil</span>l."
+
+"우리의 <span style="color:blue">믿음</span> 때문에 우리는 <span style="color:blue">가만</span>히 있었다네."
+
+"She turned and <span style="color:red">hand</span>ed <span style="color:red">some</span>thing to her <span style="color:red">cryi</span>ng <span style="color:red">litt</span>le <span style="color:red">girl</span>."
+
+"그 사람은 돌아서서 <span style="color:blue">울</span>고 있는 <span style="color:blue">어린</span> <span style="color:blue">아이</span>에게 <span style="color:blue">무언가</span>를 <span style="color:blue">건네</span>주었지."
+
+"Then she <span style="color:red">boar</span>ded the <span style="color:red">skif</span>f, and they were gone."
+
+"그러고는 <span style="color:blue">쪽배</span>에 <span style="color:blue">올라</span>탔고, 그들은 떠나 버렸네."
+
+
+'''marn,cryi,litt,brav,girl''' : 
+
+'''마니,울,어린,용감,아이''' :
+
+"She, like her mother, is strong in her <span style="color:red">beli</span>efs."
+
+"그 아이도 제 어머니처럼 <span style="color:blue">믿음</span>이 굳다네."
+
+"When we buried her father, she sang a song she wrote for him." He softly sings.
+
+"그 아이 아버지를 묻던 날, 그 아이는 아버지를 위해 지은 노래를 불렀지." 그가 나직이 노래한다.
+
+"'You put your love in my heart, and now it's fallen apart, but all alone in the dark, I will remove the pain.'"
+
+"'당신은 내 마음에 사랑을 심었죠, 이제 그 마음은 부서졌지만, 어둠 속에 홀로 남아도, 나는 이 아픔을 걷어 낼 거예요.'"
+
+"'There is a sting in my eyes, and your name in my cries, but still I realize, that you are part of me.'"
+
+"'눈은 따갑게 아려 오고, 울음 속엔 당신의 이름, 그래도 나는 알아요, 당신이 나의 일부란 걸.'"
+
+
+'''boar,skif''' : 
+
+'''올라,쪽배''' :
+
+"<span style="color:red">Elis</span>abeth bowed her head as they sailed off." He looks absently at the floor and attempts to clear his throat.
+
+"배가 떠날 때 <span style="color:blue">엘리자베스</span>는 고개를 숙였다네." 그가 멍하니 바닥을 보며 목을 가다듬으려 애쓴다.
+
+Speaking again, his voice is a whisper. "They found her body along the <span style="color:red">coas</span>t <span style="color:red">sout</span>h of here."
+
+다시 말을 잇는 그의 목소리는 속삭임에 가깝다. "그 사람의 시신은 여기서 <span style="color:blue">남쪽</span> <span style="color:blue">해안</span>에서 발견되었네."
+
+
+'''coas,sout''' : 
+
+'''해안,남쪽''' :
+
+He looks at you, his eyes red and his lip quivering. He simply nods.
+
+그가 당신을 바라본다. 눈은 붉어지고 입술은 떨린다. 그는 그저 고개만 끄덕인다.
+
+
+'''hand,some''' : 
+
+'''건네,무언가''' :
+
+"I couldn't see <span style="color:red">what</span> it was."
+
+"그게 <span style="color:blue">무엇</span>이었는지는 보지 못했네."
+
+
+'''relt,rent,pers''' : 
+
+'''렐소르,렌사르,사람''' :
+
+"We had no such <span style="color:red">pers</span>on in this town. Not by that name."
+
+"이 마을에 그런 <span style="color:blue">사람</span>은 없었네. 그런 이름으로는 말이지."
+
+
+'''beli,stil''' : 
+
+'''믿음,믿,가만''' :
+
+"We are a peaceful people."
+
+"우리는 평화로운 사람들이라네."
+
+"We <span style="color:red">beli</span>eve that all men have hearts that can possess either good or evil."
+
+"우리는 모든 사람의 마음이 선도 악도 품을 수 있다고 <span style="color:blue">믿</span>는다네."
+
+"These evil ones <span style="color:red">beli</span>eved that by tearing down others, they could become more powerful."
+
+"그 악한 자들은 남을 끌어내리면 자기들이 더 강해질 수 있다고 <span style="color:blue">믿</span>었지."
+
+"The truth is, when you tear down another's ladder you become no higher, they just become lower."
+
+"사실은, 남의 사다리를 무너뜨린다고 자기가 더 높아지는 게 아니라 그저 남이 낮아질 뿐이라네."
+
+"It is harder to build your ladder on your own, but you will see farther in the end."
+
+"제 힘으로 사다리를 쌓는 건 더 힘들지만, 결국엔 더 멀리 보게 되는 법이지."
+
+
+'''trav,murd''' : 
+
+'''여행자,살인''' :
+
+"I questioned them about the night of the <span style="color:red">murd</span>er."
+
+"<span style="color:blue">살인</span>이 있던 밤의 일을 내가 그들에게 캐물었다네."
+
+"Still, of all of us, my <span style="color:red">Mart</span>a and I had the best vantage point from which to witness, or even hear, the <span style="color:red">murd</span>er."
+
+"그래도 우리 모두 가운데서는 나와 <span style="color:blue">마르타</span>가 그 <span style="color:blue">살인</span>을 보기에, 하다못해 듣기에라도 가장 좋은 자리에 있었네."
+
+"Yet we <span style="color:red">saw</span> and heard nothing."
+
+"그런데도 우리는 아무것도 <span style="color:blue">목격</span>하지 못했고 아무 소리도 듣지 못했네."
+
+
+'''amul''' : 
+
+'''목걸이''' :
+
+"We went and told <span style="color:red">Yorl</span> what had happened."
+
+"우리는 <span style="color:blue">요를</span>에게 가서 무슨 일이 있었는지 알렸네."
+
+"When he returned with us to the <span style="color:red">well</span>, he removed the <span style="color:red">amul</span>et from <span style="color:red">Quen</span>ton's hand and took it to <span style="color:red">Marn</span>ey."
+
+"그는 우리와 함께 <span style="color:blue">우물</span>로 돌아와서는 <span style="color:blue">쿠엔튼</span>의 손에서 <span style="color:blue">목걸이</span>을 빼내어 <span style="color:blue">마니</span>에게 가져갔지."
+
+"It took courage to tell her the news."
+
+"그 아이에게 그 소식을 전하는 건 용기가 필요한 일이었네."
+
+
+'''tren,bell''' : 
+
+'''트렌턴,벨''' :
+
+"He means well, it's just his attitude is all wrong for the job."
+
+"나쁜 뜻은 없는 사람이야. 다만 그 태도가 그 자리에 영 맞지 않을 뿐이지."
+
+"He should spend some time in <span style="color:red">New</span> <span style="color:red">Magi</span>ncia."
+
+"<span style="color:blue">뉴</span> <span style="color:blue">마진시아</span>에서 얼마간 지내 봐야 할 사람일세."
+
+
+'''new,magi''' : 
+
+'''뉴,마진시아''' :
+
+"You should sail there someday."
+
+"자네도 언젠가 배를 타고 가 보게."
+
+
+'''yorl''' : 
+
+'''요를''' :
+
+His eyes light up "He is one of the friendliest people in this hamlet."
+
+그의 눈이 반짝인다 "이 마을에서 가장 다정한 사람 가운데 하나라네."
+
+"You must go see him, down by the pier." He stares absently at your shirt pocket.
+
+"꼭 만나 보게, 저 아래 부두에 있으니." 그가 당신의 셔츠 주머니를 멍하니 바라본다.
+
+"He's been like a father to <span style="color:red">Marn</span>ey."
+
+"<span style="color:blue">마니</span>에게는 아버지 같은 사람이 되어 주었지."
+
+
+'''deza''' : 
+
+'''데자나''' :
+
+"She's a dear soul. I sometimes feel sorry for her. I mean, her weight and all."
+
+"참 좋은 사람이야. 가끔은 안쓰럽기도 하다네. 그러니까, 몸무게며 이것저것 말일세."
+
+"Still, she is one of the most interesting people I've ever met."
+
+"그래도 내가 만나 본 가장 흥미로운 사람 가운데 하나라네."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+"Now there's a sad soul. He was so young when he got tangled up with the wrong group of kids."
+
+"그야말로 딱한 사람이지. 아주 어릴 때 못된 아이들 무리와 얽혀 버렸다네."
+
+"Had he been raised by someone with a good heart, he might have been one of <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish's greatest knights."
+
+"마음씨 좋은 누군가의 손에 자랐더라면, <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>의 가장 뛰어난 기사 가운데 하나가 되었을지도 모르는데."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"I'm just an <span style="color:red">inn</span>keep. Ask <span style="color:red">Yorl</span>: his father used to sail for our ruler."
+
+"나는 그저 <span style="color:blue">여관</span> 주인일 뿐일세. <span style="color:blue">요를</span>에게 물어보게. 그의 아버지가 우리 통치자를 위해 배를 탔으니."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back, dear souls."
+
+"또 오게나, 좋은 사람들."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Ask someone else about that."
+
+"그건 다른 사람에게 물어보게."
+
+
+[[Category:Ultima6Translation]]

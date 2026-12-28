@@ -1,0 +1,407 @@
+[[image:t_132.jpg]]
+
+
+=='''Smith'''<br><br>'''스미스'''==
+
+
+
+===Introduction===
+
+a fine looking horse.
+
+잘생긴 말이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again!"
+
+"또 만났네!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello, my name is Smith. Who are you?"
+
+"안녕, 내 이름은 스미스야. 넌 누구야?"
+
+"Oh, I had something important to tell you!"
+
+"아, 너한테 해 줄 중요한 말이 있었는데!"
+
+"I can't remember what it was, though..."
+
+"그런데 그게 뭐였는지 기억이 안 나네..."
+
+
+'''clue''' : 
+
+'''단서''' :
+
+"Oh, that's right, I have a <span style="color:red">clue</span> for you!"
+
+"아, 맞다, 너한테 줄 <span style="color:blue">단서</span>가 있어!"
+
+"You're the <span style="color:red">Warr</span>ior of <span style="color:red">Dest</span>iny, right?"
+
+"네가 <span style="color:blue">운명</span>의 <span style="color:blue">전사</span> 맞지?"
+
+"Well, when you go to <span style="color:red">resc</span>ue <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish from the <span style="color:red">unde</span>rworld, be sure to bring his <span style="color:red">sand</span>lewood <span style="color:red">box</span> with you!"
+
+"음, <span style="color:blue">지하세계</span>에서 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>를 <span style="color:blue">구출</span>하러 갈 때, 그분의 <span style="color:blue">백단</span>향 <span style="color:blue">상자</span>를 꼭 챙겨 가!"
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+"We went to all that trouble just to hear this?" says Dupre.
+
+"고작 이 말을 들으려고 우리가 그 고생을 했단 말인가?" 듀프레가 말한다.
+
+"We <span style="color:red">resc</span>ued <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish from the <span style="color:red">unde</span>rworld years ago!"
+
+"우리는 몇 해 전에 이미 <span style="color:blue">지하세계</span>에서 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>를 <span style="color:blue">구출</span>했다네!"
+
+"Well, even if you didn't like my <span style="color:red">clue</span>, it wouldn't kill you to say '<span style="color:red">than</span>k you.'"
+
+"음, 내 <span style="color:blue">단서</span>가 마음에 안 들었더라도, '<span style="color:blue">고마</span>워' 한마디 한다고 죽는 건 아니잖아."
+
+
+'''than''' : 
+
+'''고마''' :
+
+"You're welcome."
+
+"천만에."
+
+
+'''warr,dest,lord,brit,unde,sand,box,resc''' : 
+
+'''전사,운명,로드,브리티시,지하세계,백단,상자,구출''' :
+
+"I don't know what it all means; I just know it's important."
+
+"그게 다 무슨 뜻인지는 나도 몰라. 중요하다는 것만 알아."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"It's 'Smith', like in '<span style="color:red">blac</span>ksmith'."
+
+"'스미스'야, '<span style="color:blue">대장장이</span>(blacksmith)' 할 때의 그 '스미스'."
+
+
+'''blac''' : 
+
+'''대장장이''' :
+
+"They make my <span style="color:red">shoe</span>s."
+
+"내 <span style="color:blue">신발</span>을 만들어 주는 사람들이야."
+
+
+'''shoe''' : 
+
+'''신발''' :
+
+"They're <span style="color:red">nail</span>ed to my <span style="color:red">feet</span>, see?" He holds up a hoof for you to look at.
+
+"내 <span style="color:blue">발</span>에 <span style="color:blue">못</span>으로 박혀 있어, 보여?" 그가 발굽 하나를 들어 당신에게 보여 준다.
+
+
+'''nail,feet''' : 
+
+'''못,발''' :
+
+"You should try it. Saves you from looking for your <span style="color:red">shoe</span>s every morning."
+
+"너도 해 봐. 아침마다 <span style="color:blue">신발</span> 찾아다닐 일이 없어져."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">eat</span> Iolo's <span style="color:red">hay</span> to keep it from piling up everywhere and making a <span style="color:red">mess</span>."
+
+"이올로의 <span style="color:blue">건초</span>를 <span style="color:blue">먹</span>어. 건초가 사방에 <span style="color:blue">쌓</span>여서 <span style="color:blue">난장판</span>이 되지 않게 하는 거야."
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+Iolo winks at you. "And a fine job you do of it, too. I don't know what I'd do without you."
+
+이올로가 당신에게 눈을 찡긋한다. "게다가 아주 훌륭하게 해내고 있지. 네가 없으면 내가 어찌할지 모르겠구나."
+
+
+'''eat,hay,pile,mess''' : 
+
+'''먹,건초,쌓,난장판''' :
+
+"<span style="color:red">Hay</span> is the greatest <span style="color:red">mena</span>ce to the well being of Britannia."
+
+"<span style="color:blue">건초</span>는 브리타니아의 안녕을 가장 크게 <span style="color:blue">위협</span>하는 존재야."
+
+"It takes constant vigilance to keep it from engulfing the entire realm."
+
+"건초가 온 나라를 뒤덮지 못하게 하려면 끊임없이 경계해야 해."
+
+"I've devoted my life to the <span style="color:red">task</span>."
+
+"나는 그 <span style="color:blue">과업</span>에 일생을 바쳤어."
+
+
+'''mena,task''' : 
+
+'''위협,과업''' :
+
+It's a <span style="color:red">than</span>kless job, but I am a determined horse."
+
+<span style="color:blue">고마</span>워하는 이 하나 없는 일이지만, 나는 뜻이 굳은 말이야."
+
+"<span style="color:red">Hay</span>, thou hath met thy nemesis, thy doom, and his name is Smith!"
+
+"<span style="color:blue">건초</span>여, 그대는 그대의 천적, 그대의 파멸을 만났도다. 그 이름은 스미스로다!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, two-legger"
+
+"잘 가, 두 다리 친구"
+
+'''If Iolo/Dupre in party''' : 
+
+'''이올로/듀프레가 일행에 있다면''' :
+
+You see Iolo give Dupre a nudge in the ribs. "You owe me a drink," he says, grinning.
+
+이올로가 듀프레의 옆구리를 쿡 찌르는 것이 보인다. "자네, 나한테 한 잔 빚졌네." 그가 씩 웃으며 말한다.
+
+He turns to you. "Sir Know-it-all here bet me that there was no such thing as a talking horse!"
+
+그가 당신을 돌아본다. "여기 이 척척박사 나리가 말하는 말 같은 건 세상에 없다고 저와 내기를 했거든요!"
+
+"Now I've seen everything. I suppose we'll be inviting some ducks over for tea next."
+
+"이제 볼 것은 다 봤군. 다음에는 오리 몇 마리를 차 마시는 자리에 초대하게 생겼구먼."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I don't have the answer to everything. I'm just a horse, you know."Introduction''' :
+
+"내가 모든 답을 아는 건 아니야. 난 그냥 말일 뿐이라고."
+
+a fine looking horse.
+
+잘생긴 말이다.
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again!"
+
+"또 만났네!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello, my name is Smith. Who are you?"
+
+"안녕, 내 이름은 스미스야. 넌 누구야?"
+
+"Oh, I had something important to tell you!"
+
+"아, 너한테 해 줄 중요한 말이 있었는데!"
+
+"I can't remember what it was, though..."
+
+"그런데 그게 뭐였는지 기억이 안 나네..."
+
+
+'''clue''' : 
+
+'''단서''' :
+
+"Oh, that's right, I have a <span style="color:red">clue</span> for you!"
+
+"아, 맞다, 너한테 줄 <span style="color:blue">단서</span>가 있어!"
+
+"You're the <span style="color:red">Warr</span>ior of <span style="color:red">Dest</span>iny, right?"
+
+"네가 <span style="color:blue">운명</span>의 <span style="color:blue">전사</span> 맞지?"
+
+"Well, when you go to <span style="color:red">resc</span>ue <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish from the <span style="color:red">unde</span>rworld, be sure to bring his <span style="color:red">sand</span>lewood <span style="color:red">box</span> with you!"
+
+"음, <span style="color:blue">지하세계</span>에서 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>를 <span style="color:blue">구출</span>하러 갈 때, 그분의 <span style="color:blue">백단</span>향 <span style="color:blue">상자</span>를 꼭 챙겨 가!"
+
+'''If Dupre in party''' : 
+
+'''듀프레가 일행에 있다면''' :
+
+"We went to all that trouble just to hear this?" says Dupre.
+
+"고작 이 말을 들으려고 우리가 그 고생을 했단 말인가?" 듀프레가 말한다.
+
+"We <span style="color:red">resc</span>ued <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish from the <span style="color:red">unde</span>rworld years ago!"
+
+"우리는 몇 해 전에 이미 <span style="color:blue">지하세계</span>에서 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>를 <span style="color:blue">구출</span>했다네!"
+
+"Well, even if you didn't like my <span style="color:red">clue</span>, it wouldn't kill you to say '<span style="color:red">than</span>k you.'"
+
+"음, 내 <span style="color:blue">단서</span>가 마음에 안 들었더라도, '<span style="color:blue">고마</span>워' 한마디 한다고 죽는 건 아니잖아."
+
+
+'''than''' : 
+
+'''고마''' :
+
+"You're welcome."
+
+"천만에."
+
+
+'''warr,dest,lord,brit,unde,sand,box,resc''' : 
+
+'''전사,운명,로드,브리티시,지하세계,백단,상자,구출''' :
+
+"I don't know what it all means; I just know it's important."
+
+"그게 다 무슨 뜻인지는 나도 몰라. 중요하다는 것만 알아."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"It's 'Smith', like in '<span style="color:red">blac</span>ksmith'."
+
+"'스미스'야, '<span style="color:blue">대장장이</span>(blacksmith)' 할 때의 그 '스미스'."
+
+
+'''blac''' : 
+
+'''대장장이''' :
+
+"They make my <span style="color:red">shoe</span>s."
+
+"내 <span style="color:blue">신발</span>을 만들어 주는 사람들이야."
+
+
+'''shoe''' : 
+
+'''신발''' :
+
+"They're <span style="color:red">nail</span>ed to my <span style="color:red">feet</span>, see?" He holds up a hoof for you to look at.
+
+"내 <span style="color:blue">발</span>에 <span style="color:blue">못</span>으로 박혀 있어, 보여?" 그가 발굽 하나를 들어 당신에게 보여 준다.
+
+
+'''nail,feet''' : 
+
+'''못,발''' :
+
+"You should try it. Saves you from looking for your <span style="color:red">shoe</span>s every morning."
+
+"너도 해 봐. 아침마다 <span style="color:blue">신발</span> 찾아다닐 일이 없어져."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">eat</span> Iolo's <span style="color:red">hay</span> to keep it from piling up everywhere and making a <span style="color:red">mess</span>."
+
+"이올로의 <span style="color:blue">건초</span>를 <span style="color:blue">먹</span>어. 건초가 사방에 <span style="color:blue">쌓</span>여서 <span style="color:blue">난장판</span>이 되지 않게 하는 거야."
+
+'''If Iolo in party''' : 
+
+'''이올로가 일행에 있다면''' :
+
+Iolo winks at you. "And a fine job you do of it, too. I don't know what I'd do without you."
+
+이올로가 당신에게 눈을 찡긋한다. "게다가 아주 훌륭하게 해내고 있지. 네가 없으면 내가 어찌할지 모르겠구나."
+
+
+'''eat,hay,pile,mess''' : 
+
+'''먹,건초,쌓,난장판''' :
+
+"<span style="color:red">Hay</span> is the greatest <span style="color:red">mena</span>ce to the well being of Britannia."
+
+"<span style="color:blue">건초</span>는 브리타니아의 안녕을 가장 크게 <span style="color:blue">위협</span>하는 존재야."
+
+"It takes constant vigilance to keep it from engulfing the entire realm."
+
+"건초가 온 나라를 뒤덮지 못하게 하려면 끊임없이 경계해야 해."
+
+"I've devoted my life to the <span style="color:red">task</span>."
+
+"나는 그 <span style="color:blue">과업</span>에 일생을 바쳤어."
+
+
+'''mena,task''' : 
+
+'''위협,과업''' :
+
+It's a <span style="color:red">than</span>kless job, but I am a determined horse."
+
+<span style="color:blue">고마</span>워하는 이 하나 없는 일이지만, 나는 뜻이 굳은 말이야."
+
+"<span style="color:red">Hay</span>, thou hath met thy nemesis, thy doom, and his name is Smith!"
+
+"<span style="color:blue">건초</span>여, 그대는 그대의 천적, 그대의 파멸을 만났도다. 그 이름은 스미스로다!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, two-legger"
+
+"잘 가, 두 다리 친구"
+
+'''If Iolo/Dupre in party''' : 
+
+'''이올로/듀프레가 일행에 있다면''' :
+
+You see Iolo give Dupre a nudge in the ribs. "You owe me a drink," he says, grinning.
+
+이올로가 듀프레의 옆구리를 쿡 찌르는 것이 보인다. "자네, 나한테 한 잔 빚졌네." 그가 씩 웃으며 말한다.
+
+He turns to you. "Sir Know-it-all here bet me that there was no such thing as a talking horse!"
+
+그가 당신을 돌아본다. "여기 이 척척박사 나리가 말하는 말 같은 건 세상에 없다고 저와 내기를 했거든요!"
+
+"Now I've seen everything. I suppose we'll be inviting some ducks over for tea next."
+
+"이제 볼 것은 다 봤군. 다음에는 오리 몇 마리를 차 마시는 자리에 초대하게 생겼구먼."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I don't have the answer to everything. I'm just a horse, you know."
+
+"내가 모든 답을 아는 건 아니야. 난 그냥 말일 뿐이라고."
+
+
+[[Category:Ultima6Translation]]

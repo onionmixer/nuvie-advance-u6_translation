@@ -1,0 +1,232 @@
+[[image:t_170.jpg]]
+
+
+=='''Lensmaker'''<br><br>'''렌즈 장인'''==
+
+
+
+===Introduction===
+
+a very old gargoyle.
+
+아주 늙은 가고일이다.
+
+
+
+===대화===
+
+'''Not learned Gargish, not submitted''' : 
+
+'''가고일어를 배우지 않았고 복종하지 않았다면''' :
+
+The gargoyle gasps in terror and wheezes, "An-bal-sil-fer!"
+
+가고일이 공포에 질려 숨을 들이켜더니 쌕쌕거리며 말한다. "An-bal-sil-fer!"
+
+Then he faints dead away!
+
+그러고는 그대로 기절해 버린다!
+
+'''Learned Gargish, not submitted''' : 
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+The gargoyle gasps in terror and wheezes, "The False Prophet!"
+
+가고일이 공포에 질려 숨을 들이켜더니 쌕쌕거리며 말한다. "거짓 예언자다!"
+
+Then he faints dead away!
+
+그러고는 그대로 기절해 버린다!
+
+'''Learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+The venerable gargoyle peers at you.
+
+덕망 높은 가고일이 당신을 찬찬히 들여다본다.
+
+"Greetings, False Prophet."
+
+"인사함, 거짓 예언자여."
+
+"To have been told by <span style="color:red">Naxa</span>tilor, long ago, that the you would one day come to me, wearing the Amulet of Submission."
+
+"그대가 언젠가 복종의 부적을 걸고 나를 찾아오리라는 말을 오래전에 <span style="color:blue">낙사틸러</span>에게서 들었음."
+
+"To never have believed it would come to pass."
+
+"그 일이 정말로 일어나리라고는 믿지 않았음."
+
+"To ask what service I can perform?"
+
+"내가 무엇을 해 줄 수 있을지 물음."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"To ask how again I may help you?"
+
+"다시 어떻게 도울 수 있을지 물음."
+
+'''If tasked to retrieve broken Gargoyle lens''' : 
+
+'''깨진 가고일 렌즈를 가져오는 일을 맡았다면''' :
+
+"To wonder why you have not brought back the broken <span style="color:red">lens</span>?!"
+
+"어째서 깨진 <span style="color:blue">렌즈</span>를 가져오지 않았는지 의아함?!"
+
+"To have already told you that I need it in order to craft a new one!"
+
+"새것을 만들려면 그것이 필요하다고 이미 말했음!"
+
+"To ask what you think I can do without it?"
+
+"그것 없이 내가 무엇을 할 수 있다고 생각하는지 물음."
+
+
+'''vort,lens''' : 
+
+'''소용돌이,렌즈''' :
+
+"To remember little from so long ago," the gargoyle croaks.
+
+"그토록 오래전의 일은 거의 기억하지 못함." 가고일이 쉰 목소리로 말한다.
+
+"To require the pieces of the <span style="color:red">lens</span> in order to make a new copy."
+
+"똑같은 것을 새로 만들려면 <span style="color:blue">렌즈</span>의 조각들이 필요함."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To lack a name, of course."
+
+"물론 이름이 없음."
+
+"But to be called Lor-wis-lem, the scholar of light, by many learned gargoyles."
+
+"하지만 학식 있는 많은 가고일이 나를 로르위스렘(Lor-wis-lem), 곧 빛의 학자라 부름."
+
+As he says this, the ancient gargoyle beams with pride.
+
+이렇게 말하며 늙은 가고일은 자랑스러움에 얼굴이 환해진다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To craft the finest <span style="color:red">lens</span>es in the land," the gargoyle says proudly.
+
+"이 땅에서 가장 뛰어난 <span style="color:blue">렌즈</span>를 만듦." 가고일이 자랑스럽게 말한다.
+
+"Also to <span style="color:red">teac</span>h my <span style="color:red">youn</span>g <span style="color:red">appr</span>entices not to cut themselves on the glass!"
+
+"또한 나의 <span style="color:blue">어린</span> <span style="color:blue">도제</span>들에게 유리에 베이지 않도록 <span style="color:blue">가르침</span>!"
+
+
+'''teac,youn,appr''' : 
+
+'''가르침,어린,도제''' :
+
+"To be nearing the <span style="color:red">end</span> of my <span style="color:red">time</span>."
+
+"나의 <span style="color:blue">시간</span>이 <span style="color:blue">끝</span>나 가고 있음."
+
+"To have one last sacred duty:"
+
+"마지막 신성한 의무가 하나 남아 있음."
+
+"To pass on my skill to the next generation."
+
+"나의 기술을 다음 세대에 물려주는 것임."
+
+
+'''end,time''' : 
+
+'''끝,시간''' :
+
+"To be over a thousand years old."
+
+"천 살이 넘었음."
+
+"To seem a mere youth compared to <span style="color:red">Naxa</span>tilor, however."
+
+"하지만 <span style="color:blue">낙사틸러</span>에 견주면 한낱 젊은이로 보임."
+
+
+'''naxa''' : 
+
+'''낙사틸러''' :
+
+"To have helped <span style="color:red">Naxa</span>tilor create the <span style="color:red">Vort</span>ex <span style="color:red">Lens</span>, centuries ago."
+
+"수백 년 전, <span style="color:blue">낙사틸러</span>가 <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>를 만드는 것을 도왔음."
+
+"To have found him venerable and ancient even then!"
+
+"그때에도 이미 그는 덕망 높고 아주 늙은 이였음!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"To be honored to have helped you, False Prophet."
+
+"그대를 도울 수 있어 영광이었음, 거짓 예언자여."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+To be old. To suggest you ask that of others."
+
+나는 늙었음. 그것은 다른 이들에게 묻기를 권함."
+
+
+'''If have broken Gargoyle lens''' : 
+
+'''깨진 가고일 렌즈를 가지고 있다면''' :
+
+"To see the shattered <span style="color:red">Vort</span>ex <span style="color:red">Lens</span> you carry."
+
+"그대가 지닌 산산조각 난 <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>를 봄."
+
+"To remember making it, so very long ago."
+
+"아주 오래전에 그것을 만들던 일을 기억함."
+
+Taking the shards of glass, the <span style="color:red">lens</span>maker turns to his grinding table.
+
+<span style="color:blue">렌즈</span> 장인이 유리 조각들을 받아 들고 연마대로 돌아선다.
+
+In a short while, he has crafted a new <span style="color:red">Vort</span>ex <span style="color:red">Lens</span>!
+
+얼마 지나지 않아 그는 새 <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>를 만들어 낸다!
+
+"To have far greater skill now than when first I made this <span style="color:red">lens</span>," he says smugly.
+
+"이 <span style="color:blue">렌즈</span>를 처음 만들던 때보다 지금의 솜씨가 훨씬 뛰어남." 그가 우쭐해서 말한다.
+
+"To require little <span style="color:red">time</span> to repair it."
+
+"고치는 데 <span style="color:blue">시간</span>이 거의 들지 않음."
+
+He hands you the restored <span style="color:red">Vort</span>ex <span style="color:red">Lens</span>.
+
+그가 복원된 <span style="color:blue">소용돌이</span> <span style="color:blue">렌즈</span>를 당신에게 건넨다.
+
+
+[[Category:Ultima6Translation]]

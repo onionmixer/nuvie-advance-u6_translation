@@ -1,0 +1,236 @@
+[[image:t_038.jpg]]
+
+
+=='''Rob'''<br><br>'''롭'''==
+
+
+
+===Introduction===
+
+a short, congenial fellow.
+
+키가 작고 싹싹한 남자다.
+
+
+
+===대화===
+
+"Welcome to the Blue Bottle Tavern."
+
+"푸른 병 선술집에 잘 오셨습니다."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Anything else I can do for you?"
+
+"더 도와 드릴 일이 있나요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Rob <span style="color:red">Fras</span>ier."
+
+"롭 <span style="color:blue">프레이저</span>라고 합니다."
+
+
+'''fras,foll''' : 
+
+'''프레이저,객기''' :
+
+"I <span style="color:red">brew</span> <span style="color:red">Fras</span>ier's <span style="color:red">Foll</span>y myself."
+
+"'<span style="color:blue">프레이저</span>의 <span style="color:blue">객기</span>'는 제가 직접 <span style="color:blue">양조</span>한답니다."
+
+"'Tis a very popular <span style="color:red">ale</span> hereabouts."
+
+"이 근방에서는 아주 인기 있는 <span style="color:blue">맥주</span>지요."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which, <span style="color:red">mead</span>, <span style="color:red">wine</span>, <span style="color:red">brea</span>d, baked <span style="color:red">brie</span>, or <span style="color:red">ale</span>?"
+
+"어느 걸로 드릴까요? <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, <span style="color:blue">빵</span>, 구운 <span style="color:blue">브리</span>, <span style="color:blue">맥주</span>가 있습니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sell <span style="color:red">mead</span>, <span style="color:red">wine</span>, <span style="color:red">brea</span>d, baked <span style="color:red">brie</span>, and the house <span style="color:red">brew</span>, <span style="color:red">Fras</span>ier's <span style="color:red">Foll</span>y."
+
+"<span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, <span style="color:blue">빵</span>, 구운 <span style="color:blue">브리</span>, 그리고 우리 가게에서 <span style="color:blue">양조</span>한 '<span style="color:blue">프레이저</span>의 <span style="color:blue">객기</span>'를 팝니다."
+
+
+'''brie''' : 
+
+'''브리''' :
+
+"Which of you?"
+
+"어느 분께요?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Suit yourself."
+
+"편하실 대로 하세요."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"It's a fine cheese. We serve it warm with sliced almonds on top."
+
+"훌륭한 치즈랍니다. 따뜻하게 데워서 얇게 썬 아몬드를 얹어 내지요."
+
+"It costs 6 crowns. Would you like some?"
+
+"금화 6냥입니다. 좀 드릴까요?"
+
+'''yes, no gold'''-"You can't afford that right now."
+
+'''예, 금화가 없다면'''-"지금은 그걸 사실 돈이 없으시네요."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''예, 공간이 없다면'''-"들고 가실 자리가 없으시네요."
+
+'''yes'''-<NPC Name> serves <Character Name> a plate of <span style="color:red">brie</span>.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <span style="color:blue">브리</span> 한 접시를 내온다.
+
+
+'''mead,ale,brew,wine''' : 
+
+'''벌꿀술,맥주,양조,포도주''' :
+
+"Which of you?"
+
+"어느 분께요?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Suit yourself."
+
+"편하실 대로 하세요."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"That'll be # crowns, okay?"
+
+"금화 #냥 되겠습니다, 괜찮으시죠?"
+
+'''no'''-"Suit yourself."
+
+'''아니오'''-"편하실 대로 하세요."
+
+'''yes, no gold'''-"You can't afford that right now."
+
+'''예, 금화가 없다면'''-"지금은 그걸 사실 돈이 없으시네요."
+
+'''yes, full'''-"You don't have room to carry it."
+
+'''예, 소지품 여유가 없다면'''-"들고 가실 자리가 없으시네요."
+
+'''yes'''-"Good!" <NPC Name> gives <Character Name> the <Item Name>.
+
+'''예'''-"좋습니다!" <NPC Name>가 <Character Name>에게 <Item Name>를 건넨다.
+
+"Enjoy!"
+
+"맛있게 드세요!"
+
+'''no'''-"Suit yourself."
+
+'''아니오'''-"편하실 대로 하세요."
+
+
+'''brea,rati''' : 
+
+'''빵,휴대식량''' :
+
+"Which of you?"
+
+"어느 분께요?"
+
+"I charge 3 gold per loaf. How many do you want?"
+
+"한 덩이에 금화 3냥을 받습니다. 몇 덩이 드릴까요?"
+
+'''No room''' : 
+
+'''공간이 없다면''' :
+
+"You haven't any room in your pack."
+
+"배낭에 자리가 하나도 없으시네요."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"You can't afford that right now."
+
+"지금은 그걸 사실 돈이 없으시네요."
+
+'''Purchased''' : 
+
+'''구입했다면''' :
+
+<NPC Name> gives the <span style="color:red">brea</span>d to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 <span style="color:blue">빵</span>을 건넨다.
+
+'''Can only afford/carry some''' : 
+
+'''일부만 살 수 있거나 들 수 있다면''' :
+
+He gives <Character Name> # loaf/loaves of <span style="color:red">brea</span>d.
+
+그가 <Character Name>에게 <span style="color:blue">빵</span> #덩이를 건넨다.
+
+"That's all you can carry."
+
+"들고 가실 수 있는 건 그게 전부예요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"That's all you can afford."
+
+"사실 수 있는 건 그게 전부예요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"See you later."
+
+"또 뵙지요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와 드릴 수 없네요."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,219 @@
+[[image:t_177.jpg]]
+
+
+=='''Farmer Krill'''<br><br>'''농부 크릴'''==
+
+
+
+===Introduction===
+
+a large, healthy-looking winged gargoyle.
+
+크고 건강해 보이는 날개 달린 가고일이다.
+
+
+
+===대화===
+
+'''If not learned Gargish''' : 
+
+'''가고일어를 배우지 않았다면''' :
+
+The gargoyle screams, "An-bal-sil-fer! Des-lem, klep lem!"
+
+가고일이 소리친다. "An-bal-sil-fer! Des-lem, klep lem!"
+
+'''If learned Gargish, not submitted''' : 
+
+'''가고일어를 배웠으나 복종하지 않았다면''' :
+
+The gargoyle screams, "The False Prophet! Workers, attack!"
+
+가고일이 소리친다. "거짓 예언자다! 일꾼들아, 공격하라!"
+
+'''If learned Gargish, submitted''' : 
+
+'''가고일어를 배웠고 복종했다면''' :
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"<span style="color:red">Good</span> <Time of Day>, noble <Avatar Name>. To be pleased by your return!"
+
+"<span style="color:blue">좋은</span> <시간>, 고귀한 <이름>. 그대가 돌아와 기쁨!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"To note that you wear the Amulet of Submission."
+
+"그대가 복종의 부적을 걸고 있음을 알아봄."
+
+"To admire your courage and to appreciate your sacrifice."
+
+"그대의 용기에 감탄하고 그대의 희생을 고맙게 여김."
+
+"To ask your name, that I may address you in a noble manner?"
+
+"그대를 고귀하게 부를 수 있도록 그대의 이름을 물음."
+
+"To greet you, <Given Name>."
+
+"<이름>, 그대에게 인사함."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be named Krill Us-arb-vas-lem, Krill the <span style="color:red">Lead</span>er of Farmers."
+
+"크릴 Us-arb-vas-lem, 곧 농부들의 <span style="color:blue">지도</span>자 크릴이라 불림."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"To <span style="color:red">lead</span> the <span style="color:red">wing</span>less ones, the worker gargoyles who tend these fields."
+
+"<span style="color:blue">날개</span> 없는 이들, 곧 이 밭을 돌보는 일꾼 가고일들을 <span style="color:blue">지도</span>함."
+
+"To have great <span style="color:red">fort</span>une in my <span style="color:red">harv</span>ests!"
+
+"나의 <span style="color:blue">수확</span>에 큰 <span style="color:blue">행운</span>이 따름!"
+
+
+'''lead,firm,guid,dire''' : 
+
+'''지도,단호,인도,지시''' :
+
+"To be forced by necessity to give the <span style="color:red">wing</span>less ones no <span style="color:red">room</span> for <span style="color:red">choi</span>ce or <span style="color:red">free</span>dom."
+
+"부득이 <span style="color:blue">날개</span> 없는 이들에게 <span style="color:blue">선택</span>이나 <span style="color:blue">자유</span>의 <span style="color:blue">여지</span>를 주지 못함."
+
+
+'''Beh''' : 
+
+'''베''' :
+
+"Beh Lem? To be but a child. To someday grow <span style="color:red">wing</span>s just like his father, Scholar <span style="color:red">Valk</span>adesh."
+
+"베 렘? 아직 어린아이일 뿐임. 언젠가는 그의 아버지인 학자 <span style="color:blue">발카데시</span>처럼 <span style="color:blue">날개</span>가 자랄 것임."
+
+"To not understand what you mean."
+
+"그대의 말뜻을 이해하지 못함."
+
+
+'''valk''' : 
+
+'''발카데시''' :
+
+"To admire the wisdom of Scholar <span style="color:red">Valk</span>adesh, but to consider his <span style="color:red">stud</span>ies unseemly."
+
+"학자 <span style="color:blue">발카데시</span>의 지혜에는 감탄하지만, 그의 <span style="color:blue">연구</span>는 온당치 못하다고 여김."
+
+
+'''stud''' : 
+
+'''연구''' :
+
+"To abhor his continued <span style="color:red">stud</span>y of the accursed humans!"
+
+"저주받은 인간들을 그가 계속 <span style="color:blue">연구</span>하는 것을 몹시 싫어함!"
+
+The gargoyle pauses, embarrassed.
+
+가고일이 민망한 듯 말을 멈춘다.
+
+"To mean no offense to you, <Avatar Name>."
+
+"<이름>, 그대를 모욕할 뜻은 없음."
+
+"To acknowledge the nobility of your sacrifice."
+
+"그대의 희생이 고귀함을 인정함."
+
+"To consider you a great credit to your race!"
+
+"그대를 그대 종족의 큰 자랑이라 여김!"
+
+
+'''room,choi,free''' : 
+
+'''여지,선택,자유''' :
+
+"To acknowledge that it may seem harsh, but to assure you that there is no other way to treat the <span style="color:red">wing</span>less ones."
+
+"가혹해 보일 수 있음을 인정함. 하지만 <span style="color:blue">날개</span> 없는 이들을 대하는 다른 방법은 없음을 그대에게 장담함."
+
+"To receive <span style="color:red">good</span> <span style="color:red">harv</span>ests only through <span style="color:red">firm</span> <span style="color:red">cont</span>rol and <span style="color:red">clea</span>r <span style="color:red">dire</span>ction."
+
+"<span style="color:blue">단호</span>한 <span style="color:blue">통제</span>와 <span style="color:blue">분명</span>한 <span style="color:blue">지시</span>가 있어야만 <span style="color:blue">좋은</span> <span style="color:blue">수확</span>을 거둠."
+
+
+'''wing''' : 
+
+'''날개''' :
+
+"To consider them valuable members of society who need <span style="color:red">firm</span> <span style="color:red">cont</span>rol and strong <span style="color:red">lead</span>ership."
+
+"그들을 <span style="color:blue">단호</span>한 <span style="color:blue">통제</span>와 강한 <span style="color:blue">지도</span>력이 필요한, 사회의 소중한 구성원으로 여김."
+
+"To explain that they are far less intelligent than you or I."
+
+"그들이 그대나 나보다 훨씬 덜 총명함을 설명함."
+
+
+'''good,harv,fort,cont,clea,dire''' : 
+
+'''좋은,수확,행운,통제,분명,지시''' :
+
+"To receive bountiful <span style="color:red">harv</span>ests thanks to the efforts of my well-<span style="color:red">dire</span>cted workers."
+
+"잘 <span style="color:blue">지시</span>받은 나의 일꾼들이 애쓴 덕분에 풍성한 <span style="color:blue">수확</span>을 거둠."
+
+"To feed my workers far better than misguided Farmer <span style="color:red">Nash</span> to the east does."
+
+"동쪽의 그릇된 농부 <span style="color:blue">내시</span>보다 나의 일꾼들을 훨씬 잘 먹임."
+
+
+'''nash''' : 
+
+'''내시''' :
+
+"To be ashamed that <span style="color:red">Nash</span> lacks common sense."
+
+"<span style="color:blue">내시</span>에게 상식이 없음을 부끄럽게 여김."
+
+"To be appalled by his uncontrolled heart and undirected mind."
+
+"통제되지 않은 그의 마음과 지시받지 못한 그의 정신에 경악함."
+
+"To point out his unproductive fields as an example of why the <span style="color:red">wing</span>less ones need <span style="color:red">firm</span> <span style="color:red">guid</span>ance."
+
+"<span style="color:blue">날개</span> 없는 이들에게 왜 <span style="color:blue">단호</span>한 <span style="color:blue">인도</span>가 필요한지 보여 주는 본보기로 그의 소출이 적은 밭을 가리킴."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"To have greatly enjoyed this conversation, noble <Avatar Name>."
+
+"이 대화를 무척 즐겼음, 고귀한 <이름>."
+
+
+'''other'''
+
+'''그 외'''
+
+To ask what you mean by <Last Input>?"
+
+<입력>이 무슨 뜻인지 물음."
+
+
+[[Category:Ultima6Translation]]

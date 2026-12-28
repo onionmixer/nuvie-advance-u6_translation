@@ -1,0 +1,142 @@
+[[image:t_023.jpg]]
+
+
+=='''Rufus'''<br><br>'''루퍼스'''==
+
+
+
+===Introduction===
+
+a rough and tumble man with wild, unkempt hair.
+
+마구 헝클어진 머리를 한 거칠고 우락부락한 남자다.
+
+
+
+===대화===
+
+'''Not At work''' : 
+
+'''일하는 중이 아니라면''' :
+
+"Aye, and a fine <Time of Day> to you, my friend"
+
+"하모, 친구도 좋은 <시간> 보내래이"
+
+"I'm busy just now. Why don't ya come t'my smithy tomorrow/later today and we'll talk then."
+
+"지금은 좀 바쁘다. 내일/이따가 내 대장간으로 온나, 얘기는 그때 하자."
+
+'''Not at work''' : 
+
+'''일하는 중이 아니라면''' :
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Good <Time of Day>, friend"
+
+"좋은 <시간>이다, 친구"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"'Tis good to see thee, friend!" he says, grabbing your arm.
+
+"반갑데이, 친구!" 그가 당신의 팔을 덥석 잡으며 말한다.
+
+"What d'ya need?"
+
+"뭐 필요하노?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Rufu</span>s the <span style="color:red">Red</span>."
+
+"<span style="color:blue">빨강</span>이 <span style="color:blue">루퍼스</span>다."
+
+
+'''rufu,red''' : 
+
+'''루퍼스,빨강''' :
+
+"Can ya not tell by my hair?"
+
+"내 머리카락 보면 모르겠나?"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which of you?"
+
+"너거 중에 누구고?"
+
+"It'll cost you 2 gold for the horseshoes. Interested?"
+
+"편자는 금화 2냥이다. 살 끼가?"
+
+'''yes, full'''-"You look pretty full to me."
+
+'''예, 소지품 여유가 없다면'''-"짐이 꽉 찬 거 같은데."
+
+'''yes'''-"Good, good!" After accepting <Character Name>'s gold, <NPC Name> hands over the horseshoes.
+
+'''예'''-"좋다, 좋아!" <Character Name>의 금화를 받고 나서 <NPC Name>가 편자를 건넨다.
+
+"Those <span style="color:red">shoe</span>s will last ya."
+
+"그 <span style="color:blue">편자</span>는 오래갈 끼다."
+
+'''yes, no gold'''-"You haven't enough gold!"
+
+'''예, 금화가 없다면'''-"금화가 모자란다 아이가!"
+
+'''no'''-"You'll find none stronger."
+
+'''아니오'''-"이보다 튼튼한 건 못 찾을 끼다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"If you want to <span style="color:red">buy</span> horseshoes, just ask."
+
+"편자 <span style="color:blue">구입</span>하고 싶으면 말만 해라."
+
+
+'''bye,noth''' : 
+
+'''작별,없음''' :
+
+"Remember to <span style="color:red">shoe</span> yer steed often. Bye."
+
+"말한테 <span style="color:blue">편자</span> 자주 갈아 주는 거 잊지 마래이. 잘 가라."
+
+
+'''shoe''' : 
+
+'''편자''' :
+
+"Aye, it saves their feet from stones and such."
+
+"하모, 그래야 돌 같은 데 발을 안 다친다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I just <span style="color:red">shoe</span> horses, sorry."
+
+"나는 말 <span style="color:blue">편자</span>만 박는다, 미안타."
+
+
+[[Category:Ultima6Translation]]

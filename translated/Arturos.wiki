@@ -1,0 +1,376 @@
+[[image:t_138.jpg]]
+
+
+=='''Arturos'''<br><br>'''아르투로스'''==
+
+
+
+===Introduction===
+
+a colorfully clad, bemused looking gypsy.
+
+알록달록하게 차려입은, 어리둥절한 표정의 집시다.
+
+
+
+===대화===
+
+"Hey, paisan! If you were looking to geta your fortune told, you came to the right place."
+
+"어이, 친구! 점을 보러 온 거라면 제대로 찾아왔다구."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'ma called <span style="color:red">Artu</span>ros. That meansa either '<span style="color:red">fool</span>ish <span style="color:red">monk</span>ey' or 'he who sells <span style="color:red">chee</span>se', depending on howa you <span style="color:red">tran</span>slate it."
+
+"난 <span style="color:blue">아르투로스</span>라고 해. 그 뜻은 '<span style="color:blue">어리석</span>은 <span style="color:blue">원숭이</span>' 아니면 '<span style="color:blue">치즈</span> 파는 사람'이야. 어떻게 <span style="color:blue">번역</span>하느냐에 달렸지."
+
+
+'''fool,monk,chee,tran''' : 
+
+'''어리석,원숭이,치즈,번역''' :
+
+"Yeah, go figure, huh?"
+
+"그래, 알다가도 모를 일이지, 응?"
+
+
+'''map''' : 
+
+'''지도''' :
+
+'''If purchased map''' : 
+
+'''지도를 샀다면''' :
+
+"Yeah, I used to have a <span style="color:red">map</span> like that. Can't remember what I did with it, though..."
+
+"그래, 나한테 그런 <span style="color:blue">지도</span>가 있긴 했지. 근데 그걸 어쨌는지 기억이 안 나네..."
+
+'''If didn't purchase map''' : 
+
+'''지도를 사지 않았다면''' :
+
+"<span style="color:red">Map</span>. Hmm, <span style="color:red">map</span>... Oh yeah, thata old thing. Sure, I got that, but she'sa not very interesting."
+
+"<span style="color:blue">지도</span>라. 흠, <span style="color:blue">지도</span>... 아, 그래, 그 낡은 거. 그럼, 갖고 있지. 근데 그 녀석은 별로 재미있는 물건이 아니라구."
+
+"Say--do you want to buy it?"
+
+"근데 말이야, 그거 사고 싶어?"
+
+'''no'''-"Nah, I didn't think so. What for would anybody want to buy it, ah?"
+
+'''아니오'''-"그래, 그럴 줄 알았어. 누가 뭐 하러 그런 걸 사겠어, 응?"
+
+'''yes'''-"Oh! Well, sure you do, she's a very important <span style="color:red">map</span>!"
+
+'''예'''-"오! 그럼, 당연히 사고 싶겠지. 이 녀석은 아주 중요한 <span style="color:blue">지도</span>라구!"
+
+He leads you away from the rest of the group. "Don't want no spyin' ears, ah?"
+
+그가 당신을 무리에서 떨어진 곳으로 데려간다. "엿듣는 귀는 없어야지, 응?"
+
+"Yeah, this <span style="color:red">map</span>, she'sa leading to the treasure of - oh, who was it, Yellowbeard or somebody."
+
+"그래, 이 <span style="color:blue">지도</span>, 이 녀석은 보물로 이어져. 그게, 누구였더라, 노란 수염인가 뭔가 하는 자의 보물이야."
+
+"Well, I forget, but the point is it leads to a big, huge treasure!"
+
+"뭐, 잊어버렸지만, 중요한 건 이게 크고 어마어마한 보물로 이어진다는 거라구!"
+
+"So if you want this <span style="color:red">map</span> you're agonna have to pay - 100 gold! Okay?"
+
+"그러니까 이 <span style="color:blue">지도</span>를 원하면 돈을 내야겠지. 금화 100냥! 괜찮지?"
+
+'''yes'''-"Okay, here's the <span style="color:red">map</span>, and may fortune bring you lotsa gold!"
+
+'''예'''-"좋아, 여기 <span style="color:blue">지도</span> 받아. 행운이 금화를 잔뜩 가져다주길 빌어!"
+
+'''no'''-"Well, I hate to see anybody pass up good fortune, so I tell you what I do."
+
+'''아니오'''-"글쎄, 난 누가 굴러온 복을 걷어차는 꼴은 못 보겠거든. 그러니까 내가 이렇게 해 주지."
+
+"I sell you this <span style="color:red">map</span>, this key to infinite wealth, for just 75 gold. Okay?"
+
+"이 <span style="color:blue">지도</span>, 무한한 부로 가는 이 열쇠를 단돈 금화 75냥에 팔게. 괜찮지?"
+
+'''yes'''-"Okay, here's the <span style="color:red">map</span>, and may fortune bring you lotsa gold!"
+
+'''예'''-"좋아, 여기 <span style="color:blue">지도</span> 받아. 행운이 금화를 잔뜩 가져다주길 빌어!"
+
+'''no'''-"What, are you nuts? But okay, how'sabout just 50 gold?"
+
+'''아니오'''-"뭐야, 정신 나갔어? 그래도 좋아, 딱 금화 50냥이면 어때?"
+
+'''yes'''-"Okay, here's the <span style="color:red">map</span>, and may fortune bring you lotsa gold!"
+
+'''예'''-"좋아, 여기 <span style="color:blue">지도</span> 받아. 행운이 금화를 잔뜩 가져다주길 빌어!"
+
+'''no'''-"Thank you! You have asaved me from amaking a big mistake!"
+
+'''아니오'''-"고마워! 내가 큰 실수를 저지를 뻔한 걸 네가 막아 줬어!"
+
+"You're right, I better hold on to this valuable <span style="color:red">map</span> myself. No way is it worth less than 100 gold."
+
+"네 말이 맞아, 이 귀한 <span style="color:blue">지도</span>는 내가 그냥 갖고 있는 게 낫겠어. 금화 100냥 밑으로는 절대 안 되는 물건이라구."
+
+
+'''yes, but not enough gold'''-"Hey, what are you, a deadbeat? Come back when you can afford the <span style="color:red">map</span>!"
+
+'''예, 그러나 금화가 부족하다면'''-"이봐, 뭐야, 빈털터리야? <span style="color:blue">지도</span> 살 돈이 생기면 다시 와!"
+
+'''yes, but inventory full'''-"Yeah, well, you've got a lot to carry right now."
+
+'''예, 그러나 소지품 여유가 없다면'''-"그래, 뭐, 지금은 들고 다닐 게 많군."
+
+"I do you a favor and just hold on to the <span style="color:red">map</span> for you until you got room for it."
+
+"내가 인심 써서 네가 넣을 자리가 생길 때까지 <span style="color:blue">지도</span>를 그냥 맡아 두지."
+
+"I do you another favor and hold on to the money, too."
+
+"한 번 더 인심 써서 돈도 맡아 두고."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Ima the <span style="color:red">king</span> of all the <span style="color:red">gyps</span>ies."
+
+"난 모든 <span style="color:blue">집시</span>의 <span style="color:blue">왕</span>이야."
+
+"Of course, thatsa what you call more of an '<span style="color:red">hono</span>rary' <span style="color:red">titl</span>e, so I tell fortunes on the side."
+
+"물론 그건 이른바 '<span style="color:blue">명예</span>'직에 가까운 <span style="color:blue">칭호</span>라서, 부업으로 점을 봐 주지."
+
+
+'''hono,titl,king,gyps,artu''' : 
+
+'''명예,칭호,왕,집시,아르투로스''' :
+
+"You cana just call me '<span style="color:red">Uncl</span>e <span style="color:red">Arth</span>ur' if you like."
+
+"원한다면 그냥 '<span style="color:blue">아서</span> <span style="color:blue">아저씨</span>'라고 불러도 돼."
+
+
+'''zolt''' : 
+
+'''졸탄''' :
+
+"He's a whadda you call, an impostor. You shouldn'ta listen to him."
+
+"그 녀석은 그 뭐라고 하더라, 가짜야. 그 녀석 말은 듣지 마."
+
+
+'''tell,fort,card'''
+
+'''점,운세,카드'''
+
+-"I gota this fine set of fortune telling cards. These werea hand painted by Musgrave himself."
+
+-"나한테 이 근사한 점술 카드 한 벌이 있지. 이건 머스그레이브가 직접 손으로 그린 거라구."
+
+"For justa two gold,
+
+"단돈 금화 2냥이면,
+
+'''If not asked about tablet''' :
+
+'''서판에 대해 묻지 않았다면''' :
+
+"I'll tella you your future. Whadda you say?"
+
+"네 앞날을 말해 주지. 어때?"
+
+'''If asked about tablet''' : 
+
+'''서판에 대해 물었다면''' :
+
+"maybe I can help you finda this <span style="color:red">silv</span>er <span style="color:red">tabl</span>et."
+
+"그 <span style="color:blue">은</span> <span style="color:blue">서판</span>을 찾게 도와줄 수 있을지도 몰라."
+
+"And I'll tell you the rest of your future as well. What a bargain! Whadda you say?"
+
+"거기다 네 나머지 앞날도 말해 준다구. 이런 횡재가 어디 있어! 어때?"
+
+'''no'''-"Ok, have it your way."
+
+'''아니오'''-"좋아, 마음대로 해."
+
+"But ifa some maniac with an axe catches you in a dark alley somewhere, don'ta blame me for not warning you."
+
+"하지만 어디 어두운 골목에서 도끼 든 미치광이한테 붙잡혀도, 내가 경고 안 해 줬다고 탓하진 마."
+
+'''yes, but no gold'''-"Come back whena you have the money."
+
+'''예, 그러나 금화가 없다면'''-"돈이 생기면 다시 와."
+
+'''yes, have gold'''-He takes out a deck of cards, shuffles it, and has you pick one.
+
+'''예, 금화가 있다면'''-그가 카드 한 벌을 꺼내 섞더니 당신에게 한 장을 고르게 한다.
+
+"Okay, thisa card, she'sa the Tower. That means you'rea going to go into a real big building soon, like maybe a castle."
+
+"좋아, 이 카드, 이 녀석은 탑이야. 이건 네가 곧 아주 큰 건물에 들어간다는 뜻이지. 성 같은 데 말이야."
+
+"Pretty good, huh? Maybe you want a better card, though. Do you want to pick again?"
+
+"꽤 괜찮지, 응? 그래도 더 좋은 카드를 원할지도 모르겠군. 다시 골라 볼래?"
+
+'''no'''-"Okay."
+
+'''아니오'''-"좋아."
+
+'''yes'''-You pick another card. "This here isa the Wheel of Fortune."
+
+'''예'''-당신은 카드를 한 장 더 고른다. "이건 운명의 수레바퀴야."
+
+"Wheels, they go 'round and 'round, so that means you'rea gonna have some good luck, and some bad luck."
+
+"바퀴는 빙글빙글 돌잖아. 그러니까 이건 너한테 좋은 운도 좀 있고, 나쁜 운도 좀 있을 거란 뜻이지."
+
+"That doesn't tell you so much. Try for another card?"
+
+"그걸로는 알 수 있는 게 별로 없군. 한 장 더 뽑아 볼래?"
+
+'''no'''-"Okay."
+
+'''아니오'''-"좋아."
+
+'''yes'''-"Oh, hey, you picked the Lovers this time. I thinka maybe you should go talk to Andreas/Wanda, you know what I mean?"
+
+'''예'''-"오, 이봐, 이번엔 연인을 뽑았군. 안드레아스/완다한테 가서 얘기 좀 해 보는 게 좋겠는걸, 무슨 말인지 알지?"
+
+"That'sa pretty good card. How about another one?"
+
+"꽤 좋은 카드야. 한 장 더 어때?"
+
+'''no'''-"Okay."
+
+'''아니오'''-"좋아."
+
+'''yes'''-"This here's Temperance. Thata means that you shouldn't lose your temper."
+
+'''예'''-"이건 절제야. 이건 네가 성질을 못 참고 터뜨리면 안 된다는 뜻이지."
+
+"I cana find you a better card than that, here, wait a minute."
+
+"이것보다 더 좋은 카드를 찾아 줄 수 있어. 자, 잠깐만 기다려 봐."
+
+He picks out a card. "This is Justice, that'sa one of what they call the 'court cards.' Let me try again." He picks another.
+
+그가 카드 한 장을 골라낸다. "이건 정의야. 이른바 '법정 카드'라는 것 중 하나지. 다시 해 볼게." 그가 한 장을 더 고른다.
+
+"Okay, this isa better. This is the Hierophant. That'sa like an elephant, but taller and without the trunk."
+
+"좋아, 이게 더 낫군. 이건 하이에로펀트야. 엘리펀트 비슷한 건데, 키가 더 크고 코가 없지."
+
+"That means you'rea gonna see one of them someday. Pretty interesting, huh? Another card?"
+
+"이건 네가 언젠가 그런 걸 하나 보게 된다는 뜻이야. 꽤 흥미롭지, 응? 한 장 더?"
+
+'''no'''-"Okay."
+
+'''아니오'''-"좋아."
+
+'''yes'''-"Uh-oh, you justa drew the Death card. That means eithera you're going to kill somebody soon, ora somebody's gonna kill you."
+
+'''예'''-"어이쿠, 방금 죽음 카드를 뽑았군. 이건 네가 곧 누굴 죽이거나, 아니면 누가 널 죽인다는 뜻이야."
+
+"I can never geta that part straight. One more card?"
+
+"난 그 부분이 늘 헷갈린단 말이야. 한 장만 더?"
+
+'''no'''-"Okay."
+
+'''아니오'''-"좋아."
+
+'''yes'''-"Allaright, now we're talking. You pickeda the Crow card. That'sa telling you adventuring isa for the birds."
+
+'''예'''-"좋았어, 이제야 얘기가 되는군. 까마귀 카드를 뽑았어. 이건 모험 따위는 새한테나 줘 버리라는 얘기지."
+
+"You should open a little shop somewhere and settle down, you know?"
+
+"어디 작은 가게나 하나 열고 정착하라구, 알겠지?"
+
+"The cards didn't say nothin' about the <span style="color:red">silv</span>er <span style="color:red">tabl</span>et. Guess that means you're not gonna find it."
+
+"카드에 <span style="color:blue">은</span> <span style="color:blue">서판</span> 얘기는 한마디도 없었어. 그건 네가 못 찾는다는 뜻인가 보군."
+
+"Okay, that'sa # extra cards at 5 gold apiece. That makes # total."
+
+"좋아, 추가 카드가 #장, 한 장에 금화 5냥씩이야. 다 해서 #냥이라구."
+
+'''If not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"Since you don'ta have that much, I'll just settle for what you've got."
+
+"그만큼은 없으니까, 그냥 네가 가진 것만 받고 말지."
+
+"That's life, you know?"
+
+"그게 인생이지, 안 그래?"
+
+'''If have enough gold''' : 
+
+'''금화가 충분하다면''' :
+
+"It was a pleasure doinga business with you."
+
+"너랑 거래해서 즐거웠어."
+
+
+'''uncl,arth''' : 
+
+'''아저씨,아서''' :
+
+"That'sa nice and friendly. I like you too." He comes over and gives you a big hug.
+
+"그거 다정하고 좋군. 나도 네가 마음에 들어." 그가 다가와 당신을 덥석 끌어안는다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Hey, you come again soon, okay?"
+
+"어이, 조만간 또 오라구, 알았지?"
+
+
+Shamino whispers to you, "Best check your coinpouch. I think I saw something when that <span style="color:red">gyps</span>y hugged you."
+
+샤미노가 당신에게 속삭인다. "돈주머니를 확인해 보는 게 좋겠어. 저 <span style="color:blue">집시</span>가 널 껴안을 때 뭔가 본 것 같아."
+
+
+'''silv,tabl''' : 
+
+'''은,서판''' :
+
+"The <span style="color:red">silv</span>er <span style="color:red">tabl</span>et? I don't know anything about that."
+
+"<span style="color:blue">은</span> <span style="color:blue">서판</span>? 그런 건 난 아무것도 몰라."
+
+"But hey, maybe there's something in the cards about it, ah?"
+
+"하지만 이봐, 카드에 그 얘기가 뭔가 나올지도 모르잖아, 응?"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Can'ta you think of something more interesting to talk about?"
+
+"좀 더 재미있는 얘깃거리는 생각 안 나?"
+
+
+[[Category:Ultima6Translation]]

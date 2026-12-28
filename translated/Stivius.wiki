@@ -1,0 +1,393 @@
+[[image:t_84.jpg]]
+
+
+=='''Stivius'''<br><br>'''스티비우스'''==
+
+
+
+===Introduction===
+
+a tiny little man with wild eyes.
+
+눈빛이 사나운, 아주 조그만 남자다.
+
+
+
+===대화===
+
+"Yeah. Ok. Yeah."
+
+"그래. 좋아. 그래."
+
+He looks you up and down and then claps his hands together. "Yeah. Ok. Yeah."
+
+그가 당신을 위아래로 훑어보더니 손뼉을 짝 친다. "그래. 좋아. 그래."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Back for some more <span style="color:red">wine</span>?"
+
+"<span style="color:blue">포도주</span> 더 사러 왔어?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"What can I do you for?"
+
+"뭘 해 줄까, 응?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Stiv</span>ius the <span style="color:red">wine</span> <span style="color:red">merc</span>hant is mine."
+
+"<span style="color:blue">포도주</span> <span style="color:blue">상인</span> <span style="color:blue">스티비우스</span>, 그게 내 이름이야."
+
+
+'''stiv''' : 
+
+'''스티비우스''' :
+
+"Quite a name, eh?"
+
+"대단한 이름이지, 응?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I make <span style="color:red">wine</span>."
+
+"난 <span style="color:blue">포도주</span>를 만들어."
+
+
+'''buy,wine,merc''' : 
+
+'''구입,포도주,상인''' :
+
+"Yeah. Maybe you want to <span style="color:red">buy</span> some."
+
+"그래. 너도 좀 <span style="color:blue">구입</span>하고 싶을지 모르겠네."
+
+"Which of you?"
+
+"너희 중 누구?"
+
+"Which item?"
+
+"어느 거?"
+
+<NPC Name> smiles at <Character Name>. "For <Item Name> it will cost you # gold. Interested?"
+
+<NPC Name>가 <Character Name>에게 미소 짓는다. "<Item Name>, 그건 금화 #냥이야. 살래?"
+
+'''yes, but full'''-"You look pretty full to me."
+
+'''예, 그러나 소지품 여유가 없다면'''-"내가 보기엔 짐이 꽉 찼는데."
+
+'''yes'''-"Excellent!" After accepting <Character Name>'s gold, <NPC Name> hands over the <span style="color:red">wine</span>.
+
+'''예'''-"좋았어!" <Character Name>의 금화를 받고 나서 <NPC Name>가 <span style="color:blue">포도주</span>를 건넨다.
+
+"Enjoy your <Item Name>."
+
+"<Item Name>, 맛있게 즐겨."
+
+'''yes, but no gold'''-<NPC Name> looks at <Character Name>. "You don't have enough gold."
+
+'''예, 그러나 금화가 없다면'''-<NPC Name>가 <Character Name>를 쳐다본다. "금화가 모자라잖아."
+
+'''no'''-"Too bad, it's really good <span style="color:red">wine</span>."
+
+'''아니오'''-"아깝네, 정말 좋은 <span style="color:blue">포도주</span>인데."
+
+
+'''ghos''' : 
+
+'''유령''' :
+
+"It's not just a <span style="color:red">tale</span> you've been hearing."
+
+"네가 들어 온 건 그냥 지어낸 <span style="color:blue">이야기</span>가 아니야."
+
+
+'''tale''' : 
+
+'''이야기''' :
+
+"Everyone knows that <span style="color:red">Quen</span>ton <span style="color:red">haun</span>ts this town."
+
+"<span style="color:blue">쿠엔튼</span>이 <span style="color:blue">귀신</span>이 되어 이 마을을 떠돈다는 건 누구나 알아."
+
+"If I had been <span style="color:red">murd</span>ered by those <span style="color:red">evil</span> <span style="color:red">ones</span>...but that's just gossip."
+
+"나라도 그 <span style="color:blue">사악</span>한 <span style="color:blue">놈들</span>한테 <span style="color:blue">살해</span>당했다면... 하지만 그건 그냥 뜬소문이야."
+
+
+'''ones,murd''' : 
+
+'''놈들,살해''' :
+
+"It was late one night and I had just returned from my fields."
+
+"어느 늦은 밤이었어. 난 막 밭에서 돌아온 참이었지."
+
+"'Course my path takes me right by <span style="color:red">Gide</span>on's <span style="color:red">gard</span>en."
+
+"당연히 내가 다니는 길은 <span style="color:blue">기드온</span>네 <span style="color:blue">정원</span> 바로 옆을 지나거든."
+
+"I heard a <span style="color:red">nois</span>e by the well and saw some <span style="color:red">dark</span> <span style="color:red">form</span>s hunched there."
+
+"우물가에서 무슨 <span style="color:blue">소리</span>가 나길래 봤더니 <span style="color:blue">검</span>은 <span style="color:blue">형체</span>들이 거기 웅크리고 있더라고."
+
+"They had <span style="color:red">huge</span> <span style="color:red">wing</span>s and <span style="color:red">evil</span> <span style="color:red">red</span> <span style="color:red">eyes</span>."
+
+"<span style="color:blue">커다란</span> <span style="color:blue">날개</span>에 <span style="color:blue">사악</span>한 <span style="color:blue">붉</span>은 <span style="color:blue">눈</span>을 하고 있었어."
+
+"I ran like the wind to my doorway. I was sure I was dead."
+
+"난 바람처럼 내 집 문간으로 달렸어. 난 이제 죽었구나 싶었지."
+
+
+'''quen''' : 
+
+'''쿠엔튼''' :
+
+"He was a nice enough soul. I sold many bottles to him."
+
+"꽤 괜찮은 사람이었어. 그 사람한테 여러 병 팔았지."
+
+
+'''gide,gard''' : 
+
+'''기드온,정원''' :
+
+"<span style="color:red">Gide</span>on runs the <span style="color:red">Haun</span>ting <span style="color:red">Inn</span>."
+
+"<span style="color:blue">기드온</span>은 '<span style="color:blue">귀신</span> 들린 <span style="color:blue">여관</span>'을 꾸려."
+
+"His <span style="color:red">wife</span> has a <span style="color:red">gard</span>en which you can see from my front door."
+
+"그 집 <span style="color:blue">아내</span>가 가꾸는 <span style="color:blue">정원</span>이 있는데, 우리 집 현관에서 보여."
+
+
+'''haun,inn''' : 
+
+'''귀신,여관''' :
+
+"It's the <span style="color:red">Inn</span> straight across the lane from here."
+
+"여기서 길 건너 바로 맞은편에 있는 <span style="color:blue">여관</span>이야."
+
+
+'''wife''' : 
+
+'''아내''' :
+
+"She doesn't do much. Helps him run the place."
+
+"별로 하는 일은 없어. 남편이 가게 꾸리는 걸 돕지."
+
+
+'''nois''' : 
+
+'''소리''' :
+
+"Twas a <span style="color:red">stra</span>nge <span style="color:red">whis</span>pering, in a <span style="color:red">tong</span>ue I could not understand."
+
+"<span style="color:blue">이상</span>한 <span style="color:blue">속삭임</span>이었어. 내가 알아들을 수 없는 <span style="color:blue">말</span>이었지."
+
+
+'''stra,whis,tong''' : 
+
+'''이상,속삭임,말''' :
+
+"It didn't sound like any <span style="color:red">lang</span>uage I ever heard."
+
+"내가 여태 들어 본 어떤 <span style="color:blue">언어</span>하고도 달랐어."
+
+"More like one o' them <span style="color:red">guil</span>d <span style="color:red">lang</span>uages."
+
+"차라리 그 <span style="color:blue">조합</span>에서 쓰는 <span style="color:blue">언어</span> 같은 거에 가까웠지."
+
+
+'''guil,lang''' : 
+
+'''조합,언어''' :
+
+"Like the one the <span style="color:red">alch</span>emist speaks."
+
+"그 <span style="color:blue">연금술사</span>가 쓰는 말 같은 거."
+
+
+'''alch''' : 
+
+'''연금술사''' :
+
+"Go ask old <span style="color:red">Hora</span>nce. He can tell ya - if you can understand him!"
+
+"<span style="color:blue">호렌스</span> 영감한테 가서 물어봐. 그 사람이 알려 줄 거야 - 그 사람 말을 알아들을 수만 있다면!"
+
+
+'''hora''' : 
+
+'''호렌스''' :
+
+"He lives over on <span style="color:red">Iver</span>s <span style="color:red">Roun</span>ding by himself.
+
+"저기 <span style="color:blue">아이버</span>의 <span style="color:blue">굽이</span>에서 혼자 살아.
+
+
+'''iver,roun''' : 
+
+'''아이버,굽이''' :
+
+"You must be new to this village."
+
+"이 마을은 처음인가 보네."
+
+"Go see @<span style="color:red">Marn</span>ey, she'll get you there."
+
+"@<span style="color:blue">마니</span>를 찾아가 봐. 거기까지 데려다줄 거야."
+
+
+'''marn''' : 
+
+'''마니''' :
+
+"She's the daughter of <span style="color:red">Quen</span>ton - the <span style="color:red">ghos</span>t."
+
+"<span style="color:blue">쿠엔튼</span>의 딸이야 - 그 <span style="color:blue">유령</span> 말이야."
+
+
+'''dark,form''' : 
+
+'''검,형체''' :
+
+"I couldn't see too clearly. They were about <span style="color:red">man</span>-<span style="color:red">size</span>d though."
+
+"아주 또렷하게 보진 못했어. 그래도 <span style="color:blue">사람</span>만 한 <span style="color:blue">크기</span>였어."
+
+
+'''man,size''' : 
+
+'''사람,크기''' :
+
+"Yes, but they were hunched down so it was hard to see them."
+
+"그래, 하지만 웅크리고 있어서 잘 보이질 않았어."
+
+
+'''huge,wing,evil,red,eyes''' : 
+
+'''커다란,날개,사악,붉,눈''' :
+
+His <span style="color:red">eyes</span> widen. "<span style="color:red">Garg</span>oyles they were!"
+
+그의 <span style="color:blue">눈</span>이 휘둥그레진다. "<span style="color:blue">가고일</span>이었어!"
+
+"Must'a been <span style="color:red">ten</span> or <span style="color:red">twel</span>ve of 'em."
+
+"<span style="color:blue">열</span>이나 <span style="color:blue">열둘</span>은 됐을 거야."
+
+
+'''ten,twel''' : 
+
+'''열,열둘''' :
+
+"Well, perhaps more like two or three."
+
+"뭐, 어쩌면 둘이나 셋쯤이었을지도."
+
+"I didn't stay around and count 'em."
+
+"거기 남아서 세고 있진 않았으니까."
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"Yes. Big, ugly, snarling beasts."
+
+"그래. 크고, 흉측하고, 으르렁대는 짐승들이야."
+
+"'Course, they were <span style="color:red">knee</span>ling when I saw 'em."
+
+"물론 내가 봤을 땐 <span style="color:blue">무릎</span>을 꿇고 있었지만."
+
+
+'''knee''' : 
+
+'''무릎''' :
+
+"You know, on their <span style="color:red">knee</span>s."
+
+"알잖아, <span style="color:blue">무릎</span>을 대고 앉아 있었다고."
+
+
+'''tren,bell''' : 
+
+'''트렌턴,벨''' :
+
+"I don't care much for him. He's always trying to get me to sell him my <span style="color:red">wine</span> cheaper."
+
+"난 그 사람 별로야. 맨날 내 <span style="color:blue">포도주</span>를 더 싸게 팔라고 졸라 대거든."
+
+
+'''deza''' : 
+
+'''데자나''' :
+
+"She's my sweetie."
+
+"내 귀염둥이야."
+
+He clasps his hands next to his cheek. "I count the hours until I can see her."
+
+그가 두 손을 모아 뺨에 갖다 댄다. "그 사람을 볼 수 있을 때까지 시간만 세고 있어."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+"I have never talked to him. He bought <span style="color:red">wine</span> from me once but that's it."
+
+"그 사람하고는 말 한번 해 본 적 없어. 나한테서 <span style="color:blue">포도주</span>를 한 번 사 갔는데 그게 다야."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"Well, what's to say? I am glad he is again our ruler."
+
+"글쎄, 무슨 말을 하겠어? 그분이 다시 우리 통치자가 되어서 기뻐."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back if you get thirsty."
+
+"목마르면 또 와."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Ask someone else about that."
+
+"그건 다른 사람한테 물어봐."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,147 @@
+# The opening and the ending, in their order (plan 137): tools/lang/story_texts.py
+# kind	english	where	note
+I	Upon your world, five seasons have passed since your triumphant homecoming from Britannia.	intro lounge_sequence		브리타니아에서 의기양양하게 돌아온 뒤로, 당신의 세계에서는 다섯 계절이 흘렀다.
+I	You have traded the Avatar's life of peril and adventure for the lonely serenity of a world at peace. But television supermen cannot take the place of friends who died at your side!	intro lounge_sequence		당신은 위험과 모험으로 가득한 아바타의 삶을 내려놓고 평화로운 세상의 쓸쓸한 고요를 택했다. 그러나 텔레비전 속 초인들이 곁에서 죽어 간 벗들을 대신할 수는 없다!
+I	Outside, a chill wind rises...	intro lounge_sequence		바깥에서 찬 바람이 인다...
+I	...and in moments, the storm is upon you.	intro window_text		...그리고 순식간에 폭풍이 들이닥친다.
+I	Tongues of lightning lash the sky, conducting an unceasing crescendo of thunder....	intro window_text		번개의 혀가 하늘을 후려치며, 그칠 줄 모르고 커져 가는 천둥소리를 지휘한다....
+I	In a cataclysm of sound and light, a bolt of searing blue fire strikes the earth!	intro window_text		소리와 빛의 대격변 속에서, 타는 듯한 푸른 불줄기가 땅을 내리친다!
+I	Lightning among the stones!\nIs this a sign from distant Britannia?	intro window_text		돌들 사이에 번개가!\n먼 브리타니아에서 보낸 신호일까?
+I	You bolt from your house, stumbling, running blind in the storm. Into the forest, down the path, through the rain... to the stones.	intro window_text		당신은 집을 뛰쳐나가, 비틀거리며 폭풍 속을 앞도 보지 못한 채 달린다. 숲으로, 오솔길을 따라, 빗속을 뚫고... 돌들이 있는 곳으로.
+I	Near the stones, the smell of damp, blasted earth hangs in the air. In a frozen moment of lightning-struck daylight, you glimpse a tiny obsidian stone in the midst of the circle!	intro stones_sequence		돌들 가까이, 벼락 맞은 축축한 흙냄새가 감돈다. 번개가 대낮처럼 밝힌 얼어붙은 순간, 당신은 둥글게 늘어선 돌들 한가운데에서 조그만 흑요석 하나를 언뜻 본다!
+I	Wondering, you pick it up....	intro stones_sequence		의아해하며 당신은 그것을 집어 든다....
+I	...and from the heart of the stones, a softly glowing door ascends in silence!	intro stones_sequence		...그러자 돌들의 한복판에서, 은은히 빛나는 문이 소리 없이 솟아오른다!
+I	Exultant memories wash over you as you clutch the stone. When last you saw an orb such as this, it was cast down by Lord British to banish the tyrant Blackthorn!	intro stones_sequence		돌을 움켜쥐자 벅찬 기억이 밀려온다. 이런 오브를 마지막으로 본 것은, 로드 브리티시가 폭군 블랙손을 추방하려고 그것을 내던졌을 때였다!
+I	But your joy soon gives way to apprehension.\n\nThe gate to Britannia has always been blue...\nas blue as the morning sky.	intro stones_sequence		그러나 기쁨은 이내 불안으로 바뀐다.\n\n브리타니아로 가는 문은 언제나 푸른색이었다...\n아침 하늘처럼 푸른색.
+I	Abruptly, the portal quivers and begins to sink into the ground.  Its crimson light wanes!	intro stones_sequence		갑자기 문이 부르르 떨며 땅속으로 가라앉기 시작한다. 진홍빛이 사그라진다!
+I	Desperation makes the decision an easy one.	intro stones_sequence		절박한 마음에 결단은 쉽게 내려진다.
+I	"Entrusted to deliver an uncounted purse of gold, thou dost meet a poor beggar. Dost thou A) deliver the gold Honestly, knowing the trust in thee was well-placed; or B) show Compassion and give the beggar a coin, knowing it won't be missed?\q	intro gypsy_ask_questions		"몇 닢이 들었는지 세어 보지 않은 금화 주머니를 전해 달라는 부탁을 받은 그대가 가난한 거지를 만났소. 그대는 A) 그대를 향한 믿음이 헛되지 않았음을 알기에 정직하게 금화를 전하겠소, 아니면 B) 한 닢쯤 없어져도 모를 것을 알기에 거지에게 동정을 베풀어 금화 한 닢을 주겠소?\q
+I	"Thou has been prohibited by thy absent Lord from joining thy friends in a close-pitched battle. Dost thou A) refrain, so thou may Honestly claim obedience; or B) show Valor and aid thy comrades, knowing thou may deny it later?\q	intro gypsy_ask_questions		"자리를 비운 주군이 그대에게 벗들의 치열한 전투에 끼어들지 말라고 명하였소. 그대는 A) 명을 지켰다고 정직하게 말할 수 있도록 참겠소, 아니면 B) 나중에 잡아뗄 수 있음을 알기에 용맹을 떨쳐 전우들을 돕겠소?\q
+I	"A merchant owes thy friend money, now long past due. Thou dost see the same merchant drop a purse of gold. Dost thou A) Honestly return the purse intact; or B) Justly give thy friend a portion of the gold first?\q	intro gypsy_ask_questions		"어떤 상인이 그대의 벗에게 진 빚을 오래도록 갚지 않고 있소. 바로 그 상인이 금화 주머니를 떨어뜨리는 것을 그대가 보았소. 그대는 A) 정직하게 주머니를 고스란히 돌려주겠소, 아니면 B) 정의롭게 그 가운데 얼마를 벗에게 먼저 떼어 주겠소?\q
+I	"Thee and thy friend are valiant but penniless warriors. Thou both set forth to slay a mighty dragon. Thy friend dost think he slew it, but the killing blow was thine. Dost thou A) Honestly claim the reward; or B) Sacrifice the gold for the sake of thy friendship?\q	intro gypsy_ask_questions		"그대와 벗은 용감하지만 빈털터리인 전사요. 둘은 힘센 용을 잡으러 나섰소. 벗은 자기가 용을 죽였다고 생각하지만, 숨통을 끊은 것은 그대의 일격이었소. 그대는 A) 정직하게 보상을 요구하겠소, 아니면 B) 우정을 위해 금화를 희생하겠소?\q
+I	"Thou art sworn to protect thy Lord at any cost, yet thou knowest he hath committed a crime. Authorities ask thee of the affair. Dost thou A) Break thine oath by Honestly speaking; or B) uphold Honor by silently keeping thine oath?\q	intro gypsy_ask_questions		"그대는 어떤 대가를 치르더라도 주군을 지키겠다고 맹세하였으나, 주군이 죄를 저질렀음을 알고 있소. 관리들이 그 일을 그대에게 묻고 있소. 그대는 A) 정직하게 말하여 맹세를 깨겠소, 아니면 B) 입을 다물고 맹세를 지켜 명예를 받들겠소?\q
+I	"Thy friend doth seek admittance to thy spiritual order. Thou art asked to vouch for his purity of spirit, of which thou art uncertain. Dost thou A) Honestly express thy doubt; or B) Vouch for him, hoping for his Spiritual improvement?\q	intro gypsy_ask_questions		"벗이 그대의 영적인 교단에 들어오고자 하오. 그의 영혼이 순수함을 보증해 달라는 청을 받았으나, 그대는 확신이 없소. 그대는 A) 정직하게 의심을 밝히겠소, 아니면 B) 그의 영성이 나아지기를 바라며 보증해 주겠소?\q
+I	"Thy Lord doth mistakenly believe he slew a dragon. Thou hast proof that thy lance felled the beast. When asked, dost thou A) Honestly claim the kill; or B) Humbly permit thy Lord his belief?\q	intro gypsy_ask_questions		"주군은 자신이 용을 죽였다고 잘못 알고 있소. 그대에게는 그대의 창이 그 짐승을 쓰러뜨렸다는 증거가 있소. 질문을 받으면 그대는 A) 정직하게 그대의 공이라고 밝히겠소, 아니면 B) 겸양을 지켜 주군이 그리 믿게 두겠소?\q
+I	"Thou dost manage to disarm thy mortal enemy in a duel. He is at thy mercy. Dost thou A) Show Compassion by permitting him to yield; or B) Slay him, as expected of a Valiant duelist?\q	intro gypsy_ask_questions		"그대는 결투에서 철천지원수의 무기를 떨어뜨리는 데 성공했소. 그의 목숨은 그대 손에 달려 있소. 그대는 A) 동정을 베풀어 항복을 받아 주겠소, 아니면 B) 용맹한 결투자답게 그를 베겠소?\q
+I	"After twenty years thou hast found the slayer of thy best friends. The villain proves to be a man who provides the sole support for a young girl. Dost thou A) Spare him in Compassion for the child; or B) Slay him in the name of Justice?\q	intro gypsy_ask_questions		"스무 해 만에 그대는 가장 친한 벗들을 죽인 자를 찾아냈소. 알고 보니 그 악당은 한 어린 소녀를 홀로 먹여 살리는 사내요. 그대는 A) 아이를 동정하여 그를 살려 주겠소, 아니면 B) 정의의 이름으로 그를 베겠소?\q
+I	"Thee and thy friends hath been routed and ordered to retreat. In defiance of thy orders, dost thou A) Stop in Compassion to aid a wounded comrade; or B) Sacrifice thyself to slow the pursuing enemy so that others might escape?\q	intro gypsy_ask_questions		"그대와 벗들은 싸움에 져서 퇴각하라는 명을 받았소. 그 명을 어기고 그대는 A) 동정하는 마음에 멈춰 서서 다친 전우를 돕겠소, 아니면 B) 다른 이들이 달아날 수 있도록 자신을 희생하여 뒤쫓는 적을 늦추겠소?\q
+I	"Thou art sworn to uphold a Lord who doth participate in the forbidden torture of prisoners. Each night their cries of pain reach thee. Dost thou A) Show Compassion by reporting the deeds; or B) Honor thy oath and ignore the deeds?\q	intro gypsy_ask_questions		"그대가 받들기로 맹세한 주군은 금지된 포로 고문에 가담하고 있소. 밤마다 그들이 고통에 울부짖는 소리가 그대에게 들려오오. 그대는 A) 그 소행을 고발하여 동정을 베풀겠소, 아니면 B) 명예롭게 맹세를 지키며 그 소행을 못 본 체하겠소?\q
+I	"Thou hast been taught to preserve all life as sacred. A man lies fatally stung by a venomous serpent. He prays for a merciful death. Dost thou A) Show Compassion and end his pain; or B) heed thy Spiritual beliefs and turn away?\q	intro gypsy_ask_questions		"그대는 모든 생명을 신성하게 여겨 지키라고 배웠소. 한 사내가 독사에게 물려 죽어 가고 있소. 그는 자비로운 죽음을 간절히 바라오. 그대는 A) 동정을 베풀어 고통을 끝내 주겠소, 아니면 B) 영성의 믿음을 따라 돌아서겠소?\q
+I	"The Captain of the King's Guard asks that one among thee visit a hospital to cheer the children with tales of valiant personal deeds. Dost thou A) Show thy Compassion and play the braggart; or B) Humbly let another go?\q	intro gypsy_ask_questions		"왕의 경비대장이 그대들 가운데 한 사람이 병원을 찾아가 자신이 세운 용맹한 공을 이야기하며 아이들의 기운을 북돋아 달라고 청하오. 그대는 A) 동정을 베풀어 허풍선이 노릇을 하겠소, 아니면 B) 겸양을 지켜 다른 이를 보내겠소?\q
+I	"Thou hast been sent to secure a needed treaty with a distant Lord. Thy host is agreeable to thy proposal but insults thy country at dinner. Dost thou A) Valiantly bear the slurs; or B) Justly rise and demand an apology?\q	intro gypsy_ask_questions		"그대는 꼭 필요한 조약을 맺으러 먼 곳의 영주에게 파견되었소. 영주는 그대의 제안에는 호의적이나, 만찬 자리에서 그대의 나라를 모욕하오. 그대는 A) 용맹하게 모욕을 견디겠소, 아니면 B) 정의롭게 일어나 사과를 요구하겠소?\q
+I	"A burly knight accosts thee and demands thy food. Dost thou A) Valiantly refuse and engage the knight, or B) Sacrifice thy rations unto the hungry knight?\q	intro gypsy_ask_questions		"우람한 기사가 그대를 불러 세우고 음식을 내놓으라 하오. 그대는 A) 용맹하게 거절하고 기사와 맞서겠소, 아니면 B) 굶주린 기사를 위해 그대의 휴대식량을 희생하겠소?\q
+I	"During battle thou art ordered to guard thy commander's empty tent. The battle goes poorly and thou dost yearn to aid thy fellows. Dost thou A) Valiantly enter the battle; or B) Honor thy post as guard?\q	intro gypsy_ask_questions		"전투 중에 그대는 지휘관의 빈 막사를 지키라는 명을 받았소. 전세가 기울자 그대는 전우들을 돕고 싶은 마음이 간절하오. 그대는 A) 용맹하게 전투에 뛰어들겠소, 아니면 B) 명예를 지켜 보초 자리를 지키겠소?\q
+I	"A local bully pushes for a fight. Dost thou A) Valiantly trounce the rogue; or B) Decline, knowing in thy Spirit that no lasting good will come of it?\q	intro gypsy_ask_questions		"동네 불량배가 싸움을 걸어오오. 그대는 A) 용맹하게 그 악당을 혼내 주겠소, 아니면 B) 싸워 봐야 오래갈 좋은 일은 없음을 영성으로 깨닫고 물러서겠소?\q
+I	"Although a simple fisherman, thou art also a skillful swordsman. Thy Lord dost seek to assemble a peacetime guard. Dost thou A) Answer the call, so that all may witness thy Valor; or B) Humbly decline the offer to join thy Lord's largely ceremonial knighthood?\q	intro gypsy_ask_questions		"그대는 한낱 어부이지만 솜씨 좋은 검객이기도 하오. 주군이 평시의 경비대를 꾸리려 하오. 그대는 A) 모두가 그대의 용맹을 볼 수 있도록 부름에 응하겠소, 아니면 B) 대개 의례뿐인 주군의 기사단에 들라는 제안을 겸양하여 사양하겠소?\q
+I	"During a pitched battle, thou dost see a fellow desert his post, endangering many. As he flees, he is set upon by several enemies. Dost thou A) Justly let him fight alone; or B) Risk the Sacrifice of thine own life to aid him?\q	intro gypsy_ask_questions		"치열한 전투 중에 그대는 한 동료가 자리를 버리고 달아나 많은 이를 위험에 빠뜨리는 것을 보았소. 달아나는 그에게 여러 적이 덤벼드오. 그대는 A) 정의롭게 그가 홀로 싸우도록 두겠소, 아니면 B) 목숨을 희생할 위험을 무릅쓰고 그를 돕겠소?\q
+I	"Thou hast sworn to do thy Lord's bidding in all. He covets a piece of land and orders its owner removed. Dost thou A) Serve Justice, refusing to act, thus being disgraced; or B) Honor thine oath and evict the landowner?\q	intro gypsy_ask_questions		"그대는 모든 일에서 주군의 명을 따르기로 맹세하였소. 주군이 어떤 땅을 탐내어 그 주인을 쫓아내라고 명하오. 그대는 A) 정의를 받들어 명을 거부하고 불명예를 안겠소, 아니면 B) 명예롭게 맹세를 지켜 땅 주인을 쫓아내겠소?\q
+I	"Thou dost believe that virtue resides in all people. Thou dost see a rogue steal from thy Lord. Dost thou A) Call him to Justice; or B) Personally try to sway him back to the Spiritual path of good?\q	intro gypsy_ask_questions		"그대는 모든 이에게 미덕이 깃들어 있다고 믿소. 한 악당이 주군의 것을 훔치는 모습을 그대가 보았소. 그대는 A) 그를 정의의 심판에 넘기겠소, 아니면 B) 영성이 깃든 선한 길로 돌아오도록 몸소 그를 타이르겠소?\q
+I	"Unwitnessed, thou hast slain a mighty dragon in defense of thy life. A poor warrior claims the offered reward. Dost thou A) Justly step forward to claim the bounty; or B) Humbly go about thy life, secure in thy self-esteem?\q	intro gypsy_ask_questions		"아무도 보지 않는 곳에서 그대는 목숨을 지키려고 힘센 용을 죽였소. 그런데 어느 가난한 전사가 걸려 있던 보상을 달라고 나섰소. 그대는 A) 정의롭게 앞으로 나서 보상금을 요구하겠소, 아니면 B) 스스로 떳떳하니 겸양하는 마음으로 살아가겠소?\q
+I	"Thou art a bounty hunter sworn to return an alleged murderer. After his capture, thou dost come to believe him innocent. Dost thou A) Sacrifice thy sizable bounty for thy belief; or B) Honor thine oath to return him as promised?\q	intro gypsy_ask_questions		"그대는 살인 혐의자를 잡아 오기로 맹세한 현상금 사냥꾼이오. 그를 붙잡은 뒤 그대는 그가 결백하다고 믿게 되었소. 그대는 A) 그 믿음을 위해 두둑한 현상금을 희생하겠소, 아니면 B) 명예롭게 맹세를 지켜 약속대로 그를 데려가겠소?\q
+I	"Thou hast spent thy life in charitable and righteous work. Thine uncle the innkeeper lies ill and asks thee to take over his tavern. Dost thou A) Sacrifice thy life of purity to aid thy kin; or B) Decline and follow the call of Spirituality?\q	intro gypsy_ask_questions		"그대는 자선과 올바른 일에 일생을 바쳐 왔소. 여관 주인인 숙부가 병석에 누워 그대에게 선술집을 맡아 달라고 청하오. 그대는 A) 깨끗한 삶을 희생하여 혈육을 돕겠소, 아니면 B) 사양하고 영성의 부름을 따르겠소?\q
+I	"Thou art an elderly, wealthy merchant. Thy end is near. Dost thou A) Sacrifice all thy wealth to feed hundreds of starving children, receiving public adulation; or B) Humbly live out thy life, willing thy fortune to thy heirs?\q	intro gypsy_ask_questions		"그대는 나이 지긋한 부유한 상인이오. 그대의 끝이 가까웠소. 그대는 A) 전 재산을 희생해 굶주리는 아이 수백 명을 먹이고 뭇사람의 칭송을 받겠소, 아니면 B) 겸양하는 마음으로 여생을 보내며 유언으로 재산을 상속인에게 물려주겠소?\q
+I	"In thy youth thou didst pledge to marry thy sweetheart. Now thou art on a sacred quest in distant lands. Thy sweetheart doth ask thee to keep thy vow. Dost thou A) Honor thy pledge to wed; or B) Follow thy Spiritual crusade?\q	intro gypsy_ask_questions		"젊은 날 그대는 연인과 혼인하기로 맹세하였소. 지금 그대는 먼 땅에서 신성한 탐험을 하고 있소. 연인이 그대에게 맹세를 지켜 달라고 하오. 그대는 A) 명예롭게 맹세를 지켜 혼인하겠소, 아니면 B) 영성을 위한 여정을 계속하겠소?\q
+I	"Though thou art but a peasant shepherd, thou art discovered to be the sole descendant of a noble family long thought extinct. Dost thou A) Honorably take up the arms of thy ancestors; or B) Humbly resume thy life of simplicity and peace?\q	intro gypsy_ask_questions		"그대는 한낱 평민 양치기이나, 오래전에 대가 끊긴 줄 알았던 귀족 가문의 유일한 후손임이 밝혀졌소. 그대는 A) 명예롭게 조상의 가문을 잇겠소, 아니면 B) 겸양하는 마음으로 소박하고 평화로운 삶으로 돌아가겠소?\q
+I	"Thy parents wish thee to become an apprentice. Two positions are available. Dost thou A) Become an acolyte in a worthy Spiritual order; or B) Become an assistant to a humble village cobbler?\q	intro gypsy_ask_questions		"부모가 그대를 도제로 보내고 싶어 하오. 자리는 둘이오. 그대는 A) 훌륭한 영성 교단의 수련생이 되겠소, 아니면 B) 겸양을 아는 마을 구두장이의 조수가 되겠소?\q
+I	A game is already in progress.  Please run the install program to create a new character disk.	intro game_in_progress		이미 진행 중인 게임이 있다. 새 캐릭터 디스크를 만들려면 설치 프로그램을 실행해야 한다.
+I	By what name shalt thou be called?	intro create_character		그대를 어떤 이름으로 불러야 하오?
+I	And art thou Male, or Female?	intro create_character	answered with the key M or F: show both letters	그대는 남자(M)요, 여자(F)요?
+I	"Welcome, O Seeker!\q	intro create_character		"어서 오시오, 구도자여!\q
+I	A lonely stroll along an unfamiliar forest path brings you upon a curious gypsy wagon, its exotic colors dappled in the summer shade.	intro create_character		낯선 숲길을 홀로 거닐던 당신은 별난 집시 마차와 마주친다. 여름 그늘 속에서 이국적인 빛깔이 아롱진다.
+I	A woman's voice rings out with friendship, beckoning you into across the wagon's threshold and, as it happens, into another life....	intro create_character		한 여인의 목소리가 다정하게 울려 퍼지며, 마차의 문턱 너머로, 그리고 뜻밖에도 또 다른 삶 속으로 당신을 부른다....
+I	"At last thou hast come to fulfill thy destiny,\q the gypsy says. She smiles, as if in great relief.\n\n"Sit before me now, and I shall pour the light of Virtue into the shadows of thy future.\q	intro create_character		"마침내 그대가 운명을 이루러 왔구려.\q 집시가 말한다. 그녀는 크게 안도한 듯 미소를 짓는다.\n\n"이제 내 앞에 앉으시오. 그대 앞날의 그늘에 미덕의 빛을 부어 주겠소.\q
+I	On a wooden table eight bottles stand, a rainbow of bubbling liquids.\n\n"Behold the Virtues of the Avatar,\q the woman says. "Let us begin the casting!\q	intro create_character		나무 탁자 위에 병 여덟 개가 서 있다. 거품 이는 액체가 무지개를 이룬다.\n\n"아바타의 미덕을 보시오.\q 여인이 말한다. "이제 점을 시작합시다!\q
+I	"The path of the Avatar lies beneath thy feet, worthy {s},\q the gypsy intones. With a mysterious smile, she passes you the flask of shimmering liquids. "Drink of these waters and go forth among our people, who shall receive thee in joy!\q	intro create_character	{s} is the player's name	"훌륭한 {s}, 아바타의 길이 그대 발아래 놓여 있소.\q 집시가 읊조린다. 그녀는 신비로운 미소를 지으며 일렁이는 액체가 담긴 병을 건넨다. "이 물을 마시고 우리 백성에게 나아가시오. 그들이 기쁨으로 그대를 맞으리다!\q
+I	As you drink from the flask, vertigo overwhelms you. A soothing mist obscures the gypsy's face, and you sink without fear into an untroubled sleep.	intro create_character		병에 든 것을 마시자 현기증이 당신을 덮친다. 부드러운 안개가 집시의 얼굴을 가리고, 당신은 두려움 없이 평온한 잠 속으로 가라앉는다.
+I	You wake in a different time, upon another world's shore. Though the Avatar's quests bring you both triumph and tragedy, never do you stray from the path of the Eight Virtues.	intro create_character		당신은 다른 시간, 다른 세계의 바닷가에서 깨어난다. 아바타의 탐험은 당신에게 승리와 비극을 모두 안기지만, 당신은 결코 여덟 미덕의 길에서 벗어나지 않는다.
+I	The sagas of Ultima IV and Ultima V chronicle your perilous travels, and your name and your deeds are written forever among Britannia's legends....	intro create_character		울티마 IV와 울티마 V의 이야기는 당신의 위험천만한 여정을 전하고, 당신의 이름과 업적은 브리타니아의 전설 속에 영원히 새겨진다....
+I	Finally, tempered by your struggles against the enemies of Virtue, you are proven ready to answer the epic challenge of Ultima VI!	intro create_character		마침내 미덕의 적들과 싸우며 단련된 당신은, 울티마 VI의 장대한 도전에 응할 준비가 되었음을 증명한다!
+I	Male	intro transfer_columns		남자
+I	Female	intro transfer_columns		여자
+I	Mage	intro transfer_columns		마법사
+I	Bard	intro transfer_columns		음유시인
+I	Fighter	intro transfer_columns		전사
+I	Druid	intro transfer_columns		드루이드
+I	Tinker	intro transfer_columns		땜장이
+I	Paladin	intro transfer_columns		성기사
+I	Ranger	intro transfer_columns		레인저
+I	Shepherd	intro transfer_columns		양치기
+I	Avatar	intro transfer_columns		아바타
+I	Name	intro transfer_compare		이름
+I	Sex	intro transfer_compare		성별
+I	Class	intro transfer_compare		직업
+I	Str	intro transfer_compare		힘
+I	Dex	intro transfer_compare		민첩
+I	Int	intro transfer_compare		지능
+I	Magic	intro transfer_compare		마력
+I	Exp	intro transfer_compare		경험
+I	Level	intro transfer_compare		레벨
+I	TRANSFER A CHARACTER	intro transfer_drive		캐릭터 옮겨 오기
+I	Enter the letter of the\nfloppy/hard drive containing your\nUltima V Britannia\nor Ultima IV Player disk....	intro transfer_drive	the buttons A..K are below it	울티마 V 브리타니아 디스크나\n울티마 IV 플레이어 디스크가 든\n플로피/하드 드라이브의\n글자를 누르십시오....
+I	No character found!  If you wish to transfer a character from a hard disk it must be saved in a subdirectory called "\\ULTIMA".	intro transfer_drive		캐릭터를 찾을 수 없다! 하드 디스크에서 캐릭터를 옮겨 오려면 "\\ULTIMA"라는 하위 디렉터리에 저장되어 있어야 한다.
+I	A Lord British Production	intro ack_header		로드 브리티시 작품
+I	Produced by	intro acknowledgements		제작
+I	Executive Producer	intro acknowledgements		제작 총괄
+I	Programming	intro acknowledgements		프로그래밍
+I	Writing	intro acknowledgements		글
+I	Art	intro acknowledgements		그림
+I	Music	intro acknowledgements		음악
+I	Quality Assurance	intro acknowledgements		품질 검사
+I	Additional Support	intro acknowledgements		도움 주신 분들
+I	Dazed, you emerge from the portal to find yourself standing on a desolate plain. Nearby rests a massive rune-struck altar, shrouded in moonlit fog.	intro intro		얼떨떨한 채 문에서 나온 당신은 황량한 들판에 서 있다. 가까이에 룬이 새겨진 거대한 제단이 달빛 어린 안개에 싸여 있다.
+I	At first the plain is still. Then a hundred voices raise a slow, deathlike song, drawing closer and closer with each passing moment. You are seized by an urge to run...	intro intro		처음에 들판은 고요하다. 그러다 백 개의 목소리가 느리고 죽음 같은 노래를 부르며 시시각각 점점 더 다가온다. 달아나고 싶은 충동이 당신을 사로잡는다...
+I	...but you have no place to go.	intro intro		...하지만 갈 곳이 없다.
+I	Before you can offer a protest to the creatures who surround you, scaly claws grasp your body.	intro intro		당신을 에워싼 괴물들에게 항의 한마디 하기도 전에, 비늘 덮인 발톱들이 당신의 몸을 움켜쥔다.
+I	With unearthly strength, the monsters bind you to the altar stone!	intro intro		괴물들은 이 세상 것 같지 않은 힘으로 당신을 제단의 돌에 묶는다!
+I	Kneeling, the hordes sway and chant as a stately winged nightmare steps forward.	intro intro		무릎 꿇은 무리가 몸을 흔들며 읊조리는 가운데, 위풍당당한 날개 달린 악몽이 앞으로 나선다.
+I	The leader unwraps a velvet covered, brass-bound book and recites from it in a formal, stilted tongue.	intro intro		우두머리는 벨벳을 씌우고 놋쇠로 장정한 책을 풀어, 격식을 차린 딱딱한 언어로 읽어 내려간다.
+I	Shouts and jeers explode from the masses as the priest slams shut the book. In his hand a malignant dagger drips with moonlight.	intro intro		사제가 책을 탁 덮자 무리에서 고함과 야유가 터져 나온다. 그의 손에 들린 사악한 단검에서 달빛이 뚝뚝 떨어진다.
+I	You close your eyes. A dying scream, certainly your own, curdles the air.	intro intro		당신은 눈을 감는다. 죽어 가는 비명이, 틀림없이 당신 자신의 비명이 공기를 얼어붙게 한다.
+I	Catcalls, the dagger, a scream, Death....	intro intro		야유, 단검, 비명, 죽음....
+I	Pandemonium. Shrieks of rage, of terror.	intro intro		아수라장. 분노와 공포의 비명.
+I	From the inevitable, an impossibility emerges.	intro intro		피할 수 없는 일에서, 있을 수 없는 일이 일어난다.
+I	You are still alive.	intro intro		당신은 아직 살아 있다.
+I	Silent red light fills the darkness. There is the wooden clack of a crossbow, and a violet- fletched rose blooms in the priest's barren forehead.	intro intro		소리 없는 붉은 빛이 어둠을 채운다. 십자궁이 딱 하고 나무 부딪는 소리를 내자, 사제의 민둥한 이마에 보랏빛 깃을 단 장미 한 송이가 피어난다.
+I	Friendly faces vault from a newborn moongate, while a rain of quarrels holds the furious mob at bay. The knight Dupre's sword flashes twice in the darkness, slicing away your bonds!	intro intro		갓 생겨난 문게이트에서 반가운 얼굴들이 뛰어나오고, 빗발치는 볼트가 성난 무리를 막아 낸다. 기사 듀프레의 검이 어둠 속에서 두 번 번뜩이며 당신을 묶은 줄을 끊어 낸다!
+I	"Quickly, old friend! To the gate!\q Accompanied by the swordsman Shamino and a grinning, crossbow-wielding Iolo the Bard, Dupre thrusts a spare sword into your hand.	intro intro		"서두르게, 옛 친구! 문으로!\q 검사 샤미노, 그리고 십자궁을 들고 싱글거리는 음유시인 이올로와 함께, 듀프레가 여분의 검을 당신 손에 쥐여 준다.
+I	Snatching the fallen priest's book, Iolo dives into the redness with Shamino at his heels. The howling throng surges forward, all of one terrible mind.	intro intro		이올로가 쓰러진 사제의 책을 낚아채 붉은 빛 속으로 뛰어들고, 샤미노가 바짝 뒤따른다. 울부짖는 무리가 하나같이 무시무시한 마음으로 밀려든다.
+I	The gate wanes rapidly as you and Dupre charge through...	intro intro		문이 빠르게 사그라지는 가운데, 당신과 듀프레가 뛰어든다...
+I	...but not rapidly enough.	intro intro		...하지만 문은 충분히 빨리 닫히지 않았다.
+I	From the mob's vanguard, three of the abominations scramble toward the gate. Driven by fury, the creatures hurl their bodies into the portal's last handspan of light!	intro intro		무리의 선두에서 흉물 셋이 문으로 달려든다. 분노에 사로잡힌 괴물들은 한 뼘 남은 문의 마지막 빛 속으로 몸을 내던진다!
+I	A glowing portal springs from the floor!	ending play		바닥에서 빛나는 문이 솟아오른다!
+I	From its crimson depths Lord British emerges, trailed by the mage Nystul. Anguish and disbelief prevail on the royal seer's face, but Lord British directs his stony gaze at you and speaks as if to a wayward child.	ending play		진홍빛 깊은 곳에서 로드 브리티시가 모습을 드러내고, 마법사 니스툴이 뒤따른다. 왕실 선견자의 얼굴에는 비통함과 불신이 가득하지만, 로드 브리티시는 돌처럼 굳은 시선을 당신에게 향한 채 말 안 듣는 아이를 대하듯 말한다.
+I	"Thou didst have just cause to burgle our Codex, I trust\q His Majesty says. "But for Virtue's sake...	ending play		"우리 경전을 훔친 데에는 마땅한 까닭이 있었으리라 믿네.\q 폐하가 말한다. "하지만 미덕을 생각해서라도...
+I	"WHAT HAST THOU DONE WITH IT?\q	ending play		"대체 그것을 어떻게 한 것인가?\q
+I	You pick up the concave lens and pass it to the King. "Was the book ever truly ours, Your Majesty? Was it written for Britannia alone? Thou dost no longer hold the Codex, but is its wisdom indeed lost? Look into the Vortex, and let the Codex answer for itself!\q	ending play		당신은 오목 렌즈를 집어 왕에게 건넨다. "그 책이 정녕 우리의 것이었습니까, 폐하? 브리타니아만을 위해 쓰인 것이었습니까? 폐하께서는 이제 경전을 갖고 계시지 않지만, 그 지혜까지 정말 사라졌습니까? 소용돌이를 들여다보시고, 경전이 스스로 답하게 하십시오!\q
+I	As Lord British holds the glass before the wall, the Codex of Ultimate Wisdom wavers into view against a myriad of swimming stars!	ending play		로드 브리티시가 벽 앞에 렌즈를 들자, 헤엄치는 무수한 별을 배경으로 궁극의 지혜의 경전이 일렁이며 나타난다!
+I	Yet the book remains closed.	ending play		그러나 책은 여전히 덮여 있다.
+I	And waves of heat shimmer in the air, heralding the birth of another red gate!	ending play		그리고 열기의 물결이 공기 중에 아른거리며, 또 하나의 붉은 문이 태어남을 알린다!
+I	King Draxinusom of the Gargoyles strides forward, flanked by a small army of wingless attendants. Like Lord British, he seems to suppress his rage only through a heroic effort of will. His scaly hand grasps your shoulder, and your Amulet of Submission grows very warm.	ending play		가고일의 왕 드락시누좀이 날개 없는 수행원 한 무리를 거느리고 성큼성큼 걸어 나온다. 로드 브리티시처럼 그도 영웅적인 의지로 간신히 분노를 억누르는 듯하다. 비늘 덮인 손이 당신의 어깨를 움켜쥐자, 복종의 부적이 아주 따뜻해진다.
+I	"Thy time hath come, Thief,\q he says.	ending play		"그대의 때가 왔다, 도둑이여.\q 그가 말한다.
+I	Quickly you reach down to seize the convex lens...	ending play		당신은 재빨리 손을 뻗어 볼록 렌즈를 집어 들고...
+I	...and you press it into the hand of the towering Gargoyle king, meeting his sunken eyes. "Join my Lord in his search for peace, I beg thee.\q	ending play		...우뚝 선 가고일 왕의 손에 쥐여 주며 그의 움푹한 눈을 마주 본다. "부디 저의 주군과 함께 평화를 찾아 주십시오.\q
+I	At your urging, King Draxinusom reluctantly raises his lens to catch the light. As Lord British holds up his own lens, every eye in the room, human and Gargoyle alike, fixes upon the image of the Codex which shines upon the wall.	ending play		당신의 간청에 드락시누좀 왕은 마지못해 렌즈를 들어 빛을 모은다. 로드 브리티시도 자신의 렌즈를 들어 올리자, 방 안의 모든 눈이, 인간과 가고일을 가리지 않고, 벽에 비친 경전의 모습에 쏠린다.
+I	The ancient book opens. Both kings gaze upon its pages in spellbound silence, as the eloquence of Ultimate Wisdom is revealed in the tongues of each lord's domain. You, too, can read the answers the Codex gives...	ending play		오래된 책이 펼쳐진다. 두 왕은 넋을 잃고 말없이 책장을 바라보고, 궁극의 지혜가 저마다 다스리는 땅의 언어로 유창하게 드러난다. 당신도 경전이 주는 답을 읽을 수 있다...
+I	...and when its wisdom is gleaned, when Lord British and King Draxinusom turn to each other as friends, hating no longer, fearing no more, you know that your mission in Britannia has ended at last.	ending play		...그 지혜를 모두 얻고, 로드 브리티시와 드락시누좀 왕이 더는 미워하지도 두려워하지도 않는 벗으로 서로를 마주할 때, 당신은 브리타니아에서의 사명이 마침내 끝났음을 안다.
+I	CONGRATULATIONS	ending play		축하하오!
+I	Thou hast completed Ultima VI: The False	ending play	one sentence over three lines: this one, then the time, both centred	그대는 울티마 VI: 거짓 예언자를
+I	{n} year	ending play		{n}년
+I	{n} years	ending play		{n}년
+I	{n} month	ending play		{n}개월
+I	{n} months	ending play		{n}개월
+I	{n} day	ending play		{n}일
+I	{n} days	ending play		{n}일
+I	Prophet, in {s}.	ending play	the line after it: {s} is the time, "2 years 3 months 1 day" from the rows above	{s} 만에 완수하였소.
+I	Report thy feat unto Lord British at Origin	ending play	one sentence over two lines, with the next one	그대의 위업을 오리진 시스템즈의
+I	Systems!	ending play		로드 브리티시에게 알리시오!
+G mainmenu.shp 0 0	Introduction	picture: key I, 12 cells		도입부(I)
+G mainmenu.shp 0 1	Create a Character	picture: key C, 12 cells		캐릭터 만들기(C)
+G mainmenu.shp 0 2	Transfer a Character	picture: key T, 12 cells		캐릭터 옮겨 오기(T)
+G mainmenu.shp 0 3	Acknowledgements	picture: key A, 12 cells		제작진(A)
+G mainmenu.shp 0 4	Journey Onward	picture: key J, 12 cells		여정 계속(J)
+G vellum1.shp 1 0	Transfer	picture: key T, 7 cells		옮기기(T)
+G vellum1.shp 2 0	New Name	picture: key N, 7 cells		새 이름(N)
+G vellum1.shp 3 0	New Sex	picture: key S, 6 cells		성별(S)
+G vellum1.shp 4 0	ESC-Abort	picture: key ESC or A, 8 cells		취소(ESC)
+G vellum1.shp 16 0	Continue	picture: key C, 7 cells		계속(C)
+G vellum1.shp 18 0	New Portrait	picture: key P, 10 cells		새 초상(P)

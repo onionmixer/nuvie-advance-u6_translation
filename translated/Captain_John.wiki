@@ -1,0 +1,342 @@
+[[image:t_183.jpg]]
+
+
+=='''Captain John'''<br><br>'''존 선장'''==
+
+
+
+===Introduction===
+
+a long-haired gentleman with a scholarly demeanor.
+
+학자다운 풍모를 지닌 장발의 신사다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Ah, my good friend! Thou hast returned!"
+
+"아, 나의 좋은 벗이여! 돌아왔구려!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Praise the virtues! Humans have arrived here at last!"
+
+"미덕에 찬미를! 마침내 인간들이 이곳에 왔구려!"
+
+"But what's this? Not just any humans--the Avatar!"
+
+"아니, 이게 누구요? 그냥 인간이 아니라--아바타가 아니오!"
+
+"'Tis most fortuitous that thou hast returned, noble <Avatar Name>."
+
+"그대가 돌아오다니 참으로 다행한 일이오, 고귀한 <이름>."
+
+"Many <span style="color:red">cata</span>clysms have occurred since thou last visited Britannia!"
+
+"그대가 지난번 브리타니아를 다녀간 뒤로 수많은 <span style="color:blue">대격변</span>이 일어났소!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Why, I'm Captain John, <Avatar Name>!"
+
+"아니, 나는 존 선장이오, <이름>!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"For several years I have been here in the <span style="color:red">cata</span>combs, <span style="color:red">stud</span>ying the <span style="color:red">garg</span>oyles."
+
+"나는 여러 해 동안 이곳 <span style="color:blue">지하 묘지</span>에서 <span style="color:blue">가고일</span>들을 <span style="color:blue">연구</span>해 왔소."
+
+
+'''stud''' : 
+
+'''연구''' :
+
+"Yes, I have learned much about them!"
+
+"그렇소, 그들에 대해 많은 것을 알아냈소!"
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"They are not evil, as most humans <span style="color:red">beli</span>eve!"
+
+"대부분의 인간이 품은 <span style="color:blue">믿음</span>과 달리, 그들은 사악하지 않소!"
+
+"I have spent much time <span style="color:red">talk</span>ing to them, and I have found them to be almost human."
+
+"나는 그들과 오랜 시간 <span style="color:blue">대화</span>를 나누었고, 그들이 거의 인간과 다름없다는 것을 알게 되었소."
+
+"I have learned about their <span style="color:red">soci</span>ety, their <span style="color:red">beli</span>efs and their <span style="color:red">lang</span>uage."
+
+"그들의 <span style="color:blue">사회</span>와 <span style="color:blue">믿음</span>, 그리고 <span style="color:blue">언어</span>에 대해 배웠소."
+
+
+'''know,worl,cata''' : 
+
+'''알,지식,세계,대격변,지하 묘지''' :
+
+"The <span style="color:red">garg</span>oyle <span style="color:red">worl</span>d, once as large as Britannia itself, is slowly being destroyed!"
+
+"한때 브리타니아만큼이나 넓었던 <span style="color:blue">가고일</span>의 <span style="color:blue">세계</span>가 서서히 파괴되고 있소!"
+
+"The forces thou set in motion have caused great sections of their land to fall off into the void!"
+
+"그대가 일으킨 힘 때문에 그들의 땅이 뭉텅뭉텅 떨어져 나가 공허 속으로 사라졌소!"
+
+"Only a single <span style="color:red">garg</span>oyle <span style="color:red">city</span> remains."
+
+"<span style="color:blue">가고일</span>의 <span style="color:blue">도시</span>는 단 하나만 남았소."
+
+
+'''city''' : 
+
+'''도시''' :
+
+"The <span style="color:red">garg</span>oyle <span style="color:red">City</span> of Investigation, their place of learning and government, is all that is left."
+
+"그들의 배움과 통치의 터전인 <span style="color:blue">가고일</span>의 '탐구의 <span style="color:blue">도시</span>'만이 남아 있소."
+
+"Thou must do something to save the <span style="color:red">garg</span>oyle race!"
+
+"그대가 <span style="color:blue">가고일</span> 종족을 구하기 위해 무언가 해야 하오!"
+
+"I <span style="color:red">know</span> not what, however."
+
+"하지만 그것이 무엇인지는 나도 <span style="color:blue">알</span>지 못하오."
+
+"Thou must <span style="color:red">talk</span> to the <span style="color:red">garg</span>oyles."
+
+"그대가 <span style="color:blue">가고일</span>들과 <span style="color:blue">대화</span>해야 하오."
+
+
+'''soci''' : 
+
+'''사회''' :
+
+"There are two kinds of <span style="color:red">garg</span>oyles, winged and wingless ones."
+
+"<span style="color:blue">가고일</span>에는 두 부류가 있소. 날개 달린 이들과 날개 없는 이들이오."
+
+"At first it seemed as if the wingless ones were slaves."
+
+"처음에는 날개 없는 이들이 노예인 것처럼 보였소."
+
+"But now I <span style="color:red">know</span> that the wingless ones are beloved and valued family members."
+
+"하지만 이제는 날개 없는 이들이 사랑받고 소중히 여겨지는 가족의 일원임을 <span style="color:blue">알</span>고 있소."
+
+"They must be told what to do, because they are not truly intelligent."
+
+"그들은 참된 지능을 갖추지 못했기에, 무엇을 할지 일러 주어야 하오."
+
+"The <span style="color:red">garg</span>oyles live honorably, by their own set of <span style="color:red">beli</span>efs."
+
+"<span style="color:blue">가고일</span>들은 자기들 나름의 <span style="color:blue">믿음</span>에 따라 명예롭게 살아가오."
+
+
+'''beli''' : 
+
+'''믿음''' :
+
+"The <span style="color:red">garg</span>oyles' <span style="color:red">beli</span>efs are much like our own."
+
+"<span style="color:blue">가고일</span>들의 <span style="color:blue">믿음</span>은 우리의 것과 매우 비슷하오."
+
+"Where we have the three principles of Truth, Love and Courage, they have the principles of Control, Passion and Diligence."
+
+"우리에게 진리, 사랑, 용기의 세 원리가 있듯이, 그들에게는 통제, 열정, 근면의 원리가 있소."
+
+"Directly, these lead to the virtues of Direction, Feeling, and Persistence."
+
+"이 원리들은 저마다 곧바로 방향, 감정, 끈기의 미덕으로 이어지오."
+
+"Combined, they lead to Balance, Achievement and Precision."
+
+"둘씩 합쳐지면 균형, 성취, 정밀함으로 이어지오."
+
+"Taken all together, they point to Order."
+
+"모두 합치면 질서를 가리키오."
+
+"And the sum of all the principles is Singularity."
+
+"그리고 모든 원리의 총합이 단일성이오."
+
+"<span style="color:red">Garg</span>oyle <span style="color:red">soci</span>ety stresses unity and singularity in all things."
+
+"<span style="color:blue">가고일</span> <span style="color:blue">사회</span>는 모든 일에서 통일과 단일성을 강조하오."
+
+"They have to; their <span style="color:red">worl</span>d has always been harsh, even before the <span style="color:red">cata</span>clysms."
+
+"그럴 수밖에 없소. 그들의 <span style="color:blue">세계</span>는 <span style="color:blue">대격변</span> 이전에도 늘 혹독했으니 말이오."
+
+
+'''lang,talk''' : 
+
+'''언어,대화''' :
+
+"With the help of a <span style="color:red">garg</span>oyle child, <span style="color:red">Beh</span> <span style="color:red">Lem</span>, I have learned how to speak their <span style="color:red">lang</span>uage."
+
+"<span style="color:blue">가고일</span> 아이 <span style="color:blue">베</span> <span style="color:blue">렘</span>의 도움으로 나는 그들의 <span style="color:blue">언어</span>를 말하는 법을 배웠소."
+
+"Wouldst thou like to learn?"
+
+"그대도 배우고 싶소?"
+
+'''no'''-"But you must!"
+
+'''아니오'''-"하지만 배워야 하오!"
+
+"Thou hast no chance of saving the <span style="color:red">garg</span>oyles if thou <span style="color:red">know</span>est not their <span style="color:red">lang</span>uage!"
+
+"그들의 <span style="color:blue">언어</span>를 <span style="color:blue">알</span>지 못하면 그대가 <span style="color:blue">가고일</span>들을 구할 가망은 없소!"
+
+'''yes'''-"I had a silver tablet that contained much of what I had learned."
+
+'''예'''-"내가 배운 것을 많이 담아 둔 은 서판이 있었소."
+
+"I gave it to some gypsies to take to Mariah, at the Lycaeum."
+
+"그것을 리케움의 머라이어에게 전해 달라고 집시들에게 맡겼소."
+
+"Did it arrive safely?"
+
+"무사히 도착했소?"
+
+'''yes'''-"Good! I am glad to <span style="color:red">know</span> that the gypsies kept their word."
+
+'''예'''-"잘됐소! 집시들이 약속을 지켰음을 <span style="color:blue">알</span>게 되어 기쁘오."
+
+"That tablet must have amazed Mariah!"
+
+"그 서판을 보고 머라이어가 깜짝 놀랐겠구려!"
+
+'''no'''-"No?! But I paid money, good money, for them to carry it to her!"
+
+'''아니오'''-"아니라고?! 하지만 그것을 그녀에게 가져다주라고 돈을, 적지 않은 돈을 치렀소!"
+
+"No matter. Now that thou art here, all is well."
+
+"상관없소. 이제 그대가 여기 왔으니 다 잘된 것이오."
+
+"You can <span style="color:red">stud</span>y the <span style="color:red">garg</span>oyles yourself, and carry the <span style="color:red">know</span>ledge back to the surface!"
+
+"그대가 직접 <span style="color:blue">가고일</span>들을 <span style="color:blue">연구</span>해서, 그 <span style="color:blue">지식</span>을 지상으로 가져갈 수 있소!"
+
+
+"Here." He hands you a scroll."
+
+"받으시오." 그가 당신에게 두루마리를 건넨다."
+
+"Use this scroll; it contains a basic vocabulary of the <span style="color:red">Garg</span>oyle <span style="color:red">lang</span>uage."
+
+"이 두루마리를 쓰시오. <span style="color:blue">가고일</span> <span style="color:blue">언어</span>의 기초 어휘가 담겨 있소."
+
+
+'''beh,lem''' : 
+
+'''베,렘''' :
+
+"He and I meet every day at noon, where Hythloth emerges in the <span style="color:red">garg</span>oyle lands."
+
+"그와 나는 날마다 정오에, 히슬로스가 <span style="color:blue">가고일</span>의 땅으로 나오는 곳에서 만나오."
+
+"Go and speak with him, learn about the <span style="color:red">garg</span>oyles."
+
+"가서 그와 이야기하고 <span style="color:blue">가고일</span>들에 대해 배우시오."
+
+"You must save them!"
+
+"그대가 그들을 구해야 하오!"
+
+
+'''join''' : 
+
+'''합류''' :
+
+"No, I cannot. I must stay here and continue my writing."
+
+"아니, 그럴 수 없소. 나는 여기 남아 집필을 계속해야 하오."
+
+"But <span style="color:red">Beh</span> <span style="color:red">Lem</span> may <span style="color:red">join</span> thee."
+
+"하지만 <span style="color:blue">베</span> <span style="color:blue">렘</span>이라면 그대와 <span style="color:blue">합류</span>할지도 모르오."
+
+"With his help, thou canst travel the <span style="color:red">garg</span>oyle lands and learn how to save them."
+
+"그의 도움이 있으면 그대는 <span style="color:blue">가고일</span>의 땅을 여행하며 그들을 구할 방법을 알아낼 수 있을 것이오."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell again, noble Avatar."
+
+"다시 한번 잘 가시오, 고귀한 아바타."
+
+"As the <span style="color:red">garg</span>oyles say, 'May thy persistence and precision lead to success.'"
+
+"<span style="color:blue">가고일</span>들의 말처럼, '그대의 끈기와 정밀함이 성공으로 이어지기를.'"
+
+"Upon you rests the future of an entire race."
+
+"한 종족 전체의 앞날이 그대에게 달려 있소."
+
+
+'''If haven't learned about Beh Lem''' : 
+
+'''베 렘에 대해 듣지 못했다면''' :
+
+"Wait!"
+
+"잠깐!"
+
+"Thou must meet <span style="color:red">Beh</span> <span style="color:red">Lem</span> and travel with him among the <span style="color:red">garg</span>oyle people."
+
+"그대는 <span style="color:blue">베</span> <span style="color:blue">렘</span>을 만나 그와 함께 <span style="color:blue">가고일</span>들 사이를 여행해야 하오."
+
+"That is the only way you can save them, and save them you must!"
+
+"그것만이 그들을 구할 유일한 길이고, 그대는 반드시 그들을 구해야 하오!"
+
+"And without <span style="color:red">Beh</span> <span style="color:red">Lem</span> with you, the <span style="color:red">garg</span>oyles will attack!"
+
+"그리고 <span style="color:blue">베</span> <span style="color:blue">렘</span>이 곁에 없으면 <span style="color:blue">가고일</span>들이 공격해 올 것이오!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Oh, the things I could say of that!"
+
+"아, 그 일이라면 할 말이 얼마나 많은지 모르오!"
+
+"But we have not the time."
+
+"하지만 우리에게는 시간이 없소."
+
+"When both <span style="color:red">worl</span>ds have been saved, then we can discuss such matters."
+
+"두 <span style="color:blue">세계</span>가 모두 구원받은 뒤에, 그때 그런 이야기를 나눌 수 있을 것이오."
+
+
+[[Category:Ultima6Translation]]

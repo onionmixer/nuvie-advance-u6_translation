@@ -1,0 +1,186 @@
+[[image:t_156.jpg]]
+
+
+=='''Morchella'''<br><br>'''모르첼라'''==
+
+
+
+===Introduction===
+
+a tough-looking woman with a walk like a troll.
+
+트롤 같은 걸음걸이의 억세 보이는 여자다.
+
+
+
+===대화===
+
+She stares insolently at you.
+
+그녀가 당신을 건방지게 빤히 쳐다본다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Morchella."
+
+"난 모르첼라야."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I be a retired <span style="color:red">sail</span>or, that I am."
+
+"난 은퇴한 <span style="color:blue">뱃사람</span>이야, 암, 그렇고말고."
+
+"Thou wert a <span style="color:red">pira</span>te!"
+
+"그대는 <span style="color:blue">해적</span>이었잖소!"
+
+"Well! How rude!" She turns up her nose and leaves.
+
+"허! 무례하기는!" 그녀가 코를 치켜들고 가 버린다.
+
+"An <span style="color:red">hone</span>st one, mind ye."
+
+"<span style="color:blue">정직</span>한 뱃사람이지, 알아 둬."
+
+
+'''pira''' : 
+
+'''해적''' :
+
+"I know nothing about that!" She walks off in a huff.
+
+"그런 건 아무것도 몰라!" 그녀가 발끈해서 가 버린다.
+
+
+'''hone,sail''' : 
+
+'''정직,뱃사람,항해''' :
+
+"That's right, me bucko. Why, I've <span style="color:red">sail</span>ed with <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish and <span style="color:red">Capt</span>ain <span style="color:red">John</span>."
+
+"그렇고말고, 이 친구야. 이래 봬도 난 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>하고도, <span style="color:blue">존</span> <span style="color:blue">선장</span>하고도 같이 <span style="color:blue">항해</span>했다고."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"He walks with a limp, ye know. 'Fraid of mice, too, he is."
+
+"그 양반 다리를 절어, 알아? 쥐도 무서워한다고."
+
+
+'''capt,john''' : 
+
+'''선장,존''' :
+
+"He offered to marry me but of course I refused. Didn't want to be tied down."
+
+"나한테 결혼하자고 했지만 물론 거절했지. 매여 살기는 싫었거든."
+
+
+'''map''' : 
+
+'''지도''' :
+
+She looks around furtively first. "Well, now, I might have seen the likes of that in me travels..."
+
+그녀가 먼저 주위를 슬쩍 살핀다. "글쎄, 돌아다니다가 그 비슷한 걸 봤을지도 모르지..."
+
+"Tell ye what, matey:"
+
+"이렇게 하자고, 친구:"
+
+"If ye give me a <span style="color:red">shie</span>ld of the Order of the <span style="color:red">Serp</span>ent, I'll tell ye where that <span style="color:red">map</span> be at."
+
+"<span style="color:blue">뱀</span> 기사단의 <span style="color:blue">방패</span>를 하나 주면, 그 <span style="color:blue">지도</span>가 어디 있는지 알려 주지."
+
+
+'''cara,lad''' : 
+
+'''캐러던,젊은이''' :
+
+"I might even ask 'im to marry me." She winks slyly at you.
+
+"내 쪽에서 결혼하자고 할지도 몰라." 그녀가 당신에게 능청스럽게 윙크한다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"So long, matey."
+
+"잘 가, 친구."
+
+
+'''shie,serp,magi''' : 
+
+'''방패,뱀,마법''' :
+
+'''If didn't ask about map''' : 
+
+'''지도에 대해 묻지 않았다면''' :
+
+Don't know what to say 'bout that, matey."
+
+그건 뭐라고 해 줄 말이 없네, 친구."
+
+'''If given shield''' : 
+
+'''방패를 주었다면''' :
+
+"Now all I need is a <span style="color:red">magi</span>c sword; then methinks I'll be a knight."
+
+"이제 <span style="color:blue">마법</span> 검만 있으면 돼. 그럼 나도 기사가 될 것 같거든."
+
+'''If asked about map, but not given shield''' : 
+
+'''지도에 대해 물었으나 방패를 주지 않았다면''' :
+
+"If I had a Silver <span style="color:red">Serp</span>ent <span style="color:red">shie</span>ld, I'd give it to <span style="color:red">Cara</span>don."
+
+"은빛 <span style="color:blue">뱀</span> <span style="color:blue">방패</span>가 있다면 <span style="color:blue">캐러던</span>한테 줄 텐데."
+
+"He's a fine, brave <span style="color:red">lad</span>, he is."
+
+"훌륭하고 용감한 <span style="color:blue">젊은이</span>야, 정말."
+
+'''If asked about map and have shield''' : 
+
+'''지도에 대해 물었고 방패가 있다면''' :
+
+"That be quite a prize there, matey. Will ye trade it to me for a bit o' <span style="color:red">map</span>?"
+
+"그거 대단한 물건이네, 친구. <span style="color:blue">지도</span> 한 조각하고 바꿀 거야?"
+
+'''no'''-"Then leave me be!" She turns her back angrily on you and walks off.
+
+'''아니오'''-"그럼 날 내버려 둬!" 그녀가 화난 듯 당신에게 등을 돌리고 가 버린다.
+
+'''yes'''-From a little box Morchella hands over a piece of paper. It is a piece of the <span style="color:red">pira</span>te <span style="color:red">map</span>.
+
+'''예'''-모르첼라가 작은 상자에서 종이 한 장을 꺼내 건넨다. <span style="color:blue">해적</span> <span style="color:blue">지도</span>의 한 조각이다.
+
+"I was going to give this <span style="color:red">magi</span>c <span style="color:red">shie</span>ld to <span style="color:red">Cara</span>don, but methinks I'll keep it for meself instead!"
+
+"이 <span style="color:blue">마법</span> <span style="color:blue">방패</span>는 <span style="color:blue">캐러던</span>한테 주려고 했는데, 아무래도 그냥 내가 갖는 게 좋겠어!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Good <Time of Day>, <Gender>." She walks off.
+
+"좋은 <시간> 보내, <성별>." 그녀가 가 버린다.
+
+
+[[Category:Ultima6Translation]]

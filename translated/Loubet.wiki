@@ -1,0 +1,216 @@
+[[image:t_158.jpg]]
+
+=='''Loubet'''<br><br>'''루베'''==
+
+
+
+===Introduction===
+
+a tall and dashing gentleman.
+
+키가 크고 멋들어진 신사다.
+
+
+
+===대화===
+
+He greets you with an elaborate bow and flourish. "Good <Time of Day>, mon ami"
+
+그가 화려한 몸짓을 곁들인 공들인 절로 당신을 맞는다. "좋은 <시간>이에요, 몽 아미"
+
+"'Ave you come to moi for <span style="color:red">inst</span>ruction?"
+
+"이 무아에게 <span style="color:blue">교습</span>을 받으러 오셨나요?"
+
+
+'''no'''-"You 'ave but to <span style="color:red">ask</span>, mah friend."
+
+'''아니오'''-"<span style="color:blue">청</span>하기만 하면 된답니다, 내 친구."
+
+'''yes'''-Loubet hands you a <span style="color:red">foil</span> and a mask of golden mesh.
+
+'''예'''-루베가 당신에게 <span style="color:blue">플뢰레</span> 한 자루와 금빛 그물 마스크를 건넨다.
+
+He shows you the correct stance, then you spar for a bit.
+
+그가 올바른 자세를 보여 주고, 이어서 둘은 잠시 대련한다.
+
+"Now ze off hand, <Gender>... Mon dieu, you are (how you say it?) ambidextrous! Very good, mah friend."
+
+"이제 반대쪽 손이에요, <성별>... 몽 디외, 당신은 (그걸 뭐라고 하더라?) 양손잡이군요! 아주 좋아요, 내 친구."
+
+M'sieur Loubet is a skilled teacher, and you feel like you've really learned something.
+
+무슈 루베는 솜씨 좋은 선생이고, 당신은 정말로 무언가를 배운 기분이 든다.
+
+
+'''prac,ask,less''' : 
+
+'''연습,청,수업''' :
+
+'''If already sparred''' : 
+
+'''이미 대련했다면''' :
+
+"But no! You are too skilled, I 'ave nothing more to teach you!"
+
+"아니, 안 돼요! 당신은 솜씨가 너무 좋아서, 내가 더 가르칠 게 없어요!"
+
+'''if not at training hall''' : 
+
+'''훈련장이 아니라면''' :
+
+"<span style="color:red">Prac</span>tice? Here? Surely you jest!"
+
+"<span style="color:blue">연습</span>? 여기서요? 농담이시겠지요!"
+
+"No, come to ma salle sometime, zen we will spar, yes?"
+
+"아니, 언제 내 살로 오세요, 그때 대련하지요, 위?"
+
+
+'''fenc,inst''' : 
+
+'''펜싱,교습''' :
+
+"Oui, I teach ze <span style="color:red">fenc</span>ing here in my salle, my school."
+
+"위, 나는 여기 내 살, 그러니까 내 학교에서 <span style="color:blue">펜싱</span>을 가르치지요."
+
+"Is very difficult sometimes. Most fighters, zey have no subtlety, no finesse."
+
+"가끔은 아주 힘들어요. 전사들은 대개, 섬세함도 없고 기교도 없거든요."
+
+He turns up his nose and sniffs aristocratically.
+
+그가 코를 치켜들고 귀족처럼 콧방귀를 뀐다.
+
+'''If sparred''' : 
+
+'''대련했다면''' :
+
+"Zey are not like you, mah friend! You are most talented!"
+
+"그들은 당신 같지 않아요, 내 친구! 당신은 재능이 아주 뛰어나요!"
+
+'''If not sparred''' : 
+
+'''대련하지 않았다면''' :
+
+"But you, you look much better than that, my friend."
+
+"하지만 당신, 당신은 그보다 훨씬 나아 보이는군요, 내 친구."
+
+"(Just <span style="color:red">ask</span>/Come to ma salle sometime) and I'll give you a <span style="color:red">less</span>on!"
+
+"(<span style="color:blue">청</span>하기만 하면/언제 내 살로 오면) <span style="color:blue">수업</span>을 해 드리지요!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am M'sieur Loubet"
+
+"나는 무슈 루베랍니다"
+
+"<span style="color:red">Touc</span>he!" He wields his <span style="color:red">foil</span> casually, lunging at an imaginary target.
+
+"<span style="color:blue">투셰</span>!" 그가 <span style="color:blue">플뢰레</span>를 가볍게 놀리며 가상의 표적을 향해 찌르고 든다.
+
+'''If previously asked name''' : 
+
+'''전에 이름을 물었다면''' :
+
+"But you already know who I am, silly person!"
+
+"하지만 내가 누군지는 이미 알잖아요, 실없는 사람 같으니!"
+
+'''If not previously asked name''' : 
+
+'''전에 이름을 묻지 않았다면''' :
+
+"Much pleased to meet you, madame/m'sieur"
+
+"만나서 무척 반가워요, 마담/무슈"
+
+
+'''touc''' : 
+
+'''투셰,터치''' :
+
+"Zat simply means '<span style="color:red">touc</span>h.' In <span style="color:red">fenc</span>ing we <span style="color:red">scor</span>e by <span style="color:red">touc</span>hing ze opponent with ze <span style="color:red">foil</span> <span style="color:red">tip</span>."
+
+"그건 그저 '<span style="color:blue">터치</span>'라는 뜻이에요. <span style="color:blue">펜싱</span>에서는 <span style="color:blue">플뢰레</span> <span style="color:blue">끝</span>으로 상대를 <span style="color:blue">터치</span>해서 <span style="color:blue">득점</span>하지요."
+
+
+'''foil,tip,scor''' : 
+
+'''플뢰레,끝,득점''' :
+
+"Zey are blunt on ze end, see?"
+
+"끝이 뭉툭하지요, 보이나요?"
+
+"Ze first third of ze blade (near ze 'andle) is 'forte'--strong. It is good to parry with zis part of ze sword."
+
+"칼날의 처음 삼분의 일(손잡이 가까운 쪽)은 '포르트'--강한 곳이에요. 칼의 이 부분으로 막아 내는 게 좋지요."
+
+"Ze rest of ze blade is 'foible'--weak and flexible."
+
+"칼날의 나머지는 '푸아블'--약하고 낭창낭창한 곳이에요."
+
+"Ze <span style="color:red">foil</span>, she is a very delicate thing. There must be much skill, yes?"
+
+"<span style="color:blue">플뢰레</span>, 그녀는 아주 섬세한 물건이에요. 솜씨가 많이 있어야 하지요, 위?"
+
+"You must 'old ze sword like a living bird:"
+
+"칼은 살아 있는 새처럼 쥐어야 해요:"
+
+"Too loose and she flies away. Too tight and she smothers. Just right, and..."
+
+"너무 느슨하면 날아가 버려요. 너무 꽉 쥐면 숨이 막혀요. 딱 알맞게 쥐면..."
+
+"She sings very sweet!" He strikes metal and the <span style="color:red">foil</span> makes a <span style="color:red">plea</span>sant <span style="color:red">ring</span>ing <span style="color:red">nois</span>e.
+
+"아주 달콤하게 노래하지요!" 그가 쇠를 치자 <span style="color:blue">플뢰레</span>가 <span style="color:blue">듣기 좋은</span> <span style="color:blue">울림</span> <span style="color:blue">소리</span>를 낸다.
+
+
+'''nois,plea,ring,hear''' : 
+
+'''소리,듣기 좋은,울림,듣기''' :
+
+"SHINGGG!°"
+
+"챠아아앙!°"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am ze <span style="color:red">fenc</span>ing <span style="color:red">inst</span>ructor."
+
+"나는 <span style="color:blue">펜싱</span> <span style="color:blue">교습</span> 선생이랍니다."
+
+
+'''bye,au r''' : 
+
+'''작별,오 르부아''' :
+
+"Au revoir!"
+
+"오 르부아!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot 'elp you with zat."
+
+"그건 도와 드릴 수 없군요."
+
+
+[[Category:Ultima6Translation]]

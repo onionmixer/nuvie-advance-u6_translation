@@ -1,0 +1,1103 @@
+{
+"page": "Kenneth",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_011.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Kenneth'''<br><br>'''케네스'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a lively bard with laughter in his eyes.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "기운 넘치는 음유시인이 당신에게 눈웃음 친다.<br><Br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"Welcome, <Gender>! I am Sir <span style=\"color:red\">Ken</span>neth, and I'd gladly play a <span style=\"color:red\">song</span> for thee.\"",
+"lang": "en",
+"speaker": null,
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "\"어서 오십시오, <성별>! 저는 <span style=\"color:blue\">케네스</span> 경입니다. 원하신다면 한 <span style=\"color:blue\">곡조 연주</span>해 드리지요.\"",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 22
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 20
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:red\">Ken</span>neth's my name - don't wear it out.\"",
+"lang": "en",
+"speaker": null,
+"pair": 26
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">케네스</span>라고 합니다. 아껴 불러 주십시오.\"",
+"lang": "ko",
+"pair_of": 24
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "kw_header",
+"raw": "'''ken''' : ",
+"lang": "en",
+"keywords": [
+"ken"
+],
+"pair": 31
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "ko_header",
+"raw": "'''케네스''' :",
+"lang": "ko",
+"pair_of": 29
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "dialogue",
+"raw": "\"I asked you not to wear it out! It's the only name I've got.\"",
+"lang": "en",
+"speaker": null,
+"pair": 35
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"아껴 불러 달라고 말씀드렸지 않습니까! 하나뿐인 이름이 다 닳겠습니다.\"",
+"lang": "ko",
+"pair_of": 33
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "kw_header",
+"raw": "'''job,teac,lear''' : ",
+"lang": "en",
+"keywords": [
+"job",
+"teac",
+"lear"
+],
+"pair": 40
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "ko_header",
+"raw": "'''직업,교사,배움,배워''' :",
+"lang": "ko",
+"pair_of": 38
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"My <span style=\"color:red\">wife</span> and I <span style=\"color:red\">teac</span>h young bards the arts of <span style=\"color:red\">comp</span>osition, <span style=\"color:red\">perf</span>ormance, and <span style=\"color:red\">impr</span>ovisation.\"",
+"lang": "en",
+"speaker": null,
+"pair": 44
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"저와 <span style=\"color:blue\">아내</span>는 젊은 음유시인들에게 <span style=\"color:blue\">작곡</span>과 <span style=\"color:blue\">공연</span>, 그리고 <span style=\"color:blue\">즉흥연주</span> 기법을 가르칩니다.\"",
+"lang": "ko",
+"pair_of": 42
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"We also give <span style=\"color:red\">conc</span>erts on occasion.\"",
+"lang": "en",
+"speaker": null,
+"pair": 48
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"가끔씩 <span style=\"color:blue\">연주회</span>를 열기도 하지요.\"",
+"lang": "ko",
+"pair_of": 46
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "kw_header",
+"raw": "'''perf,impr,compo,conc''' : ",
+"lang": "en",
+"keywords": [
+"perf",
+"impr",
+"compo",
+"conc"
+],
+"pair": 53
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "ko_header",
+"raw": "'''작곡,공연,즉흥연주,연주회''' :",
+"lang": "ko",
+"pair_of": 51
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"Bards must be well versed in such matters.\"",
+"lang": "en",
+"speaker": null,
+"pair": 57
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"음유시인이라면 그런 것들에 능숙해야 합니다.\"",
+"lang": "ko",
+"pair_of": 55
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "kw_header",
+"raw": "'''wife''' : ",
+"lang": "en",
+"keywords": [
+"wife"
+],
+"pair": 62
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "ko_header",
+"raw": "'''아내''' :",
+"lang": "ko",
+"pair_of": 60
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"Her name is <span style=\"color:red\">Nan</span>. Whatever you do, don't say anything to her about <span style=\"color:red\">spid</span>ers...\"",
+"lang": "en",
+"speaker": null,
+"pair": 66
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">낸</span>이라고 합니다. 다른 건 다 좋은데 부디 아내에게 <span style=\"color:blue\">거미</span>와 관련된 이야기는 말아 주십시오...\"",
+"lang": "ko",
+"pair_of": 64
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "kw_header",
+"raw": "'''nan,spid''' : ",
+"lang": "en",
+"keywords": [
+"nan",
+"spid"
+],
+"pair": 71
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "ko_header",
+"raw": "'''낸,거미''' :",
+"lang": "ko",
+"pair_of": 69
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"She has quite an <span style=\"color:red\">imag</span>ination. Sometimes she lets it carry her away.\"",
+"lang": "en",
+"speaker": null,
+"pair": 75
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"아내는 <span style=\"color:blue\">상상력</span>이 뛰어나거든요. 때때로 거기에 푹 빠져 버리곤 한답니다.\"",
+"lang": "ko",
+"pair_of": 73
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "kw_header",
+"raw": "'''imag''' : ",
+"lang": "en",
+"keywords": [
+"imag"
+],
+"pair": 80
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "ko_header",
+"raw": "'''상상력''' :",
+"lang": "ko",
+"pair_of": 78
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"Usually it doesn't give her any trouble.\"",
+"lang": "en",
+"speaker": null,
+"pair": 84
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"보통은 전혀 문제가 되지 않습니다.\"",
+"lang": "ko",
+"pair_of": 82
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "kw_header",
+"raw": "'''comp''' : ",
+"lang": "en",
+"keywords": [
+"comp"
+],
+"pair": 89
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "ko_header",
+"raw": "'''동정''' :",
+"lang": "ko",
+"pair_of": 87
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Yes, I know of the <span style=\"color:red\">Rune</span> and <span style=\"color:red\">Mant</span>ra of <span style=\"color:red\">Comp</span>assion.\"",
+"lang": "en",
+"speaker": null,
+"pair": 93
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"예. <span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">룬</span>과 <span style=\"color:blue\">만트라</span>에 대해 알고 있습니다.\"",
+"lang": "ko",
+"pair_of": 91
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "kw_header",
+"raw": "'''mant''' : ",
+"lang": "en",
+"keywords": [
+"mant"
+],
+"pair": 98
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "ko_header",
+"raw": "'''만트라''' :",
+"lang": "ko",
+"pair_of": 96
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"I've been trying to work the <span style=\"color:red\">Mant</span>ra of <span style=\"color:red\">Comp</span>assion into a <span style=\"color:red\">song</span> - but I don't know what '<span style=\"color:red\">mu</span>' means.\"",
+"lang": "en",
+"speaker": null,
+"pair": 102
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">만트라</span>를 <span style=\"color:blue\">곡조</span>에 넣어 보려고 시도 중입니다만, '<span style=\"color:blue\">mu</span>'가 무슨 뜻인지 도무지 모르겠더군요.\"",
+"lang": "ko",
+"pair_of": 100
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "kw_header",
+"raw": "'''mu''' : ",
+"lang": "en",
+"keywords": [
+"mu"
+]
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "kw_header",
+"raw": "'''mu''' :",
+"lang": "en",
+"keywords": [
+"mu"
+]
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"Dost thou know what it means?\"",
+"lang": "en",
+"speaker": null,
+"pair": 111
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"무슨 뜻인지 아십니까?\"",
+"lang": "ko",
+"pair_of": 109
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "choice",
+"raw": "'''no'''-\"Nobody I know does either.\"",
+"lang": "en",
+"speaker": null,
+"pair": 115
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "choice",
+"raw": "'''아니오'''-\"아무도 아는 사람이 없더군요.\"",
+"lang": "ko",
+"pair_of": 113
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "choice",
+"raw": "'''yes'''-\"Tell me, what does it mean?\"",
+"lang": "en",
+"speaker": null,
+"pair": 119
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "choice",
+"raw": "'''예'''-\"말씀해 주십시오. 무슨 뜻입니까?\"",
+"lang": "ko",
+"pair_of": 117
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "dialogue",
+"raw": "\"Hmmmm... No, I don't think that's it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 123
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "dialogue",
+"raw": "\"흠... 그건 아닌 것 같습니다.\"",
+"lang": "ko",
+"pair_of": 121
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "kw_header",
+"raw": "'''rune''' : ",
+"lang": "en",
+"keywords": [
+"rune"
+],
+"pair": 128
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "ko_header",
+"raw": "'''룬''' :",
+"lang": "ko",
+"pair_of": 126
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:red\">Aria</span>na has the <span style=\"color:red\">rune</span>, and they could hardly have found a <span style=\"color:red\">swee</span>ter <span style=\"color:red\">chil</span>d to give it to.\"",
+"lang": "en",
+"speaker": null,
+"pair": 132
+},
+{
+"n": 131,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 132,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">아리아나</span>가 보관하고 있습니다. 더할 수 없이 <span style=\"color:blue\">상냥한 아이</span>지요.\"",
+"lang": "ko",
+"pair_of": 130
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "kw_header",
+"raw": "'''aria,swee,chil''' : ",
+"lang": "en",
+"keywords": [
+"aria",
+"swee",
+"chil"
+],
+"pair": 137
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "ko_header",
+"raw": "'''아리아나,상냥한,아이''' :",
+"lang": "ko",
+"pair_of": 135
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "dialogue",
+"raw": "\"Once in a great while a student comes along with such a gift for <span style=\"color:red\">lear</span>ning that one need but offer a little guidance and step back to watch them <span style=\"color:red\">lear</span>n.\"",
+"lang": "en",
+"speaker": null,
+"pair": 141
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "dialogue",
+"raw": "\"아주 드물게 <span style=\"color:blue\">배움</span>의 재능을 타고난 학생이 옵니다. 저는 그저 방향만 조금 제시하고 한발 물러서서 그들이 커 가는 모습을 지켜보면 되지요.\"",
+"lang": "ko",
+"pair_of": 139
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"To have such students is the most rewarding part of a <span style=\"color:red\">teac</span>her's <span style=\"color:red\">job</span>, and <span style=\"color:red\">Aria</span>na is one such.\"",
+"lang": "en",
+"speaker": null,
+"pair": 145
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "dialogue",
+"raw": "\"그런 학생을 둔다는 건 <span style=\"color:blue\">교사</span>라는 <span style=\"color:blue\">직업</span>이 지닌 최고의 보람입니다. <span style=\"color:blue\">아리아나</span>가 바로 그런 학생이지요.\"",
+"lang": "ko",
+"pair_of": 143
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 148,
+"kind": "kw_header",
+"raw": "'''song,music''' : ",
+"lang": "en",
+"keywords": [
+"song",
+"music"
+],
+"pair": 150
+},
+{
+"n": 149,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 150,
+"kind": "ko_header",
+"raw": "'''곡조,연주''' :",
+"lang": "ko",
+"pair_of": 148
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "narration",
+"raw": "Kenneth plays a delightful little melody for you.",
+"lang": "en",
+"pair": 154
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "narration",
+"raw": "케네스가 짧고 즐거운 노래를 연주한다.",
+"lang": "ko",
+"pair_of": 152
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 159
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 157
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "dialogue",
+"raw": "\"Until we meet again.\"",
+"lang": "en",
+"speaker": null,
+"pair": 163
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "dialogue",
+"raw": "\"또 뵙겠습니다.\"",
+"lang": "ko",
+"pair_of": 161
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 168
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 166
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "\"I like the confused look on your face too much to ruin it by telling you.\"",
+"lang": "en",
+"speaker": null,
+"pair": 172
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "dialogue",
+"raw": "\"당신의 난처한 표정이 볼만하군요. 그 표정이 사라지면 제가 아쉽겠는데요.\"<br><br>",
+"lang": "ko",
+"pair_of": 170
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

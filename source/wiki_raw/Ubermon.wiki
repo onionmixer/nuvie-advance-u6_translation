@@ -1,0 +1,98 @@
+[[image:t_108.jpg]]
+
+
+==Ubermon==
+
+
+
+===Introduction===
+
+a tall man with a disarming grin.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+"Hello, mein freund"
+
+His thick fingers grab your hand.
+
+'''Subsequent visits''' : 
+
+"You are back. Gut." He leans back on his heels.
+
+
+'''name''' : 
+
+"Ubermon Kalbmilch."
+
+
+'''uber,kalb''' : 
+
+"At your zervice." He snaps to attention.
+
+
+'''job''' : 
+
+"I milk de cows und make de cheese."
+
+'''If store open''' : 
+
+You vant to buy someting, just say de word."
+
+'''If store closed''' : 
+
+"You vant to buy someting, come by my dairy ven I'm open."
+
+
+'''buy,word''' : 
+
+'''If store closed''' : 
+
+"Come by my dairy ven I'm open, ja?"
+
+'''If store open''' : 
+
+"Ja, sure, vat you vant - milk or cheese?"
+
+
+'''milk, chee''' : 
+
+'''If store closed''' : 
+
+"Come by my dairy ven I'm open, ja?"
+
+'''If store open''' : 
+
+"Which of you?"
+
+'''None selected''' : 
+
+"Vell, okay..."
+
+'''Character selected''' : 
+
+"That'll be # crowns, okay?"
+
+'''no'''-"Vell, okay, but is very good for you!"
+
+'''yes, no gold'''-"You have not ze gold right now."
+
+'''yes, inventory full'''-"You don't have room to carry it."
+
+'''yes'''-"Good!" <NPC Name> gives <Character Name> the cheese/milk.
+
+
+'''bye''' : 
+
+"Take care among ze British, now."
+
+
+'''other''' : 
+
+"Now I not know vat you say."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,334 @@
+[[image:t_136.jpg]]
+
+
+=='''Taynith'''<br><br>'''테이니스'''==
+
+
+
+===Introduction===
+
+a mysterious gypsy woman wearing an ankh pendant.
+
+앙크 펜던트를 건 신비로운 집시 여인이다.
+
+
+
+===대화===
+
+'''If at the Cat's Lair''' : 
+
+'''고양이 굴에 있다면''' :
+
+"My chances to visit <span style="color:red">Dr</span>. <span style="color:red">Cat</span> come all too seldom."
+
+"<span style="color:blue">닥터</span> <span style="color:blue">캣</span>을 찾아올 기회는 좀처럼 오지 않아요."
+
+"Seek me out later and I will speak with you."
+
+"나중에 저를 찾아오시면 이야기를 나누겠어요."
+
+'''If didn't tip Kador''' : 
+
+'''케이도에게 돈을 주지 않았다면''' :
+
+"I have no time for those who are cruel to animals."
+
+"동물에게 모질게 구는 이들에게 내줄 시간은 없어요."
+
+'''All other visits''' :
+
+'''그 밖의 모든 방문시''' :
+
+"Welcome back, Avatar."£"You are the Avatar. I had a vision that you would come to seek <span style="color:red">aid</span> from me."
+
+"다시 오셨군요, 아바타."£"당신은 아바타군요. 당신이 제게 <span style="color:blue">도움</span>을 구하러 오는 환영을 보았어요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Some <span style="color:red">know</span> me as <span style="color:red">Tayn</span>ith. That is what you may <span style="color:red">call</span> me."
+
+"어떤 이들은 저를 <span style="color:blue">테이니스</span>라고 <span style="color:blue">알</span>고 있어요. 당신도 그렇게 <span style="color:blue">부르</span>시면 돼요."
+
+
+'''tayn,know,call,pati''' : 
+
+'''테이니스,알,부르,인내심''' :
+
+"Seek not my <span style="color:red">true</span> name. Let '<span style="color:red">Tayn</span>ith' suffice."
+
+"제 <span style="color:blue">참된</span> 이름은 찾지 마세요. '<span style="color:blue">테이니스</span>'로 족해요."
+
+
+'''true''' : 
+
+'''참된''' :
+
+"You try my <span style="color:red">pati</span>ence."
+
+"제 <span style="color:blue">인내심</span>을 시험하시는군요."
+
+
+'''job,aid''' : 
+
+'''직업,도움''' :
+
+"I <span style="color:red">tell</span> <span style="color:red">fort</span>unes - for a <span style="color:red">pric</span>e."
+
+"<span style="color:blue">운세</span>를 <span style="color:blue">알려</span> 드려요. <span style="color:blue">값</span>은 치르셔야 하지만요."
+
+
+'''tell,fort,sell,buy,pric,cons,tile,futu''' : 
+
+'''알려,운세,판매,구입,값,물어,패,미래''' :
+
+"I charge six gold to cast my <span style="color:red">tile</span>s. Are you interested?"
+
+"<span style="color:blue">패</span>를 던지는 데 금화 여섯 냥을 받아요. 관심 있으세요?"
+
+'''no'''-"Very well."
+
+'''아니오'''-"알겠어요."
+
+'''yes, no gold'''-"Best check your purse."
+
+'''예, 금화가 없다면'''-"돈주머니를 확인해 보시는 게 좋겠어요."
+
+'''yes'''-From the folds of her cloak, she withdraws a velvet pouch.
+
+'''예'''-그녀가 망토 자락 사이에서 벨벳 주머니를 꺼낸다.
+
+After shaking it gently, she casts forth three small squares of ivory, each with an image etched into its surface and a title at the bottom.
+
+주머니를 살며시 흔든 뒤, 그녀는 표면에 그림이 새겨지고 아래쪽에 제목이 적힌 작고 네모난 상아 조각 세 개를 던진다.
+
+The <span style="color:red">tile</span>s are:
+
+<span style="color:blue">패</span>는 다음과 같다:
+
+'''Random tiles''' : 
+
+'''무작위 패''' :
+
+"If you <span style="color:red">cons</span>ult the <span style="color:red">tile</span>s another time, perhaps they will have more to say of your <span style="color:red">futu</span>re."
+
+"다음에 다시 <span style="color:blue">패</span>에 <span style="color:blue">물어</span>보시면, 당신의 <span style="color:blue">미래</span>에 대해 더 많은 것을 말해 줄지도 몰라요."
+
+
+'Panda', 'Coin', and 'Bead of Glass'.
+
+'판다', '동전', 그리고 '유리구슬'.
+
+<span style="color:red">Tayn</span>ith says: "There is something made of glass that plays a very important role in your <span style="color:red">futu</span>re, but the signs are unclear."
+
+<span style="color:blue">테이니스</span>가 말한다. "유리로 만든 무언가가 당신의 <span style="color:blue">미래</span>에 아주 중요한 역할을 하지만, 징조가 뚜렷하지 않아요."
+
+"Seek out <span style="color:red">Penu</span>mbra. Her crystal ball should hold more of an affinity for this item."
+
+"<span style="color:blue">페넘브라</span>를 찾아가세요. 그녀의 수정 구슬이 이 물건과 더 잘 통할 거예요."
+
+"If you pay her enough, she can <span style="color:red">tell</span> you more than I."
+
+"값을 넉넉히 치르면, 그녀는 저보다 더 많은 것을 <span style="color:blue">알려</span> 줄 수 있어요."
+
+
+'Abyss', 'Mountains', and 'Maelstrom'.
+
+'심연', '산맥', 그리고 '큰 소용돌이'.
+
+<span style="color:red">Tayn</span>ith says: "This is strange."
+
+<span style="color:blue">테이니스</span>가 말한다. "이상하군요."
+
+"The <span style="color:red">tile</span>s show that to accomplish your ends, you must go down very far, then up very far, but you will not end up back where you started."
+
+"<span style="color:blue">패</span>에 따르면, 뜻을 이루려면 당신은 아주 깊이 내려갔다가 아주 높이 올라가야 하지만, 처음 있던 곳으로 돌아오게 되지는 않아요."
+
+"The 'Maelstrom' indicates something important as well, but I cannot determine what it means."
+
+"'큰 소용돌이'도 무언가 중요한 것을 가리키지만, 그것이 무엇을 뜻하는지는 알아낼 수 없어요."
+
+
+'<span style="color:red">Path</span>', 'War', and 'Rogue'.
+
+'<span style="color:blue">길</span>', '전쟁', 그리고 '무법자'.
+
+The 'War' <span style="color:red">tile</span> is particularly striking. It depicts a dragon and a tiger, each about to bite the others tail.
+
+'전쟁' <span style="color:blue">패</span>가 유독 눈길을 끈다. 용과 호랑이가 서로 상대의 꼬리를 막 물려는 모습이 그려져 있다.
+
+<span style="color:red">Tayn</span>ith says: "Britannia is on a <span style="color:red">path</span> towards all out war, that is plain enough."
+
+<span style="color:blue">테이니스</span>가 말한다. "브리타니아는 전면전으로 향하는 <span style="color:blue">길</span> 위에 있어요. 그것만은 분명해요."
+
+"The 'Rogue' is one who would go against the wishes of his Lord to find another <span style="color:red">path</span>."
+
+"'무법자'는 다른 <span style="color:blue">길</span>을 찾고자 제 주군의 뜻을 거스르려는 이예요."
+
+
+'Bead of Glass', 'Maelstrom', and 'Clever Fish'.
+
+'유리구슬', '큰 소용돌이', 그리고 '영리한 물고기'.
+
+<span style="color:red">Tayn</span>ith frowns. "I cannot interpret this pattern. I'm afraid you'll have to seek its meaning on your own."
+
+<span style="color:blue">테이니스</span>가 얼굴을 찌푸린다. "이 배열은 풀이할 수가 없군요. 아무래도 그 뜻은 당신 스스로 찾아야겠어요."
+
+
+'Shaman', 'Blademaster', and 'Clever Fish'.
+
+'주술사', '검의 달인', 그리고 '영리한 물고기'.
+
+<span style="color:red">Tayn</span>ith says: "All of these things and more must you be to find success in your quest."
+
+<span style="color:blue">테이니스</span>가 말한다. "탐험에서 성공을 거두려면 당신은 이 모든 것이 되어야 하고, 그 이상이 되어야 해요."
+
+
+'''advi''' : 
+
+'''조언''' :
+
+"My <span style="color:red">advi</span>ce will cost you two gold. Do you still want it?"
+
+"제 <span style="color:blue">조언</span>은 금화 두 냥이에요. 그래도 듣고 싶으세요?"
+
+'''no'''-"Very well."
+
+'''아니오'''-"알겠어요."
+
+'''yes, no gold'''-"Best check your purse."
+
+'''예, 금화가 없다면'''-"돈주머니를 확인해 보시는 게 좋겠어요."
+
+'''yes'''-"Look through the books at the <span style="color:red">Lyca</span>eum. You might learn something useful there."
+
+'''예'''-"<span style="color:blue">리케움</span>의 책들을 살펴보세요. 쓸모 있는 것을 배울지도 몰라요."
+
+
+'''gorg''' : 
+
+'''고르지오''' :
+
+"A <span style="color:red">gorg</span>io - that's almost as good as being a gypsy!"
+
+"<span style="color:blue">고르지오</span>라, 그건 집시인 것에 버금가게 좋은 거예요!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Our <span style="color:red">path</span>s will cross again. I have foreseen it."
+
+"우리의 <span style="color:blue">길</span>은 다시 만날 거예요. 저는 그것을 미리 보았어요."
+
+
+'''capt,john''' : 
+
+'''선장,존''' :
+
+"<span style="color:red">Capt</span>ain <span style="color:red">John</span>? Yes, he brought us a <span style="color:red">silv</span>er <span style="color:red">tabl</span>et some time ago, to deliver to the <span style="color:red">Lyca</span>eum."
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span>이요? 네, 얼마 전에 <span style="color:blue">리케움</span>에 전해 달라며 우리에게 <span style="color:blue">은</span> <span style="color:blue">서판</span>을 가져왔어요."
+
+"<span style="color:red">Zolt</span>an took care of the deal, so he could <span style="color:red">tell</span> you more than I."
+
+"그 거래는 <span style="color:blue">졸탄</span>이 맡았으니, 그가 저보다 더 많은 것을 <span style="color:blue">알려</span> 줄 수 있을 거예요."
+
+
+'''silv,tabl,lyca''' : 
+
+'''은,서판,리케움''' :
+
+"<span style="color:red">Ask</span> <span style="color:red">Zolt</span>an about it."
+
+"그건 <span style="color:blue">졸탄</span>에게 <span style="color:blue">물어</span>보세요."
+
+
+'''zolt''' : 
+
+'''졸탄''' :
+
+"King of the gypsies, sure as my name's <span style="color:red">Tayn</span>ith."
+
+"집시들의 왕이지요, 제 이름이 <span style="color:blue">테이니스</span>인 것만큼이나 확실해요."
+
+
+'''path''' : 
+
+'''길''' :
+
+"My <span style="color:red">path</span> leads to <span style="color:red">Paw</span>s, as soon as I have time to visit there."
+
+"제 <span style="color:blue">길</span>은 <span style="color:blue">포즈</span>로 이어져요, 그곳에 들를 짬이 나는 대로요."
+
+
+'''paw''' : 
+
+'''포즈''' :
+
+"My good <span style="color:red">frie</span>nd <span style="color:red">Dr</span>. <span style="color:red">Cat</span> lives there."
+
+"제 좋은 <span style="color:blue">친구</span> <span style="color:blue">닥터</span> <span style="color:blue">캣</span>이 거기 살아요."
+
+
+'''frie,dr,cat''' : 
+
+'''친구,닥터,캣''' :
+
+"<span style="color:red">Ask</span> him about the <span style="color:red">duck</span> sometime."
+
+"언제 한번 그에게 <span style="color:blue">오리</span>에 대해 <span style="color:blue">물어</span>보세요."
+
+
+'''ask,duck''' : 
+
+'''물어,오리''' :
+
+"Yes, <span style="color:red">ask</span> him!"
+
+"네, 그에게 <span style="color:blue">물어</span>보세요!"
+
+
+'''lyca''' : 
+
+'''리케움''' :
+
+"<span style="color:red">Zolt</span>an can <span style="color:red">tell</span> you where it is."
+
+"어디 있는지는 <span style="color:blue">졸탄</span>이 <span style="color:blue">알려</span> 줄 수 있어요."
+
+
+'''penu''' : 
+
+'''페넘브라''' :
+
+'''If met Penumbra''' : 
+
+'''페넘브라를 만났다면''' :
+
+"I sense that you have met her already."
+
+"당신은 이미 그녀를 만났군요. 그렇게 느껴져요."
+
+'''If not met Penumbra''' : 
+
+'''페넘브라를 만나지 않았다면''' :
+
+"There is no need for me to direct you there. You are destined to meet her."
+
+"제가 그곳으로 안내할 필요는 없어요. 당신은 그녀를 만날 운명이니까요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"No doubt."
+
+"그렇겠지요."
+
+
+[[Category:Ultima6Translation]]

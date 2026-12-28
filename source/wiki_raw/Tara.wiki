@@ -1,0 +1,173 @@
+[[image:t_65.jpg]]
+
+
+==Tara==
+
+
+
+===Introduction===
+
+a kindly old woman.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+"Welcome to my place of healing, Avatar."
+
+"I hope thou needest not my services!"
+
+'''Subsequent visits''' : 
+
+"Welcome again, noble Avatar."
+
+"I hope this visit is for pleasure, not business!"
+
+
+'''heal''' : 
+
+'''If healthy, solo''' : 
+
+"But thou art well!"
+
+'''If healthy, party''' : 
+
+"But all of you are well!"
+
+'''Injured''' : 
+
+"Which of you?"
+
+"I see thy injury, <Character Name>."
+
+"Wilt thou make an offering of 30 gold?"
+
+'''yes'''-Tara approaches <Character Name> and binds the wounds.
+
+'''no'''-"If thou wilt not pay, I cannot heal thee."
+
+'''yes, no gold, low karma'''-"I'm sorry. Without an offering I cannot heal thee."
+
+'''yes, no gold, high karma'''-"Thou art poor, but thy cause is just."
+
+"I will heal thee without payment."
+
+Sasha approaches <Character Name> and binds the wounds.
+
+"Is there aught else I can do for thee?"
+
+
+'''cure''' : 
+
+'''If healthy, solo''' : 
+
+"But thou art well!"
+
+'''If healthy, party''' : 
+
+"But all of you are well!"
+
+'''Poisoned''' : 
+
+"Which of you?"
+
+"I see thy injury, <Character Name>."
+
+"Wilt thou make an offering of 10 gold?"
+
+'''yes'''-Tara grabs a vial and pours it down <Character Name>'s throat.
+
+<Character Name> feels much better.
+
+'''no'''-"If thou wilt not pay, I cannot heal thee."
+
+'''yes, no gold, low karma'''-"I'm sorry. Without an offering I cannot heal thee."
+
+'''yes, no gold, high karma'''-"Thou art poor, but thy cause is just."
+
+"I will heal thee without payment."
+
+Tara grabs a vial and pours it down <Character Name>'s throat.
+
+<Character Name> feels much better.
+
+
+'''resu''' : 
+
+'''Party alive''' : 
+
+"But gladly can I say that none of your party is dead!"
+
+'''Party member dead''' : 
+
+"Oh! I see that <Character Name> carries a fallen comrade!"
+
+"Wilt thou make an offering of 400 gold?"
+
+'''no'''-"Then there is naught I can do save grieve with thee."
+
+'''yes, no gold'''-"That isn't enough money."
+
+"Thou art # gold piece(s) short."
+
+'''yes'''-Your party takes up a collection for their fallen comrade.
+
+Tara lays hands upon the corpse...
+
+"Doman..."
+
+"thixus..."
+
+"anretu!"
+
+And the dead live again!
+
+'''If have another corpse''' : 
+
+"I see that <Character Name> carries another slain friend."
+
+
+'''name''' : 
+
+"My name is Tara."
+
+
+'''job''' : 
+
+"I'm the healer for this town."
+
+"I've cared for the unfit here for threescore years!"
+
+
+'''unfi''' : 
+
+"Those who need healing, curing, or to be resurrected."
+
+
+'''mant,sacr''' : 
+
+"'Cah,' that is the word of sacrifice."
+
+
+'''bye,no''' : 
+
+"Farewell!"
+
+
+'''yes''' : 
+
+"What can I do for thee?"
+
+
+'''other''' : 
+
+"I don't understand <Last Input>."
+
+'''-or-''' : 
+
+"I beg thy pardon?"
+
+
+[[Category:Ultima6Translation]]

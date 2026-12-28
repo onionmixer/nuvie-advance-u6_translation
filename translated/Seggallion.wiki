@@ -1,0 +1,300 @@
+[[image:t_162.jpg]]
+
+=='''Seggallion'''<br><br>'''세갈리온'''==
+
+
+
+===Introduction===
+
+a huge, muscled warrior with a sad look in his eyes.
+
+눈에 슬픔이 어린, 근육이 울퉁불퉁한 거구의 전사다.
+
+
+
+===대화===
+
+He looks at you imploringly.
+
+그가 애원하는 눈길로 당신을 바라본다.
+
+"What is it?"
+
+"무슨 일이오?"
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"You have a question?"
+
+"물어볼 것이 있소?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Seggallion of...well now that won't mean anything to you."
+
+"세갈리온이오. 출신은...글쎄, 말해 봐야 당신에겐 아무 의미도 없겠구려."
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"Seggallion. You can call me 'Segg' though."
+
+"세갈리온이오. 하지만 '세그'라고 불러도 좋소."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"If you mean my profession, I would have to say a knight of <span style="color:red">Asht</span>alarea."
+
+"생업을 묻는 것이라면, <span style="color:blue">아슈탈라레아</span>의 기사라고 해야겠구려."
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"He looks at you puzzled. "The same as yours now."
+
+"그가 어리둥절한 얼굴로 당신을 본다. "이제는 당신과 같은 일이오."
+
+
+'''asht''' : 
+
+'''아슈탈라레아''' :
+
+"A <span style="color:red">land</span> <span style="color:red">unfa</span>miliar to you, I'm sure. Just as <span style="color:red">unfa</span>miliar as yours is to me."
+
+"당신에겐 틀림없이 <span style="color:blue">낯선</span> <span style="color:blue">땅</span>일 것이오. 당신네 땅이 내게 <span style="color:blue">낯선</span> 것만큼이나 말이오."
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"Ask me again sometime. It is quite a story."
+
+"언제 다시 물어 주시오. 꽤 긴 이야기라오."
+
+
+'''unfa,land''' : 
+
+'''낯선,땅''' :
+
+"Yes, I was walking in the mountains of <span style="color:red">Tyme</span> when suddenly I heard a noise."
+
+"그렇소, <span style="color:blue">타임</span> 산맥을 걷고 있는데 갑자기 무슨 소리가 들렸소."
+
+"It was dark and I heard this low growling."
+
+"날은 어두웠고, 낮게 으르렁거리는 소리가 들려왔소."
+
+"Having just been released from <span style="color:red">Pild</span>ar's clutches, I was tired and hungry."
+
+"<span style="color:blue">필다르</span>의 손아귀에서 막 풀려난 터라, 나는 지치고 굶주려 있었소."
+
+
+'''tyme''' : 
+
+'''타임''' :
+
+"That is a great range of mountains in my <span style="color:red">land</span>. Wherever that is now."
+
+"내 <span style="color:blue">땅</span>에 있는 큰 산맥이오. 그 땅이 지금 어디에 있든 말이오."
+
+
+'''pild''' : 
+
+'''필다르''' :
+
+"From what I hear, he is not unlike your Mondain."
+
+"듣자 하니, 당신네 몬데인과 그리 다르지 않은 자요."
+
+"Anyway, I peered into the darkness but could see nothing."
+
+"아무튼, 어둠 속을 들여다보았지만 아무것도 보이지 않았소."
+
+"Suddenly a huge wall of @<span style="color:red">blue</span> <span style="color:red">flam</span>e appeared behind me."
+
+"그때 갑자기 내 등 뒤에 거대한 @<span style="color:blue">푸른</span> <span style="color:blue">불꽃</span>의 벽이 나타났소."
+
+
+'''blue,flam''' : 
+
+'''푸른,불꽃''' :
+
+"Yes, <span style="color:red">blue</span> like nothing I had seen in any spell."
+
+"그렇소, 어떤 주문에서도 본 적이 없는 <span style="color:blue">푸른</span>빛이었소."
+
+"Anyway, just as I turned, the creature leapt from the woods."
+
+"아무튼, 내가 막 돌아서는 순간 그 짐승이 숲에서 뛰쳐나왔소."
+
+"It hit me with such force, we both <span style="color:red">ente</span>red the <span style="color:red">blue</span> <span style="color:red">flam</span>e together."
+
+"어찌나 세게 들이받던지, 우리는 함께 그 <span style="color:blue">푸른</span> <span style="color:blue">불꽃</span> 속으로 <span style="color:blue">들어</span>가 버렸소."
+
+
+'''ente''' : 
+
+'''들어''' :
+
+"Well, it didn't burn us, we just fell through to the ground beyond it."
+
+"글쎄, 불에 타지는 않았소. 우리는 그저 불꽃을 지나 그 너머의 땅바닥에 떨어졌을 뿐이오."
+
+"After struggling for a while, I finally managed to kill it."
+
+"한동안 엎치락뒤치락한 끝에, 마침내 놈을 죽일 수 있었소."
+
+"That's when I wandered into this <span style="color:red">comm</span>unity."
+
+"그러고 나서 헤매다 이 <span style="color:blue">마을</span>에 들어오게 된 것이오."
+
+
+'''comm''' : 
+
+'''마을''' :
+
+"The people of this <span style="color:red">land</span> are brave and honorable."
+
+"이 <span style="color:blue">땅</span>의 사람들은 용감하고 명예롭소."
+
+"They fed and clothed me when I discovered that my gold was not the same as yours."
+
+"내 금화가 당신네 것과 다르다는 것을 알았을 때, 그들이 나를 먹이고 입혀 주었소."
+
+"I know it is a <span style="color:red">quee</span>r story, but true none the less."
+
+"<span style="color:blue">기이</span>한 이야기인 줄은 아오. 그래도 사실이오."
+
+
+'''quee''' : 
+
+'''기이''' :
+
+"Yes it is. Still, if I could I would like to <span style="color:red">join</span> you on your quest."
+
+"그렇소. 그래도 할 수만 있다면 당신의 탐험에 <span style="color:blue">합류</span>하고 싶소."
+
+"Perhaps one of the people in your <span style="color:red">land</span> will know how to get me back to mine."
+
+"어쩌면 당신네 <span style="color:blue">땅</span>의 누군가가 나를 내 땅으로 돌려보낼 방법을 알지도 모르오."
+
+"If not, at least I can thank your people by assisting you."
+
+"설령 그렇지 못하더라도, 적어도 당신을 도움으로써 당신네 사람들에게 보답할 수는 있을 것이오."
+
+
+'''join''' : 
+
+'''합류''' :
+
+"You don't look seperated to me." He laughs heartily.
+
+"내 눈엔 당신이 어디 떨어져 나간 것 같지는 않소만." 그가 호탕하게 웃는다.
+
+'''If on boat''' : 
+
+'''배에 타고 있다면''' :
+
+"Not while you're in that thing!"
+
+"당신이 그런 것에 타고 있는 동안에는 안 되오!"
+
+'''If party full''' : 
+
+'''일행이 다 찼다면''' :
+
+"I wish I could, however, you seem to have enough strong arms already."
+
+"그러고 싶소만, 당신에겐 이미 힘센 팔이 넉넉한 듯하구려."
+
+"If any should <span style="color:red">leave</span> though, seek me out."
+
+"하지만 누구든 <span style="color:blue">떠나</span>거든, 나를 찾아오시오."
+
+'''If join party''' : 
+
+'''일행에 합류한다면''' :
+
+He bows low. "Seggallion at your service."
+
+그가 허리를 깊이 숙인다. "세갈리온, 당신을 섬기겠소."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell."
+
+"잘 가시오."
+
+'''If joined party''' : 
+
+'''일행에 합류했다면''' :
+
+"Shall we be off then?"
+
+"그럼 떠나 봅시다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That's one on me. 'Tain't never heard o' that."
+
+"그건 내가 졌소. 그런 건 통 들어 본 적이 없구려."
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"He leans a bit closer. "What was that?"
+
+"그가 조금 더 가까이 몸을 기울인다. "뭐라고 했소?"
+
+
+'''leave''' : 
+
+'''방출,떠나''' :
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Am I standing in your light? Sorry."
+
+"내가 빛을 가리고 서 있소? 미안하오."
+
+'''If on boat''' : 
+
+'''배에 타고 있다면''' :
+
+"Could we at least wait till we get back to shore?"
+
+"적어도 뭍에 돌아갈 때까지는 기다려 줄 수 없겠소?"
+
+'''If leaves''' : 
+
+'''일행을 떠난다면''' :
+
+"I'll leave all these things with you."
+
+"이 물건들은 모두 당신에게 남겨 두겠소."
+
+"It is hard to say goodbye, but I see your path leads elsewhere, so..."
+
+"작별은 쉽지 않구려. 하지만 당신의 길은 다른 곳으로 이어지는 듯하니..."
+
+
+[[Category:Ultima6Translation]]

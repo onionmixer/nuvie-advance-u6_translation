@@ -1,0 +1,158 @@
+[[image:t_026.jpg]]
+
+
+==Tiberius==
+
+
+
+===Introduction===
+
+a rotund man in monk's robes.
+
+
+
+===대화===
+
+"Greetings, my child. What can I do for thee today?"
+
+
+'''heal''' : 
+
+'''Shop closed''' : 
+
+"Come to my shop when I'm open!"
+
+'''Avatar solo, healthy''' : 
+
+"Fret not, for thou art well."
+
+'''Avatar in party, healthy''' : 
+
+"Fret not, for all of you are well!"
+
+'''Injured''' : 
+
+"Which of you?"
+
+"I see thy injury, <Character Name>."
+
+"Wilt thou make an offering of 30 gold?"
+
+'''yes, have gold'''-Laying hands upon <Character Name>, Tiberius mends the wounds.
+
+'''no'''-"If thou wilt not pay, I cannot heal thee."
+
+'''yes, no gold, low karma'''-"I'm sorry. Without an offering I cannot heal thee."
+
+'''yes, no gold, high karma'''-"Thou art poor, but thy cause is just."
+
+"I will heal thee without payment."
+
+Laying hands upon <Character Name>, Tiberius mends the wounds.
+
+"Is there aught else I can do for thee?"
+
+
+'''cure''' : 
+
+'''Shop closed''' : 
+
+"Come to my shop when I'm open!"
+
+'''Avatar solo, healthy''' : 
+
+"Fret not, for thou art well."
+
+'''Avatar in party, healthy''' : 
+
+"Fret not, for all of you are well!"
+
+'''Injured''' : 
+
+"Which of you?"
+
+"I sense that thou art poisoned, <Character Name>."
+
+"Wilt thou make an offering of 10 gold?"
+
+'''yes, have gold'''-Laying hands upon <Character Name>, Tiberius removes the poison.
+
+'''no'''-"If thou wilt not pay, I cannot heal thee."
+
+'''yes, no gold, low karma'''-"I'm sorry. Without an offering I cannot heal thee."
+
+'''yes, no gold, high karma'''-"Thou art poor, but thy cause is just."
+
+"I will cure thee without payment."
+
+Laying hands upon <Character Name>, Tiberius removes the poison.
+
+
+'''resu''' : 
+
+'''Shop closed''' : 
+
+"Come to my shop when I'm open!"
+
+
+'''No characters dead''' : 
+
+"But thou weepest for no reason! None of thy party is dead!"
+
+'''Character dead''' : 
+
+"I see that <Character Name> carries a parted friend."
+
+"Wilt thou make an offering of 400 gold?"
+
+'''no'''-"Then there is naught I can do save grieve with thee."
+
+'''yes, no gold'''-"That ain't enough money."
+
+"Thou art # gold piece\s short."
+
+"Go see a gravedigger. I'll reckon his price'll be lower."
+
+'''yes, have gold'''-Your party takes up a collection for their fallen comrade.
+
+Tiberius lays hands upon the corpse...
+
+"Doman..."
+
+"thixus..."
+
+"anretu!"
+
+And the dead live again!
+
+'''If have another corpse''' : 
+
+"I see that <Character Name> carries another slain friend."
+
+
+'''name''' : 
+
+I am Tiberius, healer for this town."
+
+
+'''job''' : 
+
+"It is my responsibility to care for the sick and injured."
+
+"I attempt to heal, cure, or if needed, resurrect the fallen."
+
+
+'''bye,no''' : 
+
+"Go in peace, my child."
+
+
+'''yes''' : 
+
+"What can I do for thee?"
+
+
+'''other'''I beg thy pardon?"
+
+
+[[Category:Ultima6Translation]]

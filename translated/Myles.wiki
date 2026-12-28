@@ -1,0 +1,151 @@
+[[image:t_145.jpg]]
+
+
+=='''Myles'''<br><br>'''마일스'''==
+
+
+
+===Introduction===
+
+a young human child.
+
+어린 인간 아이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hi again!"
+
+"또 왔네, 안녕!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Wow! Two-eyed people like me! You gotta go see my <span style="color:red">folk</span>s!"
+
+"우와! 나처럼 눈이 둘인 사람들이다! 우리 <span style="color:blue">식구</span>들 꼭 만나 봐야 해!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+I'm Myles."
+
+난 마일스야."
+
+"But <span style="color:red">Mama</span> and <span style="color:red">Papa</span> aren't good with names."
+
+"근데 <span style="color:blue">엄마</span>랑 <span style="color:blue">아빠</span>는 이름을 잘 못 외워."
+
+"They just call me 'tiny one!'"
+
+"그냥 날 '꼬마 아이'라고 불러!"
+
+
+'''mama,papa,folk''' : 
+
+'''엄마,아빠,식구''' :
+
+"They're not my real parents."
+
+"진짜 우리 부모님은 아니야."
+
+"<span style="color:red">Mama</span> and <span style="color:red">Papa</span> found me on the beach."
+
+"<span style="color:blue">엄마</span>랑 <span style="color:blue">아빠</span>가 바닷가에서 날 발견했어."
+
+"I guess my real parents drowned or something."
+
+"진짜 부모님은 물에 빠져 죽었거나 뭐 그랬나 봐."
+
+"That was long ago. I don't remember much about it."
+
+"아주 오래전 일이야. 난 기억나는 게 별로 없어."
+
+"<span style="color:red">Mama</span> and <span style="color:red">Papa</span> said they used to have a son of their own, but he died."
+
+"<span style="color:blue">엄마</span>랑 <span style="color:blue">아빠</span> 말로는 원래 친아들이 하나 있었는데 죽었대."
+
+"So they <span style="color:red">adop</span>ted me!"
+
+"그래서 날 <span style="color:blue">입양</span>한 거야!"
+
+
+'''adop''' : 
+
+'''입양''' :
+
+"We all live in that <span style="color:red">big</span> old castle!"
+
+"우린 다 같이 저 <span style="color:blue">크</span>고 오래된 성에 살아!"
+
+"It's a real neat place, with all sorts of <span style="color:red">room</span>s and <span style="color:red">cell</span>ars and stairs and <span style="color:red">stuf</span>f."
+
+"진짜 근사한 데야. 온갖 <span style="color:blue">방</span>이랑 <span style="color:blue">지하실</span>이랑 계단이랑 <span style="color:blue">이것저것</span> 다 있어."
+
+
+'''room,cell''' : 
+
+'''방,지하실''' :
+
+"A lot of places are locked. <span style="color:red">Papa</span> keeps the keys."
+
+"잠긴 데가 많아. 열쇠는 <span style="color:blue">아빠</span>가 갖고 있어."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Oh, I help <span style="color:red">Mama</span> and <span style="color:red">Papa</span>!"
+
+"아, 난 <span style="color:blue">엄마</span>랑 <span style="color:blue">아빠</span>를 도와!"
+
+"Though sometimes I think <span style="color:red">Papa</span> wishes I were <span style="color:red">big</span> and strong like a cyclops, so I could help more."
+
+"근데 가끔은 <span style="color:blue">아빠</span>가 내가 사이클롭스처럼 <span style="color:blue">크</span>고 힘이 셌으면 하는 것 같아. 그럼 더 많이 도울 수 있을 테니까."
+
+
+'''vort,cube,bloc,blac,big,ston,stuf''' : 
+
+'''소용돌이,큐브,덩어리,검정,크,돌,이것저것''' :
+
+"There's a whole lot of junk lying around the castle."
+
+"성 안엔 잡동사니가 엄청 많이 널려 있어."
+
+"Ask <span style="color:red">Mama</span> or <span style="color:red">Papa</span> about it."
+
+"그건 <span style="color:blue">엄마</span>나 <span style="color:blue">아빠</span>한테 물어봐."
+
+"<span style="color:red">Papa</span> doesn't let me play with much of it."
+
+"<span style="color:blue">아빠</span>는 그런 걸 내가 별로 못 갖고 놀게 해."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"See you later!"
+
+"나중에 또 봐!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Huh?"
+
+"응?"
+
+
+[[Category:Ultima6Translation]]

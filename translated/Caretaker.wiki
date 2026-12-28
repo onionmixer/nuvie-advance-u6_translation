@@ -1,0 +1,222 @@
+[[image:t_166.jpg]]
+
+
+=='''Caretaker'''<br><br>'''관리인'''==
+
+
+
+===Introduction===
+
+an old, winged gargoyle. An odd device crafted of glass and metal rests upon his face.
+
+늙은, 날개 달린 가고일이다. 유리와 금속으로 만든 기이한 장치가 얼굴에 얹혀 있다.
+
+
+
+===대화===
+
+'''Not submitted''' : 
+
+'''복종하지 않았다면''' :
+
+The gargoyle ignores you and continues writing.
+
+가고일은 당신을 무시하고 계속 글을 쓴다.
+
+'''Submitted''' : 
+
+'''복종했다면''' :
+
+"Yes? To inquire about the reason for (yet another/this)interruption."
+
+"용건은? (또 한 번의/이번) 방해의 까닭을 물음."
+
+
+'''code''' : 
+
+'''경전''' :
+
+"To suppose that you are making a joke."
+
+"그대가 농담을 하는 것이라 짐작함."
+
+"To know as well as you that you took the <span style="color:red">Code</span>x to your side of the world!"
+
+"그대가 <span style="color:blue">경전</span>을 그대들 쪽 세계로 가져갔음을 나도 그대만큼 잘 앎!"
+
+
+'''temp,sing''' : 
+
+'''신전,단일성''' :
+
+"To not be a signpost!"
+
+"나는 길 안내판이 아님!"
+
+"To find the <span style="color:red">Temp</span>le of <span style="color:red">Sing</span>ularity in the mountains to the north - if you can <span style="color:red">fly</span>!"
+
+"<span style="color:blue">단일성</span>의 <span style="color:blue">신전</span>은 북쪽 산맥에 있음. 그대가 <span style="color:blue">날</span> 수 있다면!"
+
+
+'''fly''' : 
+
+'''날''' :
+
+"To be unable to reach the mountain-locked <span style="color:red">Temp</span>le of <span style="color:red">Sing</span>ularity on foot."
+
+"산으로 둘러막힌 <span style="color:blue">단일성</span>의 <span style="color:blue">신전</span>에는 걸어서 갈 수 없음."
+
+"To only be able to reach that holy place if you are a winged gargoyle."
+
+"날개 달린 가고일이어야만 그 성스러운 곳에 갈 수 있음."
+
+"To find this most fitting and proper."
+
+"그것이 더없이 알맞고 마땅하다고 여김."
+
+"To see no reason to let <span style="color:red">huma</span>n riff-raff into the <span style="color:red">Temp</span>le."
+
+"<span style="color:blue">인간</span> 떨거지들을 <span style="color:blue">신전</span>에 들일 까닭이 없다고 봄."
+
+
+'''lens''' : 
+
+'''렌즈''' :
+
+"To find what you seek in the <span style="color:red">Vort</span>ex <span style="color:red">Cham</span>ber."
+
+"그대가 찾는 것은 <span style="color:blue">소용돌이</span>의 <span style="color:blue">방</span>에 있음."
+
+
+'''book,ritu''' : 
+
+'''책,의식''' :
+
+"To find what you seek in the <span style="color:red">Libr</span>um <span style="color:red">Cham</span>ber."
+
+"그대가 찾는 것은 <span style="color:blue">서책</span>의 <span style="color:blue">방</span>에 있음."
+
+
+'''cube''' : 
+
+'''큐브''' :
+
+"To regret that that item is lost, stolen by <span style="color:red">huma</span>n thieves years ago."
+
+"애석하게도 그 물건은 잃어버렸음. 여러 해 전 <span style="color:blue">인간</span> 도둑들이 훔쳐 갔음."
+
+"To have heard the <span style="color:red">huma</span>ns mention the name <span style="color:red">Ston</span>egate as they fled."
+
+"달아나는 <span style="color:blue">인간</span>들이 <span style="color:blue">스톤게이트</span>라는 이름을 입에 올리는 것을 들었음."
+
+"To have heard them say they would sail through Lost Hope Bay."
+
+"그들이 잃어버린 희망의 만을 지나 항해하겠다고 말하는 것을 들었음."
+
+"To know nothing more about its whereabouts."
+
+"그 행방에 대해 더는 아는 것이 없음."
+
+
+'''moon''' : 
+
+'''월석''' :
+
+"To admit ignorance regarding the location of the <span style="color:red">moon</span>stones."
+
+"<span style="color:blue">월석</span>이 어디 있는지는 알지 못함을 인정함."
+
+
+'''ston,gate''' : 
+
+'''스톤게이트''' :
+
+"To suspect it to be someplace in the <span style="color:red">huma</span>n-filled <span style="color:red">Unde</span>rworld."
+
+"<span style="color:blue">인간</span>이 득실대는 <span style="color:blue">지하세계</span> 어딘가에 있으리라 짐작함."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"To be called the <span style="color:red">Care</span>taker, in lieu of a name."
+
+"이름 대신 <span style="color:blue">관리</span>인이라 불림."
+
+"To be honored by being allowed to perform my <span style="color:red">dut</span>ies as <span style="color:red">care</span>taker of this <span style="color:red">Hall</span>."
+
+"이 <span style="color:blue">전당</span>의 <span style="color:blue">관리</span>인으로서 <span style="color:blue">직무</span>를 다하도록 허락받은 것을 영광으로 여김."
+
+
+'''job,dut,care''' : 
+
+'''직업,직무,관리''' :
+
+"To <span style="color:red">care</span> for my race's artifacts that rest here in the <span style="color:red">Hall</span> of <span style="color:red">Know</span>ledge."
+
+"이곳 <span style="color:blue">지식</span>의 <span style="color:blue">전당</span>에 놓인 나의 종족의 유물을 <span style="color:blue">관리</span>함."
+
+
+'''hall,know''' : 
+
+'''전당,지식''' :
+
+"To keep the treasured artifacts of our race here in this <span style="color:red">Hall</span>, in the three <span style="color:red">cham</span>bers."
+
+"우리 종족의 귀한 유물을 이곳 <span style="color:blue">전당</span>의 세 <span style="color:blue">방</span>에 보관함."
+
+
+'''cham,vort,libr,huma''' : 
+
+'''방,소용돌이,서책,인간''' :
+
+"To have three rooms here:"
+
+"이곳에는 방이 셋 있음:"
+
+"To keep artifacts from the <span style="color:red">Unde</span>rworld in the <span style="color:red">Huma</span>n <span style="color:red">Cham</span>ber, to the east."
+
+"<span style="color:blue">지하세계</span>에서 온 유물은 동쪽에 있는 <span style="color:blue">인간</span>의 <span style="color:blue">방</span>에 보관함."
+
+"To keep valuable <span style="color:red">book</span>s in the <span style="color:red">Libr</span>um <span style="color:red">Cham</span>ber, to the west."
+
+"귀중한 <span style="color:blue">책</span>은 서쪽에 있는 <span style="color:blue">서책</span>의 <span style="color:blue">방</span>에 보관함."
+
+"And to keep the <span style="color:red">Cube</span> and the <span style="color:red">Lens</span> in the <span style="color:red">Vort</span>ex <span style="color:red">Cham</span>ber, to the south."
+
+"그리고 <span style="color:blue">큐브</span>와 <span style="color:blue">렌즈</span>는 남쪽에 있는 <span style="color:blue">소용돌이</span>의 <span style="color:blue">방</span>에 보관함."
+
+
+'''unde''' : 
+
+'''지하세계''' :
+
+"Yes, the <span style="color:red">Unde</span>rworld. To believe you know it as 'Britannia.'"
+
+"그러함, <span style="color:blue">지하세계</span>임. 그대는 그곳을 '브리타니아'라 알고 있으리라 믿음."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Without another word, the gargoyle returns to his work.
+
+"더는 한마디도 없이, 가고일이 하던 일로 돌아간다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"To lack any time for idle chatter."
+
+"한가한 잡담에 쓸 시간이 없음."
+
+"To desire you to get to the point and then depart."
+
+"그대가 용건만 말하고 떠나기를 바람."
+
+
+[[Category:Ultima6Translation]]

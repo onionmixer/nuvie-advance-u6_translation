@@ -1,0 +1,226 @@
+[[image:t_129.jpg]]
+
+=='''Sutek'''<br><br>'''수텍'''==
+
+
+
+===Introduction===
+
+a white-haired mage in flowing robes with a mad gleam in his eye.
+
+치렁치렁한 로브를 입고 눈에 광기 어린 빛이 번득이는 백발의 마법사다.
+
+
+
+===대화===
+
+"Get out! Flee before the awesome wrath of the <span style="color:red">mad</span> mage Sutek!"
+
+"썩 꺼져라! <span style="color:blue">미치광이</span> 마법사 수텍의 무시무시한 진노가 떨어지기 전에 달아나라!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"What brings you back to disturb the musings of the <span style="color:red">mad</span> mage Sutek again?"
+
+"무슨 일로 돌아와 <span style="color:blue">미치광이</span> 마법사 수텍의 사색을 또 방해하느냐?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"So, Avatar, you disturb the musings of the <span style="color:red">mad</span> mage Sutek!"
+
+"그래, 아바타, 네가 <span style="color:blue">미치광이</span> 마법사 수텍의 사색을 방해하는구나!"
+
+"What wisdom dost thou seek?"
+
+"어떤 지혜를 구하느냐?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"The name Sutek strikes fear in the hearts of mere mortals!"
+
+"수텍이라는 이름은 한낱 필멸자들의 가슴에 공포를 불러일으킨다!"
+
+"Everyone knows the name of Sutek the <span style="color:red">Mad</span>!"
+
+"<span style="color:blue">미치광이</span> 수텍의 이름은 누구나 안다!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Sutek the <span style="color:red">Mad</span> is the greatest mage the land has ever known!"
+
+"<span style="color:blue">미치광이</span> 수텍은 이 땅에 일찍이 없던 가장 위대한 마법사다!"
+
+
+'''ball''' : 
+
+'''열기구''' :
+
+"<span style="color:red">Ball</span>oonist? Yes, Sutek remembers him."
+
+"<span style="color:blue">열기구</span> 조종사? 그래, 수텍은 그자를 기억한다."
+
+"He died in Sutek's <span style="color:red">cata</span>combs, like most of the others who have ever worked for Sutek!"
+
+"그자는 수텍의 <span style="color:blue">지하 묘지</span>에서 죽었다. 수텍 밑에서 일했던 다른 자들 대부분이 그랬듯이!"
+
+
+'''mad''' : 
+
+'''미치광이,광기''' :
+
+"Yes! Sutek is <span style="color:red">mad</span>!"
+
+"그렇다! 수텍은 <span style="color:blue">미치광이</span>다!"
+
+"They say there is a fine line between genius and <span style="color:red">mad</span>ness."
+
+"천재성과 <span style="color:blue">광기</span> 사이에는 가느다란 선 하나가 있을 뿐이라고들 한다."
+
+"Well, Sutek hops up and down on that line, cursing the fools that surround him!"
+
+"글쎄, 수텍은 그 선 위에서 펄쩍펄쩍 뛰면서 자기를 둘러싼 바보들에게 욕을 퍼붓는다!"
+
+
+'''cata''' : 
+
+'''지하 묘지''' :
+
+"Sutek hired many brilliant engineers to build the <span style="color:red">cata</span>combs that lie beneath his castle."
+
+"수텍은 뛰어난 기술자를 여럿 고용해 자기 성 아래에 있는 <span style="color:blue">지하 묘지</span>를 짓게 했다."
+
+"The <span style="color:red">cata</span>combs are filled with the bones of those engineers!"
+
+"그 <span style="color:blue">지하 묘지</span>는 그 기술자들의 뼈로 가득하다!"
+
+"The <span style="color:red">Push</span>me-<span style="color:red">Pull</span>yu knows where all such bones can be found!"
+
+"그런 뼈가 모두 어디 있는지는 <span style="color:blue">푸시미</span> <span style="color:blue">풀유</span>가 안다!"
+
+
+'''push,pull''' : 
+
+'''푸시미,풀유''' :
+
+"Sutek created the <span style="color:red">Push</span>me-<span style="color:red">Pull</span>yu as a test for fools!"
+
+"수텍은 바보들을 가려낼 시험으로 <span style="color:blue">푸시미</span> <span style="color:blue">풀유</span>를 만들었다!"
+
+"If you can pass the test, you will learn what you wish to know!"
+
+"그 시험을 통과한다면 네가 알고자 하는 것을 알게 될 것이다!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"What?!"
+
+"뭐라고?!"
+
+"Sutek grants thou a piece of wisdom to take to thy grave, and thou refusest it?"
+
+"수텍이 무덤까지 가져갈 지혜 한 토막을 내려 주는데, 네가 그것을 마다하느냐?"
+
+"Then thou must die!"
+
+"그렇다면 너는 죽어야 한다!"
+
+
+"How darest thou leave the presence of Sutek the <span style="color:red">Mad</span> before he has dissmissed you?!"
+
+"<span style="color:blue">미치광이</span> 수텍이 물러가도 좋다고 하기도 전에 감히 그 앞을 떠나려 하느냐?!"
+
+"If thou art so rude, then I banish thee from my presence!"
+
+"네가 그토록 무례하다면, 내 앞에서 너를 추방하겠다!"
+
+"Begone, and pester Sutek no further!"
+
+"썩 물러가라, 더는 수텍을 귀찮게 하지 마라!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Yes, Sutek knows all about <Last Input>."
+
+"그래, 수텍은 <입력>에 대해 모든 것을 안다."
+
+"But he won't tell you!"
+
+"하지만 너에게 말해 주지는 않을 것이다!"
+
+
+"Only a fool would disturb Sutek with frivolous matters such as that!"
+
+"그따위 하찮은 일로 수텍을 방해하는 것은 바보뿐이다!"
+
+"Thy question is answered."
+
+"네 물음에는 답했다."
+
+"Now flee before the awesome wrath of the <span style="color:red">mad</span> mage Sutek!"
+
+"이제 <span style="color:blue">미치광이</span> 마법사 수텍의 무시무시한 진노가 떨어지기 전에 달아나라!"
+
+
+"Even the Avatar acknowledges the power and wisdom of Sutek!"
+
+"아바타조차 수텍의 힘과 지혜를 인정한다!"
+
+"Don't you, <Gender>?"
+
+"그렇지 않으냐, <성별>?"
+
+'''yes'''-"Good."
+
+'''예'''-"좋다."
+
+'''no'''-"No?! Then you must die!"
+
+'''아니오'''-"아니라고?! 그렇다면 너는 죽어야 한다!"
+
+
+"Dost thou seek employment with Sutek the <span style="color:red">Mad</span>?"
+
+"<span style="color:blue">미치광이</span> 수텍 밑에서 일자리를 구하느냐?"
+
+'''yes'''-"Well, too bad! Sutek isn't hiring today!"
+
+'''예'''-"흥, 안됐구나! 수텍은 오늘 사람을 뽑지 않는다!"
+
+'''no'''-"No?!"
+
+'''아니오'''-"아니라고?!"
+
+"What sort of fool passes up the opportunity to work for the greatest genius of this age?"
+
+"이 시대 가장 위대한 천재 밑에서 일할 기회를 마다하다니, 대체 어떤 바보냐?"
+
+"Such fools must die!"
+
+"그런 바보는 죽어야 한다!"
+
+"But Sutek is <span style="color:red">mad</span>, and so he will grant you one last nugget of wisdom before thy death!"
+
+"하지만 수텍은 <span style="color:blue">미치광이</span>이니, 네가 죽기 전에 마지막으로 지혜 한 덩이를 내려 주겠다!"
+
+"What wouldst thou like to know?"
+
+"무엇을 알고 싶으냐?"
+
+
+[[Category:Ultima6Translation]]

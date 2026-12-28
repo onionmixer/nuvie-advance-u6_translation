@@ -1,0 +1,209 @@
+[[image:t_77.jpg]]
+
+
+==Lawrence==
+
+
+
+===Introduction===
+
+a small, fussy looking man.
+
+
+
+===대화===
+
+"Welcome to the Fool's Pair o' Dice."
+
+'''Subsequent visits''' : 
+
+"Anything else I can do for you?"
+
+
+'''name''' : 
+
+"It's Lawrence."
+
+
+'''buy''' : 
+
+"Which, grapes, ale, mead, wine, or rations?"
+
+
+'''job''' : 
+
+"I sell grapes, ale, mead, wine, and rations."
+
+
+'''grap''' : 
+
+"Which of you?"
+
+"That'll be 3 gold, okay?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''yes, no room'''-"You don't have room to carry them."
+
+'''yes'''-<NPC Name> gives <Character Name> some grapes.
+
+'''no'''-
+
+
+'''mead,ale,wine''' : 
+
+"Which of you?"
+
+"That's # gold, okay?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''yes'''-<NPC Name> gives <Character Name> some <Item Name>.
+
+"That ought to hold you."
+
+'''no''''-
+
+
+'''rati''' : 
+
+"Which of you?"
+
+"Rations are 4 gold apiece. How many do you want?"
+
+'''Pack full''' : 
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+'''No gold''' : 
+
+"Come back when you have some gold."
+
+'''Can afford/carry requet''' : 
+
+<NPC Name> hands the rations to <Character Name>.
+
+'''Can't afford/carry request''' : 
+
+He hands <Character Name> # ration(s) of mutton.
+
+'''Inventory full''' : 
+
+"That's all you can carry."
+
+'''Short on gold''' :
+
+"That's all you can afford."
+
+
+'''no,bye''' : 
+
+"Goodbye."
+
+
+'''other''' : 
+
+"I can't help you with that."
+
+Introduction''' :
+
+a small, fussy looking man.
+
+"Welcome to the Fool's Pair o' Dice."
+
+'''Subsequent visits''' : 
+
+"Anything else I can do for you?"
+
+
+'''name''' : 
+
+"It's Lawrence."
+
+
+'''buy''' : 
+
+"Which, grapes, ale, mead, wine, or rations?"
+
+
+'''job''' : 
+
+"I sell grapes, ale, mead, wine, and rations."
+
+
+'''grap''' : 
+
+"Which of you?"
+
+"That'll be 3 gold, okay?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''yes, no room'''-"You don't have room to carry them."
+
+'''yes'''-<NPC Name> gives <Character Name> some grapes.
+
+'''no'''-
+
+
+'''mead,ale,wine''' : 
+
+"Which of you?"
+
+"That's # gold, okay?"
+
+'''yes, no gold'''-"Come back when you have some gold."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''yes'''-<NPC Name> gives <Character Name> some <Item Name>.
+
+"That ought to hold you."
+
+'''no''''-
+
+
+'''rati''' : 
+
+"Which of you?"
+
+"Rations are 4 gold apiece. How many do you want?"
+
+'''Pack full''' : 
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+'''No gold''' : 
+
+"Come back when you have some gold."
+
+'''Can afford/carry requet''' : 
+
+<NPC Name> hands the rations to <Character Name>.
+
+'''Can't afford/carry request''' : 
+
+He hands <Character Name> # ration(s) of mutton.
+
+'''Inventory full''' : 
+
+"That's all you can carry."
+
+'''Short on gold''' : 
+
+"That's all you can afford."
+
+
+'''no,bye''' : 
+
+"Goodbye."
+
+
+'''other''' : 
+
+"I can't help you with that."
+
+
+[[Category:Ultima6Translation]]

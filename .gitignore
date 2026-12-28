@@ -1,0 +1,4 @@
+work/
+__pycache__/
+# copies of the pages of another wiki: tools/fetch_ultimacodex.py fetches them again
+source/web/ultimacodex/

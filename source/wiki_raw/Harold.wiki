@@ -1,0 +1,56 @@
+[[image:t_78.jpg]]
+
+
+==Harold==
+
+
+
+===Introduction===
+
+a tall, muscular man with a solemn look on his face.
+
+
+
+===대화===
+
+"Welcome, <Gender>."
+
+"What can I do for you?"
+
+
+'''name''' : 
+
+"My name is Harold."
+
+
+'''buy,hors,shoe''' : 
+
+"Which of you?"
+
+"It'll cost you 2 gold for the horseshoes, interested?"
+
+'''yes, full'''-"You look pretty full to me."
+
+'''yes'''-"Here you go."
+
+'''yes, no gold'''-"Best check your coinpouch again."
+
+'''no'''-"Very well."
+
+
+'''job''' : 
+
+"Horseshoes are my living."
+
+
+'''bye''' : 
+
+"Farewell."
+
+
+'''other''' : 
+
+"I can't help you with that."
+
+
+[[Category:Ultima6Translation]]

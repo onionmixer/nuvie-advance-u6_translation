@@ -1,0 +1,168 @@
+[[image:t_019.jpg]]
+
+
+=='''Lazeena'''<br><br>'''라지나'''==
+
+===Introduction===
+
+a sad lady with hair down to her ankles.
+
+발목까지 내려오는 긴 머리의 슬픈 여인이다.
+
+A soft jingling accompanies her silent walk.
+
+소리 없는 걸음마다 가벼운 방울 소리가 따라온다.
+
+Rather than talking, she sings in a voice like wind through reeds.
+
+여인은 말하는 대신 갈대 사이를 지나는 바람 같은 목소리로 노래한다.
+
+"Hail, there, <Gender>; come listen to me. I've plenty of time to <span style="color:red">sing</span> unto thee."
+
+"어서 와요, <성별>, 내 노래를 들어 봐요. 그대 위해 <span style="color:blue">노래</span>할 시간은 얼마든지 있답니다."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Lazeena they call me, Lazeena the <span style="color:red">Dove</span>."
+
+"사람들은 나를 라지나라 불러요, <span style="color:blue">비둘기</span> 라지나라고."
+
+"From Cove I did come, 'tis a town full of <span style="color:red">love</span>."
+
+"<span style="color:blue">사랑</span>이 가득한 마을, 코브에서 왔지요."
+
+
+'''sing,job,love,dove''' : 
+
+'''노래,직업,사랑,비둘기''' :
+
+"'Tis the aim of my life to <span style="color:red">sing</span> like a bird."
+
+"새처럼 <span style="color:blue">노래</span>하는 것이 내 삶의 바람이에요."
+
+"Wouldst thou like to hear the news I've heard?"
+
+"내가 들은 소식을 그대도 듣고 싶은가요?"
+
+'''yes'''-"Then tell me what would please thee more: a <span style="color:red">song</span> of the <span style="color:red">sea</span> or a <span style="color:red">rhym</span>e of the <span style="color:red">shor</span>e?"
+
+'''예'''-"그럼 어느 쪽이 더 좋을지 말해 줘요. <span style="color:blue">바다</span>의 <span style="color:blue">노래</span>를 들을래요, <span style="color:blue">해안</span>의 <span style="color:blue">시</span>를 들을래요?"
+
+'''no'''-"To be of more help, I wish I knew just what this little bird could do."
+
+'''아니오'''-"더 도움이 되고 싶지만, 이 작은 새가 무얼 할 수 있을지 모르겠네요."
+
+
+'''rhym,shor''' : 
+
+'''시,해안''' :
+
+She <span style="color:red">sing</span>s.
+
+여인이 <span style="color:blue">노래</span>한다.
+
+"South of Loch Lake and north of the bay, the beautiful Shrine of Compassion doth lay."
+
+"로크 호수의 남쪽, 만의 북쪽에, 아름다운 동정의 성소가 있지요."
+
+"My <span style="color:red">Arta</span>gel set out to chant there one day."
+
+"나의 <span style="color:blue">아르타겔</span>은 어느 날 그곳에 기도를 올리러 떠났어요."
+
+"But still he has not returned."
+
+"하지만 그이는 아직 돌아오지 않았어요."
+
+"Was he taken by giants or headless so foul, that nary a man could contend with the smell."
+
+"거인에게 잡혀갔을까요, 아니면 그 악취를 아무도 견디지 못할 만큼 흉측한 머리 없는 괴물에게 잡혀갔을까요."
+
+"He should have come home weeks ago now."
+
+"벌써 몇 주 전에 돌아왔어야 하는데."
+
+"But still he has not returned."
+
+"하지만 그이는 아직 돌아오지 않았어요."
+
+
+'''arta''' : 
+
+'''아르타겔''' :
+
+"He is a healer, you see."
+
+"그이는 치료사랍니다."
+
+
+'''song,sea''' : 
+
+'''노래,바다''' :
+
+She <span style="color:red">sing</span>s.
+
+여인이 <span style="color:blue">노래</span>한다.
+
+"The Dutchman was a giant ship with masts from the largest trees."
+
+"더치맨 호는 가장 큰 나무로 돛대를 세운 거대한 배였지요."
+
+"The pride of the people she was hailed, the ruler of all the <span style="color:red">sea</span>."
+
+"사람들의 자랑이라 칭송받던, 온 <span style="color:blue">바다</span>의 지배자였어요."
+
+"She sailed out of port one fine spring day, and headed for distant <span style="color:red">shor</span>es."
+
+"어느 화창한 봄날 항구를 떠나, 머나먼 <span style="color:blue">해안</span>을 향해 나아갔지요."
+
+"But a britney caught her by surprise, 'twas flung against her core."
+
+"하지만 느닷없는 돌풍이 배를 덮쳐, 그 한복판을 후려쳤어요."
+
+"The match began the grim men fought, to gather in her sails."
+
+"싸움이 시작되고, 굳은 얼굴의 사내들은 돛을 거두려 사투를 벌였지요."
+
+"But thunderous was the crack and lo, the mighty vessel reeled."
+
+"하지만 우레처럼 쩍 갈라지는 소리와 함께, 아아, 그 장대한 배는 휘청였어요."
+
+"When gentle winds danced 'cross the surf, again the followed morn."
+
+"이튿날 아침, 잔잔한 바람이 다시 물결 위에서 춤출 때,"
+
+"'twas nothing left of Dutchy's hull but remnants of her born."
+
+"더치 호의 선체는 온데간데없고, 부서진 잔해만이 남아 있었지요."
+
+"And now the tale has nothing left, but a gravesight on the floor."
+
+"이제 이 이야기에 남은 것은, 바다 밑바닥의 무덤뿐."
+
+"On the Fens o' the Dead she came to rest, ne'er to sail no more."
+
+"망자의 늪에 몸을 누이고, 다시는 항해하지 못한답니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, my friend."
+
+"잘 가요, 나의 벗."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"그건 도와줄 수가 없네요."
+
+
+[[Category:Ultima6Translation]]

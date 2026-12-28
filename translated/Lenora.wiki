@@ -1,0 +1,283 @@
+[[image:t_059.jpg]]
+
+
+=='''Lenora'''<br><br>'''레노라'''==
+
+
+
+===Introduction===
+
+a tall, stern woman, with graying red hair and a perpetual scowl.
+
+키가 크고 엄격한 여인으로, 붉은 머리는 희끗희끗하고 늘 얼굴을 찌푸리고 있다.
+
+
+
+===대화===
+
+'''If angered Lenora''' : 
+
+'''레노라를 화나게 했다면''' :
+
+"Well, Avatar. I graciously grant thee another interview."
+
+"흠, 아바타. 너그러이 한 번 더 면담을 허락하겠소."
+
+"I certainly hope thou wilt be more respectful this time."
+
+"이번에는 좀 더 예의를 갖추기를 진심으로 바라오."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Welcome again, worthy Avatar, to my hall.
+
+"훌륭한 아바타여, 나의 전당에 다시 온 것을 환영하오.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome, worthy Avatar, to the Hall of <span style="color:red">Just</span>ice."
+
+"훌륭한 아바타여, <span style="color:blue">정의</span>의 전당에 온 것을 환영하오."
+
+"How may we assist thee in thy quest?"
+
+"그대의 탐험에 우리가 어떤 도움을 줄 수 있겠소?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Lenora, Lady Mayor of Yew."
+
+"나는 유의 시장 레노라요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"It is my honor to preside over this town and its <span style="color:red">cour</span>ts."
+
+"이 마을과 이곳의 <span style="color:blue">법정</span>을 관장하는 것이 나의 영예요."
+
+"We also provide the finest <span style="color:red">wood</span> in the realm."
+
+"또한 우리는 왕국에서 가장 좋은 <span style="color:blue">목재</span>를 공급하고 있소."
+
+
+'''wood,log''' : 
+
+'''목재,벌목''' :
+
+"Go ask Ben the <span style="color:red">log</span>ger."
+
+"<span style="color:blue">벌목</span>꾼 벤에게 가서 물어보시오."
+
+"Head west from here into the forest until you can go no further."
+
+"여기서 서쪽으로 숲에 들어가 더는 나아갈 수 없는 곳까지 가시오."
+
+"Then look for a way through the trees to the north."
+
+"그런 다음 북쪽으로 나무 사이를 지나는 길을 찾아보시오."
+
+
+'''cour''' : 
+
+'''법정''' :
+
+"In Yew we take pride in our system of <span style="color:red">just</span>ice."
+
+"유에서 우리는 <span style="color:blue">정의</span>를 세우는 제도를 자랑으로 여기오."
+
+
+'''just''' : 
+
+'''정의''' :
+
+"Indeed, the <span style="color:red">Rune</span> of <span style="color:red">Just</span>ice itself was sent here for safekeeping."
+
+"실로, <span style="color:blue">정의</span>의 <span style="color:blue">룬</span> 자체가 안전하게 보관되도록 이곳으로 보내졌소."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"A <span style="color:red">thie</span>f stole the <span style="color:red">rune</span> from the grave of our most respected resident, the former Lord Mayor."
+
+"어떤 <span style="color:blue">도둑</span>이 우리가 가장 존경하는 주민이었던 전임 시장의 무덤에서 <span style="color:blue">룬</span>을 훔쳤소."
+
+"Even though the <span style="color:red">thie</span>f was <span style="color:red">caug</span>ht, we have not yet found the <span style="color:red">rune</span>."
+
+"<span style="color:blue">도둑</span>은 <span style="color:blue">붙잡</span>혔지만, <span style="color:blue">룬</span>은 아직 찾지 못했소."
+
+
+'''thie,caug,wher''' : 
+
+'''도둑,붙잡,어디''' :
+
+"The <span style="color:red">thie</span>f is in the jail, awaiting the carriage of <span style="color:red">just</span>ice."
+
+"그 <span style="color:blue">도둑</span>은 감옥에서 <span style="color:blue">정의</span>의 집행을 기다리고 있소."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"'Tis most strange, Avatar, that thou knowest not the <span style="color:red">Mant</span>ra of <span style="color:red">Just</span>ice."
+
+"아바타여, 그대가 <span style="color:blue">정의</span>의 <span style="color:blue">만트라</span>를 모른다니 참으로 이상한 일이오."
+
+"How can that be?"
+
+"어찌 그럴 수 있소?"
+
+'''No answer''' : 
+
+'''대답하지 않았다면''' :
+
+"Thou may return when thou seest fit to answer my question!"
+
+"내 물음에 답할 마음이 들거든 다시 오시오!"
+
+'''Any other answer''' : 
+
+'''그 밖의 대답이라면''' :
+
+"Hmmm...well, no matter," she says suspiciously.
+
+"흐음... 뭐, 상관없소," 그녀가 미심쩍다는 듯이 말한다.
+
+"I suppose 'twould be improper to deny anything the Avatar requires."
+
+"아바타가 필요로 하는 것이라면 무엇이든 거절하는 것은 도리가 아니겠구려."
+
+"The <span style="color:red">Mant</span>ra of <span style="color:red">Just</span>ice is 'beh.'"
+
+"<span style="color:blue">정의</span>의 <span style="color:blue">만트라</span>는 'beh'요."
+
+
+'''lett,perm''' : 
+
+'''서한,허가''' :
+
+"A <span style="color:red">lett</span>er of <span style="color:red">perm</span>ission?"
+
+"<span style="color:blue">허가</span> <span style="color:blue">서한</span>이라?"
+
+"Dost thou truly need to speak with that reprehensible <span style="color:red">thie</span>f?"
+
+"그 지탄받아 마땅한 <span style="color:blue">도둑</span>과 정말로 이야기를 해야겠소?"
+
+'''yes'''-"Very well then." Putting quill to parchment, she drafts a quick <span style="color:red">lett</span>er.
+
+'''예'''-"좋소, 그렇다면." 그녀가 양피지에 깃펜을 대고 <span style="color:blue">서한</span>을 재빨리 써 내려간다.
+
+"The jailer will now let you in, or verily shall he answer to me!"
+
+"이제 감옥지기가 그대를 들여보내 줄 것이오. 그러지 않으면 내가 반드시 책임을 물을 것이오!"
+
+'''no'''-"Then why dost thou waste my time with frivolous requests?!"
+
+'''아니오'''-"그렇다면 어찌하여 하찮은 청으로 내 시간을 허비하게 하는 것이오?!"
+
+"Begone, Avatar, and return when thou hast more serious business on thy mind!"
+
+"물러가시오, 아바타. 좀 더 진지한 용건이 생기거든 다시 오시오!"
+
+
+'''rele,deal,let,free,trad,swap,allo,go,out''' : 
+
+'''석방,거래,풀어,교환,허락,내보내''' :
+
+"What, <span style="color:red">free</span> the <span style="color:red">thie</span>f in return for the <span style="color:red">rune</span>? Never!"
+
+"뭐라, <span style="color:blue">룬</span>을 받는 대가로 <span style="color:blue">도둑</span>을 <span style="color:blue">석방</span>하라고? 절대 안 되오!"
+
+"To do so would betray everything the <span style="color:red">rune</span> itself stands for!"
+
+"그리하는 것은 <span style="color:blue">룬</span> 자체가 상징하는 모든 것을 저버리는 일이오!"
+
+"Better to leave it lost."
+
+"차라리 잃어버린 채로 두는 편이 낫소."
+
+
+'''kid,chil,fami,feed''' : 
+
+'''아이,자식,가족,부양''' :
+
+"What? What stories has that <span style="color:red">thie</span>f been telling you?"
+
+"뭐라? 그 <span style="color:blue">도둑</span>이 그대에게 무슨 이야기를 늘어놓은 것이오?"
+
+"He has no <span style="color:red">fami</span>ly--he's just a drifter!"
+
+"그자에게는 <span style="color:blue">가족</span>이 없소. 그저 떠돌이일 뿐이오!"
+
+"Don't be taken in by his <span style="color:red">lie</span>s."
+
+"그자의 <span style="color:blue">거짓말</span>에 넘어가지 마시오."
+
+
+'''lie''' : 
+
+'''거짓말''' :
+
+"Tell him he's not fooling anyone."
+
+"아무도 속지 않는다고 그자에게 전하시오."
+
+
+'''ench,nico''' : 
+
+'''마법부여사,니코데무스''' :
+
+"<span style="color:red">Nico</span>demus the <span style="color:red">ench</span>anter lives near here. His house lies between two rivers."
+
+"<span style="color:blue">마법부여사</span> <span style="color:blue">니코데무스</span>가 이 근처에 사오. 그의 집은 두 강 사이에 있소."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"May you find that which thou deservest on thy quest."
+
+"그대의 탐험에서 그대가 마땅히 받아야 할 것을 얻기를 바라오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Noble Avatar, the affairs of state weigh heavily upon my time. Pray be precise in thy questioning."
+
+"고귀한 아바타여, 나랏일이 내 시간을 무겁게 짓누르고 있소. 부디 정확하게 물어 주시오."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Noble Avatar, we hardly have time to chat about <Last Input> in view of the perils facing our land!"
+
+"고귀한 아바타여, 이 땅에 닥친 위험을 생각하면 <입력> 따위를 두고 한담을 나눌 겨를이 없소!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Hmpf! Well, mayhap 'twould be best for you to seek such wisdom elsewhere!"
+
+"흥! 그렇다면 그런 지혜는 다른 곳에서 구하는 편이 좋겠구려!"
+
+
+[[Category:Ultima6Translation]]

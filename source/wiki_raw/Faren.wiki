@@ -1,0 +1,110 @@
+[[image:t_149.jpg]]
+
+
+==Faren==
+
+
+
+===Introduction===
+
+a good looking young man with a wine glass in his hand.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+"Hello," he says, extending a delicate hand.
+
+'''Subsequent visits''' : 
+
+"I have seen your face before," he says, cocking his head sideways.
+
+"What is it you need?"
+
+
+'''name''' : 
+
+"Faren."
+
+"Faren the drunk as some call me." He winks at you.
+
+
+'''drun''' : 
+
+"Just kidding." He smiles broadly.
+
+
+'''fare''' : 
+
+"You might have noticed the similarity between my sister and me."
+
+
+'''sist''' : 
+
+"A beautiful lass Stephanie is."
+
+
+'''step''' : 
+
+"Have you met her? Then you know she is blind."
+
+
+'''blin''' : 
+
+"Yes, has been so since birth."
+
+"For her it is like being born a gargoyle."
+
+
+'''garg''' : 
+
+"She knows no other life. It is her lot to make the best of her situation."
+
+"In this she is no different than you or I." He pauses to gather his thoughts.
+
+"Even gargoyles face this dilemma, I'll wager."
+
+"But we know them more by the ways they differ from us, rather than their similarities."
+
+
+'''buy,wine''' : 
+
+<Character Name>
+
+"Which of you?"
+
+"Which item?"
+
+'''White WineRed WineDry WineSweet WineAbbey RedAbbey Dry''' : 
+
+<NPC Name> smiles at <Character Name>. "For <Character Name> it will cost you # gold. Interested?"
+
+'''yes, but full'''-<NPC Name> glances at <Character Name>, "You look pretty full to me."
+
+'''yes'''-"Excellent!" After accepting <Character Name>'s gold, <NPC Name> hands over the wine.
+
+"Enjoy your <Item Name>
+
+'''yes, but not enough gold'''-<NPC Name> looks at <Character Name>. "You don't have enough gold."
+
+'''no'''-"Too bad, it's really good wine."
+
+
+'''job''' : 
+
+"I sell many types of wine, made right here." He clicks his tongue.
+
+
+'''bye''' : 
+
+"Have a nice <Time of Day>." He sips his wineglass.
+
+
+'''other''' : 
+
+He scratches his head and looks around.
+
+
+[[Category:Ultima6Translation]]

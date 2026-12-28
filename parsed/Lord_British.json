@@ -1,0 +1,3300 @@
+{
+"page": "Lord_British",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_005.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Lord British'''<br><br>'''로드 브리티시'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "the noble ruler of Britannia.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "브리타니아의 고귀한 통치자다.<br><br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en",
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "ko_header",
+"raw": "'''첫 방문시''' :",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "dialogue",
+"raw": "\"<Avatar Name>! 'Tis good to see thee again. Much hath happened since thou last departed our realm.\"",
+"lang": "en",
+"speaker": null,
+"pair": 21
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"<이름>! 자넬 다시 보게 되다니 정말 다행이군. 자네가 이 세계를 떠난 이후 많은 일들이 있었다네.\"",
+"lang": "ko",
+"pair_of": 19
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"But I must make sure 'tis truly thee.\"*",
+"lang": "en",
+"speaker": null,
+"pair": 25
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"하지만 진짜 자네가 맞는지 확인해야겠군.\"*",
+"lang": "ko",
+"pair_of": 23
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"Only the true Avatar would know what was contained in the Compendium I sent.\"*",
+"lang": "en",
+"speaker": null,
+"pair": 29
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"진짜 아바타라면 내가 보낸 일람에 쓰여진 내용을 알 걸세.\"",
+"lang": "ko",
+"pair_of": 27
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "cond_header",
+"raw": "'''Answered questions correctly''' : ",
+"lang": "en",
+"pair": 34
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "ko_header",
+"raw": "'''질문에 올바르게 대답했다면''' :",
+"lang": "ko",
+"pair_of": 32
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"Ah, 'tis thee indeed, <Avatar Name>. Take this key.\"",
+"lang": "en",
+"speaker": null,
+"pair": 38
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"아, 틀림 없는 자네로구먼, <이름>. 이 열쇠를 받게나.\"",
+"lang": "ko",
+"pair_of": 36
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"It will unlock the gatehouse by the southern entrance to the castle.\"",
+"lang": "en",
+"speaker": null,
+"pair": 42
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "dialogue",
+"raw": "\"성의 남쪽 입구에 가까운 문루를 여는 열쇠라네.\"",
+"lang": "ko",
+"pair_of": 40
+},
+{
+"n": 43,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 44,
+"kind": "dialogue",
+"raw": "\"Then you can use the lever inside to raise the portcullis, and the crank will lower the drawbridge.\"",
+"lang": "en",
+"speaker": null,
+"pair": 46
+},
+{
+"n": 45,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 46,
+"kind": "dialogue",
+"raw": "\"거기서 지레를 이용해 내리닫이 쇠창살을 올리고 크랭크로 도개교를 내리면 성 밖으로 나갈 수 있지.\"",
+"lang": "ko",
+"pair_of": 44
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "dialogue",
+"raw": "\"The same key will also let you into the sewers under the castle.\"",
+"lang": "en",
+"speaker": null,
+"pair": 50
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"같은 열쇠로 성 아래 하수도로 통하는 문도 열 수 있네.\"",
+"lang": "ko",
+"pair_of": 48
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "dialogue",
+"raw": "\"Now let me tell thee what hath transpired since thy last visit.\"",
+"lang": "en",
+"speaker": null,
+"pair": 54
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"그러면 이제 자네가 여기를 떠난 이후로 무슨 일들이 일어났는지 이야기해 주지.\"",
+"lang": "ko",
+"pair_of": 52
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"The vast underworld from which thou didst rescue me hath collapsed.\"",
+"lang": "en",
+"speaker": null,
+"pair": 58
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"자네가 짐을 구출해냈던 거대한 지하세계는 붕괴되었네.\"",
+"lang": "ko",
+"pair_of": 56
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "dialogue",
+"raw": "\"Yet still there are forces of evil abroad in the land.\"",
+"lang": "en",
+"speaker": null,
+"pair": 62
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "dialogue",
+"raw": "\"하지만 악의 세력들은 여전히 세상 곳곳에 널려 있다네.\"",
+"lang": "ko",
+"pair_of": 60
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "dialogue",
+"raw": "\"Britannia is under attack by <span style=\"color:red\">garg</span>oyles such as those thou just fought.\"",
+"lang": "en",
+"speaker": null,
+"pair": 66
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "dialogue",
+"raw": "\"브리타니아는 자네들이 방금 맞서 싸웠던 그런 <span style=\"color:blue\">가고일</span> 무리로부터 공격을 받고 있네.\"",
+"lang": "ko",
+"pair_of": 64
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "dialogue",
+"raw": "\"They have been coming up through the dungeons.\"",
+"lang": "en",
+"speaker": null,
+"pair": 70
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "dialogue",
+"raw": "\"저들은 던전을 통해 지상 세계로 나와서는",
+"lang": "ko",
+"pair_of": 68
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"Thus far they have mainly been attacking the <span style=\"color:red\">shri</span>nes of the eight <span style=\"color:red\">virt</span>ues.\"",
+"lang": "en",
+"speaker": null,
+"pair": 74
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "dialogue",
+"raw": "여덟 <span style=\"color:blue\">미덕</span>의 <span style=\"color:blue\">성소</span>를 집중적으로 공격하고 있지.\"",
+"lang": "ko",
+"pair_of": 72
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "dialogue",
+"raw": "\"When the <span style=\"color:red\">Shri</span>ne of <span style=\"color:red\">Comp</span>assion didst fall, Sir <span style=\"color:red\">Geof</span>frey sent a party to free it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 78
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">동정</span>의 <span style=\"color:blue\">사원</span>이 함락되자 <span style=\"color:blue\">제프리</span> 경이 <span style=\"color:blue\">사원</span>을 탈환하고자 부대를 파견했네.\"",
+"lang": "ko",
+"pair_of": 76
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"Do thou ask him of this mission. Perhaps thou canst prove of some assistance.\"",
+"lang": "en",
+"speaker": null,
+"pair": 82
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"이 임무에 대해 그에게 물어보게. 아마 자네가 도울 일이 있을걸세.\"",
+"lang": "ko",
+"pair_of": 80
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "dialogue",
+"raw": "\"Whilst thou art here, I have a room in the castle set aside for thy personal use.\"",
+"lang": "en",
+"speaker": null,
+"pair": 86
+},
+{
+"n": 85,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 86,
+"kind": "dialogue",
+"raw": "\"성에 머무르는 동안에는 자네를 위해 마련된 방을 사용하게나.\"",
+"lang": "ko",
+"pair_of": 84
+},
+{
+"n": 87,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 88,
+"kind": "dialogue",
+"raw": "\"'Tis in the west wing of the castle, just south of mine own chambers.\"",
+"lang": "en",
+"speaker": null,
+"pair": 90
+},
+{
+"n": 89,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 90,
+"kind": "dialogue",
+"raw": "\"성의 서쪽 방면에 있네. 짐의 방에서 바로 남쪽이지.\"",
+"lang": "ko",
+"pair_of": 88
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "dialogue",
+"raw": "\"I have had my servants place some equipment there, in case thou shouldst have need of it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 94
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"하인들을 시켜 그곳에 장비를 좀 모아 두었네. 자네에게 필요할 것 같아서 말일세.\"",
+"lang": "ko",
+"pair_of": 92
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"Of course, thou mayst feel free to borrow anything in my castle, if thou shouldst need it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 98
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"그리고 필요하다면 성 안의 물건들은 얼마든지 빌려가도 좋네.\"",
+"lang": "ko",
+"pair_of": 96
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"Lastly, any time thou dost need <span style=\"color:red\">heal</span>ing, do thou but ask me.\"",
+"lang": "en",
+"speaker": null,
+"pair": 102
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "dialogue",
+"raw": "\"마지막으로, <span style=\"color:blue\">치료</span>가 필요하면 언제든지 짐에게 부탁하게.\"",
+"lang": "ko",
+"pair_of": 100
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"If thou doth wish me to <span style=\"color:red\">repe</span>at all this later, thou need but ask.\"",
+"lang": "en",
+"speaker": null,
+"pair": 106
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "dialogue",
+"raw": "이 모든 이야기를 <span style=\"color:blue\">반복</span>해 듣고 싶다면 말만 하게나.\"",
+"lang": "ko",
+"pair_of": 104
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "cond_header",
+"raw": "'''Lost key to castle''' : ",
+"lang": "en",
+"pair": 110
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "ko_header",
+"raw": "'''성 열쇠를 잃어버렸을 때''' :",
+"lang": "ko",
+"pair_of": 108
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "dialogue",
+"raw": "\"I see thou hath misplaced thy key to the castle.\"",
+"lang": "en",
+"speaker": null,
+"pair": 114
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "\"성 열쇠를 잃어버렸나 보군.\"",
+"lang": "ko",
+"pair_of": 112
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "dialogue",
+"raw": "\"Here is another.\"",
+"lang": "en",
+"speaker": null,
+"pair": 118
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"여기 하나 더 있네.\"",
+"lang": "ko",
+"pair_of": 116
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "cond_header",
+"raw": "'''Answered questions correctly''' : ",
+"lang": "en",
+"pair": 122
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "ko_header",
+"raw": "'''질문에 올바르게 대답했다면''' :",
+"lang": "ko",
+"pair_of": 120
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "dialogue",
+"raw": "\"Good <Time of Day>, <Avatar Name>. What wouldst thou speak of?\"",
+"lang": "en",
+"speaker": null,
+"pair": 126
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "dialogue",
+"raw": "\"상쾌한 <시간>이군, <이름>. 무슨 일인가?\"",
+"lang": "ko",
+"pair_of": 124
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 131
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 129
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "dialogue",
+"raw": "\"I am Lord British, as thou knowest well.\"",
+"lang": "en",
+"speaker": null,
+"pair": 135
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"자네도 알다시피 짐은 로드 브리티시라네.\"",
+"lang": "ko",
+"pair_of": 133
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "kw_header",
+"raw": "'''rep''' : ",
+"lang": "en",
+"keywords": [
+"rep"
+],
+"pair": 140
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "ko_header",
+"raw": "'''반복''' :",
+"lang": "ko",
+"pair_of": 138
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "cond_header",
+"raw": "'''Repeat Introduction''' : ",
+"lang": "en",
+"pair": 144
+},
+{
+"n": 143,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 144,
+"kind": "ko_header",
+"raw": "'''도입부를 반복한다''' :",
+"lang": "ko",
+"pair_of": 142
+},
+{
+"n": 145,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 149
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "ko_header",
+"raw": "'''직업''' :",
+"lang": "ko",
+"pair_of": 147
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "dialogue",
+"raw": "\"Thanks to thee, I sit once more upon the throne of Britannia.\"",
+"lang": "en",
+"speaker": null,
+"pair": 153
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "dialogue",
+"raw": "\"자네 덕분에 다시 한 번 브리타니아의 왕좌에 앉게 되었지.\"",
+"lang": "ko",
+"pair_of": 151
+},
+{
+"n": 154,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 155,
+"kind": "dialogue",
+"raw": "\"Though 'tis a <span style=\"color:red\">heav</span>y <span style=\"color:red\">burd</span>en in such <span style=\"color:red\">trou</span>bled <span style=\"color:red\">time</span>s as these.\"",
+"lang": "en",
+"speaker": null,
+"pair": 157
+},
+{
+"n": 156,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 157,
+"kind": "dialogue",
+"raw": "\"하지만 요즘처럼 <span style=\"color:blue\">험난한 시기</span>에는 어깨가 무겁다네.\"",
+"lang": "ko",
+"pair_of": 155
+},
+{
+"n": 158,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "kw_header",
+"raw": "'''heav,burd,trou,time''' : ",
+"lang": "en",
+"keywords": [
+"heav",
+"burd",
+"trou",
+"time"
+],
+"pair": 162
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "ko_header",
+"raw": "'''험난한,시기''' :",
+"lang": "ko",
+"pair_of": 160
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "dialogue",
+"raw": "\"The <span style=\"color:red\">garg</span>oyles art indeed the greatest threat our realm has ever known.\"",
+"lang": "en",
+"speaker": null,
+"pair": 166
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "dialogue",
+"raw": "\"저 <span style=\"color:blue\">가고일</span> 무리는 일찌기 우리가 경험하지 못했던 최고로 위협적인 존재임이 자명하다네.\"",
+"lang": "ko",
+"pair_of": 164
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "dialogue",
+"raw": "\"We are fortunate indeed that fate hath brought thee here in our hour of need.\"",
+"lang": "en",
+"speaker": null,
+"pair": 170
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "\"도움의 손길이 절실한 때에 자네가 이곳으로 오게 되었으니 우리에게는 이런 행운이 없지.\"",
+"lang": "ko",
+"pair_of": 168
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 173,
+"kind": "kw_header",
+"raw": "'''garg''' : ",
+"lang": "en",
+"keywords": [
+"garg"
+],
+"pair": 175
+},
+{
+"n": 174,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 175,
+"kind": "ko_header",
+"raw": "'''가고일''' :",
+"lang": "ko",
+"pair_of": 173
+},
+{
+"n": 176,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 177,
+"kind": "dialogue",
+"raw": "\"Perhaps thou canst drive these vile creatures back into the bowels of the earth from whence they came.\"",
+"lang": "en",
+"speaker": null,
+"pair": 179
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "dialogue",
+"raw": "\"아마도 자네라면 저 사악한 생명체를 저들이 왔던 땅속 깊숙한 곳으로 다시 몰아내버릴 수 있겠지.\"",
+"lang": "ko",
+"pair_of": 177
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "dialogue",
+"raw": "\"All our efforts thus far have availed us naught.\"",
+"lang": "en",
+"speaker": null,
+"pair": 183
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"지금까지 우리가 갖은 노력을 기울였지만 허사였네.\"",
+"lang": "ko",
+"pair_of": 181
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "kw_header",
+"raw": "'''shri''' : ",
+"lang": "en",
+"keywords": [
+"shri"
+],
+"pair": 188
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "ko_header",
+"raw": "'''사원''' :",
+"lang": "ko",
+"pair_of": 186
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "dialogue",
+"raw": "\"By now the <span style=\"color:red\">garg</span>oyles may have captured them all.\"",
+"lang": "en",
+"speaker": null,
+"pair": 192
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "dialogue",
+"raw": "\"지금쯤이면 <span style=\"color:blue\">가고일</span>이 모든 <span style=\"color:blue\">사원</span>을 차지했을 것이네.\"",
+"lang": "ko",
+"pair_of": 190
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "dialogue",
+"raw": "\"Thou must hurry if thou wouldst foil their evil schemes...\"",
+"lang": "en",
+"speaker": null,
+"pair": 196
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "dialogue",
+"raw": "\"저들의 사악한 음모를 분쇄하려면 서둘러 주게...\"",
+"lang": "ko",
+"pair_of": 194
+},
+{
+"n": 197,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "kw_header",
+"raw": "'''virt''' : ",
+"lang": "en",
+"keywords": [
+"virt"
+],
+"pair": 201
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "ko_header",
+"raw": "'''미덕''' :",
+"lang": "ko",
+"pair_of": 199
+},
+{
+"n": 202,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 203,
+"kind": "dialogue",
+"raw": "\"Stay strong in thy commitment to the eight <span style=\"color:red\">virt</span>ues.\"",
+"lang": "en",
+"speaker": null,
+"pair": 205
+},
+{
+"n": 204,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 205,
+"kind": "dialogue",
+"raw": "\"여덟 <span style=\"color:blue\">미덕</span>의 길을 견고히 따르도록 하게.\"",
+"lang": "ko",
+"pair_of": 203
+},
+{
+"n": 206,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 207,
+"kind": "dialogue",
+"raw": "\"It is our belief in them that sets us apart from the cruel invaders who would destroy all that we hold dear.\"",
+"lang": "en",
+"speaker": null,
+"pair": 209
+},
+{
+"n": 208,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 209,
+"kind": "dialogue",
+"raw": "\"우리가 사랑하는 모든 것들을 파괴하는 잔인한 침략자들과 우리를 구별짓는 것이 바로 <span style=\"color:blue\">미덕</span>에 대한 신념이니까 말일세.\"",
+"lang": "ko",
+"pair_of": 207
+},
+{
+"n": 210,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 211,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 212,
+"kind": "kw_header",
+"raw": "'''geof''' : ",
+"lang": "en",
+"keywords": [
+"geof"
+],
+"pair": 214
+},
+{
+"n": 213,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 214,
+"kind": "ko_header",
+"raw": "'''제프리''' :",
+"lang": "ko",
+"pair_of": 212
+},
+{
+"n": 215,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 216,
+"kind": "dialogue",
+"raw": "\"He is the Captain of the Guard.\"",
+"lang": "en",
+"speaker": null,
+"pair": 218
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "dialogue",
+"raw": "\"경비대장일세.\"",
+"lang": "ko",
+"pair_of": 216
+},
+{
+"n": 219,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "kw_header",
+"raw": "'''moon,gate,ston,blac,orb''' : ",
+"lang": "en",
+"keywords": [
+"moon",
+"gate",
+"ston",
+"blac",
+"orb"
+],
+"pair": 223
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "ko_header",
+"raw": "'''달,문,검은,돌,구슬''' :",
+"lang": "ko",
+"pair_of": 221
+},
+{
+"n": 224,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 225,
+"kind": "dialogue",
+"raw": "You show Lord British the black <span style=\"color:red\">ston</span>e.",
+"lang": "en",
+"speaker": null,
+"pair": 227
+},
+{
+"n": 226,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 227,
+"kind": "dialogue",
+"raw": "당신은 <span style=\"color:blue\">검은 돌</span>을 로드 브리티시에게 보인다.",
+"lang": "ko",
+"pair_of": 225
+},
+{
+"n": 228,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 229,
+"kind": "dialogue",
+"raw": "\"Hmmmm... I have such a <span style=\"color:red\">ston</span>e, as thou may recall.\"",
+"lang": "en",
+"speaker": null,
+"pair": 231
+},
+{
+"n": 230,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 231,
+"kind": "dialogue",
+"raw": "\"흐음... 자네도 기억하겠지만 짐 또한 이런 <span style=\"color:blue\">돌</span>을 가지고 있네.\"",
+"lang": "ko",
+"pair_of": 229
+},
+{
+"n": 232,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 233,
+"kind": "dialogue",
+"raw": "\"I did not know that there were more such <span style=\"color:red\">orb</span>s.\"",
+"lang": "en",
+"speaker": null,
+"pair": 235
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "dialogue",
+"raw": "\"이런 <span style=\"color:blue\">구슬</span>이 또 있을 줄은 몰랐는걸.\"",
+"lang": "ko",
+"pair_of": 233
+},
+{
+"n": 236,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 237,
+"kind": "dialogue",
+"raw": "\"'Twill serve thee well in thy travels if thou dost learn to master its powers.\"",
+"lang": "en",
+"speaker": null,
+"pair": 239
+},
+{
+"n": 238,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 239,
+"kind": "dialogue",
+"raw": "\"자네가 <span style=\"color:blue\">구슬</span>의 힘을 익히게 되면 여행이 수월해질 거라네.\"",
+"lang": "ko",
+"pair_of": 237
+},
+{
+"n": 240,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 241,
+"kind": "dialogue",
+"raw": "\"To open a <span style=\"color:red\">gate</span>, use the <span style=\"color:red\">ston</span>e, and carefully position it a few feet from thee.\"",
+"lang": "en",
+"speaker": null,
+"pair": 243
+},
+{
+"n": 242,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 243,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">문</span>을 열기 위해서는 <span style=\"color:blue\">돌</span>을 사용한 후 자네로부터 약간 떨어진 위치에 조심스렇게 내려놓게.\"",
+"lang": "ko",
+"pair_of": 241
+},
+{
+"n": 244,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 245,
+"kind": "dialogue",
+"raw": "\"Thou wilt discover that the placement is the key.\"",
+"lang": "en",
+"speaker": null,
+"pair": 247
+},
+{
+"n": 246,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 247,
+"kind": "dialogue",
+"raw": "\"놓는 위치가 중요하다는 걸 알게 될 걸세.\"",
+"lang": "ko",
+"pair_of": 245
+},
+{
+"n": 248,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 249,
+"kind": "dialogue",
+"raw": "\"In the proper positions, the <span style=\"color:red\">ston</span>e canst conjure <span style=\"color:red\">gate</span>s to take thee to numerous destinations.\"",
+"lang": "en",
+"speaker": null,
+"pair": 251
+},
+{
+"n": 250,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 251,
+"kind": "dialogue",
+"raw": "\"올바른 위치에 <span style=\"color:blue\">돌</span>을 놓게 되면 <span style=\"color:blue\">돌</span>이 만드는 <span style=\"color:blue\">문</span>을 통해 여러 목적지로 이동할 수 있지.\"",
+"lang": "ko",
+"pair_of": 249
+},
+{
+"n": 252,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 253,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 254,
+"kind": "kw_header",
+"raw": "'''mant,rune''' : ",
+"lang": "en",
+"keywords": [
+"mant",
+"rune"
+],
+"pair": 256
+},
+{
+"n": 255,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 256,
+"kind": "ko_header",
+"raw": "'''만트라,룬''' :",
+"lang": "ko",
+"pair_of": 254
+},
+{
+"n": 257,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 258,
+"kind": "dialogue",
+"raw": "\"Ask the leaders of each town to tell thee of that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 260
+},
+{
+"n": 259,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 260,
+"kind": "dialogue",
+"raw": "\"각 마을의 지도자에게 물어보도록 하게.\"",
+"lang": "ko",
+"pair_of": 258
+},
+{
+"n": 261,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 262,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 263,
+"kind": "kw_header",
+"raw": "'''comp''' : ",
+"lang": "en",
+"keywords": [
+"comp"
+],
+"pair": 265
+},
+{
+"n": 264,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 265,
+"kind": "ko_header",
+"raw": "'''동정''' :",
+"lang": "ko",
+"pair_of": 263
+},
+{
+"n": 266,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 267,
+"kind": "dialogue",
+"raw": "\"Do thou ask <span style=\"color:red\">Thol</span>den.\"",
+"lang": "en",
+"speaker": null,
+"pair": 269
+},
+{
+"n": 268,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 269,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">톨든</span>에게 물어보게.\"",
+"lang": "ko",
+"pair_of": 267
+},
+{
+"n": 270,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 271,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 272,
+"kind": "kw_header",
+"raw": "'''thol''' : ",
+"lang": "en",
+"keywords": [
+"thol"
+],
+"pair": 274
+},
+{
+"n": 273,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 274,
+"kind": "ko_header",
+"raw": "'''톨든''' :",
+"lang": "ko",
+"pair_of": 272
+},
+{
+"n": 275,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 276,
+"kind": "dialogue",
+"raw": "\"He is my <span style=\"color:red\">chan</span>cellor.\"",
+"lang": "en",
+"speaker": null,
+"pair": 278
+},
+{
+"n": 277,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 278,
+"kind": "dialogue",
+"raw": "\"짐의 <span style=\"color:blue\">비서관</span>이라네.\"",
+"lang": "ko",
+"pair_of": 276
+},
+{
+"n": 279,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 280,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 281,
+"kind": "kw_header",
+"raw": "'''chan''' : ",
+"lang": "en",
+"keywords": [
+"chan"
+],
+"pair": 283
+},
+{
+"n": 282,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 283,
+"kind": "ko_header",
+"raw": "'''비서관''' :",
+"lang": "ko",
+"pair_of": 281
+},
+{
+"n": 284,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 285,
+"kind": "dialogue",
+"raw": "\"Aye, <span style=\"color:red\">Thol</span>den is my <span style=\"color:red\">chan</span>cellor.\"",
+"lang": "en",
+"speaker": null,
+"pair": 287
+},
+{
+"n": 286,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 287,
+"kind": "dialogue",
+"raw": "그래, <span style=\"color:blue\">톨든</span>이 짐의 <span style=\"color:blue\">비서관</span>이네.",
+"lang": "ko",
+"pair_of": 285
+},
+{
+"n": 288,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 289,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 290,
+"kind": "kw_header",
+"raw": "'''mous,sher''' : ",
+"lang": "en",
+"keywords": [
+"mous",
+"sher"
+],
+"pair": 292
+},
+{
+"n": 291,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 292,
+"kind": "ko_header",
+"raw": "'''생쥐,셰리''' :",
+"lang": "ko",
+"pair_of": 290
+},
+{
+"n": 293,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 294,
+"kind": "cond_header",
+"raw": "'''Sherry not in party''' : ",
+"lang": "en",
+"pair": 296
+},
+{
+"n": 295,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 296,
+"kind": "ko_header",
+"raw": "'''셰리가 일행 중에 있다면''' :",
+"lang": "ko",
+"pair_of": 294
+},
+{
+"n": 297,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 298,
+"kind": "dialogue",
+"raw": "\"Please take good care of my little friend.\"",
+"lang": "en",
+"speaker": null,
+"pair": 300
+},
+{
+"n": 299,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 300,
+"kind": "dialogue",
+"raw": "\"짐의 작은 친구를 잘 보살펴 주게.\"",
+"lang": "ko",
+"pair_of": 298
+},
+{
+"n": 301,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 302,
+"kind": "cond_header",
+"raw": "'''Sherry in party''' : ",
+"lang": "en",
+"pair": 304
+},
+{
+"n": 303,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 304,
+"kind": "ko_header",
+"raw": "'''셰리가 일행 중에 없다면''' :",
+"lang": "ko",
+"pair_of": 302
+},
+{
+"n": 305,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 306,
+"kind": "dialogue",
+"raw": "\"Ah, thou hast heard of my little friend?\"",
+"lang": "en",
+"speaker": null,
+"pair": 308
+},
+{
+"n": 307,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 308,
+"kind": "dialogue",
+"raw": "\"아, 짐의 작은 친구에 대해 들어 보았나?\"",
+"lang": "ko",
+"pair_of": 306
+},
+{
+"n": 309,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 310,
+"kind": "dialogue",
+"raw": "\"Her name is <span style=\"color:red\">Sher</span>ry, and I'm quite proud of her.\"",
+"lang": "en",
+"speaker": null,
+"pair": 312
+},
+{
+"n": 311,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 312,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">셰리</span>라고 하네. 짐이 자랑스럽게 생각하는 친구지.\"",
+"lang": "ko",
+"pair_of": 310
+},
+{
+"n": 313,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 314,
+"kind": "dialogue",
+"raw": "\"I'm certain she is the only talking <span style=\"color:red\">mous</span>e in all of Britannia.\"",
+"lang": "en",
+"speaker": null,
+"pair": 316
+},
+{
+"n": 315,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 316,
+"kind": "dialogue",
+"raw": "\"아마 그녀는 브리타니아 전역에서 유일하게 말하는 <span style=\"color:blue\">생쥐</span>일거야.\"",
+"lang": "ko",
+"pair_of": 314
+},
+{
+"n": 317,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 318,
+"kind": "dialogue",
+"raw": "\"Thou art welcome to see her, if thou dost wish.\"",
+"lang": "en",
+"speaker": null,
+"pair": 320
+},
+{
+"n": 319,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 320,
+"kind": "dialogue",
+"raw": "\"원한다면 얼마든지 그녀를 만나 보게.\"",
+"lang": "ko",
+"pair_of": 318
+},
+{
+"n": 321,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 322,
+"kind": "dialogue",
+"raw": "\"Thou canst find her wandering throughout the castle.\"",
+"lang": "en",
+"speaker": null,
+"pair": 324
+},
+{
+"n": 323,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 324,
+"kind": "dialogue",
+"raw": "\"아마 성 여기저기를 돌아다니고 있겠지.\"",
+"lang": "ko",
+"pair_of": 322
+},
+{
+"n": 325,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 326,
+"kind": "dialogue",
+"raw": "\"She comes by my room every night, so I can tell her <span style=\"color:red\">stor</span>ies.\"",
+"lang": "en",
+"speaker": null,
+"pair": 328
+},
+{
+"n": 327,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 328,
+"kind": "dialogue",
+"raw": "\"그녀는 밤마다 내 방으로 와서 내가 들려주는 <span style=\"color:blue\">이야기</span>에 귀를 기울인다네.\"",
+"lang": "ko",
+"pair_of": 326
+},
+{
+"n": 329,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 330,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 331,
+"kind": "kw_header",
+"raw": "'''wiza,oz,book''' : ",
+"lang": "en",
+"keywords": [
+"wiza",
+"oz",
+"book"
+],
+"pair": 333
+},
+{
+"n": 332,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 333,
+"kind": "ko_header",
+"raw": "'''오즈,마법사,책''' :",
+"lang": "ko",
+"pair_of": 331
+},
+{
+"n": 334,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 335,
+"kind": "dialogue",
+"raw": "\"I collect rare <span style=\"color:red\">book</span>s.\"",
+"lang": "en",
+"speaker": null,
+"pair": 337
+},
+{
+"n": 336,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 337,
+"kind": "dialogue",
+"raw": "\"나는 희귀 서적을 수집하고 있네.\"",
+"lang": "ko",
+"pair_of": 335
+},
+{
+"n": 338,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 339,
+"kind": "dialogue",
+"raw": "\"There's one in particular I've been hunting for many years.\"",
+"lang": "en",
+"speaker": null,
+"pair": 341
+},
+{
+"n": 340,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 341,
+"kind": "dialogue",
+"raw": "\"내가 오랜 시간동안 찾고 있는 특별한 <span style=\"color:blue\">책</span>이 하나 있지.\"",
+"lang": "ko",
+"pair_of": 339
+},
+{
+"n": 342,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 343,
+"kind": "dialogue",
+"raw": "\"It's called 'The <span style=\"color:red\">Wiza</span>rd of <span style=\"color:red\">Oz</span>.' Ever heard of it?\"",
+"lang": "en",
+"speaker": null,
+"pair": 345
+},
+{
+"n": 344,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 345,
+"kind": "dialogue",
+"raw": "\"'<span style=\"color:blue\">오즈</span>의 <span style=\"color:blue\">마법사</span>'라네. 들어 봤는가?\"",
+"lang": "ko",
+"pair_of": 343
+},
+{
+"n": 346,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 347,
+"kind": "choice",
+"raw": "'''no'''-\"Well, if thou dost run across it in thy travels, I would greatly appreciate if thou couldst bring it here.\"",
+"lang": "en",
+"speaker": null,
+"pair": 349
+},
+{
+"n": 348,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 349,
+"kind": "choice",
+"raw": "'''아니오'''-\"음... 여행 도중에 혹시라도 그걸 구하게 된다면, 여기로 가져와 주면 매우 고맙겠네.\"",
+"lang": "ko",
+"pair_of": 347
+},
+{
+"n": 350,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 351,
+"kind": "dialogue",
+"raw": "\"I hath promised a great reward to whosoever shalt bring me a copy.\"",
+"lang": "en",
+"speaker": null,
+"pair": 353
+},
+{
+"n": 352,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 353,
+"kind": "dialogue",
+"raw": "\"필사본을 가져오는 자에게 큰 상을 내리겠노라고 약속을 했다네.\"",
+"lang": "ko",
+"pair_of": 351
+},
+{
+"n": 354,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 355,
+"kind": "choice",
+"raw": "'''Have book, full'''-\"Thou art carrying too much for me to reward thee properly...\"",
+"lang": "en",
+"speaker": null,
+"pair": 357
+},
+{
+"n": 356,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 357,
+"kind": "choice",
+"raw": "'''책이 있으나 소지품 여유가 없다면'''-\"가진 짐이 너무 많아서 상을 내릴 수가 없군...\"",
+"lang": "ko",
+"pair_of": 355
+},
+{
+"n": 358,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 359,
+"kind": "dialogue",
+"raw": "\"Bring the <span style=\"color:red\">book</span> back later, when thou art less burdened.\"",
+"lang": "en",
+"speaker": null,
+"pair": 361
+},
+{
+"n": 360,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 361,
+"kind": "dialogue",
+"raw": "\"소지품을 좀 줄인 다음에 <span style=\"color:blue\">책</span>을 돌려주게나.\"",
+"lang": "ko",
+"pair_of": 359
+},
+{
+"n": 362,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 363,
+"kind": "choice",
+"raw": "'''Have book, not full'''-\"Thou hath found a copy!\"",
+"lang": "en",
+"speaker": null,
+"pair": 365
+},
+{
+"n": 364,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 365,
+"kind": "choice",
+"raw": "'''책이 있고 소지품 여유가 있다면'''-\"필사본을 가져 왔군!\"",
+"lang": "ko",
+"pair_of": 363
+},
+{
+"n": 366,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 367,
+"kind": "dialogue",
+"raw": "\"Long hath I anticipated this moment...\"",
+"lang": "en",
+"speaker": null,
+"pair": 369
+},
+{
+"n": 368,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 369,
+"kind": "dialogue",
+"raw": "\"이 순간을 얼마나 기다렸던가...\"",
+"lang": "ko",
+"pair_of": 367
+},
+{
+"n": 370,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 371,
+"kind": "dialogue",
+"raw": "\"Not since my childhood have I read this wondrous <span style=\"color:red\">stor</span>y.\"",
+"lang": "en",
+"speaker": null,
+"pair": 373
+},
+{
+"n": 372,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 373,
+"kind": "dialogue",
+"raw": "\"어린 시절 이후로 이 경이로운 <span style=\"color:blue\">이야기</span>를 읽어볼 기회가 한번도 없었거든.\"",
+"lang": "ko",
+"pair_of": 371
+},
+{
+"n": 374,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 375,
+"kind": "dialogue",
+"raw": "Gingerly, he takes the tome. \"Here is your reward.\" He gives you some glowing gems.",
+"lang": "en",
+"speaker": null,
+"pair": 377
+},
+{
+"n": 376,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 377,
+"kind": "dialogue",
+"raw": "그는 조심스럽게 <span style=\"color:blue\">책</span>을 받는다. \"상으로 이걸 받게.\" 그는 당신에게 이글거리는 보석 몇 개를 건넨다.",
+"lang": "ko",
+"pair_of": 375
+},
+{
+"n": 378,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 379,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 380,
+"kind": "kw_header",
+"raw": "'''bedt,stor''' : ",
+"lang": "en",
+"keywords": [
+"bedt",
+"stor"
+],
+"pair": 382
+},
+{
+"n": 381,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 382,
+"kind": "ko_header",
+"raw": "'''잠자리,동화,이야기''' :",
+"lang": "ko",
+"pair_of": 380
+},
+{
+"n": 383,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 384,
+"kind": "dialogue",
+"raw": "\"My <span style=\"color:red\">favo</span>rite <span style=\"color:red\">stor</span>y is '<span style=\"color:red\">Hube</span>rt the <span style=\"color:red\">Lion</span>.'\"",
+"lang": "en",
+"speaker": null,
+"pair": 386
+},
+{
+"n": 385,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 386,
+"kind": "dialogue",
+"raw": "\"짐이 제일 좋아하는 <span style=\"color:blue\">이야기</span>는 <span style=\"color:blue\">사자 휴버트</span>라네.\"",
+"lang": "ko",
+"pair_of": 384
+},
+{
+"n": 387,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 388,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 389,
+"kind": "kw_header",
+"raw": "'''favo,hube,lion''' : ",
+"lang": "en",
+"keywords": [
+"favo",
+"hube",
+"lion"
+],
+"pair": 391
+},
+{
+"n": 390,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 391,
+"kind": "ko_header",
+"raw": "'''사자,휴버트''' :",
+"lang": "ko",
+"pair_of": 389
+},
+{
+"n": 392,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 393,
+"kind": "dialogue",
+"raw": "\"I've known it by heart, ever since I heard it as a child.\"",
+"lang": "en",
+"speaker": null,
+"pair": 395
+},
+{
+"n": 394,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 395,
+"kind": "dialogue",
+"raw": "\"어릴 적 그 이야기를 들었을 때부터 머릿 속에 기억하고 있네.\"",
+"lang": "ko",
+"pair_of": 393
+},
+{
+"n": 396,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 397,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:red\">Hube</span>rt the <span style=\"color:red\">Lion</span> was haughty and vain, and especially proud of his elegant mane.\"",
+"lang": "en",
+"speaker": null,
+"pair": 399
+},
+{
+"n": 398,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 399,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">사자 휴버트</span>는 거만하고 우쭐거렸지, 특히나 그의 멋진 갈기가 자랑스러웠다네.\"",
+"lang": "ko",
+"pair_of": 397
+},
+{
+"n": 400,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 401,
+"kind": "dialogue",
+"raw": "\"But conceit of this sort is not proper at all, and <span style=\"color:red\">Hube</span>rt the <span style=\"color:red\">Lion</span> was due for a fall.\"",
+"lang": "en",
+"speaker": null,
+"pair": 403
+},
+{
+"n": 402,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 403,
+"kind": "dialogue",
+"raw": "\"허나 이런 자만심은 적절치 않은 법, <span style=\"color:blue\">사자 휴버트</span>에게도 쇠락의 때가 왔다네.\"",
+"lang": "ko",
+"pair_of": 401
+},
+{
+"n": 404,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 405,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 406,
+"kind": "kw_header",
+"raw": "'''mr,nose''' : ",
+"lang": "en",
+"keywords": [
+"mr",
+"nose"
+],
+"pair": 408
+},
+{
+"n": 407,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 408,
+"kind": "ko_header",
+"raw": "'''콧대,높으신,양반''' :",
+"lang": "ko",
+"pair_of": 406
+},
+{
+"n": 409,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 410,
+"kind": "dialogue",
+"raw": "\"Who told thee of that nickname!?\"",
+"lang": "en",
+"speaker": null,
+"pair": 412
+},
+{
+"n": 411,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 412,
+"kind": "dialogue",
+"raw": "\"그 별명은 누가 가르쳐 주었나?\"",
+"lang": "ko",
+"pair_of": 410
+},
+{
+"n": 413,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 414,
+"kind": "dialogue",
+"raw": "\"Well, I'd rather thou didst not call me that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 416
+},
+{
+"n": 415,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 416,
+"kind": "dialogue",
+"raw": "\"이봐. 날 그렇게 부르지 말아 줬으면 좋겠군.\"",
+"lang": "ko",
+"pair_of": 414
+},
+{
+"n": 417,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 418,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 419,
+"kind": "kw_header",
+"raw": "'''heal''' : ",
+"lang": "en",
+"keywords": [
+"heal"
+],
+"pair": 421
+},
+{
+"n": 420,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 421,
+"kind": "ko_header",
+"raw": "'''치료''' :",
+"lang": "ko",
+"pair_of": 419
+},
+{
+"n": 422,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 423,
+"kind": "dialogue",
+"raw": "Lord British waves his hand, and your whole party is <span style=\"color:red\">heal</span>ed!",
+"lang": "en",
+"speaker": null,
+"pair": 425
+},
+{
+"n": 424,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 425,
+"kind": "dialogue",
+"raw": "로드 브리티시가 손을 흔들자 모든 대원들이 <span style=\"color:blue\">치료</span>되었다!",
+"lang": "ko",
+"pair_of": 423
+},
+{
+"n": 426,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 427,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 428,
+"kind": "kw_header",
+"raw": "'''than''' : ",
+"lang": "en",
+"keywords": [
+"than"
+],
+"pair": 430
+},
+{
+"n": 429,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 430,
+"kind": "ko_header",
+"raw": "'''감사''' :",
+"lang": "ko",
+"pair_of": 428
+},
+{
+"n": 431,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 432,
+"kind": "dialogue",
+"raw": "\"'Tis I who should thank thee, Avatar, for all thou hast done for Britannia.\"",
+"lang": "en",
+"speaker": null,
+"pair": 434
+},
+{
+"n": 433,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 434,
+"kind": "dialogue",
+"raw": "\"감사할 사람은 바로 짐일세, 아바타. 자네가 지금껏 브리타니아를 위해 했던 모든 일들을 생각하면 말이야.\"",
+"lang": "ko",
+"pair_of": 432
+},
+{
+"n": 435,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 436,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 437,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 439
+},
+{
+"n": 438,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 439,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 437
+},
+{
+"n": 440,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 441,
+"kind": "dialogue",
+"raw": "\"May fortune favor thee.\"",
+"lang": "en",
+"speaker": null,
+"pair": 443
+},
+{
+"n": 442,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 443,
+"kind": "dialogue",
+"raw": "\"행운이 함께 하길 빌겠네.\"",
+"lang": "ko",
+"pair_of": 441
+},
+{
+"n": 444,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 445,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 446,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 448
+},
+{
+"n": 447,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 448,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 446
+},
+{
+"n": 449,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 450,
+"kind": "dialogue",
+"raw": "\"I cannot help thee with that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 452
+},
+{
+"n": 451,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 452,
+"kind": "dialogue",
+"raw": "\"그런 일은 자네를 도울 수 없네.\"",
+"lang": "ko",
+"pair_of": 450
+},
+{
+"n": 453,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 454,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 455,
+"kind": "cond_header",
+"raw": "'''Copy protection''' : ",
+"lang": "en",
+"pair": 457
+},
+{
+"n": 456,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 457,
+"kind": "ko_header",
+"raw": "'''복사 방지''' :",
+"lang": "ko",
+"pair_of": 455
+},
+{
+"n": 458,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 459,
+"kind": "dialogue",
+"raw": "\"What doth trolls lack?\"",
+"lang": "en",
+"speaker": null,
+"pair": 461
+},
+{
+"n": 460,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 461,
+"kind": "dialogue",
+"raw": "\"트롤에게 부족한 것은 무엇인가?\"",
+"lang": "ko",
+"pair_of": 459
+},
+{
+"n": 462,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 463,
+"kind": "dialogue",
+"raw": "\"What part of the tangle vine doth put one to sleep?\"",
+"lang": "en",
+"speaker": null,
+"pair": 465
+},
+{
+"n": 464,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 465,
+"kind": "dialogue",
+"raw": "\"뒤엉킨 덩굴의 어느 부분에 닿으면 잠이 드는가?\"",
+"lang": "ko",
+"pair_of": 463
+},
+{
+"n": 466,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 467,
+"kind": "dialogue",
+"raw": "\"How wert the headlesses produced?\"",
+"lang": "en",
+"speaker": null,
+"pair": 469
+},
+{
+"n": 468,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 469,
+"kind": "dialogue",
+"raw": "\"머리 없는 괴물은 누가 만들었나?\"",
+"lang": "ko",
+"pair_of": 467
+},
+{
+"n": 470,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 471,
+"kind": "dialogue",
+"raw": "\"What valued item canst one find near the spawning grounds of Hydras?\"",
+"lang": "en",
+"speaker": null,
+"pair": 473
+},
+{
+"n": 472,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 473,
+"kind": "dialogue",
+"raw": "\"히드라 산란지 근처에서 발견되는 귀중한 물품은 무엇인가?\"",
+"lang": "ko",
+"pair_of": 471
+},
+{
+"n": 474,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 475,
+"kind": "dialogue",
+"raw": "\"How canst one fend off rotworms?\"",
+"lang": "en",
+"speaker": null,
+"pair": 477
+},
+{
+"n": 476,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 477,
+"kind": "dialogue",
+"raw": "\"썩은벌레를 쫓아내는 방법은 무엇인가?\"",
+"lang": "ko",
+"pair_of": 475
+},
+{
+"n": 478,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 479,
+"kind": "dialogue",
+"raw": "\"How doth sea serpents attack?\"",
+"lang": "en",
+"speaker": null,
+"pair": 481
+},
+{
+"n": 480,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 481,
+"kind": "dialogue",
+"raw": "\"바다뱀은 어떻게 공격하는가?\"",
+"lang": "ko",
+"pair_of": 479
+},
+{
+"n": 482,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 483,
+"kind": "dialogue",
+"raw": "\"What creature art wisps oft mistaken for?\"",
+"lang": "en",
+"speaker": null,
+"pair": 485
+},
+{
+"n": 484,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 485,
+"kind": "dialogue",
+"raw": "\"도깨비불로 흔히 오인하는 생물은 무엇인가?\"",
+"lang": "ko",
+"pair_of": 483
+},
+{
+"n": 486,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 487,
+"kind": "dialogue",
+"raw": "\"How doth giant squids crush their prey?\"",
+"lang": "en",
+"speaker": null,
+"pair": 489
+},
+{
+"n": 488,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 489,
+"kind": "dialogue",
+"raw": "\"거대오징어는 먹잇감을 무엇으로 짓뭉개는가?\"",
+"lang": "ko",
+"pair_of": 487
+},
+{
+"n": 490,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 491,
+"kind": "dialogue",
+"raw": "\"Where hath images of the silver serpent been seen?\"",
+"lang": "en",
+"speaker": null,
+"pair": 493
+},
+{
+"n": 492,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 493,
+"kind": "dialogue",
+"raw": "\"은뱀의 형상이 발견되는 곳은 어디인가?\"",
+"lang": "ko",
+"pair_of": 491
+},
+{
+"n": 494,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 495,
+"kind": "dialogue",
+"raw": "\"What art reapers remnants of?\"",
+"lang": "en",
+"speaker": null,
+"pair": 497
+},
+{
+"n": 496,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 497,
+"kind": "dialogue",
+"raw": "\"죽음의 신은 무엇의 일부분인가?\"",
+"lang": "ko",
+"pair_of": 495
+},
+{
+"n": 498,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 499,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 500,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 501,
+"kind": "cond_header",
+"raw": "'''Correct''' : ",
+"lang": "en",
+"pair": 503
+},
+{
+"n": 502,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 503,
+"kind": "ko_header",
+"raw": "'''정답''' :",
+"lang": "ko",
+"pair_of": 501
+},
+{
+"n": 504,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 505,
+"kind": "dialogue",
+"raw": "\"Thou art correct.\"",
+"lang": "en",
+"speaker": null,
+"pair": 507
+},
+{
+"n": 506,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 507,
+"kind": "dialogue",
+"raw": "\"맞았네.\"",
+"lang": "ko",
+"pair_of": 505
+},
+{
+"n": 508,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 509,
+"kind": "cond_header",
+"raw": "'''Incorrect''' : ",
+"lang": "en",
+"pair": 511
+},
+{
+"n": 510,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 511,
+"kind": "ko_header",
+"raw": "'''오답''' :",
+"lang": "ko",
+"pair_of": 509
+},
+{
+"n": 512,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 513,
+"kind": "dialogue",
+"raw": "\"Nay, 'tis not the correct answer. Consult thy Compendium.\"",
+"lang": "en",
+"speaker": null,
+"pair": 515
+},
+{
+"n": 514,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 515,
+"kind": "dialogue",
+"raw": "\"아니, 그건 정답이 아닐세. 일람을 참조하게나.\"",
+"lang": "ko",
+"pair_of": 513
+},
+{
+"n": 516,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 517,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 519
+},
+{
+"n": 518,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 519,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 517
+},
+{
+"n": 520,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 521,
+"kind": "dialogue",
+"raw": "\"Find thy Compendium, then come speak with me again.\"",
+"lang": "en",
+"speaker": null,
+"pair": 523
+},
+{
+"n": 522,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 523,
+"kind": "dialogue",
+"raw": "\"일람을 찾아본 후에 다시 이야기하세.\"",
+"lang": "ko",
+"pair_of": 521
+},
+{
+"n": 524,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 525,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 526,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 527,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

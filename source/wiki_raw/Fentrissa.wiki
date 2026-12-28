@@ -1,0 +1,153 @@
+[[image:t_121.jpg]]
+
+
+==Fentrissa==
+
+
+
+===Introduction===
+
+a strong, sinewy woman with a hard look about her.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+"Smell that salt air, friend. Brings a tear to me eye..."
+
+'''Subsequent visits''' : 
+
+"Welcome, welcome!" She slaps you heartily on the back.
+
+
+'''name''' : 
+
+"Fentrissa."
+
+
+'''fent''' : 
+
+"A strong name, as strong as the sea." She looks into the distance.
+
+
+'''sea''' : 
+
+"Beautiful thing, but a jealous man he is."
+
+
+'''jeal,man''' : 
+
+"Many call her a female."
+
+"If ya ask me, men are much more unpredictable."
+
+
+'''buy,deed''' : 
+
+'''If bought all ships/skiffs''' :
+
+"You bought my last craft."
+
+'''If not bought ship''' : 
+
+"I sell ships and skiffs."
+
+
+'''ship''' : 
+
+'''If bought all ships''' : 
+
+"Sorry, I sold you my last one."
+
+'''If not bought all ships''' : 
+
+"Which of you?"
+
+<NPC Name> turns to <Character Name>, "It'll cost you # gold for the deed. Interested?"
+
+'''yes, inventory full'''-<NPC Name> looks at <Character Name>. "You look pretty full to me."
+
+'''yes, have gold'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the deed.
+
+"Sail her straight."
+
+"You'll ne'er find a better craft."
+
+'''yes, not enough gold''' : 
+
+"Your party hasn't enough money."
+
+"It looks like you're # gold piece\s short."
+
+"Sorry."
+
+'''If party works together''' : 
+
+Your party takes up a collection for the deed.
+
+
+'''skif''' : 
+
+'''If bought all skiffs''' : 
+
+"Sorry, I sold you my last one."
+
+'''If not bought all skiffs''' : 
+
+"Which of you?"
+
+<NPC Name> turns to <Character Name>, "It'll cost you # gold for the deed. Interested?"
+
+'''yes, inventory full'''-<NPC Name> looks at <Character Name>. "You look pretty full to me."
+
+'''yes, have gold'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the deed.
+
+"Sail her straight."
+
+"You'll ne'er find a better craft."
+
+'''yes, not enough gold''' : 
+
+"Your party hasn't enough money."
+
+"It looks like you're # gold piece\s short."
+
+"Sorry."
+
+'''If party works together''' :
+
+Your party takes up a collection for the deed.
+
+
+'''job''' : 
+
+'''If bought all ships/skiffs''' : 
+
+"I'm out of work after selling you all my ships and skiffs."
+
+'''If bought all skiffs''' : 
+
+"I have @ships for sale, but I sold you my last skiff."
+
+'''If bought all ships''' : 
+
+"I sold you my last ship, but I still have some skiffs left."
+
+'''If not purchased vessels''' : 
+
+"I sell ships and skiffs."
+
+
+'''bye''' : 
+
+"Have a good one." She bows, hands on her hips.
+
+
+'''other''' : 
+
+"Ask around."
+
+
+[[Category:Ultima6Translation]]

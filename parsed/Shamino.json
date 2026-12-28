@@ -1,0 +1,1235 @@
+{
+"page": "Shamino",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_003.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Shamino'''<br><br>'''샤미노'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "narration",
+"raw": "a quiet man, who almost seems to be a creature of the forest.",
+"lang": "en",
+"pair": 10
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "마치 숲의 일부가 되어 버린 듯 눈에 띄지 않는 남자다. <br><br>",
+"lang": "ko",
+"pair_of": 8
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "dialogue",
+"raw": "\"Yes, my <span style=\"color:red\">frie</span>nd?\"",
+"lang": "en",
+"speaker": null,
+"pair": 16
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "dialogue",
+"raw": "\"왜 그래, <span style=\"color:blue\">친구</span>?\"",
+"lang": "ko",
+"pair_of": 14
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+],
+"pair": 21
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "ko_header",
+"raw": "'''이름''' :",
+"lang": "ko",
+"pair_of": 19
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"Shamino Salle' Dacil.\"",
+"lang": "en",
+"speaker": null,
+"pair": 25
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"샤미노 살레 다실이야.\"",
+"lang": "ko",
+"pair_of": 23
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+],
+"pair": 30
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "ko_header",
+"raw": "'''직업''' :",
+"lang": "ko",
+"pair_of": 28
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "dialogue",
+"raw": "\"I help my <span style=\"color:red\">frie</span>nds when they need it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 34
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">친구</span>가 나를 필요로 할 때 돕는 게 바로 내가 하는 일이지.\"",
+"lang": "ko",
+"pair_of": 32
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"The rest of my time I prefer to spend <span style=\"color:red\">expl</span>oring the <span style=\"color:red\">wood</span>s.\"",
+"lang": "en",
+"speaker": null,
+"pair": 38
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "dialogue",
+"raw": "\"나머지 시간은 <span style=\"color:blue\">숲</span>을 <span style=\"color:blue\">조사</span>하며 보내기를 좋아하고 말이야.\"",
+"lang": "ko",
+"pair_of": 36
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "kw_header",
+"raw": "'''frie''' : ",
+"lang": "en",
+"keywords": [
+"frie"
+],
+"pair": 43
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "ko_header",
+"raw": "'''친구''' :",
+"lang": "ko",
+"pair_of": 41
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"Though we have spent much time apart between your several visits to our realm, still I consider you one of my closest <span style=\"color:red\">frie</span>nds.\"",
+"lang": "en",
+"speaker": null,
+"pair": 47
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"네가 한번씩 이 세상에 왔다 갈 때면 오랜 시간 서로 떨어져 있어야 했지만, 넌 그래도 가장 친한 내 <span style=\"color:blue\">친구</span>라고.\"",
+"lang": "ko",
+"pair_of": 45
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "kw_header",
+"raw": "'''wood,expl''' : ",
+"lang": "en",
+"keywords": [
+"wood",
+"expl"
+],
+"pair": 52
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "ko_header",
+"raw": "'''숲,조사''' :",
+"lang": "ko",
+"pair_of": 50
+},
+{
+"n": 53,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 54,
+"kind": "dialogue",
+"raw": "\"I prefer the <span style=\"color:red\">Deep</span> <span style=\"color:red\">Fore</span>st.\"",
+"lang": "en",
+"speaker": null,
+"pair": 56
+},
+{
+"n": 55,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 56,
+"kind": "dialogue",
+"raw": "\"난 <span style=\"color:blue\">깊은 숲</span>이 좋더라고.\"",
+"lang": "ko",
+"pair_of": 54
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "dialogue",
+"raw": "\"Spiritwood isn't as dense, and it has those strange <span style=\"color:red\">wisp</span>s everywhere.\"",
+"lang": "en",
+"speaker": null,
+"pair": 60
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "dialogue",
+"raw": "\"영혼숲은 수목도 덜 우거지고 사방에 괴상한 <span style=\"color:blue\">도깨비불</span> 천지라서 말이지.\"",
+"lang": "ko",
+"pair_of": 58
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "kw_header",
+"raw": "'''deep,fore''' : ",
+"lang": "en",
+"keywords": [
+"deep",
+"fore"
+],
+"pair": 65
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "ko_header",
+"raw": "'''깊은''' :",
+"lang": "ko",
+"pair_of": 63
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"It is <span style=\"color:red\">home</span> to me.\"",
+"lang": "en",
+"speaker": null,
+"pair": 69
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "dialogue",
+"raw": "\"내겐 <span style=\"color:blue\">집</span>이나 마찬가지야.\"",
+"lang": "ko",
+"pair_of": 67
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"I love walking in the dark shadows of the <span style=\"color:red\">tree</span>s, and studying the nature of the <span style=\"color:red\">fore</span>st <span style=\"color:red\">crea</span>tures.\"",
+"lang": "en",
+"speaker": null,
+"pair": 73
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"짙은 <span style=\"color:blue\">나무</span> 그늘 아래를 걷거나 <span style=\"color:blue\">숲</span> <span style=\"color:blue\">짐승</span>들의 생태를 연구하는 걸 좋아하지.\" ",
+"lang": "ko",
+"pair_of": 71
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 76,
+"kind": "kw_header",
+"raw": "'''home''' : ",
+"lang": "en",
+"keywords": [
+"home"
+],
+"pair": 78
+},
+{
+"n": 77,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 78,
+"kind": "ko_header",
+"raw": "'''집''' :",
+"lang": "ko",
+"pair_of": 76
+},
+{
+"n": 79,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 80,
+"kind": "dialogue",
+"raw": "\"A <span style=\"color:red\">home</span> needs not <span style=\"color:red\">wall</span>s to make it so.\"",
+"lang": "en",
+"speaker": null,
+"pair": 82
+},
+{
+"n": 81,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 82,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">집</span>에 꼭 <span style=\"color:blue\">담장</span>이 있을 필요는 없잖아.\"",
+"lang": "ko",
+"pair_of": 80
+},
+{
+"n": 83,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "kw_header",
+"raw": "'''wall''' : ",
+"lang": "en",
+"keywords": [
+"wall"
+],
+"pair": 87
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "ko_header",
+"raw": "'''담장''' :",
+"lang": "ko",
+"pair_of": 85
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "dialogue",
+"raw": "\"When folk ask why I have no <span style=\"color:red\">wall</span>s in my <span style=\"color:red\">home</span>, I ask where are the <span style=\"color:red\">tree</span>s in theirs!\" He smiles.",
+"lang": "en",
+"speaker": null,
+"pair": 91
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">집</span>에 왜 <span style=\"color:blue\">담장</span>이 없냐고 사람들이 물으면 난 당신네 집에는 왜 <span style=\"color:blue\">나무</span>가 없냐고 되묻곤 하지.\" 남자가 빙긋 웃는다.",
+"lang": "ko",
+"pair_of": 89
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "kw_header",
+"raw": "'''tree''' : ",
+"lang": "en",
+"keywords": [
+"tree"
+],
+"pair": 96
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "ko_header",
+"raw": "'''나무''' :",
+"lang": "ko",
+"pair_of": 94
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "dialogue",
+"raw": "\"In many ways they are the lifesblood of the realm. Without <span style=\"color:red\">tree</span>s, we could not long endure.\"",
+"lang": "en",
+"speaker": null,
+"pair": 100
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">나무</span>는 여러 방식으로 이 세계에 활력을 제공하고 있어. <span style=\"color:blue\">나무</span>가 없다면 아마 우린 견디지 못할 거야.\"",
+"lang": "ko",
+"pair_of": 98
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "kw_header",
+"raw": "'''crea''' : ",
+"lang": "en",
+"keywords": [
+"crea"
+],
+"pair": 105
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "ko_header",
+"raw": "'''짐승''' :",
+"lang": "ko",
+"pair_of": 103
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "dialogue",
+"raw": "\"Those that dwell in the <span style=\"color:red\">wood</span>s have lives of their own, more interesting to me than the ways of townfolk.\"",
+"lang": "en",
+"speaker": null,
+"pair": 109
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">숲</span> 속에 사는 것들은 저마다의 생활을 영위하고 있지. 마을사람들이 사는 방식보다 훨씬 흥미롭단 말이야.\"",
+"lang": "ko",
+"pair_of": 107
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"There is much to be learned from the animals, if you will but listen.\"",
+"lang": "en",
+"speaker": null,
+"pair": 113
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"그냥 귀를 기울이기만 해도 저 동물들에 대해 많은 것을 배울 수 있어.\"",
+"lang": "ko",
+"pair_of": 111
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "cond_header",
+"raw": "'''If Dupre in party''' : ",
+"lang": "en",
+"pair": 118
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "ko_header",
+"raw": "'''듀프레가 일행 중에 있다면''' :",
+"lang": "ko",
+"pair_of": 116
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "dialogue",
+"raw": "Dupre says \"Now Shamino's going on about talking to animals... The whole world's going batty!\"",
+"lang": "en",
+"speaker": "Dupre",
+"pair": 122
+},
+{
+"n": 121,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 122,
+"kind": "dialogue",
+"raw": "듀프레가 말한다. \"샤미노가 동물 이야기를 시작하려나 보군... 환장하겠네!\"",
+"lang": "ko",
+"pair_of": 120
+},
+{
+"n": 123,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "kw_header",
+"raw": "'''wisp''' : ",
+"lang": "en",
+"keywords": [
+"wisp"
+],
+"pair": 127
+},
+{
+"n": 126,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 127,
+"kind": "ko_header",
+"raw": "'''도깨비불''' :",
+"lang": "ko",
+"pair_of": 125
+},
+{
+"n": 128,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 129,
+"kind": "dialogue",
+"raw": "\"I know little of their nature. I believe there are some <span style=\"color:red\">mage</span>s who have investigated them, however.\"",
+"lang": "en",
+"speaker": null,
+"pair": 131
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "dialogue",
+"raw": "\"그 녀석들의 습성은 잘 몰라. <span style=\"color:blue\">도깨비불</span>에 대해 연구했던 <span style=\"color:blue\">마법사</span>가 몇 있는 걸로 아는데.\"",
+"lang": "ko",
+"pair_of": 129
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 134,
+"kind": "kw_header",
+"raw": "'''mage''' : ",
+"lang": "en",
+"keywords": [
+"mage"
+],
+"pair": 136
+},
+{
+"n": 135,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 136,
+"kind": "ko_header",
+"raw": "'''마법사''' :",
+"lang": "ko",
+"pair_of": 134
+},
+{
+"n": 137,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 138,
+"kind": "dialogue",
+"raw": "\"Perhaps one of the members of the council could tell you more.\"",
+"lang": "en",
+"speaker": null,
+"pair": 140
+},
+{
+"n": 139,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 140,
+"kind": "dialogue",
+"raw": "\"평의회 의원들이라면 어쩌면 가르쳐 줄 지도.\"",
+"lang": "ko",
+"pair_of": 138
+},
+{
+"n": 141,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "kw_header",
+"raw": "'''garg''' : ",
+"lang": "en",
+"keywords": [
+"garg"
+],
+"pair": 145
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "ko_header",
+"raw": "'''가고일''' :",
+"lang": "ko",
+"pair_of": 143
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"I feel that <span style=\"color:red\">Lord</span> <span style=\"color:red\">Brit</span>ish does not understand their true nature.\"",
+"lang": "en",
+"speaker": null,
+"pair": 149
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "dialogue",
+"raw": "\"<span style=\"color:blue\">로드 브리티시</span>께서 그것들의 참된 본성을 이해하지 못하고 있는 듯 해.\"",
+"lang": "ko",
+"pair_of": 147
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 152,
+"kind": "kw_header",
+"raw": "'''lord,brit''' : ",
+"lang": "en",
+"keywords": [
+"lord",
+"brit"
+],
+"pair": 154
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "ko_header",
+"raw": "'''로드,브리티시''' :",
+"lang": "ko",
+"pair_of": 152
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "dialogue",
+"raw": "\"I know him better than you might think.\"",
+"lang": "en",
+"speaker": null,
+"pair": 158
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"네가 짐작하는 것보다는 그 분에 대해 많이 알거든.\"",
+"lang": "ko",
+"pair_of": 156
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 161,
+"kind": "kw_header",
+"raw": "'''join''' : ",
+"lang": "en",
+"keywords": [
+"join"
+],
+"pair": 163
+},
+{
+"n": 162,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 163,
+"kind": "ko_header",
+"raw": "'''합류''' :",
+"lang": "ko",
+"pair_of": 161
+},
+{
+"n": 164,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 165,
+"kind": "dialogue",
+"raw": "\"I'll follow you wherever you might choose to lead - you know that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 167
+},
+{
+"n": 166,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 167,
+"kind": "dialogue",
+"raw": "\"네가 인도하는 곳이라면 어디든 따라갈 거야. 너도 알잖아.\"",
+"lang": "ko",
+"pair_of": 165
+},
+{
+"n": 168,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "kw_header",
+"raw": "'''leav''' : ",
+"lang": "en",
+"keywords": [
+"leav"
+],
+"pair": 172
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "ko_header",
+"raw": "'''방출''' :",
+"lang": "ko",
+"pair_of": 170
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"I feel you need my guidance through the wild parts of Britannia. I'd best stay with you.\"",
+"lang": "en",
+"speaker": null,
+"pair": 176
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "dialogue",
+"raw": "\"브리타니아의 거친 지역을 여행하려면 내 안내가 필요할 거야. 너와 함께 있는 게 좋겠어.\"",
+"lang": "ko",
+"pair_of": 174
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 179,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+],
+"pair": 181
+},
+{
+"n": 180,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 181,
+"kind": "ko_header",
+"raw": "'''작별''' :",
+"lang": "ko",
+"pair_of": 179
+},
+{
+"n": 182,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 183,
+"kind": "dialogue",
+"raw": "\"A pleasure.\"",
+"lang": "en",
+"speaker": null,
+"pair": 185
+},
+{
+"n": 184,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 185,
+"kind": "dialogue",
+"raw": "\"즐거웠어.\"",
+"lang": "ko",
+"pair_of": 183
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 188,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+],
+"pair": 190
+},
+{
+"n": 189,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 190,
+"kind": "ko_header",
+"raw": "'''그 외''' :",
+"lang": "ko",
+"pair_of": 188
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "dialogue",
+"raw": "\"Ask Dupre about that.\"",
+"lang": "en",
+"speaker": null,
+"pair": 194
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "dialogue",
+"raw": "\"그거라면 듀프레에게 물어보도록 해.\"",
+"lang": "ko",
+"pair_of": 192
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

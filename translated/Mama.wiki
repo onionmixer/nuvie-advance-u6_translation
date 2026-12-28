@@ -1,0 +1,154 @@
+[[image:t_144.jpg]]
+
+
+=='''Mama'''<br><br>'''엄마'''==
+
+
+
+===Introduction===
+
+a huge female cyclops.
+
+거대한 암컷 사이클롭스다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"You come back! Play with <span style="color:red">tiny</span> <span style="color:red">one</span>?"
+
+"너 돌아왔다! <span style="color:blue">꼬마</span> <span style="color:blue">아이</span>랑 놀겠나?"
+
+'''yes'''-"Good, he need <span style="color:red">tiny</span> friends!"
+
+'''예'''-"좋다, 그 애 <span style="color:blue">꼬마</span> 친구 필요하다!"
+
+'''no'''-"But he need <span style="color:red">tiny</span> friends! He get lonely!"
+
+'''아니오'''-"하지만 그 애 <span style="color:blue">꼬마</span> 친구 필요하다! 그 애 외롭다!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Oh, you cute! You funny-looking like <span style="color:red">tiny</span> <span style="color:red">one</span>!"
+
+"오, 너 귀엽다! 너 <span style="color:blue">꼬마</span> <span style="color:blue">아이</span>처럼 웃기게 생겼다!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Me cyclops."
+
+"나 사이클롭스."
+
+"<span style="color:red">Tiny</span> <span style="color:red">one</span> say me 'Mama.'"
+
+"<span style="color:blue">꼬마</span> <span style="color:blue">아이</span> 나 '엄마' 부른다."
+
+
+'''tiny,one''' : 
+
+'''꼬마,아이,외눈''' :
+
+"Male find him on shore."
+
+"수컷 바닷가에서 그 애 찾았다."
+
+"<span style="color:red">One</span>-eye little <span style="color:red">one</span> die long ago."
+
+"<span style="color:blue">외눈</span> 어린 <span style="color:blue">아이</span> 오래전 죽었다."
+
+"Two-eye little <span style="color:red">one</span> just as good!"
+
+"두 눈 어린 <span style="color:blue">아이</span> 똑같이 좋다!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Live here! Cook, hunt!"
+
+"여기 산다! 요리한다, 사냥한다!"
+
+
+'''cell''' : 
+
+'''지하실''' :
+
+"<span style="color:red">Cell</span>ar no go. Deep deep deep. <span style="color:red">Lock</span>ed."
+
+"<span style="color:blue">지하실</span> 못 간다. 깊다 깊다 깊다. <span style="color:blue">자물쇠</span> 걸렸다."
+
+
+'''vort''' : 
+
+'''소용돌이''' :
+
+"What look like?"
+
+"어떻게 생겼나?"
+
+
+'''cube''' : 
+
+'''큐브''' :
+
+"What color?"
+
+"무슨 색?"
+
+
+'''blac''' : 
+
+'''검정''' :
+
+"Oh, me seen that! Big <span style="color:red">blac</span>k <span style="color:red">bloc</span>k!"
+
+"오, 나 그거 봤다! 큰 <span style="color:blue">검정</span> <span style="color:blue">덩어리</span>!"
+
+
+'''lock,key''' : 
+
+'''자물쇠,열쇠''' :
+
+"Talk male. He have <span style="color:red">key</span>."
+
+"수컷한테 말해라. 수컷 <span style="color:blue">열쇠</span> 가졌다."
+
+
+'''bloc''' : 
+
+'''덩어리''' :
+
+"Male keep that in <span style="color:red">cell</span>ar."
+
+"수컷 그거 <span style="color:blue">지하실</span>에 둔다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back soon, play with <span style="color:red">tiny</span> <span style="color:red">one</span> more!"
+
+"곧 또 와라, <span style="color:blue">꼬마</span> <span style="color:blue">아이</span>랑 더 놀아라!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"What mean <Last Input>?"
+
+"<입력> 무슨 뜻?"
+
+
+[[Category:Ultima6Translation]]

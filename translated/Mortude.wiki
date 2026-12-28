@@ -1,0 +1,199 @@
+[[image:t_101.jpg]]
+
+
+=='''Mortude'''<br><br>'''모튜드'''==
+
+
+
+===Introduction===
+
+a man nearly as wide as he is tall.
+
+키만큼이나 옆으로 벌어진 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"What now?" he sighs.
+
+"이번엔 또 뭐야?" 그가 한숨을 쉰다.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"What?" he grumbles.
+
+"뭐야?" 그가 투덜거린다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"As the sign on my door reads, '<span style="color:red">Mort</span>ude the <span style="color:red">Rope</span>maker.'"
+
+"문간 간판에 적힌 대로, '<span style="color:blue">밧줄</span> 장인 <span style="color:blue">모튜드</span>'야."
+
+
+'''mort''' : 
+
+'''모튜드''' :
+
+"What?" He snorts a bit then clears his throat.
+
+"뭐?" 그가 콧김을 좀 내뿜더니 헛기침을 한다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+He looks at you and raises one eyebrow. "I said I <span style="color:red">make</span>s <span style="color:red">rope</span>."
+
+그가 당신을 보며 한쪽 눈썹을 치켜올린다. "<span style="color:blue">밧줄</span> <span style="color:blue">만들</span>고 산다고 했잖아."
+
+
+'''buy,make,rope''' : 
+
+'''구입,만들,밧줄''' :
+
+"The strongest you'll ever tug!" he says, pushing out his chest.
+
+"네가 평생 당겨 볼 것 중에 제일 튼튼할걸!" 그가 가슴을 내밀며 말한다.
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+"Come to my shop when I'm open and I'll show you!"
+
+"가게 열었을 때 와, 그럼 보여 줄 테니까!"
+
+'''Not at pub''' : 
+
+'''술집에 있지 않다면''' :
+
+"Which of you?"
+
+"너희 중 누구?"
+
+'''Character not selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Too bad. You'll never find better <span style="color:red">rope</span>."
+
+"아쉽게 됐군. 이보다 좋은 <span style="color:blue">밧줄</span>은 어디서도 못 구할 텐데."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+<NPC Name> smiles at <Character Name>, "For my fine <span style="color:red">rope</span> it will cost you 5 gold. Interested?"
+
+<NPC Name>가 <Character Name>에게 미소 짓는다. "내 좋은 <span style="color:blue">밧줄</span>은 금화 5냥이야. 살 거야?"
+
+'''no'''-"Too bad. You'll never find better <span style="color:red">rope</span>."
+
+'''아니오'''-"아쉽게 됐군. 이보다 좋은 <span style="color:blue">밧줄</span>은 어디서도 못 구할 텐데."
+
+'''yes, but full'''-"You look pretty full to me."
+
+'''예, 그러나 소지품 여유가 없다면'''-"짐이 꽉 찬 거 같은데."
+
+'''yes'''-"Fine, fine!" After accepting <Character Name>'s gold, <NPC Name> hands over the <span style="color:red">rope</span>.
+
+'''예'''-"좋아, 좋아!" <Character Name>의 금화를 받은 뒤, <NPC Name>가 <span style="color:blue">밧줄</span>을 건넨다.
+
+'''yes, no gold'''-"You don't have enough gold."
+
+'''예, 금화가 없다면'''-"금화가 모자라잖아."
+
+
+'''thin''' : 
+
+'''신들''' :
+
+"He's a pretty good <span style="color:red">flip</span>pits, player."
+
+"<span style="color:blue">플리핏</span>을 꽤 잘하는 녀석이지."
+
+
+'''flip''' : 
+
+'''플리핏''' :
+
+"You have a <span style="color:red">bone</span> on ya? We'll play."
+
+"<span style="color:blue">뼈</span> 갖고 있어? 한판 하자고."
+
+
+'''bone''' : 
+
+'''뼈''' :
+
+"An <span style="color:red">old</span> <span style="color:red">dog</span> <span style="color:red">bone</span> or somethin'?"
+
+"<span style="color:blue">헌</span> <span style="color:blue">개</span> <span style="color:blue">뼈</span>다귀나 뭐 그런 거?"
+
+
+'''old,dog''' : 
+
+'''헌,개''' :
+
+"The smaller, the better. And maybe a <span style="color:red">hat</span>."
+
+"작을수록 좋아. <span style="color:blue">모자</span>도 하나 있으면 좋고."
+
+
+'''hat''' : 
+
+'''모자''' :
+
+"A haaat," he repeats, mockingly. "Never played 'ave ya?"
+
+"모오자." 그가 놀리듯 따라 한다. "한 번도 안 해 봤구나?"
+
+
+'''no''' : 
+
+'''아니오''' :
+
+"Too bad."
+
+"아쉽네."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Yeah, yeah." He plods off, grumbling.
+
+"그래, 그래." 그가 투덜거리며 터벅터벅 가 버린다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Oh, never mind..."
+
+"아, 됐어..."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+He plays with his braided hair a moment then shrugs.
+
+그가 땋은 머리를 잠시 만지작거리다 어깨를 으쓱한다.
+
+
+[[Category:Ultima6Translation]]

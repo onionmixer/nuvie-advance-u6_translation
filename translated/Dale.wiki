@@ -1,0 +1,246 @@
+[[image:t_70.jpg]]
+
+
+=='''Dale'''<br><br>'''데일'''==
+
+
+
+===Introduction===
+
+a short, barrel-chested man.
+
+키가 작고 가슴이 술통처럼 떡 벌어진 남자다.
+
+
+
+===대화===
+
+"A good <Time of Day> to thee, Avatar."
+
+"좋은 <시간>이오, 아바타."
+
+"Anything else can I do for thee?"
+
+"달리 내가 해 줄 일이 있겠소?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Dale the <span style="color:red">Glas</span>sblower."
+
+"나는 <span style="color:blue">유리</span> 장인 데일이오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I make <span style="color:red">glas</span>sware, the finest in the land!"
+
+"<span style="color:blue">유리</span> 제품을 만드오, 이 나라에서 제일가는 것으로!"
+
+
+'''glas''' : 
+
+'''유리''' :
+
+"If you'd like to <span style="color:red">buy</span> some of my <span style="color:red">glas</span>sware, just say the word!"
+
+"내 <span style="color:blue">유리</span> 제품을 <span style="color:blue">구입</span>하고 싶거든 말만 하시오!"
+
+
+'''swor''' : 
+
+'''검''' :
+
+"Aye, I know how to make <span style="color:red">glas</span>s <span style="color:red">swor</span>ds."
+
+"그렇소, <span style="color:blue">유리</span> <span style="color:blue">검</span> 만드는 법을 알고 있소."
+
+"But there is little <span style="color:red">dema</span>nd for them."
+
+"하지만 <span style="color:blue">수요</span>가 거의 없소."
+
+
+'''dema''' : 
+
+'''수요''' :
+
+"I require five <span style="color:red">gems</span> for the crafting. This is too expensive for most."
+
+"만드는 데 <span style="color:blue">보석</span> 다섯 개가 필요하오. 웬만한 사람에게는 너무 비싼 값이오."
+
+"Aye, but things of <span style="color:red">beau</span>ty they are..."
+
+"그렇소, 하지만 <span style="color:blue">아름다움</span>이 깃든 물건이오..."
+
+
+'''beau''' : 
+
+'''아름다움''' :
+
+"Thou seemst like a person who appreciates art."
+
+"당신은 예술을 알아보는 사람 같구려."
+
+"I'll make thee one, if thou hast the <span style="color:red">gems</span>."
+
+"<span style="color:blue">보석</span>만 있다면 한 자루 만들어 주겠소."
+
+
+'''crys,lens,tele''' : 
+
+'''수정,렌즈,망원경''' :
+
+"Hmmm...You'd have to see a <span style="color:red">lens</span>maker about that."
+
+"흐음...그건 <span style="color:blue">렌즈</span> 장인을 찾아가 봐야 할 거요."
+
+"I hear there's one near the Lycaeum."
+
+"리케움 근처에 한 사람 있다고 들었소."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when it's open!"
+
+"가게가 열려 있을 때 오시오!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+"Which item?"
+
+"어느 물건이오?"
+
+"Interested, <Character Name>?"
+
+"사시겠소, <Character Name>?"
+
+'''yes, but full'''-"But 'twould make thee o'erburdened, <Character Name>!"
+
+'''예, 그러나 소지품 여유가 없다면'''-"하지만 그러면 짐이 너무 무거워질 거요, <Character Name>!"
+
+'''yes'''-"Excellent!"
+
+'''예'''-"좋소!"
+
+After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+<Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, no gold'''-"But thou hast not enough gold, <Character Name>!"
+
+'''예, 금화가 없다면'''-"하지만 금화가 모자라오, <Character Name>!"
+
+'''no'''-
+
+'''아니오'''-
+
+
+'''gems''' : 
+
+'''보석''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when it's open!"
+
+"가게가 열려 있을 때 오시오!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''No gems''' : 
+
+'''보석이 없다면''' :
+
+"Aye, a <span style="color:red">glas</span>s <span style="color:red">swor</span>d needs fine <span style="color:red">gems</span> to complete its <span style="color:red">beau</span>ty!"
+
+"그렇소, <span style="color:blue">유리</span> <span style="color:blue">검</span>은 좋은 <span style="color:blue">보석</span>이 있어야 그 <span style="color:blue">아름다움</span>이 완성되오!"
+
+'''Less than 5 gems''' : 
+
+'''보석이 5개 미만이라면''' :
+
+"Sorry, <Character Name>, you haven't enough <span style="color:red">gems</span>."
+
+"미안하오, <Character Name>. <span style="color:blue">보석</span>이 모자라오."
+
+'''5 or mroe gems''' : 
+
+'''보석이 5개 이상이라면''' :
+
+"Aye, <Character Name>, I see the <span style="color:red">gems</span> you carry."
+
+"그렇구려, <Character Name>. 당신이 지닌 <span style="color:blue">보석</span>이 보이오."
+
+"Dost thou wish me to craft thee a <span style="color:red">glas</span>s <span style="color:red">swor</span>d?"
+
+"<span style="color:blue">유리</span> <span style="color:blue">검</span>을 한 자루 만들어 주기를 바라오?"
+
+'''no'''-"Hmm," he scowls, "perhaps I was mistaken about thee..."
+
+'''아니오'''-"흠," 그가 얼굴을 찌푸린다. "내가 당신을 잘못 보았나 보구려..."
+
+'''yes'''-"It will cost thee 5 <span style="color:red">gems</span>! Art thou certain?"
+
+'''예'''-"<span style="color:blue">보석</span> 5개가 들 것이오! 정말 하겠소?"
+
+'''yes, full'''-"But thou cannot carry such a <span style="color:red">swor</span>d!"
+
+'''예, 소지품 여유가 없다면'''-"하지만 당신은 그런 <span style="color:blue">검</span>을 들고 갈 수가 없소!"
+
+'''yes'''-<NPC Name> turns to the furnace and begins crafting the <span style="color:red">swor</span>d.
+
+'''예'''-<NPC Name>가 가마 쪽으로 돌아서서 <span style="color:blue">검</span>을 만들기 시작한다.
+
+Soon it is finished, and you marvel at its <span style="color:red">beau</span>ty!
+
+이윽고 검이 완성되고, 당신은 그 <span style="color:blue">아름다움</span>에 감탄한다!
+
+"There she is, and a finer work thou'lt never see!"
+
+"자, 여기 있소. 이보다 훌륭한 작품은 다시는 못 볼 것이오!"
+
+'''no'''-"Hmm," he scowls, "perhaps I was mistaken about thee..."
+
+'''아니오'''-"흠," 그가 얼굴을 찌푸린다. "내가 당신을 잘못 보았나 보구려..."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+A fine <Time of Day> to thee!"
+
+좋은 <시간> 보내시오!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry?"
+
+"뭐라 했소?"
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,119 @@
+[[image:t_190.jpg]]
+
+=='''Minax'''<br><br>'''미낵스'''==
+
+
+
+===Introduction===
+
+a stone statue of the evil witch Minax.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+"For what dost thou return, Avatar?"
+
+'''Initial visit''' : 
+
+You remember quite clearly how you defeated Minax in your second visit to Brittania.
+
+With a mighty sword blow, you slew the witch and destroyed her evil works.
+
+The statue speaks!
+
+"We meet again, Avatar."
+
+"Fear not! I have but one task now, and am no threat."
+
+
+'''name''' : 
+
+"Surely you of all people would recognize me as Minax."
+
+
+'''job,task''' : 
+
+"The gargoyles have enshrined my spirit here as the embodiment of passion.
+
+
+'''pass,mant''' : 
+
+"I was once a mighty sorceress."
+
+"Passion was the essence of my soul."
+
+"But that passion knew no bounds."
+
+"I wanted everything, and because of this strove to conquer all."
+
+"Passion must be directed, focused."
+
+"Unbridled passion, desire for all things, leads only to chaos."
+
+"The gargoyles understand passion."
+
+"Their society is based on the passionate leading those who lack motivation."
+
+"In this way, they have the will to struggle against their harsh world."
+
+
+'''bye''' : 
+
+'''If understand''' : 
+
+"Farewell, Avatar."
+
+"May thy passion drive thy quest toward success."
+
+'''If don't understand''' : 
+
+"Thou wilt need passion to succeed in thy quest, Avatar."
+
+
+"But thou must limit thy passion, lest balance and order be lost."
+
+
+'''other''' : 
+
+"I have no concern for matters such as <Last Input>"
+
+'''-or-''' : 
+
+"I am enshrined here in eternal contemplation of the principle of passion."
+
+
+"Contemplate what thou hast learned. Repeat after me the Mantra of Passion."
+
+Or.... 
+
+Or.... 
+
+Or.... 
+
+
+'''or''' : 
+
+"I can teach thee no more."
+
+
+"Thy understanding is flawed. But I can teach thee no more."
+
+
+"But thou wilt most of all need a clear vision of thy goal to be worthy."
+
+
+'''Based upon karma level''' : 
+
+"Thy deeds show nought but unlimited passion"
+
+"Thy deeds show misguided but strong passion"
+
+"Thy deeds show the merits of thy passion"
+
+"I admire thy deeds and thy passion"
+
+
+[[Category:Ultima6Translation]]

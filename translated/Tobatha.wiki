@@ -1,0 +1,348 @@
+[[image:t_81.jpg]]
+
+
+=='''Tobatha'''<br><br>'''토바사'''==
+
+
+
+===Introduction===
+
+a doddering old woman.
+
+늙어서 걸음이 불안한 노파다.
+
+
+
+===대화===
+
+"Who are you and what d'ye want?"
+
+"넌 누구고, 뭘 원하는 게야?"
+
+
+'''Randomly throughout conversation''' : 
+
+'''대화 중 무작위로''' :
+
+"Eh? Speak up!"
+
+"응? 크게 말해!"
+
+
+'''heal''' : 
+
+'''치료''' :
+
+'''Avatar solo, uninjured''' : 
+
+'''아바타 혼자이고 다치지 않았다면''' :
+
+"What do you mean, <span style="color:red">heal</span>? Thou art not wounded!"
+
+"<span style="color:blue">치료</span>라니 그게 무슨 소리야? 넌 다친 데도 없잖아!"
+
+'''Avatar in party, uninjured''' : 
+
+'''아바타에게 일행이 있고 아무도 다치지 않았다면''' :
+
+"What do you mean, <span style="color:red">heal</span>? None of you are wounded!"
+
+"<span style="color:blue">치료</span>라니 그게 무슨 소리야? 너희 중에 다친 사람은 아무도 없잖아!"
+
+'''Injured''' : 
+
+'''부상당했다면''' :
+
+"Which of you?"
+
+"너희 중 누구?"
+
+"Aye, I see thy wound, <Character Name>."
+
+"그래, 네 상처가 보이는구먼, <Character Name>."
+
+"Wilt thou make an offering of 30 gold?"
+
+"금화 30냥을 시주할 테냐?"
+
+'''yes'''-Laying hands upon <Character Name>, <span style="color:red">Toba</span>tha mends the wounds.
+
+'''예'''-<span style="color:blue">토바사</span>가 <Character Name>에게 손을 얹어 상처를 낫게 한다.
+
+'''no'''-"Well, if thou wilt not pay, why should I <span style="color:red">heal</span> thee?"
+
+'''아니오'''-"흥, 돈도 안 내겠다면서 내가 왜 널 <span style="color:blue">치료</span>해 줘야 하지?"
+
+'''yes, no gold, low karma'''-"You youngsters think everything should be free!"
+
+'''예, 금화가 없고 카르마가 낮다면'''-"너희 젊은것들은 뭐든 공짜여야 하는 줄 알지!"
+
+'''yes, no gold, high karma'''-"Thou art not too bad, for a youngster."
+
+'''예, 금화가 없고 카르마가 높다면'''-"젊은이치고는 그리 나쁘지 않구먼."
+
+"All right, I'll <span style="color:red">heal</span> ye."
+
+"좋아, <span style="color:blue">치료</span>해 주마."
+
+Laying hands upon <Character Name>, <span style="color:red">Toba</span>tha mends the wounds.
+
+<span style="color:blue">토바사</span>가 <Character Name>에게 손을 얹어 상처를 낫게 한다.
+
+"What else ya want?"
+
+"또 뭘 원해?"
+
+
+'''cure''' : 
+
+'''해독''' :
+
+'''Avatar solo, not poisoned''' : 
+
+'''아바타 혼자이고 중독되지 않았다면''' :
+
+"What do you mean, <span style="color:red">cure</span>? Thou art not poisoned!"
+
+"<span style="color:blue">해독</span>이라니 그게 무슨 소리야? 넌 중독되지도 않았잖아!"
+
+'''Avatar in party, not poisoned''' : 
+
+'''아바타에게 일행이 있고 아무도 중독되지 않았다면''' :
+
+"What do you mean, <span style="color:red">cure</span>? None of you are poisoned!"
+
+"<span style="color:blue">해독</span>이라니 그게 무슨 소리야? 너희 중에 중독된 사람은 아무도 없잖아!"
+
+'''Poisoned''' : 
+
+'''중독되었다면''' :
+
+"Which of you?"
+
+"너희 중 누구?"
+
+"Aye, <Character Name>, I can tell that thou art poisoned."
+
+"그래, <Character Name>, 네가 중독된 게 보이는구먼."
+
+"Wilt thou make an offering of 10 gold?"
+
+"금화 10냥을 시주할 테냐?"
+
+'''yes'''-Laying hands upon <Character Name>, <span style="color:red">Toba</span>tha removes the poison.
+
+'''예'''-<span style="color:blue">토바사</span>가 <Character Name>에게 손을 얹어 독을 없앤다.
+
+'''no'''-"Well if thou won't pay, thou won't get <span style="color:red">cure</span>d!"
+
+'''아니오'''-"흥, 돈을 안 내면 <span style="color:blue">해독</span>도 못 받는 게야!"
+
+'''yes, no gold, low karma'''-"You youngsters think everything should be free!"
+
+'''예, 금화가 없고 카르마가 낮다면'''-"너희 젊은것들은 뭐든 공짜여야 하는 줄 알지!"
+
+'''yes, no gold, high karma'''-"Thou art not too bad, for a youngster."
+
+'''예, 금화가 없고 카르마가 높다면'''-"젊은이치고는 그리 나쁘지 않구먼."
+
+"All right, I'll <span style="color:red">cure</span> ye."
+
+"좋아, <span style="color:blue">해독</span>해 주마."
+
+Laying hands upon <Character Name>, <span style="color:red">Toba</span>tha removes the poison.
+
+<span style="color:blue">토바사</span>가 <Character Name>에게 손을 얹어 독을 없앤다.
+
+
+'''resu''' : 
+
+'''부활''' :
+
+'''No corpse''' : 
+
+'''시신이 없다면''' :
+
+"Eh? What foolishness is this?"
+
+"응? 이게 무슨 바보 같은 소리야?"
+
+"There ain't no dead person here!"
+
+"여기 죽은 사람이 어디 있다고!"
+
+'''Have corpse''' : 
+
+'''시신이 있다면''' :
+
+"Well, ain't that just like youngsters?"
+
+"거참, 딱 젊은것들다운 짓 아니냐?"
+
+"Makin' mistakes and expecting their elders to bail them out."
+
+"실수는 저희가 저질러 놓고 뒷감당은 어른들이 해 주길 바라지."
+
+"Well, today's your lucky day."
+
+"뭐, 오늘은 네 운이 좋은 날이야."
+
+"Wilt thou make an offering of 400 gold?"
+
+"금화 400냥을 시주할 테냐?"
+
+'''no'''-"Then go see a gravedigger. I'll reckon his price'll be lower."
+
+'''아니오'''-"그럼 무덤 파는 이나 찾아가 봐. 그쪽 값이 더 쌀 게다."
+
+'''yes, not enough gold''' : 
+
+'''예, 금화가 부족하다면''' :
+
+"That ain't enough money."
+
+"그 돈으론 모자라."
+
+"Thou art # gold piece(s) short."
+
+"금화 #냥이 모자라."
+
+"Go see a gravedigger. I'll reckon his price'll be lower."
+
+"무덤 파는 이나 찾아가 봐. 그쪽 값이 더 쌀 게다."
+
+'''yes'''-Your party takes up a collection for their fallen comrade.
+
+'''예'''-당신의 일행은 쓰러진 동료를 위해 돈을 모은다.
+
+<span style="color:red">Toba</span>tha lays hands upon the corpse...
+
+<span style="color:blue">토바사</span>가 시신에 손을 얹는다...
+
+"Doman..."
+
+"Doman..."
+
+"thixus..."
+
+"thixus..."
+
+"anretu!"
+
+"anretu!"
+
+And the dead live again!
+
+그러자 죽은 자가 다시 살아난다!
+
+'''If have another corpse''' : 
+
+'''시신이 또 있다면''' :
+
+"I see that <Character Name>'s got another one."
+
+"<Character Name>가 하나 더 갖고 있는 게 보이는구먼."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name's <span style="color:red">Toba</span>tha."
+
+"내 이름은 <span style="color:blue">토바사</span>야."
+
+"But you can call me <span style="color:red">maam</span>, youngster."
+
+"하지만 넌 <span style="color:blue">어르신</span>(maam)이라고 불러, 젊은이."
+
+
+'''toba''' : 
+
+'''토바사''' :
+
+"That's <span style="color:red">maam</span> to you, youngster. Respect your elders!"
+
+"너한텐 <span style="color:blue">어르신</span>이야, 젊은이. 어른을 공경할 줄 알아야지!"
+
+
+'''maam,ma'a''' : 
+
+'''어르신''' :
+
+"That's better. Now, what did you want?"
+
+"그래야지. 자, 뭘 원한다고 했지?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Job? I'm a mender of the <span style="color:red">infl</span>icted!"
+
+"직업? 난 <span style="color:blue">아픈</span> 이들을 고치는 사람이야!"
+
+"If I weren't, why would you be here?"
+
+"아니라면 네가 왜 여기 와 있겠어?"
+
+"Now stop this foolishness and tell me what you want, youngster."
+
+"자, 바보 같은 소리는 그만하고 뭘 원하는지나 말해, 젊은이."
+
+
+'''infl''' : 
+
+'''아픈''' :
+
+"I can <span style="color:red">heal</span>, <span style="color:red">cure</span>, and even raise dead!"
+
+"난 <span style="color:blue">치료</span>도 하고, <span style="color:blue">해독</span>도 하고, 죽은 사람까지 살려 낼 수 있어!"
+
+
+'''than''' : 
+
+'''감사''' :
+
+"Oh, sure! Thou art just trying to get on my good side."
+
+"오, 그러시겠지! 내 환심이나 사 보려는 수작이잖아."
+
+"Well, it won't work!"
+
+"흥, 안 통해!"
+
+
+'''bye,no''' : 
+
+'''작별,아니오''' :
+
+"Hmph! And not so much as a <span style="color:red">than</span>k-you."
+
+"흥! <span style="color:blue">감사</span> 인사 한마디도 없이."
+
+"Well, that's kids today for ye! No manners, the lot of 'em!"
+
+"뭐, 요즘 애들이 다 그렇지! 하나같이 버릇이 없어!"
+
+
+'''yes'''
+
+'''예'''
+
+"Well, what can I do for thee?"
+
+"그래, 뭘 해 주면 되겠어?"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Don't bother me with that!"
+
+"그런 걸로 날 귀찮게 하지 마!"
+
+
+[[Category:Ultima6Translation]]

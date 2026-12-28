@@ -1,0 +1,247 @@
+[[image:t_96.jpg]]
+
+
+=='''Dunbar'''<br><br>'''던바'''==
+
+
+
+===Introduction===
+
+a plump, jovial fellow chewing on a leg of lamb.
+
+양 다리 고기를 뜯고 있는 통통하고 쾌활한 사내다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome to the <span style="color:red">Humb</span>le Palate."
+
+"<span style="color:blue">겸손</span>한 입맛에 잘 오셨어요."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Anything else I can do for you?"
+
+"더 필요한 거 있으세요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Dunbar," he says between bites of <span style="color:red">mutt</span>on.
+
+"던바라고 해요." 그가 <span style="color:blue">양고기</span>를 씹는 틈틈이 말한다.
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which, <span style="color:red">fish</span>, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, or <span style="color:red">mutt</span>on?"
+
+"어느 걸로요? <span style="color:blue">생선</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 아니면 <span style="color:blue">양고기</span>?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sell <span style="color:red">fish</span>, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, and <span style="color:red">mutt</span>on."
+
+"<span style="color:blue">생선</span>, <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, 그리고 <span style="color:blue">양고기</span>를 팔아요."
+
+
+'''fish''' : 
+
+'''생선''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"I <span style="color:red">buy</span> all my <span style="color:red">fish</span> fresh from <span style="color:red">Cono</span>r. It's 3 gold per serving. Would you like some?"
+
+"<span style="color:blue">생선</span>은 전부 <span style="color:blue">코너</span>한테서 싱싱한 걸로 <span style="color:blue">구입</span>해요. 한 접시에 금화 3냥이에요. 드릴까요?"
+
+'''no'''-
+
+'''아니오'''-
+
+'''yes, but no gold'''-"I'm afraid you haven't enough money for it."
+
+'''예, 그러나 금화가 없다면'''-"아쉽지만 그만한 돈이 없으시네요."
+
+'''yes, but full'''-"You don't have room to carry it."
+
+'''예, 그러나 소지품 여유가 없다면'''-"들고 갈 자리가 없으시네요."
+
+'''yes'''-<NPC Name> serves <Character Name> a <span style="color:red">fish</span>.
+
+'''예'''-<NPC Name>가 <Character Name>에게 <span style="color:blue">생선</span>을 내준다.
+
+"Next week we should have some red snapper."
+
+"다음 주에는 붉돔이 들어올 거예요."
+
+
+'''mead,ale,wine''' : 
+
+'''벌꿀술,맥주,포도주''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"For that I charge a modest # gold. Want some?"
+
+"그건 소박하게 금화 #냥만 받아요. 드릴까요?"
+
+'''no'''-
+
+'''아니오'''-
+
+'''yes, but no gold'''-"I'm afraid you haven't enough money for it."
+
+'''예, 그러나 금화가 없다면'''-"아쉽지만 그만한 돈이 없으시네요."
+
+'''yes, but full'''-"You don't have room to carry it."
+
+'''예, 그러나 소지품 여유가 없다면'''-"들고 갈 자리가 없으시네요."
+
+'''yes'''-"Here you go."
+
+'''예'''-"여기 있어요."
+
+"I hope you enjoy it."
+
+"맛있게 드세요."
+
+
+'''rati,mutt''' : 
+
+'''휴대식량,양고기''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"<span style="color:red">Rati</span>ons cost 4 gold. How many do you want?"
+
+"<span style="color:blue">휴대식량</span>은 금화 4냥이에요. 몇 인분 드릴까요?"
+
+'''Inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+<NPC Name>가 <Character Name>를 본다. "배낭에 자리가 하나도 없으시네요."
+
+'''No gold''' : 
+
+'''금화가 없다면''' :
+
+"I'm afraid you haven't enough money for it."
+
+"아쉽지만 그만한 돈이 없으시네요."
+
+'''Single ration''' : 
+
+'''휴대식량 1인분이라면''' :
+
+<NPC Name> hands the <span style="color:red">rati</span>ons to <Character Name>.
+
+<NPC Name>가 <Character Name>에게 <span style="color:blue">휴대식량</span>을 건넨다.
+
+'''Multiple rations''' : 
+
+'''휴대식량 여러 인분이라면''' :
+
+He hands <Character Name> # <span style="color:red">mutt</span>on <span style="color:red">rati</span>on(s).
+
+그가 <Character Name>에게 <span style="color:blue">양고기</span> <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+'''Maximum can carry''' : 
+
+'''들 수 있는 최대치라면''' :
+
+"That's all you can carry."
+
+"그게 들 수 있는 전부예요."
+
+'''Maximum can afford''' : 
+
+'''살 수 있는 최대치라면''' :
+
+"That's all you can afford."
+
+"그게 살 수 있는 전부예요."
+
+
+'''humi,humb''' : 
+
+'''겸양,겸손''' :
+
+"Serving others it the <span style="color:red">humb</span>lest occupation I could imagine. That's why I opened this place."
+
+"남을 대접하는 일이야말로 제가 생각할 수 있는 가장 <span style="color:blue">겸손</span>한 직업이에요. 그래서 이 가게를 열었지요."
+
+He pauses to wipe his mouth with the back of his hand.
+
+그가 말을 멈추고 손등으로 입을 닦는다.
+
+
+'''cono''' : 
+
+'''코너''' :
+
+"I hear he used to be the <span style="color:red">head</span> of some <span style="color:red">impo</span>rtant <span style="color:red">guil</span>d."
+
+"무슨 <span style="color:blue">중요</span>한 <span style="color:blue">조합</span>의 <span style="color:blue">우두머리</span>였다고 들었어요."
+
+
+'''impo,head,guil''' : 
+
+'''중요,우두머리,조합''' :
+
+"I don't know anything about it, but maybe it <span style="color:red">expl</span>ains that <span style="color:red">stra</span>nge <span style="color:red">glow</span> you can see over by his house at night."
+
+"저는 아는 게 없지만, 밤에 그 사람 집 근처에서 보이는 그 <span style="color:blue">이상</span>한 <span style="color:blue">빛</span>이 그걸로 <span style="color:blue">설명</span>될지도 모르지요."
+
+
+'''expl,stra,glow''' : 
+
+'''설명,이상,빛''' :
+
+"Go see for yourself."
+
+"직접 가서 보세요."
+
+
+'''no,bye''' : 
+
+'''아니오,작별''' :
+
+"See you later."
+
+"또 봐요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I can't help you with that."
+
+"그건 도와 드릴 수 없네요."
+
+
+[[Category:Ultima6Translation]]

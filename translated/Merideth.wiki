@@ -1,0 +1,164 @@
+[[image:t_106.jpg]]
+
+
+=='''Merideth'''<br><br>'''메리데스'''==
+
+
+
+===Introduction===
+
+a little girl with a doll in her hands.
+
+두 손에 인형을 든 어린 여자아이다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Now you be still, they won't hurt us." She hugs her doll close.
+
+"자, 가만히 있어. 저 사람들은 우리를 해치지 않을 거야." 아이가 인형을 꼭 끌어안는다.
+
+'''Subsequent visits''' :
+
+'''이후 방문시''' :
+
+"See, Becky, they've come back." she says to her doll.
+
+"봐, 베키, 저 사람들이 다시 왔어." 아이가 인형에게 말한다.
+
+"What do you want?"
+
+"뭐 때문에 왔어요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Meri</span>deth <span style="color:red">Cass</span>andra <span style="color:red">Lamb</span>y!"
+
+"<span style="color:blue">메리데스</span> <span style="color:blue">카산드라</span> <span style="color:blue">램비</span>예요!"
+
+
+'''meri,cass,lamb''' : 
+
+'''메리데스,카산드라,램비''' :
+
+"I'm named after my <span style="color:red">grea</span>t <span style="color:red">aunt</span>."
+
+"우리 <span style="color:blue">고모할머니</span> 이름을 딴 거예요."
+
+
+'''grea,aunt''' : 
+
+'''고모할머니''' :
+
+"She lives far away."
+
+"멀리 살아요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Oh, I don't work. My <span style="color:red">Mema</span>h can help you though."
+
+"아, 난 일 안 해요. 그래도 우리 <span style="color:blue">할무니</span>가 도와줄 수 있어요."
+
+
+'''mema''' : 
+
+'''할무니''' :
+
+"My grandma. She's around here somewhere."
+
+"우리 할머니예요. 이 근처 어디에 있을 거예요."
+
+
+'''timo''' : 
+
+'''티모시''' :
+
+"He's a nice man. He got me this doll." She displays it proudly.
+
+"착한 아저씨예요. 이 인형도 아저씨가 줬어요." 아이가 인형을 자랑스럽게 내보인다.
+
+
+'''shor,mort''' : 
+
+'''땅딸보,모튜드''' :
+
+"He put a rope in a tree for me to swing on."
+
+"내가 그네 탈 수 있게 나무에 밧줄을 매 줬어요."
+
+
+'''mari''' : 
+
+'''마리사''' :
+
+"She's a mean woman. Never plays dolls or nothin'."
+
+"못된 아줌마예요. 인형 놀이도 안 해 주고 아무것도 안 해 줘요."
+
+
+'''arbe''' : 
+
+'''아르베스''' :
+
+"He is my secret friend. He tells me stories."
+
+"내 비밀 친구예요. 나한테 이야기를 들려줘요."
+
+
+'''gris''' : 
+
+'''그리슨''' :
+
+"I think he is a ghost. He's scary." She hugs her doll.
+
+"유령인 것 같아요. 무서워요." 아이가 인형을 끌어안는다.
+
+
+'''hend''' : 
+
+'''헨들''' :
+
+"She wrinkles up her face. "He doesn't smell too good."
+
+"아이가 얼굴을 잔뜩 찡그린다. "냄새가 별로 안 좋아요."
+
+
+'''uber''' : 
+
+'''우버몬''' :
+
+"He brings my <span style="color:red">Mema</span>h flowers sometimes."
+
+"가끔 우리 <span style="color:blue">할무니</span>한테 꽃을 가져다줘요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"She waves her dolls hand at you and says "Bye."
+
+"아이가 인형의 손을 당신에게 흔들며 말한다. "안녕."
+
+
+'''other''' :
+
+'''그 외''' :
+"Have you heard of that Becky?" she says to her doll.
+
+"베키, 너 그런 거 들어 봤어?" 아이가 인형에게 말한다.
+
+
+[[Category:Ultima6Translation]]

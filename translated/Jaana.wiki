@@ -1,0 +1,270 @@
+[[image:t_062.jpg]]
+
+=='''Jaana'''<br><br>'''쟈나'''==
+
+
+
+===Introduction===
+
+the druidess Jaana.
+
+여성 드루이드 쟈나다.
+
+
+
+===대화===
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"I fear I know little that would help in this situation, <Gender>."
+
+"이 상황에 도움이 될 만한 것은 제가 거의 알지 못해요, <성별>."
+
+'''Previously told to leave''' : 
+
+'''전에 떠나라고 했다면''' :
+
+"Good <Time of Day>, <Gender>. Hast thou need of my services again?"
+
+"좋은 <시간>이에요, <성별>. 다시 제 도움이 필요한가요?"
+
+'''yes'''-"Ask me to <span style="color:red">join</span> and I will, gladly, <Gender>!"
+
+'''예'''-"<span style="color:blue">합류</span>하라고 말만 해 줘요, 기꺼이 그럴게요, <성별>!"
+
+'''no'''-"Very well. Thou needst but ask..."
+
+'''아니오'''-"알겠어요. 그대는 말만 하면 돼요..."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Good <Time of Day>, <Gender>! Hast thou fared well in thy travels?"
+
+"좋은 <시간>이에요, <성별>! 여행은 순조로웠나요?"
+
+'''yes'''-"Joyous news! Thou must tell me of it sometime."
+
+'''예'''-"기쁜 소식이네요! 언제 꼭 그 이야기를 들려줘요."
+
+'''no'''-"Mayhap I could help. Ask me to <span style="color:red">join</span> thy band, <Gender>, and gladly I will!"
+
+'''아니오'''-"어쩌면 제가 도울 수 있을지도 몰라요. 그대의 일행에 <span style="color:blue">합류</span>하라고 말해 줘요, <성별>, 기꺼이 그럴게요!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"<Avatar Name>! 'Tis a great joy and relief to see thou hast returned to Britannia, <Gender>!"
+
+"<이름>! 그대가 브리타니아로 돌아온 것을 보니 정말 기쁘고 마음이 놓여요, <성별>!"
+
+She greets your other traveling companions.
+
+그녀가 당신의 다른 길동무들에게 인사를 건넨다.
+
+Everyone seems pleased to be reunited, albeit under tense circumstances.
+
+긴박한 상황이기는 해도, 모두 다시 만난 것을 기뻐하는 듯하다.
+
+"Mayhap I can help thee in thy struggle against the <span style="color:red">garg</span>oyles."
+
+"<span style="color:blue">가고일</span>과의 싸움에서 제가 그대를 도울 수 있을지도 몰라요."
+
+"Thou needst but ask and I will gladly <span style="color:red">join</span>, <Gender>."
+
+"그대가 말만 하면 기꺼이 <span style="color:blue">합류</span>할게요, <성별>."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Why, my name's Jaana, <Gender>."
+
+"어머, 제 이름은 쟈나예요, <성별>."
+
+"Surely my help in thy previous quests was not so insignificant that thou hast forgotten it!"
+
+"지난 탐험들에서 제가 드린 도움이 그대가 잊어버릴 만큼 하찮지는 않았을 텐데요!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Since thy last visit to Britannia, I have lived in Yew, blessing crops and tending to sick animals."
+
+"그대가 지난번 브리타니아에 다녀간 뒤로, 저는 유에 살면서 작물에 축복을 내리고 아픈 동물들을 돌봐 왔어요."
+
+"Though I know 'tis unbecoming of a simple druid to do so, I miss the excitement of our quests together!"
+
+"한낱 드루이드에게 어울리지 않는 일인 줄은 알지만, 함께하던 탐험의 설렘이 그리워요!"
+
+"I would gladly <span style="color:red">join</span> thee, <Gender>, if thou had a use for my skills."
+
+"그대에게 제 재주가 쓸모 있다면 기꺼이 <span style="color:blue">합류</span>하겠어요, <성별>."
+
+
+'''join''' : 
+
+'''합류''' :
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"Surely I misunderstand thee, <Gender>."
+
+"제가 잘못 알아들은 게 분명해요, <성별>."
+
+"Am I not already a member of thy band?"
+
+"저는 이미 그대 일행의 한 사람이 아닌가요?"
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Gladly, <Gender>!"
+
+"기꺼이요, <성별>!"
+
+'''Party full''' : 
+
+'''일행이 다 찼다면''' :
+
+"Nay, <Gender>, thou seemst to have enough companions as it is."
+
+"아니에요, <성별>, 그대에게는 지금도 길동무가 충분한 것 같아요."
+
+"Mayhap if one of them left your band, thou might have more need of me."
+
+"그중 누군가가 일행을 떠난다면, 제가 더 필요해질지도 모르지요."
+
+'''On a boat''' : 
+
+'''배 위라면''' :
+
+"Let us discuss such matters ashore."
+
+"그런 이야기는 뭍에 올라서 나누기로 해요."
+
+"I can barely think out here a'sea!"
+
+"이 바다 위에서는 생각도 제대로 할 수가 없어요!"
+
+For the first time, you notice that Jaana seems definitely seasick!
+
+당신은 쟈나가 영락없이 배멀미를 하는 듯하다는 것을 처음으로 알아차린다!
+
+
+'''leav''' : 
+
+'''방출,떠나''' :
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"Whatever thou thinkest best, <Gender>."
+
+"그대가 가장 좋다고 생각하는 대로 해요, <성별>."
+
+"Thou mayst keep my supplies."
+
+"제 물자는 그대가 가져도 돼요."
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Perhaps I misunderstand, <Gender>."
+
+"제가 잘못 알아들은 것 같네요, <성별>."
+
+"I cannot <span style="color:red">leav</span>e thy party since I am not in it!"
+
+"저는 그대의 일행에 있지 않으니 <span style="color:blue">떠나</span>려 해도 그럴 수가 없어요!"
+
+'''On a boat''' : 
+
+'''배 위라면''' :
+
+"Let us discuss such matters ashore."
+
+"그런 이야기는 뭍에 올라서 나누기로 해요."
+
+"I can barely think out here a'sea!"
+
+"이 바다 위에서는 생각도 제대로 할 수가 없어요!"
+
+For the first time, you notice that Jaana seems definitely seasick!
+
+당신은 쟈나가 영락없이 배멀미를 하는 듯하다는 것을 처음으로 알아차린다!
+
+
+'''garg''' : 
+
+'''가고일''' :
+
+"I know little of the <span style="color:red">garg</span>oyles, <Gender>, save what rumors I hear."
+
+"<span style="color:blue">가고일</span>에 대해서는 떠도는 소문으로 들은 것 말고는 아는 게 거의 없어요, <성별>."
+
+"But I know that the <span style="color:red">garg</span>oyles are fierce fighters, and a great threat to the land!"
+
+"하지만 <span style="color:blue">가고일</span>이 사나운 전사들이고, 이 땅에 큰 위협이라는 것은 알아요!"
+
+
+'''ench,nico''' : 
+
+'''마법부여사,니코데무스''' :
+
+"I've heard that <span style="color:red">Nico</span>demus the <span style="color:red">ench</span>anter lives between two rivers."
+
+"<span style="color:blue">마법부여사</span> <span style="color:blue">니코데무스</span>가 두 강 사이에 산다고 들었어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''In party''' : 
+
+'''일행 중에 있다면''' :
+
+"May the virtues guide us in our quest!"
+
+"미덕이 우리의 탐험을 이끌어 주기를!"
+
+'''Not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Farewell! Return when thou hast more news of thy quest!"
+
+"잘 가요! 탐험에 새로운 소식이 생기면 다시 와요!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Alas, I know nothing of <Last Input>, <Gender>."
+
+"아쉽지만 <입력>에 대해서는 아는 게 없어요, <성별>."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Beg pardon?"
+
+"뭐라고요?"
+
+
+[[Category:Ultima6Translation]]

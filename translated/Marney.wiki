@@ -1,0 +1,414 @@
+[[image:t_89.jpg]]
+
+=='''Marney'''<br><br>'''마니'''==
+
+
+
+===Introduction===
+
+a tall, delicate looking female. Her smile puts you at ease.
+
+키가 크고 가냘파 보이는 여성이다. 그녀의 미소가 당신의 마음을 편하게 해 준다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello <Gender>, welcome to my home."
+
+"안녕하세요, <성별>. 저희 집에 잘 오셨어요."
+
+Her eyes are as blue as the ocean and her movements as rythmic as the tide.
+
+그녀의 눈은 바다처럼 푸르고, 몸짓은 밀물과 썰물처럼 율동적이다.
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"I recognize you from before." She winks at you.
+
+"전에 뵌 분이네요." 그녀가 당신에게 눈을 찡긋한다.
+
+"What can I do for you?"
+
+"무엇을 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My <span style="color:red">fath</span>er chose an ancient word for my name."
+
+"<span style="color:blue">아버지</span>께서 아주 오래된 낱말을 골라 제 이름을 지으셨어요."
+
+"It means the cool breeze after a storm has passed. <span style="color:red">Marn</span>ey."
+
+"폭풍이 지나간 뒤에 부는 시원한 산들바람이라는 뜻이에요. <span style="color:blue">마니</span>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I look after the <span style="color:red">dock</span>."
+
+"<span style="color:blue">선착장</span>을 돌보고 있어요."
+
+
+'''dock,skif''' : 
+
+'''선착장,쪽배''' :
+
+"Oh, you're probably wanting a <span style="color:red">skif</span>f to get out to old <span style="color:red">Hora</span>nce's island."
+
+"아, <span style="color:blue">호렌스</span> 할아버지의 섬으로 건너갈 <span style="color:blue">쪽배</span>가 필요하신가 보네요."
+
+"Well, we have none for sale, but feel free to borrow the one at the <span style="color:red">dock</span>."
+
+"음, 파는 배는 없지만, <span style="color:blue">선착장</span>에 있는 것을 얼마든지 빌려 쓰세요."
+
+"Be sure to return it, though!"
+
+"그래도 꼭 돌려주셔야 해요!"
+
+
+'''marn''' : 
+
+'''마니''' :
+
+"It is in a <span style="color:red">poem</span> my mother wrote to him when they first met."
+
+"두 분이 처음 만났을 때 어머니께서 아버지께 써 드린 <span style="color:blue">시</span>에 나오는 말이에요."
+
+She grabs a <span style="color:red">lock</span>et that hangs around her neck and opens it.
+
+그녀가 목에 걸린 <span style="color:blue">로켓</span>을 쥐고 뚜껑을 연다.
+
+Inside is a folded piece of cloth with words printed on it. She begins to read.
+
+안에는 글귀가 찍힌 천 조각이 접혀 있다. 그녀가 읽기 시작한다.
+
+"At first we met and dark clouds gathered, the thunder sounding your approach."
+
+"우리 처음 만난 날 먹구름이 몰려들고, 천둥은 그대 오는 소리를 울렸지요."
+
+"Then comes the storm of our hearts pounding and in the end the <span style="color:red">marn</span>ey's touch."
+
+"이윽고 두근대는 우리 가슴의 폭풍이 일고, 끝내는 <span style="color:blue">마니</span>의 손길이 닿네요."
+
+
+'''poem''' : 
+
+'''시''' :
+
+"Certainly you can look at it." She hands the tiny cloth to you.
+
+"물론 보셔도 돼요." 그녀가 작은 천 조각을 당신에게 건넨다.
+
+Looking at it, you discover that she has read only the first verse of the <span style="color:red">poem</span>.
+
+들여다보니 그녀가 읽은 것은 <span style="color:blue">시</span>의 첫 연뿐이다.
+
+The second reads, "If I should leave and you are lonely,
+
+둘째 연은 이렇다. "내가 떠나고 그대 홀로 쓸쓸하거든,
+
+Remember where my love is kept:
+
+내 사랑 간직된 곳을 기억해요:
+
+Inside a <span style="color:red">bask</span>et made of promise,
+
+약속으로 엮은 <span style="color:blue">바구니</span> 안에서,
+
+You'll find my dreams of us have slept."
+
+우리를 그리던 내 꿈이 잠들어 있음을 알게 되리니."
+
+
+'''bask''' : 
+
+'''바구니''' :
+
+"A <span style="color:red">bask</span>et? I have one in my hope chest. Feel free to look for yourself."
+
+"<span style="color:blue">바구니</span>요? 제 혼수함에 하나 있어요. 직접 찾아보셔도 돼요."
+
+
+'''lock,amul''' : 
+
+'''로켓,목걸이''' :
+
+"My mother gave me this just before she was taken by those evil men."
+
+"어머니께서 그 나쁜 사람들에게 끌려가시기 직전에 제게 주신 거예요."
+
+"My mother told me to give it to <span style="color:red">fath</span>er when he returned from the <span style="color:red">sea</span>."
+
+"<span style="color:blue">아버지</span>께서 <span style="color:blue">바다</span>에서 돌아오시면 드리라고 어머니께서 말씀하셨어요."
+
+"<span style="color:red">Yorl</span> gave it back to me after he was <span style="color:red">kill</span>ed.
+
+"아버지께서 <span style="color:blue">살해</span>당하신 뒤에 <span style="color:blue">요를</span> 아저씨가 제게 돌려주셨어요.
+
+
+'''sea''' : 
+
+'''바다''' :
+
+"My <span style="color:red">fath</span>er had gone out to help <span style="color:red">Yorl</span> bring in the catch that afternoon."
+
+"그날 오후에 <span style="color:blue">아버지</span>께서는 <span style="color:blue">요를</span> 아저씨가 잡은 고기를 들여오는 걸 도우러 나가셨어요."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"I am sorry for our town. You see, my <span style="color:red">fath</span>er was the caretaker of the <span style="color:red">rune</span> stone."
+
+"우리 마을이 안타까워요. 실은 <span style="color:blue">아버지</span>께서 <span style="color:blue">룬</span> 돌의 관리인이셨거든요."
+
+"After he <span style="color:red">die</span>d, we had no way of finding out where he put it."
+
+"<span style="color:blue">돌아가</span>신 뒤로는 그걸 어디에 두셨는지 알아낼 길이 없었어요."
+
+
+'''ghos''' : 
+
+'''유령''' :
+
+She bows her head a moment and with a shaky voice begins to speak.
+
+그녀가 잠시 고개를 숙였다가 떨리는 목소리로 말을 꺼낸다.
+
+"It is something I care not to talk about. His memory brings only sadness to me."
+
+"그건 이야기하고 싶지 않은 일이에요. 아버지를 떠올리면 제겐 슬픔만 밀려와요."
+
+
+'''quen,fath''' : 
+
+'''쿠엔튼,아버지''' :
+
+"My <span style="color:red">fath</span>er? He was a brave man and very strong."
+
+"<span style="color:blue">아버지</span>요? 용감하고 아주 강한 분이셨어요."
+
+"That he <span style="color:red">die</span>d in such a violent way was so wrong."
+
+"그런 분이 그토록 끔찍하게 <span style="color:blue">돌아가</span>신 건 너무나 잘못된 일이에요."
+
+"But I am sure there is a reason for it."
+
+"하지만 분명 거기에는 까닭이 있을 거예요."
+
+Her blue eyes glisten with new-formed tears.
+
+그녀의 푸른 눈에 새로 맺힌 눈물이 반짝인다.
+
+
+'''murd,kill,die''' : 
+
+'''살해,죽,돌아가''' :
+
+She rubs her nose with the knuckle of her hand.
+
+그녀가 손가락 마디로 코를 문지른다.
+
+"I can not see why those <span style="color:red">beas</span>ts would <span style="color:red">kill</span> him, but perhaps it was just unfortunate."
+
+"그 <span style="color:blue">짐승</span>들이 왜 아버지를 <span style="color:blue">죽</span>였는지 모르겠어요. 하지만 그저 운이 나빴던 건지도 모르죠."
+
+"Still, I can't see why he was at the <span style="color:red">inn</span> that late."
+
+"그래도 아버지께서 왜 그렇게 늦은 시간에 <span style="color:blue">여관</span>에 계셨는지는 모르겠어요."
+
+"Had he been drinking, <span style="color:red">Yorl</span> would have been with him."
+
+"술을 드시고 계셨다면 <span style="color:blue">요를</span> 아저씨가 함께 있었을 텐데요."
+
+
+'''yorl''' : 
+
+'''요를''' :
+
+"Oh, <span style="color:red">Yorl</span>." She smiles to herself. "He and <span style="color:red">fath</span>er were never apart."
+
+"아, <span style="color:blue">요를</span> 아저씨요." 그녀가 혼자 미소 짓는다. "아저씨와 <span style="color:blue">아버지</span>는 떨어져 지낸 적이 없었어요."
+
+"After my mother was kidnapped, <span style="color:red">Yorl</span> helped my <span style="color:red">fath</span>er get back on his feet."
+
+"어머니께서 납치당하신 뒤에, <span style="color:blue">요를</span> 아저씨가 <span style="color:blue">아버지</span>께서 다시 일어서시도록 도와주셨어요."
+
+"They were always together." Her gaze returns to you.
+
+"두 분은 늘 함께였어요." 그녀의 시선이 당신에게 돌아온다.
+
+"If my <span style="color:red">fath</span>er had been drinking at the <span style="color:red">inn</span>, <span style="color:red">Yorl</span> would have been there."
+
+"<span style="color:blue">아버지</span>께서 <span style="color:blue">여관</span>에서 술을 드시고 계셨다면, <span style="color:blue">요를</span> 아저씨도 거기 있었을 거예요."
+
+
+'''haun,inn''' : 
+
+'''귀신,여관''' :
+
+"My <span style="color:red">fath</span>er and <span style="color:red">Yorl</span> would go there after a good catch."
+
+"<span style="color:blue">아버지</span>와 <span style="color:blue">요를</span> 아저씨는 고기가 잘 잡힌 날이면 거기 가시곤 했어요."
+
+"<span style="color:red">Gide</span>on had been a friend of theirs since youth."
+
+"<span style="color:blue">기드온</span> 아저씨는 젊을 적부터 두 분의 친구였어요."
+
+"The three would would drink and reminisce together."
+
+"세 분이 함께 술을 드시며 옛이야기를 나누곤 하셨죠."
+
+
+'''garg,beas''' : 
+
+'''가고일,짐승''' :
+
+She looks at you and swallows. "I cannot talk about these creatures."
+
+그녀가 당신을 바라보며 침을 삼킨다. "그것들에 대해서는 이야기할 수가 없어요."
+
+
+'''tren,bell''' : 
+
+'''트렌턴,벨''' :
+
+"I believe he has done all he can for me."
+
+"그분은 저를 위해 할 수 있는 일을 다 해 주셨다고 생각해요."
+
+"When my <span style="color:red">fath</span>er was <span style="color:red">murd</span>ered, he took charge to find the <span style="color:red">garg</span>oyles."
+
+"<span style="color:blue">아버지</span>께서 <span style="color:blue">살해</span>당하셨을 때, 그분이 나서서 <span style="color:blue">가고일</span>들을 찾는 일을 맡으셨어요."
+
+"None were found though."
+
+"하지만 하나도 찾지 못했어요."
+
+
+'''mich''' : 
+
+'''마이클''' :
+
+Her eyes brighten at the mention of his name. "He is a very handsome man."
+
+그의 이름이 나오자 그녀의 눈이 반짝인다. "아주 잘생긴 분이에요."
+
+"I see him only occasionally when he comes into town."
+
+"그분이 마을에 들어올 때 어쩌다 한 번씩 볼 뿐이에요."
+
+She looks absently out the window. "<span style="color:red">Yorl</span> would never let me see him though."
+
+그녀가 멍하니 창밖을 바라본다. "하지만 <span style="color:blue">요를</span> 아저씨는 제가 그분을 만나는 걸 절대 허락하지 않으세요."
+
+
+'''gide''' : 
+
+'''기드온''' :
+
+"He and his wife are very kind to me. They have taught me so much about how to treat others."
+
+"아저씨와 아주머니는 제게 무척 잘해 주세요. 다른 사람을 어떻게 대해야 하는지 정말 많이 가르쳐 주셨어요."
+
+
+'''stiv''' : 
+
+'''스티비우스''' :
+
+"He is a sweet little man. He brought me wine on my sixteenth birthday."
+
+"상냥하고 자그마한 분이에요. 제 열여섯 번째 생일에 포도주를 가져다주셨어요."
+
+"I'm quite fond of him."
+
+"저는 그분을 꽤 좋아해요."
+
+
+'''deza''' : 
+
+'''데자나''' :
+
+"She has done as much as she can to heal my wounded heart."
+
+"제 다친 마음을 낫게 해 주려고 할 수 있는 일을 다 해 주셨어요."
+
+"She bakes for me and we have long talks about almost everything."
+
+"저한테 이것저것 구워 주시고, 우리는 거의 모든 것에 대해 오래오래 이야기를 나눠요."
+
+"I wish I were as beautiful as she."
+
+"저도 그분처럼 아름다우면 좋겠어요."
+
+
+'''hora''' : 
+
+'''호렌스''' :
+
+"Ah, now, <span style="color:red">Hora</span>nce is much wiser than most know."
+
+"아, 그게, <span style="color:blue">호렌스</span> 할아버지는 사람들이 아는 것보다 훨씬 지혜로운 분이에요."
+
+"He is also my mentor when it comes to poetry."
+
+"시에 관해서는 제 스승이시기도 해요."
+
+"He has a way of reminding me that I am too concerned with myself."
+
+"제가 제 일에만 너무 마음을 쓴다는 걸 일깨워 주시곤 해요."
+
+"It is a gentle way, but a firm reminder."
+
+"부드러운 방식이지만, 단호하게 일깨워 주시죠."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"I saw him once when I was a little girl."
+
+"어린 소녀였을 때 한 번 뵌 적이 있어요."
+
+"We had gone to his castle for a celebration and there he sat on a great white charger."
+
+"축하연이 있어 그분의 성에 갔는데, 거기 커다란 흰 군마에 올라앉아 계셨어요."
+
+"What a sight he was."
+
+"정말 대단한 모습이었어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"I am sorry that I wept. It is not your fault. Goodbye."
+
+"울어서 죄송해요. 당신 탓이 아니에요. 안녕히 가세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+As you ask this, she begins to cry.Gathering her strength she looks at you. "Sorry?"
+
+당신이 그것을 묻자 그녀가 울기 시작한다. 기운을 추스르고 그녀가 당신을 바라본다. "네?"
+
+
+[[Category:Ultima6Translation]]

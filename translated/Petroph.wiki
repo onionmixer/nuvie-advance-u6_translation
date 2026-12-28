@@ -1,0 +1,137 @@
+[[image:t_119.jpg]]
+
+
+=='''Petroph'''<br><br>'''페트로프'''==
+
+
+
+===Introduction===
+
+a giant of a man with a solemn stare.
+
+엄숙한 눈빛을 한 거구의 남자다.
+
+
+
+===대화===
+
+'''If didn't stay at inn''' : 
+
+'''여관에 묵지 않았다면''' :
+
+"What you back for? I thought you not like my <span style="color:red">inn</span>."
+
+"왜 또 왔소? 당신 내 <span style="color:blue">여관</span> 안 좋아하는 줄 알았소."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Heylo again."
+
+"또 안녕하시오."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Heylo to you."
+
+"당신, 안녕하시오."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Petr</span>oph."
+
+"<span style="color:blue">페트로프</span>."
+
+
+'''petr''' : 
+
+'''페트로프''' :
+
+"Da, <span style="color:red">Petr</span>oph."
+
+"다, <span style="color:blue">페트로프</span>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am keeping the <span style="color:red">inn</span>, here at King's Ransom."
+
+"나 여기 '왕의 몸값'에서 <span style="color:blue">여관</span> 하고 있소."
+
+
+'''room,inn''' : 
+
+'''방,여관''' :
+
+"# gold for you to stay and have meal, good?"
+
+"당신 묵고 밥 먹는 데 금화 #냥, 좋소?"
+
+'''yes, no gold'''-"Must pay in advance for <span style="color:red">room</span>s. Sorry, is policy."
+
+'''예, 금화가 없다면'''-"<span style="color:blue">방</span> 값은 먼저 내야 하오. 미안하오, 규칙이오."
+
+'''yes'''-You sleep in a comfortable bed...
+
+'''예'''-당신은 편안한 침대에서 잠든다...
+
+You wake rested and eat a large breakfast.
+
+당신은 개운하게 깨어나 푸짐한 아침을 먹는다.
+
+"Good morning to you."
+
+"당신, 좋은 아침이오."
+
+'''no''' : 
+
+'''아니오''' :
+
+"What, maybe you don't like my <span style="color:red">inn</span>?"
+
+"뭐요, 당신 내 <span style="color:blue">여관</span> 안 좋아하는 것이오?"
+
+"Well, maybe I don't like you either!"
+
+"흥, 그럼 나도 당신 안 좋아하오!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If didn't buy room''' : 
+
+'''방을 잡지 않았다면''' :
+
+"Da, goodbye and good riddance!"
+
+"다, 잘 가시오. 속이 다 시원하오!"
+
+'''If didn't ask about room''' : 
+
+'''방에 대해 묻지 않았다면''' :
+
+"Have a nice day."
+
+"좋은 하루 보내시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"You speak too quick. What was that?"
+
+"당신 말 너무 빠르오. 뭐라고 했소?"
+
+
+[[Category:Ultima6Translation]]

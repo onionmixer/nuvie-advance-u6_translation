@@ -1,0 +1,186 @@
+[[image:t_022.jpg]]
+
+
+=='''Efram'''<br><br>'''에프램'''==
+
+
+
+===Introduction===
+
+a grunting and grumbling man with a large stomach.
+
+끙끙대고 투덜거리는 배불뚝이 남자다.
+
+
+
+===대화===
+
+'''Not at work''' : 
+
+'''일하는 중이 아니라면''' :
+
+"Hrmmph! Well, I'm busy now."
+
+"크흠! 글쎄, 지금은 바쁘오."
+
+"Hrmmph, yes, well, come back to my shop tomorrow morning/this afternoon."
+
+"크흠, 그래, 글쎄, 내일 아침/오늘 오후에 내 가게로 다시 오시오."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hrmmph. Hello." His breathing is quite heavy.
+
+"크흠. 어서 오시오." 그의 숨소리가 꽤 거칠다.
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hrmmph, well. Haven't we...never mind. Hrmmph."
+
+"크흠, 글쎄. 우리 전에...아니, 됐소. 크흠."
+
+"What do you need?"
+
+"무엇이 필요하오?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Efra</span>m the provisioner."
+
+"잡화상 <span style="color:blue">에프램</span>이오."
+
+
+'''efra''' : 
+
+'''에프램''' :
+
+"It's a nice enough name, hrmmph."
+
+"그만하면 괜찮은 이름이지, 크흠."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which, <span style="color:red">torc</span>hes, <span style="color:red">oil</span>, <span style="color:red">gem</span>s, <span style="color:red">back</span>packs, <span style="color:red">bags</span>, <span style="color:red">shov</span>els, or <span style="color:red">powd</span>er kegs?"
+
+"어느 것이오? <span style="color:blue">횃불</span>, <span style="color:blue">기름</span>, <span style="color:blue">보석</span>, <span style="color:blue">배낭</span>, <span style="color:blue">자루</span>, <span style="color:blue">삽</span>, 아니면 <span style="color:blue">화약</span>통이오?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I sell <span style="color:red">torc</span>hes, <span style="color:red">oil</span>, <span style="color:red">gem</span>s, <span style="color:red">back</span>packs, <span style="color:red">bags</span>, <span style="color:red">shov</span>els, and <span style="color:red">powd</span>er kegs."
+
+"<span style="color:blue">횃불</span>, <span style="color:blue">기름</span>, <span style="color:blue">보석</span>, <span style="color:blue">배낭</span>, <span style="color:blue">자루</span>, <span style="color:blue">삽</span>, 그리고 <span style="color:blue">화약</span>통을 파오."
+
+
+'''torc,oil,flas,gem,back,bags,shov,powd''' : 
+
+'''횃불,기름,병,보석,배낭,자루,삽,화약''' :
+
+"Which of you?"
+
+"어느 분이오?"
+
+<NPC Name> looks at <Character Name>. "It'll cost you # gold for each <Item Name>. How many do you want?"
+
+<NPC Name>가 <Character Name>를 쳐다본다. "<Item Name> 하나에 금화 #냥이오. 몇 개나 필요하오?"
+
+'''Too many''' : 
+
+'''너무 많다면''' :
+
+"Come now, that's a little much don't you think?"
+
+"이보시오, 그건 좀 많다고 생각하지 않소?"
+
+'''None''' : 
+
+'''하나도 사지 않는다면''' :
+
+<NPC Name> frowns at <Character Name>. "Hrmmph. That was a fair price. Well..."
+
+<NPC Name>가 <Character Name>를 보며 얼굴을 찌푸린다. "크흠. 정당한 값이었는데. 뭐, 그럼..."
+
+'''full''' : 
+
+'''가득''' :
+
+<NPC Name> looks at <Character Name>. "You haven't any room in your pack."
+
+<NPC Name>가 <Character Name>를 쳐다본다. "짐에 자리가 하나도 없소."
+
+'''Not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+<NPC Name> looks at <Character Name>. "A <Item Name> costs more gold than you have."
+
+<NPC Name>가 <Character Name>를 쳐다본다. "<Item Name> 값이 가진 금화보다 많소."
+
+'''Made purchase''' : 
+
+'''구입했다면''' :
+
+He hands <Character Name> # <Item Name>\s.
+
+그가 <Character Name>에게 <Item Name> #개를 건넨다.
+
+"There ya go."
+
+"자, 받으시오."
+
+'''Can't carry all''' : 
+
+'''전부 들 수 없다면''' :
+
+"That's all you can carry."
+
+"들 수 있는 건 그게 전부요."
+
+'''Can't afford all''' : 
+
+'''전부 살 돈이 없다면''' :
+
+"That's all you can afford."
+
+"살 수 있는 건 그게 전부요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"I'm glad you stopped by." He gives you a firm handshake.
+
+"들러 줘서 반가웠소." 그가 당신의 손을 힘주어 잡고 악수한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I'm sorry?"
+
+"뭐라고 했소?"
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Hrmmph, well, perhaps you could ask someone else."
+
+"크흠, 글쎄, 다른 사람에게 물어보는 게 좋겠소."
+
+
+[[Category:Ultima6Translation]]

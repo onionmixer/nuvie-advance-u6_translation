@@ -1,0 +1,80 @@
+=='''Shrine of Justice'''<br><br>'''정의의 성소'''==
+
+
+
+===Introduction===
+
+the altar of Justice.
+
+정의의 제단이다.<br>
+
+
+
+===대화===
+
+As you kneel before the altar, a mystical voice sounds in your head.
+
+제단 앞에 무릎을 꿇자 신비로운 목소리가 당신의 머리속에 울린다.
+
+'''If karma low''' :
+
+"Thou hast much to learn about justice."
+
+"당신은 정의로움에 대해 한참 더 배워야 합니다."
+
+'''If karma OK''' : 
+
+"Thy deeds have shown admirable justice."
+
+"당신은 정의로움을 스스로의 행동으로 훌륭히 증명하였습니다."
+
+'''-or-''' : 
+
+"Thy deeds serve as an example to all."
+
+"당신의 행동은 모든 이의 귀감이 됩니다."
+
+
+Do you wish to meditate at this altar?
+
+'''no'''-end conversation
+
+'''yes'''-"Who will meditate?"
+
+"Speak the Mantra of Justice."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+"<Mantra>... <Mantra>..."
+
+'''beh''' : 
+
+"Justice without force is impotent."
+
+"Force without justice is tyranny."
+
+
+'''If not ready to gain a level''' : 
+
+"You receive no enlightenment.
+
+'''If ready to gain a level''' : 
+
+<Player Name> has gained a level...
+
+intelligence...
+
+and dexterity!
+
+"There is naught else for you to learn here and now."
+
+"지금 여기에서 당신이 배울 것은 이제 없습니다."
+
+"Return when thy journey has progressed further."
+
+"여행이 더 진척되면 다시 돌아오십시오."<br><br>
+
+
+[[Category:Ultima6Translation]]

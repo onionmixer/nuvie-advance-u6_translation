@@ -1,0 +1,174 @@
+[[image:t_108.jpg]]
+
+
+=='''Ubermon'''<br><br>'''우버몬'''==
+
+
+
+===Introduction===
+
+a tall man with a disarming grin.
+
+경계심을 풀어 놓는 환한 웃음을 띤 키 큰 남자다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello, mein freund"
+
+"안녕하세요, 마인 프로인트"
+
+His thick fingers grab your hand.
+
+그의 굵은 손가락이 당신의 손을 덥석 잡는다.
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"You are back. Gut." He leans back on his heels.
+
+"당신 돌아왔어요. 구트." 그가 발뒤꿈치에 몸을 실어 뒤로 젖힌다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Uber</span>mon <span style="color:red">Kalb</span>milch."
+
+"<span style="color:blue">우버몬</span> <span style="color:blue">칼프밀히</span>."
+
+
+'''uber,kalb''' : 
+
+'''우버몬,칼프밀히''' :
+
+"At your zervice." He snaps to attention.
+
+"뭐든 시켜요." 그가 차렷 자세를 취한다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">milk</span> de cows und make de <span style="color:red">chee</span>se."
+
+"나 소 <span style="color:blue">우유</span> 짜고 운트 <span style="color:blue">치즈</span> 만들어요."
+
+'''If store open''' : 
+
+'''가게가 열려 있다면''' :
+
+You vant to <span style="color:red">buy</span> someting, just say de <span style="color:red">word</span>."
+
+뭐 <span style="color:blue">사</span>고 싶으면, 그냥 <span style="color:blue">말</span>만 해요."
+
+'''If store closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"You vant to <span style="color:red">buy</span> someting, come by my dairy ven I'm open."
+
+"뭐 <span style="color:blue">사</span>고 싶으면, 내 낙농장 문 열었을 때 와요."
+
+
+'''buy,word''' : 
+
+'''사,말''' :
+
+'''If store closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my dairy ven I'm open, ja?"
+
+"내 낙농장 문 열었을 때 와요, 야?"
+
+'''If store open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Ja, sure, vat you vant - <span style="color:red">milk</span> or <span style="color:red">chee</span>se?"
+
+"야, 물론이에요, 당신 뭐 원해요 - <span style="color:blue">우유</span>요, <span style="color:blue">치즈</span>요?"
+
+
+'''milk, chee''' : 
+
+'''우유,치즈''' :
+
+'''If store closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my dairy ven I'm open, ja?"
+
+"내 낙농장 문 열었을 때 와요, 야?"
+
+'''If store open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"당신들 중 누가 사요?"
+
+'''None selected''' : 
+
+'''선택하지 않았다면''' :
+
+"Vell, okay..."
+
+"음, 알았어요..."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"That'll be # crowns, okay?"
+
+"금화 #냥이에요, 괜찮아요?"
+
+'''no'''-"Vell, okay, but is very good for you!"
+
+'''아니오'''-"음, 알았어요, 하지만 몸에 아주 좋아요!"
+
+'''yes, no gold'''-"You have not ze gold right now."
+
+'''예, 금화가 없다면'''-"당신 지금 금화 없어요."
+
+'''yes, inventory full'''-"You don't have room to carry it."
+
+'''예, 소지품 여유가 없다면'''-"그거 들고 갈 자리 없어요."
+
+'''yes'''-"Good!" <NPC Name> gives <Character Name> the <span style="color:red">chee</span>se/<span style="color:red">milk</span>.
+
+'''예'''-"좋아요!" <NPC Name>가 <Character Name>에게 <span style="color:blue">치즈</span>/<span style="color:blue">우유</span>를 건넨다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Take care among ze British, now."
+
+"자, 브리티시 사람들 사이에서 몸조심해요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Now I not know vat you say."
+
+"지금 나 당신 무슨 말 하는지 몰라요."
+
+
+[[Category:Ultima6Translation]]

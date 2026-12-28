@@ -1,0 +1,302 @@
+[[image:t_146.jpg]]
+
+
+=='''Glen'''<br><br>'''글렌'''==
+
+
+
+===Introduction===
+
+a quiet, pale, almost motionless gentleman.
+
+조용하고 창백하며 거의 미동도 없는 신사다.
+
+
+
+===대화===
+
+'''If realized didn't pay Mole''' : 
+
+'''몰에게 급료를 주지 않았음을 깨달았다면''' :
+
+"Ohhh! Silly me, spending so much time with my clients." He gestures at the corpses.
+
+"오오! 제가 이렇게 어리석습니다, 손님들과 너무 많은 시간을 보내다 보니." 그가 시신들을 가리킨다.
+
+"I forget little details like paying <span style="color:red">Mole</span>..."
+
+"<span style="color:blue">몰</span>에게 급료를 주는 일 같은 사소한 것들을 잊어버리지요..."
+
+"I'll have to take care of it right away."
+
+"당장 처리해야겠습니다."
+
+"You deserve a reward for helping me straighten this out."
+
+"이 일을 바로잡도록 도와주셨으니 보답을 받으셔야지요."
+
+"That mage over on the table was found just outside of town."
+
+"저기 탁자 위의 마법사는 마을 바로 밖에서 발견되었습니다."
+
+"He was carrying a couple of enchanted items and some money when the gargoyles got him."
+
+"가고일들에게 당했을 때 마법이 깃든 물건 두어 개와 돈을 얼마간 지니고 있었지요."
+
+"Nobody has been able to find any relatives of his, so you might as well take it all."
+
+"친척을 아무도 찾아내지 못했으니, 전부 가져가셔도 좋습니다."
+
+
+'''If Mole needs gold''' : 
+
+'''몰에게 금화가 필요하다면''' :
+
+"That addle-brained, lower class, miserable excuse for a common laborer..."
+
+"그 머리가 흐리멍덩하고, 천하고, 막일꾼이라 부르기에도 한심한 작자가..."
+
+"I agreed to give him an equipment allowance with his pay."
+
+"급료에 장비 수당을 얹어 주기로 했습니다."
+
+"No doubt it's all been squandered at some tavern, along with the rest of his pay."
+
+"보나마나 나머지 급료와 함께 어느 선술집에서 몽땅 탕진했겠지요."
+
+"See what he has to say about that!"
+
+"그 점에 대해 뭐라고 하는지 들어 보십시오!"
+
+
+'''Mole's shovel broken''' : 
+
+'''몰의 삽이 부러졌다면''' :
+
+"So, his shovel broke? That's no excuse."
+
+"그래, 삽이 부러졌다고요? 그건 핑계가 못 됩니다."
+
+"Tell him he should have bought another one and kept working."
+
+"하나 더 사서 계속 일했어야 한다고 전해 주십시오."
+
+
+'''Mole needs a shovel''' : 
+
+'''몰에게 삽이 필요하다면''' :
+
+You pass along <span style="color:red">Mole</span>'s message. "Needs a shovel, does he? Tell him to use the one I gave him when I hired him!"
+
+당신은 <span style="color:blue">몰</span>의 말을 전한다. "삽이 필요하다, 그랬습니까? 고용할 때 제가 준 것을 쓰라고 전해 주십시오!"
+
+"No doubt he's forgotten he has it by now, or lost it somewhere..."
+
+"보나마나 이제는 갖고 있다는 것조차 잊었거나, 어디선가 잃어버렸겠지요..."
+
+
+'''Usual visits''' : 
+
+'''평소 방문시''' :
+
+"Good evening." he says, in a voice that sends shivers down your spine.
+
+"좋은 저녁입니다." 그가 등골이 오싹해지는 목소리로 말한다.
+
+"It is evening, I hope. That's my favorite time."
+
+"지금이 저녁이면 좋겠군요. 제가 가장 좋아하는 시간이니까요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Glen <span style="color:red">D'Ar</span>c, of the <span style="color:red">Trin</span>sic <span style="color:red">D'Ar</span>cs."
+
+"<span style="color:blue">트린식</span> <span style="color:blue">다르크</span> 가문의 글렌 <span style="color:blue">다르크</span>입니다."
+
+
+'''trin,darc,d'ar''' : 
+
+'''트린식,다르크''' :
+
+"I had to move away... Too <span style="color:red">sun</span>ny."
+
+"떠나올 수밖에 없었습니다... <span style="color:blue">햇볕</span>이 너무 강해서요."
+
+
+'''sun''' : 
+
+'''햇볕''' :
+
+"I much prefer moonlight. It's more natural and healthy."
+
+"저는 달빛이 훨씬 좋습니다. 그쪽이 더 자연스럽고 건강에도 좋지요."
+
+
+'''prep,bod,depa''' : 
+
+'''준비,시신,떠난''' :
+
+"For most clients, I prefer to use <span style="color:red">Frig</span>id <span style="color:red">Solv</span>ol."
+
+"대부분의 손님께는 <span style="color:blue">프리지드</span> <span style="color:blue">솔볼</span>을 즐겨 씁니다."
+
+"It's the finest <span style="color:red">enba</span>lming fluid on the market."
+
+"시중에 나온 것 가운데 가장 좋은 <span style="color:blue">방부</span>액이지요."
+
+
+'''frig,solv,enba''' : 
+
+'''프리지드,솔볼,방부''' :
+
+"It gives the <span style="color:red">depa</span>rted a nice, healthy glow..."
+
+"세상을 <span style="color:blue">떠난</span> 분들께 보기 좋고 건강한 혈색이 돌게 해 주지요..."
+
+
+'''eter,rest''' : 
+
+'''영원,안식''' :
+
+"Yes, those who cannot afford resurrection know the cool comfort of good, honest soil."
+
+"예, 부활할 형편이 못 되는 이들은 정직하고 좋은 흙의 서늘한 안락함을 알게 되지요."
+
+He sighs longingly. "How I envy them, for only the <span style="color:red">dead</span> know true peace."
+
+그가 부러운 듯 한숨을 쉰다. "얼마나 부러운지 모릅니다. 참된 평화는 오직 <span style="color:blue">죽음</span>을 맞은 이들만이 아니까요."
+
+
+'''dead,ress''' : 
+
+'''죽음,부활''' :
+
+"He smiles. "I see you're not much of a believer in death."
+
+"그가 미소 짓는다. "죽음을 그다지 믿지 않으시는 모양이군요."
+
+"But next time you're <span style="color:red">dead</span> you should try staying that way. You might like it..."
+
+"하지만 다음에 <span style="color:blue">죽음</span>을 맞으시거든 그대로 계셔 보십시오. 마음에 드실지도 모릅니다..."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I <span style="color:red">prep</span>are the <span style="color:red">bod</span>ies of the <span style="color:red">depa</span>rted for their <span style="color:red">eter</span>nal <span style="color:red">rest</span>." He pauses to pop a grape into his mouth.
+
+"세상을 <span style="color:blue">떠난</span> 분들의 <span style="color:blue">시신</span>이 <span style="color:blue">영원</span>한 <span style="color:blue">안식</span>에 들도록 <span style="color:blue">준비</span>해 드립니다." 그가 말을 멈추고 포도 한 알을 입에 쏙 넣는다.
+
+He chews it delicately, but you can still hear a soft, squishy sound.
+
+그는 얌전하게 씹지만, 물컹하고 부드러운 소리가 그래도 들려온다.
+
+"Would you like a few grapes?"
+
+"포도 좀 드시겠습니까?"
+
+'''yes'''-"Help yourself."
+
+'''예'''-"마음껏 드십시오."
+
+'''no''''-
+
+'''아니오''''-
+
+"It's very relaxing work. At least it would be, if I didn't have to put up with that <span style="color:red">inco</span>mpetent <span style="color:red">grav</span>edigger."
+
+"아주 마음이 편안해지는 일입니다. 적어도 그 <span style="color:blue">무능</span>한 <span style="color:blue">무덤</span> 파는 작자를 참아 줄 필요만 없다면 그럴 텐데요."
+
+'''If have body''' : 
+
+'''시신이 있다면''' :
+
+His eyes gleam fiendishly when he notices the <span style="color:red">bod</span>y you're carrying.
+
+당신이 지고 있는 <span style="color:blue">시신</span>을 알아보자 그의 눈이 악마처럼 번뜩인다.
+
+"Ah, you've brought me a client. Tell the truth, doesn't your friend look more peaceful this way?"
+
+"아, 손님을 모셔 오셨군요. 솔직히 말씀해 보십시오, 벗께서는 이편이 더 평온해 보이지 않습니까?"
+
+"For such a heroic client, I have something special to offer."
+
+"이토록 영웅적인 손님께는 특별히 권해 드릴 것이 있습니다."
+
+"It's a new process I've invented called 'cremation.'"
+
+"제가 고안한 새로운 방식인데, '화장'이라고 합니다."
+
+"For a mere fifteen gold, the remains of the dearly <span style="color:red">depa</span>rted are purified with flame."
+
+"단돈 금화 15냥이면, 세상을 <span style="color:blue">떠난</span> 소중한 분의 유해를 불꽃으로 정화해 드립니다."
+
+"Would you like me to do this for you?"
+
+"그렇게 해 드릴까요?"
+
+'''no'''-"Too bad."
+
+'''아니오'''-"안타깝군요."
+
+'''yes, but no gold'''-"You're a bit short on gold." he says, disappointedly.
+
+'''예, 그러나 금화가 없다면'''-"금화가 조금 모자라시군요." 그가 실망한 듯 말한다.
+
+'''yes'''-"Excellent!" He takes the <span style="color:red">bod</span>y, and recites a brief incantation.
+
+'''예'''-"훌륭합니다!" 그가 <span style="color:blue">시신</span>을 받아 들고 짧은 주문을 왼다.
+
+An eerie green flame engulfs the corpse, consuming it in seconds.
+
+섬뜩한 초록 불꽃이 시신을 휘감아 몇 초 만에 태워 버린다.
+
+Nothing but ashes remain. The mortician sweeps them up, puts them in an urn, and hands it to <Character Name>/you.
+
+재만 남는다. 장의사가 그것을 쓸어 모아 유골함에 담고, <Character Name>/당신에게 건넨다.
+
+"Please come again if any more of your friends need my services."
+
+"벗들 가운데 제 손길이 필요한 분이 또 생기거든 다시 찾아 주십시오."
+
+
+'''inco,grav,mole''' : 
+
+'''무능,무덤,몰''' :
+
+"You can't get good help these days..."
+
+"요즘은 쓸 만한 일꾼을 구할 수가 없습니다..."
+
+"<span style="color:red">Mole</span> was supposed to have two more <span style="color:red">grav</span>es finished yesterday."
+
+"<span style="color:blue">몰</span>은 어제까지 <span style="color:blue">무덤</span> 두 자리를 더 파 놓기로 되어 있었습니다."
+
+"I can't stand to talk to him any more - if you see him, tell him I need those <span style="color:red">grav</span>es dug immediately!"
+
+"그자와는 이제 말을 섞는 것도 견딜 수 없습니다 - 보시거든 그 <span style="color:blue">무덤</span>들을 당장 파 놓으라고 전해 주십시오!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye for now - I'm sure I'll see you again. Every <span style="color:red">bod</span>y ends up here sooner or later..."
+
+"그럼 이만 - 분명 다시 뵙게 될 겁니다. 누구나 언젠가는 <span style="color:blue">시신</span>이 되어 이곳에 오게 마련이니까요..."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Don't concern yourself with that. Life is too hectic as it is."
+
+"그런 일에는 마음 쓰지 마십시오. 삶은 지금도 충분히 번잡하니까요."
+
+
+[[Category:Ultima6Translation]]

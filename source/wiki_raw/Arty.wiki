@@ -1,0 +1,135 @@
+[[image:t_028.jpg]]
+
+
+==Arty==
+
+
+
+===Introduction===
+
+a silent but good-natured man.
+
+
+
+===대화===
+
+He looks up from his tankard of ale, sees you and smiles.
+
+'''At pub''' : 
+
+He grins widely and waves at you.
+
+
+'''name''' : 
+
+He points to his mouth and shakes his head.
+
+<Character Name> speaks. "I know of this person, <Gender>."
+
+"He is Arty the Mute, a local shipwright and an honored citizen."
+
+The man smiles and nods.
+
+
+'''mute''' : 
+
+Arty smiles and nods.
+
+
+'''deaf''' : 
+
+The man shakes his head.
+
+
+'''buy,ship,skif''' : 
+
+'''At pub''' : 
+
+The man looks at you, puzzled.
+
+'''Not at pub''' : 
+
+'''Nothing for sale, or don't have skiff/ship as requested''' : 
+
+The man shakes his head and spreads his hands as if to say "sorry."
+
+'''only ships left''' : 
+
+The man smiles and points to the deed to a ship.
+
+'''Only skiffs left''' : 
+
+The man smiles and points to the deed to a skiff.
+
+'''Ships and skiffs left''' : 
+
+The man smiles and points to the deed to a ship and the deed to a skiff.
+
+
+'''Item available''' : 
+
+Who is buying?
+
+<NPC Name> shows <Character Name> a deed. Written on it is the price, # gold.
+
+Does <Character Name> want to buy the deed?
+
+'''yes, full'''-<Character Name> cannot carry that.
+
+'''yes, have gold'''-After accepting the gold, <NPC Name> smiles and hands <Character Name> the deed.
+
+'''yes, have gold in party'''-Your party takes up a collection to purchase the vessel.
+
+<NPC Name> seems pleased.
+
+'''yes, no gold, player solo'''-<NPC Name> shrugs. You don't have enough gold for that.
+
+'''yes, no gold, player in party'''-Your party doesn't have enough gold for that.
+
+'''no'''-Arty shrugs.
+
+
+'''job''' : 
+
+'''At pub''' : 
+
+The man looks at you, puzzled.
+
+Then he raises his tankard and goes back to drinking.
+
+'''Not at pub''' : 
+
+He smiles and points to the workbench.
+
+On the bench, you see the tools of a shipwright.
+
+
+'''bye''' : 
+
+Arty waves as you leave, then returns to
+
+'''at pub''' : 
+
+his ale.
+
+'''not at pub''' : 
+
+what he was doing.
+
+
+'''other''' : 
+
+'''At pub''' : 
+
+The man just shrugs and takes another swig from his mug.
+
+'''Not at pub''' : 
+
+The man seems frustrated, as if there were something he wanted to say.
+
+'''-or-''' : 
+
+The man just shrugs.
+
+
+[[Category:Ultima6Translation]]

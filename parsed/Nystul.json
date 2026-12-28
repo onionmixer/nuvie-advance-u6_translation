@@ -1,0 +1,736 @@
+{
+"page": "Nystul",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_006.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Nystul'''<br><br>'''니스툴'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "a concerned looking mage.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "걱정스러워 보이는 마법사다.<br><br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 14,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 15,
+"kind": "dialogue",
+"raw": "\"Hail to thee <Gender>, and well met.\"",
+"lang": "en",
+"speaker": null,
+"pair": 17
+},
+{
+"n": 16,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 17,
+"kind": "dialogue",
+"raw": "환영합니다, <성별>. 잘 오셨습니다.\"",
+"lang": "ko",
+"pair_of": 15
+},
+{
+"n": 18,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 19,
+"kind": "dialogue",
+"raw": "\"'Twas I who learned of thy peril through my mystic arts, so that aid might be sent unto thee.\"",
+"lang": "en",
+"speaker": null,
+"pair": 21
+},
+{
+"n": 20,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 21,
+"kind": "dialogue",
+"raw": "\"신비술로 당신께서 처한 위험을 감지하여 당신께 구조대를 보내도록 한 사람이 바로 저입니다.\"",
+"lang": "ko",
+"pair_of": 19
+},
+{
+"n": 22,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 23,
+"kind": "dialogue",
+"raw": "\"Iolo, I saw that thou didst find a book.\"",
+"lang": "en",
+"speaker": null,
+"pair": 25
+},
+{
+"n": 24,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 25,
+"kind": "dialogue",
+"raw": "\"이올로, 어떤 책을 손에 넣은 것처럼 보이는데.\"",
+"lang": "ko",
+"pair_of": 23
+},
+{
+"n": 26,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 27,
+"kind": "dialogue",
+"raw": "\"Might I examine it?\"",
+"lang": "en",
+"speaker": null,
+"pair": 29
+},
+{
+"n": 28,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 29,
+"kind": "dialogue",
+"raw": "\"내가 좀 봐도 되겠소?\"",
+"lang": "ko",
+"pair_of": 27
+},
+{
+"n": 30,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 31,
+"kind": "cond_header",
+"raw": "'''Iolo doesn't have book''' : ",
+"lang": "en",
+"pair": 33
+},
+{
+"n": 32,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 33,
+"kind": "ko_header",
+"raw": "'''이올로에게 책이 없다면''' :",
+"lang": "ko",
+"pair_of": 31
+},
+{
+"n": 34,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 35,
+"kind": "dialogue",
+"raw": "\"I no longer have the book, milord.\" replies Iolo.",
+"lang": "en",
+"speaker": "Iolo",
+"pair": 37
+},
+{
+"n": 36,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 37,
+"kind": "dialogue",
+"raw": "\"그 책은 이미 제 수중에 없습니다, 나리.\" 이올로가 대답한다.",
+"lang": "ko",
+"pair_of": 35
+},
+{
+"n": 38,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 39,
+"kind": "dialogue",
+"raw": "\"That is too bad. I had hoped thou might take it to Mariah and have her translate it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 41
+},
+{
+"n": 40,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 41,
+"kind": "dialogue",
+"raw": "\"그거 안타깝군. 그 책을 머라이어에게 가져가서 번역하기를 바랬건만...\"",
+"lang": "ko",
+"pair_of": 39
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "cond_header",
+"raw": "'''Iolo has book''' : ",
+"lang": "en",
+"pair": 45
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "ko_header",
+"raw": "'''이올로에게 책이 있다면''' :",
+"lang": "ko",
+"pair_of": 43
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "dialogue",
+"raw": "\"Certainly, milord. Perhaps thou canst make better sense of it than I.\" says Iolo.",
+"lang": "en",
+"speaker": "Iolo",
+"pair": 49
+},
+{
+"n": 48,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 49,
+"kind": "dialogue",
+"raw": "\"물론입니다, 나리. 아무래도 책의 의미를 저보다 잘 이해하시겠지요.\" 이올로가 말한다.",
+"lang": "ko",
+"pair_of": 47
+},
+{
+"n": 50,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 51,
+"kind": "dialogue",
+"raw": "\"Strange...\"",
+"lang": "en",
+"speaker": null,
+"pair": 53
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "dialogue",
+"raw": "\"기묘하군...\"",
+"lang": "ko",
+"pair_of": 51
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"This has a picture on its cover of a gargoyle standing with one foot on the chest of a slain human.\"",
+"lang": "en",
+"speaker": null,
+"pair": 57
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "dialogue",
+"raw": "\"살해당한 인간의 가슴을 한 발로 밟고 선 가고일의 모습이 표지에 그려진 책이라.\"",
+"lang": "ko",
+"pair_of": 55
+},
+{
+"n": 58,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 59,
+"kind": "dialogue",
+"raw": "\"This is interesting.\"",
+"lang": "en",
+"speaker": null,
+"pair": 61
+},
+{
+"n": 60,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 61,
+"kind": "dialogue",
+"raw": "\"흥미롭군요.\"",
+"lang": "ko",
+"pair_of": 59
+},
+{
+"n": 62,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 63,
+"kind": "dialogue",
+"raw": "\"It's written in a language I know not.\"",
+"lang": "en",
+"speaker": null,
+"pair": 65
+},
+{
+"n": 64,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 65,
+"kind": "dialogue",
+"raw": "\"이 책은 제가 모르는 문자로 쓰여졌습니다.\"",
+"lang": "ko",
+"pair_of": 63
+},
+{
+"n": 66,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 67,
+"kind": "dialogue",
+"raw": "\"Take it to Mariah at the Lycaeum, the finest scribe on the great Council of Wizards.\"",
+"lang": "en",
+"speaker": null,
+"pair": 69
+},
+{
+"n": 68,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 69,
+"kind": "dialogue",
+"raw": "\"이걸 리케움의 머라이어에게 가져 가십시오. 그녀는 마법 평의회에서 가장 뛰어난 서기입니다.\"",
+"lang": "ko",
+"pair_of": 67
+},
+{
+"n": 70,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 71,
+"kind": "dialogue",
+"raw": "\"She has studied many languages, and perhaps she can decipher this book for thee.\"",
+"lang": "en",
+"speaker": null,
+"pair": 73
+},
+{
+"n": 72,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 73,
+"kind": "dialogue",
+"raw": "\"머라이어는 다양한 언어를 연구했으니 분명 이 책을 판독할 수 있을 겁니다.\"",
+"lang": "ko",
+"pair_of": 71
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "dialogue",
+"raw": "\"One more thing, Avatar...\"",
+"lang": "en",
+"speaker": null,
+"pair": 77
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "dialogue",
+"raw": "\"또 말씀드릴 게 있습니다, 아바타.\"",
+"lang": "ko",
+"pair_of": 75
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"I noticed that thou didst arrive through a red gateway.\"",
+"lang": "en",
+"speaker": null,
+"pair": 81
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "dialogue",
+"raw": "\"붉은 문을 통해 이 곳에 당도하셨다고요.\"",
+"lang": "ko",
+"pair_of": 79
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"Dost thou have the stone that opened the gate?\"",
+"lang": "en",
+"speaker": null,
+"pair": 85
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "dialogue",
+"raw": "\"문을 열 때 사용한 돌을 가지고 있습니까?\"",
+"lang": "ko",
+"pair_of": 83
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "choice",
+"raw": "'''yes'''-\"From whence could it have come? The gargoyles, perhaps?\"",
+"lang": "en",
+"speaker": null,
+"pair": 89
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "choice",
+"raw": "'''예'''-\"이 돌은 어디에서 왔단 말인가? 어쩌면 가고일이?\"",
+"lang": "ko",
+"pair_of": 87
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "dialogue",
+"raw": "\"Best ask Lord British about it.\"",
+"lang": "en",
+"speaker": null,
+"pair": 93
+},
+{
+"n": 92,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 93,
+"kind": "dialogue",
+"raw": "\"돌에 관하여 로드 브리티시에게 물어 보셔야겠습니다.\"",
+"lang": "ko",
+"pair_of": 91
+},
+{
+"n": 94,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 95,
+"kind": "dialogue",
+"raw": "\"I believe he has some knowledge of such items.\"",
+"lang": "en",
+"speaker": null,
+"pair": 97
+},
+{
+"n": 96,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 97,
+"kind": "dialogue",
+"raw": "\"폐하께서는 그런 물건에 관한 조예가 깊으시지요.\"",
+"lang": "ko",
+"pair_of": 95
+},
+{
+"n": 98,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 99,
+"kind": "choice",
+"raw": "'''no'''-\"Such items are quite rare.\"",
+"lang": "en",
+"speaker": null,
+"pair": 101
+},
+{
+"n": 100,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 101,
+"kind": "choice",
+"raw": "'''아니오'''-\"그런 물품은 아주 희귀합니다.\"",
+"lang": "ko",
+"pair_of": 99
+},
+{
+"n": 102,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 103,
+"kind": "dialogue",
+"raw": "\"Indeed, the only one I have ever seen is that which Lord British himself possesses.\"",
+"lang": "en",
+"speaker": null,
+"pair": 105
+},
+{
+"n": 104,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 105,
+"kind": "dialogue",
+"raw": "\"로드 브리티시께서 소유하신 구슬을 봤던 것이 제게는 유일하군요.\"",
+"lang": "ko",
+"pair_of": 103
+},
+{
+"n": 106,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 107,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en",
+"pair": 109
+},
+{
+"n": 108,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 109,
+"kind": "ko_header",
+"raw": "'''이후 방문시''' :",
+"lang": "ko",
+"pair_of": 107
+},
+{
+"n": 110,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 111,
+"kind": "dialogue",
+"raw": "\"Hast thou gone to the Lycaeum and shown Mariah the book? 'Tis most important.\"",
+"lang": "en",
+"speaker": null,
+"pair": 113
+},
+{
+"n": 112,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 113,
+"kind": "dialogue",
+"raw": "\"리케움의 머라이어에게 그 책을 보여주었습니까? 매우 중요한 일입니다.\"",
+"lang": "ko",
+"pair_of": 111
+},
+{
+"n": 114,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 115,
+"kind": "dialogue",
+"raw": "\"There is naught else I can help thee with at this time.\"",
+"lang": "en",
+"speaker": null,
+"pair": 117
+},
+{
+"n": 116,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 117,
+"kind": "dialogue",
+"raw": "\"지금은 달리 당신에게 도움을 드리지 못하겠군요.\"<br><Br>",
+"lang": "ko",
+"pair_of": 115
+},
+{
+"n": 118,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

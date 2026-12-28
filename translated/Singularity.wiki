@@ -1,0 +1,315 @@
+=='''Temple of Singularity'''<br><br>'''단일성의 신전'''==
+
+
+
+===introduction===
+
+a finely-carved stone pyramid.
+
+정교하게 조각된 돌 피라미드다.
+
+
+
+===대화===
+
+As you face the altar, a voice rings in your head.
+
+제단을 마주하자 머릿속에 목소리가 울린다.
+
+You understand it perfectly, but you can't recognize the language!
+
+무슨 말인지 완벽하게 이해되는데도, 어느 나라 말인지는 알 수가 없다!
+
+'''If already solved quest''' : 
+
+'''이미 탐험을 완수했다면''' :
+
+"There is no more wisdom for thee to acquire here, noble Avatar."
+
+"고귀한 아바타여, 이곳에서 당신이 더 얻을 지혜는 없습니다."
+
+"Seek the <span style="color:red">Code</span>x, and may nothing impede thy <span style="color:red">sacr</span>ed <span style="color:red">ques</span>t!"
+
+"<span style="color:blue">경전</span>을 찾으십시오. 그 무엇도 당신의 <span style="color:blue">신성</span>한 <span style="color:blue">탐험</span>을 가로막지 못하기를!"
+
+
+'''Subsequent visit if given quest''' : 
+
+'''탐험을 받은 뒤의 방문이라면''' :
+
+"Hast thou completed thy journey to the <span style="color:red">cata</span>combs?"
+
+"<span style="color:blue">지하 묘지</span>로의 여정을 마쳤습니까?"
+
+'''yes'''-What is the <span style="color:red">Mant</span>ra of Singularity?"
+
+'''예'''-단일성의 <span style="color:blue">만트라</span>는 무엇입니까?"
+
+'''yes, but low karma'''-"Thy deeds make thee unworthy of enlightenment."
+
+'''예, 그러나 카르마가 낮다면'''-"당신의 행실로는 깨달음을 얻을 자격이 없습니다."
+
+'''no'''-"Return when thy path is more focused."
+
+'''아니오'''-"당신의 길이 더 또렷해지거든 돌아오십시오."
+
+
+"Thou hast far to travel and much to achieve, but thy inner fire will surely guide thy way."
+
+"갈 길이 멀고 이룰 일이 많으나, 당신 안의 불꽃이 반드시 길을 밝혀 줄 것입니다."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Thou hast far to travel and much to achieve."
+
+"갈 길이 멀고 이룰 일이 많습니다."
+
+
+"May the wisdom imparted here help purify thy inner flame."
+
+"이곳에서 전한 지혜가 당신 안의 불꽃을 맑게 하는 데 도움이 되기를."
+
+
+"Look deep inside thyself, Avatar, and answer this:"
+
+"아바타여, 자신의 내면을 깊이 들여다보고 이 물음에 답하십시오."
+
+"For whom dost thou truly seek the <span style="color:red">Code</span>x?"
+
+"당신은 진정 누구를 위해 <span style="color:blue">경전</span>을 찾습니까?"
+
+
+'''cont,dili,pass''' : 
+
+'''통제,근면,열정''' :
+
+"<Last input> is one of the guiding <span style="color:red">prin</span>ciples of the <span style="color:red">garg</span>oyle race."
+
+"<입력>은 <span style="color:blue">가고일</span> 종족의 길잡이가 되는 <span style="color:blue">원리</span> 가운데 하나입니다."
+
+"Go thou into the <span style="color:red">Cata</span>combs of <Control, Diligence, Passion>, near the coast to the <west, south, east> of here."
+
+"이곳의 <서, 남, 동>쪽 해안 가까이에 있는 <통제, 근면, 열정>의 <span style="color:blue">지하 묘지</span>로 가십시오."
+
+"There you will find the being who most exemplifies this <span style="color:red">prin</span>ciple."
+
+"그곳에서 이 <span style="color:blue">원리</span>를 가장 잘 구현한 존재를 만나게 될 것입니다."
+
+
+'''prin,thre''' : 
+
+'''원리,세''' :
+
+"The <span style="color:red">thre</span>e <span style="color:red">prin</span>ciples of <span style="color:red">Cont</span>rol, <span style="color:red">Pass</span>ion and <span style="color:red">Dili</span>gence form the basis of the <span style="color:red">garg</span>oyle way of life."
+
+"<span style="color:blue">통제</span>, <span style="color:blue">열정</span>, <span style="color:blue">근면</span>의 <span style="color:blue">세</span> <span style="color:blue">원리</span>가 <span style="color:blue">가고일</span>이 살아가는 방식의 바탕을 이룹니다."
+
+
+'''name,job''' : 
+
+'''이름,직업''' :
+
+Thou hast reached the Altar of Singularity. What dost thou seek?"
+
+당신은 단일성의 제단에 이르렀습니다. 무엇을 찾습니까?"
+
+
+'''cata''' : 
+
+'''지하 묘지''' :
+
+Which <span style="color:red">cata</span>comb dost thou seek?"
+
+어느 <span style="color:blue">지하 묘지</span>를 찾습니까?"
+
+
+'''bye'''
+
+'''작별'''
+
+The mystic voice falls silent, and you leave the altar.
+
+신비로운 목소리가 잠잠해지고, 당신은 제단을 떠난다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"The answer to that lies elsewhere."
+
+"그 답은 다른 곳에 있습니다."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"The answer to that lies within thyself."
+
+"그 답은 당신 안에 있습니다."
+
+
+"What do you seek, Avatar?"
+
+"무엇을 찾습니까, 아바타여?"
+
+'''sacr,ques,code,mant''' : 
+
+'''신성,탐험,경전,만트라''' :
+
+"What is the <span style="color:red">Mant</span>ra of Singularity?"
+
+"단일성의 <span style="color:blue">만트라</span>는 무엇입니까?"
+
+'''un-or-us,unorus''' : 
+
+'''un-or-us,unorus''' :
+
+"Let the <span style="color:red">prin</span>ciple of <span style="color:red">cont</span>rol guide thy <span style="color:red">ques</span>t."
+
+"<span style="color:blue">통제</span>의 <span style="color:blue">원리</span>가 당신의 <span style="color:blue">탐험</span>을 이끌게 하십시오."
+
+"Let the <span style="color:red">prin</span>ciple of <span style="color:red">pass</span>ion drive thy <span style="color:red">ques</span>t."
+
+"<span style="color:blue">열정</span>의 <span style="color:blue">원리</span>가 당신의 <span style="color:blue">탐험</span>을 밀고 나가게 하십시오."
+
+"Let the <span style="color:red">prin</span>ciple of <span style="color:red">dili</span>gence maintain thy <span style="color:red">ques</span>t."
+
+"<span style="color:blue">근면</span>의 <span style="color:blue">원리</span>가 당신의 <span style="color:blue">탐험</span>을 지탱하게 하십시오."
+
+"Then wilt thou truly achieve the unified spirit and singularity of purpose that is necessary for success in all endeavors."
+
+"그리하면 모든 일의 성공에 필요한 하나 된 정신과 한결같은 목적을 진정으로 얻게 될 것입니다."
+
+"This is the <span style="color:red">garg</span>oyle way; let it be thy way as well."
+
+"이것이 <span style="color:blue">가고일</span>의 길입니다. 당신의 길로도 삼으십시오."
+
+The altar glows with a cold blue flame.
+
+제단이 차갑고 푸른 불꽃으로 빛난다.
+
+You feel compelled to seek out the <span style="color:red">Code</span>x.
+
+<span style="color:blue">경전</span>을 찾아 나서야 한다는 강한 충동이 인다.
+
+Your final <span style="color:red">ques</span>t has begun!
+
+당신의 마지막 <span style="color:blue">탐험</span>이 시작되었다!
+
+
+'''un-us-or,us-un-or,us-or-un,or-us-un,or-un-us,unusor,usunor,usorun,orusun,orunus''' : 
+
+'''un-us-or,us-un-or,us-or-un,or-us-un,or-un-us,unusor,usunor,usorun,orusun,orunus''' :
+
+You have not yet become familiar with the wisdom of the <span style="color:red">garg</span>oyle race."
+
+당신은 아직 <span style="color:blue">가고일</span> 종족의 지혜에 익숙해지지 못했습니다."
+
+"Continue thy search."
+
+"탐색을 계속하십시오."
+
+
+"Think again, Avatar: For whom dost thou seek the <span style="color:red">Code</span>x?"
+
+"다시 생각하십시오, 아바타여. 당신은 누구를 위해 <span style="color:blue">경전</span>을 찾습니까?"
+
+'''both,our,peac,all,ever''' : 
+
+'''양쪽,우리,평화,모두,모든 이''' :
+
+"Thy answer is wise."
+
+"지혜로운 답입니다."
+
+"But how canst thou truly work for the good of a race whose ways thou dost not understand?"
+
+"그러나 그 방식을 이해하지도 못하는 종족의 안녕을 위해 어찌 진정으로 힘쓸 수 있겠습니까?"
+
+"Go thou into the <span style="color:red">Cata</span>combs of <span style="color:red">Cont</span>rol, <span style="color:red">Pass</span>ion and <span style="color:red">Dili</span>gence."
+
+"<span style="color:blue">통제</span>, <span style="color:blue">열정</span>, <span style="color:blue">근면</span>의 <span style="color:blue">지하 묘지</span>로 가십시오."
+
+"In each wilt thou find the final resting place of the being who most exemplifies that <span style="color:red">prin</span>ciple."
+
+"그 각각에서 해당 <span style="color:blue">원리</span>를 가장 잘 구현한 존재의 마지막 안식처를 찾게 될 것입니다."
+
+"Return when thou hast found these <span style="color:red">cata</span>combs."
+
+"그 <span style="color:blue">지하 묘지</span>들을 찾거든 돌아오십시오."
+
+
+'''huma,me,my,lord,brit''' : 
+
+'''인간,나,나의,로드,브리티시''' :
+
+Thy answer is foolish."
+
+어리석은 답입니다."
+
+"A journey made for selfish reasons can never be a <span style="color:red">sacr</span>ed <span style="color:red">ques</span>t, regardless of its goal."
+
+"이기적인 이유로 떠난 여정은 그 목표가 무엇이든 결코 <span style="color:blue">신성</span>한 <span style="color:blue">탐험</span>이 될 수 없습니다."
+
+
+'''garg,seer,scho,inqu,lead''' : 
+
+'''가고일,선견자,학자,심문관,지도자''' :
+
+Thy answer is foolish."
+
+어리석은 답입니다."
+
+"There is no nobility or honor in betraying one's own race for the sake of another."
+
+"다른 종족을 위해 제 종족을 배반하는 일에는 고귀함도 명예도 없습니다."
+
+"Such a path can never be a <span style="color:red">sacr</span>ed <span style="color:red">ques</span>t."
+
+"그런 길은 결코 <span style="color:blue">신성</span>한 <span style="color:blue">탐험</span>이 될 수 없습니다."
+
+
+'''valk,beh,naxa,drax,bole''' : 
+
+'''발카데시,베,낙사틸러,드락시누좀,볼레시''' :
+
+Thy answer is foolish."
+
+어리석은 답입니다."
+
+"Thy compassion is acknowledged, but compassion is not the key to success."
+
+"당신의 동정은 인정하나, 동정은 성공의 열쇠가 아닙니다."
+
+"The motive must be as one with the goal for a journey to become a <span style="color:red">sacr</span>ed <span style="color:red">ques</span>t."
+
+"동기가 목표와 하나가 되어야만 여정이 <span style="color:blue">신성</span>한 <span style="color:blue">탐험</span>이 됩니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Return when thou canst truly answer this question."
+
+"이 물음에 진정으로 답할 수 있을 때 돌아오십시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Thy answer is foolish."
+
+"어리석은 답입니다."
+
+
+"Thy mind must be focused clearly on thy path for thy journey to become a <span style="color:red">sacr</span>ed <span style="color:red">ques</span>t."
+
+"당신의 마음이 가야 할 길에 또렷이 모여야만 여정이 <span style="color:blue">신성</span>한 <span style="color:blue">탐험</span>이 됩니다."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,78 @@
+{
+"page": "Ed",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_125.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "title",
+"raw": "=='''Ed'''<br><br>'''에드'''=="
+},
+{
+"n": 4,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 5,
+"kind": "narration",
+"raw": "an unconcious man, his face twisted with pain.",
+"lang": "en",
+"pair": 7
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "narration",
+"raw": "의식이 없는 남자의 얼굴은 고통으로 일그러졌다.",
+"lang": "ko",
+"pair_of": 5
+},
+{
+"n": 8,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 9,
+"kind": "narration",
+"raw": "He offers you no response.",
+"lang": "en",
+"pair": 11
+},
+{
+"n": 10,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 11,
+"kind": "narration",
+"raw": "남자는 아무런 반응을 보이지 않는다.<br><br>",
+"lang": "ko",
+"pair_of": 9
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

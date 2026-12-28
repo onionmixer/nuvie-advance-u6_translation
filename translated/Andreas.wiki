@@ -1,0 +1,393 @@
+[[image:t_139.jpg]]
+
+
+=='''Andreas'''<br><br>'''안드레아스'''==
+
+
+
+===Introduction===
+
+a handsome, carefree gypsy man.
+
+잘생기고 태평한 집시 남자다.
+
+
+
+===대화===
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"Hey, foxy! I bet you'd like me to <span style="color:red">unsh</span>eathe my <span style="color:red">weap</span>on so you can have a look..."
+
+"이봐요, 예쁜이! 내가 <span style="color:blue">무기</span>를 <span style="color:blue">뽑</span>아서 구경시켜 줬으면 하는 눈치인데요..."
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"Hey there! Welcome to our humble caravan!"
+
+"어서 와요! 우리 누추한 유랑단에 잘 왔어요!"
+
+'''either gender''' : 
+
+'''성별에 관계없이''' :
+
+"You look like a bold warrior - would you like to <span style="color:red">spar</span> a bit for practice?"
+
+"대담한 전사 같아 보이는데, 연습 삼아 잠깐 <span style="color:blue">대련</span>해 볼래요?"
+
+
+'''Subsequent visits, female''' : 
+
+'''이후 방문시, 여자라면''' :
+
+"Ah, I see you couldn't stay away... I have that effect on women."
+
+"아, 역시 떨어져 있을 수가 없었군요... 내가 여자들한테 그런 효과가 있거든요."
+
+'''Subsequent visits, male''' : 
+
+'''이후 방문시, 남자라면''' :
+
+"Welcome back, <Avatar Name>. Came for some more of our <span style="color:red">gyps</span>y hospitality, I see!"
+
+"다시 왔군요, <이름>. 우리 <span style="color:blue">집시</span>의 환대를 좀 더 받으러 온 거로군요!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Andreas, <span style="color:red">prin</span>ce of the <span style="color:red">gyps</span>ies."
+
+"난 안드레아스, <span style="color:blue">집시</span>의 <span style="color:blue">왕자</span>예요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I live the <span style="color:red">care</span>free <span style="color:red">life</span> of a <span style="color:red">gyps</span>y, <span style="color:red">trav</span>eling hither and yon."
+
+"이리저리 <span style="color:blue">여행</span>하면서 <span style="color:blue">집시</span>의 <span style="color:blue">태평</span>한 <span style="color:blue">삶</span>을 살지요."
+
+
+'''love''' : 
+
+'''사랑''' :
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"Naturally, when so <span style="color:red">love</span>ly a lady as yourself comes along, I offer, shall we say, my <span style="color:red">serv</span>ices."
+
+"물론, 당신처럼 <span style="color:blue">사랑</span>스러운 숙녀가 나타나면, 말하자면 내 <span style="color:blue">봉사</span>를 제공하지요."
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"When the opportunity arises, I do what I can to brighten the lives of the ladies."
+
+"기회가 생기면, 숙녀들의 삶을 환하게 해 주려고 내가 할 수 있는 일을 하지요."
+
+'''If female in party''' : 
+
+'''일행에 여자가 있다면''' :
+
+"I'll just bet he does!"
+
+"어련하시겠어요!"
+
+"Of course, you'd probably be more interested in my sister <span style="color:red">Wand</span>a, right?"
+
+"물론, 당신은 아마 내 누이 <span style="color:blue">완다</span> 쪽에 더 관심이 있겠죠, 그렇죠?"
+
+'''yes'''-"Can't say I blame you. In fact, if she wasn't my sister..."
+
+'''예'''-"그럴 만도 하죠. 사실, 그 애가 내 누이만 아니었어도..."
+
+'''no'''-"Hmm, wouldn't have figured you for the type..."
+
+'''아니오'''-"흠, 그런 취향일 줄은 몰랐는데요..."
+
+
+'''prof,serv''' : 
+
+'''직업,봉사''' :
+
+"We all have our <span style="color:red">tale</span>nts. I myself happen to have two."
+
+"우린 누구나 <span style="color:blue">재주</span>가 있지요. 난 마침 두 가지가 있고요."
+
+"I'd be glad to <span style="color:red">show</span> you sometime!"
+
+"언제 한번 기꺼이 <span style="color:blue">보여</span> 줄게요!"
+
+
+'''tale,show''' : 
+
+'''재주,보여''' :
+
+"What, you mean <span style="color:red">swor</span>dplay? Just ask, and I'll give thee a <span style="color:red">less</span>on you won't forget!"
+
+"뭐, <span style="color:blue">검</span>술 말인가요? 말만 해요. 잊지 못할 <span style="color:blue">수업</span>을 해 줄 테니까요!"
+
+
+'''wand''' : 
+
+'''완다''' :
+
+"She practices the world's oldest <span style="color:red">prof</span>ession. I, of course, have perfected it, and thus need no practice."
+
+"그 애는 세상에서 가장 오래된 <span style="color:blue">직업</span>을 갈고닦는 중이지요. 난 물론 이미 완성의 경지라 갈고닦을 필요가 없고요."
+
+
+'''artu''' : 
+
+'''아르투로스''' :
+
+"He's my dad - the <span style="color:red">king</span> of the <span style="color:red">gyps</span>ies!"
+
+"우리 아버지예요. <span style="color:blue">집시</span>의 <span style="color:blue">왕</span>이시죠!"
+
+
+'''map''' : 
+
+'''지도''' :
+
+"A <span style="color:red">map</span>? Aye, <span style="color:red">Artu</span>ros has some scrap like that. I know nothing more of it."
+
+"<span style="color:blue">지도</span>요? 아, <span style="color:blue">아르투로스</span>한테 그런 쪼가리가 하나 있지요. 그 이상은 나도 몰라요."
+
+
+'''trav,care,gyps,prin,king,life''' : 
+
+'''여행,태평,집시,왕자,왕,삶''' :
+
+"Wouldn't you like to be a <span style="color:red">gyps</span>y too?"
+
+"당신도 <span style="color:blue">집시</span>가 되고 싶지 않아요?"
+
+'''no''''-"The more fool you!"
+
+'''아니오''''-"그럼 당신만 바보인 거죠!"
+
+'''yes, low karma'''-"You have the <span style="color:red">care</span>free spirit, but alas, one must be born a <span style="color:red">gyps</span>y."
+
+'''예, 카르마가 낮다면'''-"<span style="color:blue">태평</span>한 기질은 갖췄는데, 아쉽게도 <span style="color:blue">집시</span>는 타고나야만 하지요."
+
+'''yes, high karma'''-"A fine thing to dream of! But one such as you could never be a <span style="color:red">gyps</span>y."
+
+'''예, 카르마가 높다면'''-"꿈꿔 볼 만한 멋진 일이죠! 하지만 당신 같은 사람은 절대 <span style="color:blue">집시</span>가 될 수 없어요."
+
+
+'''swor,spar,weap,unsh,less''' : 
+
+'''검,대련,무기,뽑,수업''' :
+
+"Would you like to <span style="color:red">spar</span> a bit?"
+
+"잠깐 <span style="color:blue">대련</span>해 볼래요?"
+
+'''no'''-"Maybe some other time."
+
+'''아니오'''-"그럼 다음 기회에 하죠."
+
+'''yes'''-Pulling a couple of sticks from his belt, the <span style="color:red">gyps</span>y hands you one. You fight with them as if they were <span style="color:red">swor</span>ds for a while.
+
+'''예'''-허리띠에서 막대기 두 개를 뽑아 든 <span style="color:blue">집시</span>가 하나를 당신에게 건넨다. 당신들은 한동안 그것이 <span style="color:blue">검</span>인 양 겨룬다.
+
+After you're finished, he comes over and puts his arm around your shoulder as he gives you a few pointers on fencing style.
+
+겨루기가 끝나자 그가 다가와 당신의 어깨에 팔을 두르고 검술 자세에 관한 요령을 몇 가지 일러 준다.
+
+You're not sure, but you think perhaps you felt a slight tug at the pouch you keep your coins in.
+
+확실치는 않지만, 금화를 넣어 두는 주머니가 살짝 당겨지는 느낌이 든 것도 같다.
+
+
+'''silv,tabl''' : 
+
+'''은,서판''' :
+
+"Ah yes, you've heard of the <span style="color:red">silv</span>er <span style="color:red">tabl</span>et!"
+
+"아, 그래요, <span style="color:blue">은</span> <span style="color:blue">서판</span> 얘기를 들었군요!"
+
+"I haven't got it myself, but I can tell you where it is for a price... Shall we say 7 gold pieces?"
+
+"내가 갖고 있진 않지만, 값만 치르면 어디 있는지 알려 줄 수 있어요... 금화 7냥이면 어때요?"
+
+'''no'''-"Suit yourself."
+
+'''아니오'''-"좋을 대로 해요."
+
+'''yes, but no gold'''-"Come back when you have the money."
+
+'''예, 그러나 금화가 없다면'''-"돈이 생기면 다시 와요."
+
+'''yes'''-"I overheard a bard in a tavern say that it was somewhere on the Isle of the Avatar."
+
+'''예'''-"어느 선술집에서 음유시인이 그게 아바타의 섬 어딘가에 있다고 하는 걸 엿들었어요."
+
+"Perhaps <span style="color:red">Artu</span>ros could tell you precisely."
+
+"아마 <span style="color:blue">아르투로스</span>가 정확히 알려 줄 수 있을 거예요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If had sex''' : 
+
+'''잠자리를 가졌다면''' :
+
+"Come again soon."
+
+"조만간 또 와요."
+
+'''If didn't have sex''' : 
+
+'''잠자리를 갖지 않았다면''' :
+
+"I hope we get better acquainted when next we meet."
+
+"다음에 만날 땐 우리가 더 가까워지기를 바라요."
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"I like your clothes, but I think you'd look better without them..."
+
+"옷이 마음에 들긴 하는데, 벗은 쪽이 더 보기 좋을 것 같네요..."
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"May your <span style="color:red">trav</span>els prove interesting."
+
+"당신의 <span style="color:blue">여행</span>이 흥미진진하기를 빌어요."
+
+
+'''sex,screw,boff,suck,head,lay,roll,hay,kink,make''' : 
+
+'''섹스,잠자리''' :
+
+"Oho, so that's what you're after, you naughty girl/boy!"
+
+"오호, 그게 목적이었군요, 이런 엉큼한 아가씨/총각 같으니!"
+
+'''If female''' : 
+
+'''여자라면''' :
+
+"For a mere 10 gold pieces, I'll transport you to the heights of ecstasy. Will it be yea or nay?"
+
+"단돈 금화 10냥이면 황홀경의 꼭대기까지 데려다 줄게요. 할래요, 말래요?"
+
+'''If male''' : 
+
+'''남자라면''' :
+
+"Well... Normally I'm more of a ladies' man. But I guess your money is as good as anyone else's. It'll cost you 10 gold, okay?"
+
+"글쎄요... 평소엔 숙녀 쪽이 전문이긴 한데요. 뭐, 당신 돈도 남의 돈만큼 좋은 돈이겠죠. 금화 10냥이에요, 괜찮죠?"
+
+
+'''If already did sex''' : 
+
+'''이미 잠자리를 가졌다면''' :
+
+"My mind is willing, but the flesh is weak..."
+
+"마음은 굴뚝같은데, 몸이 안 따라 주네요..."
+
+"Come back later, when I've had some time to rest."
+
+"내가 좀 쉬고 나서, 나중에 다시 와요."
+
+
+'''If solo''' : 
+
+'''혼자라면''' :
+
+A voice in the back of your head asks, "Do you really have time for this?"
+
+머릿속 한구석에서 어떤 목소리가 묻는다. "정말 이럴 시간이 있나?"
+
+'''If in group''' : 
+
+'''일행이 있다면''' :
+
+<Character Name> interrupts. "`<Gender>, I really doubt we have time for this..."
+
+<Character Name>가 끼어든다. "`<성별>, 정말이지 우리에게 이럴 시간은 없을 것 같습니다만..."
+
+
+"Well, come on. Yea or nay, <Gender>?"
+
+"자, 어서요. 할 거예요, 말 거예요, <성별>?"
+
+'''no'''-"As you like. But take my advice--you should live a little now."
+
+'''아니오'''-"좋을 대로 해요. 하지만 내 충고 하나 들어요. 지금 인생을 좀 즐겨야 해요."
+
+"That way, you'll have something to remember when you're old and gray..."
+
+"그래야 늙어서 머리가 셌을 때 추억할 거리라도 있지요..."
+
+'''yes, but no gold'''-"Hey, you don't have the money! I don't take charity cases."
+
+'''예, 그러나 금화가 없다면'''-"이봐요, 돈이 없잖아요! 난 자선 사업은 안 해요."
+
+'''yes'''-The <span style="color:red">gyps</span>y leads you into a nearby wagon...
+
+'''예'''-<span style="color:blue">집시</span>가 당신을 가까운 마차 안으로 데려간다...
+
+After a while, you and he wander back to the rest of the caravan, weary but satisfied.
+
+얼마 뒤, 당신과 그는 지쳤지만 흡족한 채로 유랑단의 다른 사람들에게 어슬렁어슬렁 돌아온다.
+
+'''If solo''' : 
+
+'''혼자라면''' :
+
+You try to ignore the nagging voice in the back of your head that says you shouldn't have wasted time like that.
+
+그렇게 시간을 낭비해서는 안 됐다고 하는 머릿속 한구석의 끈질긴 목소리를 당신은 애써 무시한다.
+
+'''If in party''' : 
+
+'''일행이 있다면''' :
+
+<Character Name> scowls. "Well, you've certainly picked a fine one to be carrying on with."
+
+<Character Name>가 얼굴을 찌푸린다. "거참, 놀아날 상대 한번 잘 고르셨습니다."
+
+"I would remind you that Britannia is under invasion by hordes of gargoyles, but I'd hate to spoil your fun..."
+
+"브리타니아가 가고일 무리의 침략을 받고 있다는 걸 일깨워 드리고 싶지만, 흥을 깨고 싶지는 않군요..."
+
+<NPC Name> laughs. "'Tis not a crime to give yourself over to pleasure..."
+
+<NPC Name>가 웃는다. "쾌락에 몸을 맡기는 게 죄는 아니지요..."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Don't trouble yourself about that. The art of the <span style="color:red">swor</span>d and the art of <span style="color:red">love</span> are all that really matter."
+
+"그런 건 신경 쓰지 마요. 정말 중요한 건 <span style="color:blue">검</span>의 기술과 <span style="color:blue">사랑</span>의 기술뿐이니까요."
+
+
+[[Category:Ultima6Translation]]

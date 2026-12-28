@@ -1,0 +1,267 @@
+[[image:t_79.jpg]]
+
+
+=='''Brandon'''<br><br>'''브랜던'''==
+
+
+
+===Introduction===
+
+a golden-haired young man.
+
+금발의 젊은 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits
+
+'''이후 방문시
+
+"Avatar! <span style="color:red">Good</span> <Time of Day>, <Gender>! How has thy quest gone?"
+
+"아바타님! <span style="color:blue">좋</span>은 <시간>입니다, <성별>! 탐험은 어떻게 되어 가십니까?"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hey! The Avatar! <span style="color:red">Good</span> <Time of Day>, <Gender>!"
+
+"어! 아바타님이시군요! <span style="color:blue">좋</span>은 <시간>입니다, <성별>!"
+
+"You've come to me to aid thee in thy quest! What an honor!"
+
+"탐험을 도와 달라고 저를 찾아오시다니! 이런 영광이 다 있나요!"
+
+"What else can I do for thee?"
+
+"또 무엇을 도와 드릴까요?"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+I have a large inventory, so be more specific:"
+
+재고가 많으니 좀 더 구체적으로 말씀해 주십시오:"
+
+"Dost thou want <span style="color:red">arms</span> or <span style="color:red">armo</span>r?"
+
+"<span style="color:blue">무기</span>를 원하십니까, <span style="color:blue">갑옷</span>을 원하십니까?"
+
+
+'''arms, armo''' : 
+
+'''무기,갑옷''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게를 열었을 때 들러 주십시오!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Changed your mind, eh?"
+
+"마음이 바뀌셨습니까?"
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"That <Item Name> costs # gold."
+
+"그 <Item Name>의 값은 금화 #냥입니다."
+
+"Interested?"
+
+"사시겠습니까?"
+
+'''yes, full'''-But 'twould make thee o'erburdened, <Character Name>!"
+
+'''예, 소지품 여유가 없다면'''-하지만 그러면 짐이 너무 무거워지실 겁니다, <Character Name>!"
+
+'''yes'''-"Excellent!"
+
+'''예'''-"훌륭합니다!"
+
+After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+<Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, no gold'''-"But thou hast not enough gold, <Character Name>!"
+
+'''예, 금화가 없다면'''-"하지만 금화가 모자랍니다, <Character Name>!"
+
+'''no'''-
+
+'''아니오'''-
+
+
+'''sell''' : 
+
+'''판매''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게를 열었을 때 들러 주십시오!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''Nothing of interest''' : 
+
+'''관심 가는 물건이 없다면''' :
+
+"Sorry, none of you has anything I need."
+
+"죄송하지만, 제게 필요한 물건을 가진 분이 없군요."
+
+'''Have weapons/armour''' : 
+
+'''무기/갑옷이 있다면''' :
+
+"Aye, <Character Name> has something of interest..."
+
+"네, <Character Name>께서 관심 가는 물건을 갖고 계시군요..."
+
+"Which of you?"
+
+"어느 분이십니까?"
+
+"Which item?"
+
+"어느 물건입니까?"
+
+"Will you take # gold for that <Item Name>, <Character Name>?"
+
+"그 <Item Name>, 금화 #냥에 파시겠습니까, <Character Name>?"
+
+'''no, only one item'''-"Perhaps some other time, then."
+
+'''아니오, 물건이 하나뿐이라면'''-"그럼 다음 기회에 하시지요."
+
+'''no, many items'''-"Perhaps something else then?"
+
+'''아니오, 물건이 여럿이라면'''-"그럼 다른 물건은 어떠십니까?"
+
+'''yes'''-"Done!" <NPC Name> hands <Character Name> # gold pieces and takes the <Item Name?.
+
+'''예'''-"됐습니다!" <NPC Name>가 <Character Name>에게 금화 #냥을 건네고 <Item Name?를 받는다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Oh, I'm not important like you. I'm just a <span style="color:red">weap</span>onsmith--and only a <span style="color:red">jour</span>neyman at that."
+
+"아, 저는 당신처럼 중요한 사람이 아닙니다. 그저 <span style="color:blue">무기</span> 대장장이일 뿐이고, 그것도 <span style="color:blue">직인</span>에 지나지 않는걸요."
+
+
+'''jour''' : 
+
+'''직인''' :
+
+"Aye, just a few years ago I was a simple apprentice."
+
+"네, 불과 몇 해 전만 해도 저는 한낱 도제였습니다."
+
+"<span style="color:red">Now</span> I <span style="color:red">supp</span>ly <span style="color:red">arms</span> to all Trinsic!"
+
+"<span style="color:blue">지금</span>은 트린식 전체에 <span style="color:blue">무기</span>를 <span style="color:blue">공급</span>하고 있지요!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name's Brandon, <Gender>, and I'm honored to meet thee!"
+
+"제 이름은 브랜던입니다, <성별>. 만나 뵙게 되어 영광입니다!"
+
+
+'''join''' : 
+
+'''합류''' :
+
+"That would be a <span style="color:red">grea</span>t honor! I'd love to!"
+
+"그건 <span style="color:blue">대단</span>한 영광이지요! 꼭 그러고 싶습니다!"
+
+The man comes to his senses.
+
+남자가 정신을 차린다.
+
+"But no, I can't. I've responsibilites here, especially <span style="color:red">now</span>."
+
+"아, 하지만 안 됩니다. 여기서 맡은 책임이 있거든요. <span style="color:blue">지금</span>은 더더욱요."
+
+
+'''well,good,fine,okay,grea''' : 
+
+'''잘,좋,괜찮,그럭저럭,대단''' :
+
+"And glad I am to hear it!"
+
+"그 말씀을 들으니 저도 기쁩니다!"
+
+
+'''now,supp''' : 
+
+'''지금,공급''' :
+
+"I have to make <span style="color:red">weap</span>ons to help fight the gargoyles!"
+
+"가고일과 싸우는 데 보탬이 될 <span style="color:blue">무기</span>를 만들어야 합니다!"
+
+
+'''bye,noth''' : 
+
+'''작별,없음''' :
+
+"Farewell! May thy quest succeed, Avatar!"
+
+"안녕히 가십시오! 탐험이 성공하기를 빕니다, 아바타님!"
+
+
+'''weap''' : 
+
+'''무기''' :
+
+"Perhaps you'd like to <span style="color:red">buy</span> some. I'd be honored to have thee as a customer."
+
+"<span style="color:blue">구입</span>하고 싶으실지도 모르겠군요. 당신을 손님으로 모신다면 제게 영광일 겁니다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon, <Gender>?"
+
+"뭐라고 하셨습니까, <성별>?"
+
+
+[[Category:Ultima6Translation]]

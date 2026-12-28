@@ -1,0 +1,231 @@
+[[image:t_131.jpg]]
+
+
+=='''Gorn'''<br><br>'''곤'''==
+
+
+
+===Introduction===
+
+a burly barbarian warrior.
+
+건장한 야만인 전사다.
+
+
+
+===대화===
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"Vy talk ven dere's fighting to do?"
+
+"싸울 일 있는데 말 뭐 하러 하오?"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Ho, Avatar, thou hast returned!"
+
+"호, 아바타, 돌아왔구려!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hail, <Avatar Name>! I haf heard of thy deeds, Avatar!"
+
+"반갑소, <이름>! 그대 공적, 익히 들었소, 아바타!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I be named Gorn, <Gender>."
+
+"내 이름 곤이오, <성별>."
+
+
+'''job''' : 
+
+'''직업''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"I follow thee, <Gender>. I haf no other job now."
+
+"나 그대 따르오, <성별>. 지금 다른 일 없소."
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"I be a fighter, a homeless vanderer."
+
+"나 전사요, 집 없는 떠돌이요."
+
+"Here I vait until I find somevun else to <span style="color:red">traf</span>el mit."
+
+"함께 <span style="color:blue">여행</span>할 다른 누구 찾을 때까지, 나 여기서 기다리오."
+
+
+'''traf,trav''' : 
+
+'''여행''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"Ya, I like to <span style="color:red">traf</span>el!"
+
+"야, 나 <span style="color:blue">여행</span> 좋소!"
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Much vould I like to vander again, but I haf no vun to <span style="color:red">traf</span>el mit now."
+
+"다시 떠돌고 싶소, 몹시. 하지만 지금 함께 <span style="color:blue">여행</span>할 사람 없소."
+
+"Somevun vill ask me to <span style="color:red">join</span> mit them zooner or later."
+
+"머지않아 누가 자기들과 <span style="color:blue">합류</span>하자 청할 거요."
+
+
+'''join''' : 
+
+'''합류''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"I don't understand, <Gender>. Vat do you mean, <Last Input>?"
+
+"모르겠소, <성별>. <입력>, 그거 무슨 뜻이오?"
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"I vould be much happy to <span style="color:red">join</span> mit thee, <Gender>
+
+"나 그대와 <span style="color:blue">합류</span>하면 몹시 기쁘겠소, <성별>
+
+'''If on boat''' : 
+
+'''배 위라면''' :
+
+"but ve are at sea!"
+
+"하지만 우리 지금 바다 위요!"
+
+'''If party full''' : 
+
+'''일행이 다 찼다면''' :
+
+"but I dislike such large groups."
+
+"하지만 나 그런 큰 무리 싫소."
+
+'''If already in party''' : 
+
+'''이미 일행 중에 있다면''' :
+
+"und I already haf!"
+
+"운트 나 벌써 그리했소!"
+
+
+'''leav''' : 
+
+'''방출''' :
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"But I vas here first, ya?"
+
+"하지만 나 여기 먼저 있었소, 야?"
+
+'''If on boat''' : 
+
+'''배 위라면''' :
+
+"Ask ven ve land, okay?"
+
+"뭍 닿거든 말하시오, 알겠소?"
+
+'''If in party, not on boat''' : 
+
+'''일행 중에 있고 배 위가 아니라면''' :
+
+"Ok, if that's vat you vant. Maybe I'll zee you later."
+
+"좋소, 그대 바라는 게 그거라면. 나중에 또 볼지 모르오."
+
+"You keep all zis stuff meanwhile, ya?"
+
+"그동안 이 물건들 다 그대가 맡으시오, 야?"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"It is alvays a pleasure to talk mit thee, <Gender>."
+
+"그대와 말하는 것, 언제나 즐겁소, <성별>."
+
+
+'''sute''' : 
+
+'''수텍''' :
+
+"<span style="color:red">Sute</span>k is mad."
+
+"<span style="color:blue">수텍</span>은 미쳤소."
+
+"He is very dangerous."
+
+"아주 위험한 자요."
+
+"I vould avoid him if I vere thee."
+
+"내가 그대라면 그자 피하겠소."
+
+"But he does know many tings, und is sometimes helpful."
+
+"하지만 아는 것 많소, 운트 가끔 도움 되오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+'''If in party''' : 
+
+'''이미 합류했다면''' :
+
+"I am just a simple varrior, <Gender>, and know nothing about <Last Input>."
+
+"나 그저 단순한 전사요, <성별>. <입력>, 아무것도 모르오."
+
+'''If not in party''' : 
+
+'''일행 중에 없다면''' :
+
+"Surely zere are others who vould know more about <Last Input> than I, <Gender>."
+
+"<입력>, 나보다 잘 아는 이들 분명 있을 거요, <성별>."
+
+
+[[Category:Ultima6Translation]]

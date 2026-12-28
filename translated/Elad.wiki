@@ -1,0 +1,294 @@
+[[image:t_112.jpg]]
+
+
+=='''Elad'''<br><br>'''엘라드'''==
+
+
+
+===Introduction===
+
+an uncomfortable looking man sitting behind a cup of tea.
+
+찻잔을 앞에 두고 앉은, 불편해 보이는 남자다.
+
+
+
+===대화===
+
+'''If brawling''' : 
+
+'''난투 중이라면''' :
+
+"Can't talk now. I'm--ungh!" He reels from a punch to his belly.
+
+"지금은 말 못 해. 난--윽!" 그가 배에 주먹을 맞고 휘청거린다.
+
+"I'm in the middle of something, <Gender>. Ouch!"
+
+"한창 바쁘단 말이야, <성별>. 아야!"
+
+'''Not brawling''' : 
+
+'''난투 중이 아니라면''' :
+
+"Hello." His gaze darts from side to side, lingering longingly on the mugs of ale his fellow patrons are gulping down heartily.
+
+"안녕." 그의 시선이 이리저리 흔들리다가, 다른 손님들이 시원하게 들이켜는 맥주잔에 아쉬운 듯 머문다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+'''Subsequent times''' : 
+
+'''처음이 아니라면''' :
+
+"Well, I'm still <span style="color:red">Capt</span>ain Elad."
+
+"글쎄, 난 여전히 엘라드 <span style="color:blue">선장</span>이야."
+
+'''Initial time''' : 
+
+'''첫 번째라면''' :
+
+He looks at you uneasily. "I'm <span style="color:red">Capt</span>ain Elad. Not that it's any business of yours..."
+
+그가 불안한 눈으로 당신을 본다. "엘라드 <span style="color:blue">선장</span>이야. 댁이 상관할 일은 아니지만..."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I was <span style="color:red">Capt</span>ain of the <span style="color:red">Theo</span>dosia <span style="color:red">Mari</span>e--until she <span style="color:red">sank</span>."
+
+"<span style="color:blue">테오도시아</span> <span style="color:blue">마리</span> 호의 <span style="color:blue">선장</span>이었지--그 배가 <span style="color:blue">가라앉</span>기 전까지는."
+
+
+'''capt''' : 
+
+'''선장''' :
+
+"When you say '<span style="color:red">Capt</span>ain,' all the pirates at the table turn to you expectantly.
+
+"당신이 '<span style="color:blue">선장</span>'이라고 말하자, 탁자에 앉은 해적들이 모두 기대에 찬 얼굴로 당신을 돌아본다.
+
+When they realize you weren't talking to them, they return to their business.
+
+자기들에게 한 말이 아님을 알아차리자, 그들은 하던 일로 돌아간다.
+
+
+'''john''' : 
+
+'''존''' :
+
+"<span style="color:red">Capt</span>ain <span style="color:red">John</span>, that fool... He was <span style="color:red">capt</span>ured by gargoyles."
+
+"<span style="color:blue">존</span> <span style="color:blue">선장</span>, 그 멍청이... 가고일들한테 붙잡혔어."
+
+"I hear they dragged him down into Hythloth, and nobody's seen hide nor hair of him since."
+
+"듣자 하니 놈들이 히슬로스로 끌고 내려갔다는데, 그 뒤로는 머리카락 한 올 본 사람이 없어."
+
+'''If Leonna nearby''' : 
+
+'''레오나가 근처에 있다면''' :
+
+Leonna raises an eyebrow. "Is that so? I could tell a different tale..."
+
+레오나가 한쪽 눈썹을 치켜올린다. "그래요? 저는 다른 이야기를 해 줄 수 있는데요..."
+
+
+'''theo,mari,sank''' : 
+
+'''테오도시아,마리,가라앉''' :
+
+"Aye, 'twas a <span style="color:red">terr</span>ible <span style="color:red">orde</span>al. We were <span style="color:red">sail</span>ing just off <span style="color:red">Bord</span>ermarch when the whole <span style="color:red">isla</span>nd started <span style="color:red">shak</span>ing."
+
+"그래, <span style="color:blue">끔찍</span>한 <span style="color:blue">시련</span>이었지. 우리가 <span style="color:blue">보더마치</span> 바로 앞바다를 <span style="color:blue">항해</span>하고 있는데 <span style="color:blue">섬</span> 전체가 <span style="color:blue">흔들</span>리기 시작했어."
+
+"Must have been one of those <span style="color:red">eart</span>hquakes we've been having."
+
+"요새 자꾸 나는 그 <span style="color:blue">지진</span> 가운데 하나였을 거야."
+
+
+'''terr,orde,sail,isla,shak,size,gone,ship''' : 
+
+'''끔찍,시련,항해,섬,흔들,크기,사라,배''' :
+
+"The whole <span style="color:red">isla</span>nd <span style="color:red">sank</span> beneath the waves. We were caught in the huge <span style="color:red">whir</span>lpool left in its wake."
+
+"<span style="color:blue">섬</span>이 통째로 파도 밑으로 <span style="color:blue">가라앉</span>았어. 우린 그 뒤에 남은 거대한 <span style="color:blue">소용돌이</span>에 휘말렸지."
+
+"I was one of the lucky few to swim clear. But my <span style="color:red">ship</span>'s on the bottom of the ocean now, and that's the <span style="color:red">hone</span>st <span style="color:red">trut</span>h."
+
+"난 헤엄쳐 빠져나온 운 좋은 몇 사람 중 하나였어. 하지만 내 <span style="color:blue">배</span>는 지금 바다 밑바닥에 있고, 그게 <span style="color:blue">정직</span>한 <span style="color:blue">진실</span>이야."
+
+
+'''whir''' : 
+
+'''소용돌이''' :
+
+He shudders, then takes a sip of his <span style="color:red">tea</span>. "I don't like to think about it."
+
+그가 몸서리를 치고는 <span style="color:blue">차</span>를 한 모금 마신다. "그 생각은 하고 싶지 않아."
+
+
+'''bord''' : 
+
+'''보더마치''' :
+
+"A fair <span style="color:red">size</span>d <span style="color:red">isla</span>nd, and now she's <span style="color:red">gone</span>! Some o' them <span style="color:red">eart</span>hquakes have been mighty fierce."
+
+"제법 <span style="color:blue">크기</span>가 있는 <span style="color:blue">섬</span>이었는데, 이젠 <span style="color:blue">사라</span>져 버렸어! 요새 <span style="color:blue">지진</span> 중에는 아주 사나운 놈들이 있었지."
+
+
+'''eart,quak''' : 
+
+'''지진''' :
+
+"Yes, they started soon after <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish was <span style="color:red">resc</span>ued from the <span style="color:red">unde</span>rworld."
+
+"그래, <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>가 <span style="color:blue">지하세계</span>에서 <span style="color:blue">구출</span>된 직후부터 시작됐어."
+
+"I lost my <span style="color:red">ship</span> to the last one."
+
+"난 지난번 것에 내 <span style="color:blue">배</span>를 잃었지."
+
+
+'''lord,brit''' : 
+
+'''로드,브리티시''' :
+
+"I'd toast him with you, but this," he gestures disparagingly at his cup, "is hardly fitting for such an honor."
+
+"같이 그분을 위해 건배하고 싶지만, 이건," 그가 깔보듯 자기 잔을 가리킨다. "그런 영광스러운 일에는 영 어울리지 않아."
+
+
+'''resc,unde''' : 
+
+'''구출,지하세계''' :
+
+"Surely you've heard tales of the Avatar's bold exploits?"
+
+"아바타의 대담한 무용담쯤은 당연히 들어 봤겠지?"
+
+"It was all anyone was talking about round here for weeks."
+
+"몇 주 동안 이 근방에선 다들 그 얘기뿐이었어."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"I wish I had one of them... I bet I could sell it for a pretty penny!"
+
+"나도 그런 게 하나 있으면 좋겠는데... 틀림없이 꽤 비싼 값에 팔 수 있을 거야!"
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"You don't hear much about the <span style="color:red">virt</span>ues in a pirate town..."
+
+"해적 마을에선 <span style="color:blue">미덕</span> 얘기를 들을 일이 별로 없지..."
+
+
+'''hone,trut,virt,tea''' : 
+
+'''정직,진실,미덕,차''' :
+
+"I could use more <span style="color:red">virt</span>ue in me life. I've just given up <span style="color:red">drin</span>king, to start with."
+
+"내 인생에도 <span style="color:blue">미덕</span>이 좀 더 있어야겠어. 우선 <span style="color:blue">술</span>부터 막 끊었지."
+
+
+'''drin''' : 
+
+'''술''' :
+
+"Aye, 'tis quite a <span style="color:red">temp</span>tation."
+
+"그래, 여간한 <span style="color:blue">유혹</span>이 아니야."
+
+
+'''temp''' : 
+
+'''유혹''' :
+
+"Indeed." He takes another big gulp of <span style="color:red">tea</span>.
+
+"정말이야." 그가 <span style="color:blue">차</span>를 또 한 모금 크게 들이켠다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''Subsequent times''' : 
+
+'''처음이 아니라면''' :
+
+The pirate smiles and waves goodbye, then scowls as he turns back to his mug of <span style="color:red">tea</span>.
+
+해적이 미소를 지으며 손을 흔들어 작별하고는, 자기 <span style="color:blue">차</span> 잔으로 돌아서며 얼굴을 찌푸린다.
+
+'''Initial time''' : 
+
+'''첫 번째라면''' :
+
+"Wait, before you go..."
+
+"잠깐, 가기 전에..."
+
+"I was wondering--do you know the @<span style="color:red">Mant</span>ra of <span style="color:red">Hone</span>sty?"
+
+"궁금한 게 있는데--@<span style="color:blue">정직</span>의 <span style="color:blue">만트라</span>를 알아?"
+
+'''no'''-"Oh. Well, let me know if you find out later."
+
+'''아니오'''-"아. 그럼, 나중에 알게 되면 알려 줘."
+
+'''yes'''-"I've been trying to find out what it is, so that I can better myself."
+
+'''예'''-"그게 뭔지 알아내려고 애쓰는 중이야. 나 자신을 더 낫게 만들고 싶어서."
+
+"I'll give you five gold if you tell me. Is it a deal?"
+
+"알려 주면 금화 다섯 냥을 줄게. 그렇게 할래?"
+
+'''no'''-"I'll be here with the money if you change your mind."
+
+'''아니오'''-"마음이 바뀌면 와. 돈을 갖고 여기 있을 테니."
+
+'''yes'''-Okay, what is it?"
+
+'''예'''-좋아, 그게 뭐야?"
+
+'''nothing'''-The pirate frowns.
+
+'''아무 말도 하지 않으면'''-해적이 얼굴을 찌푸린다.
+
+'''ahm'''-"Thank you! Now my meditations will succeed at last!"
+
+'''ahm'''-"고마워! 이제야 내 명상이 제대로 되겠군!"
+
+
+As you turn to leave, you think you might have caught a glimpse of <span style="color:red">Capt</span>ain Elad stealing a swig from someone else's mug... But you can't be sure.
+
+떠나려고 돌아서는 순간, 엘라드 <span style="color:blue">선장</span>이 남의 잔에서 술을 한 모금 훔쳐 마시는 모습을 얼핏 본 것도 같다... 하지만 확신할 수는 없다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Ah, that's not important."
+
+"아, 그건 중요한 게 아니야."
+
+
+[[Category:Ultima6Translation]]

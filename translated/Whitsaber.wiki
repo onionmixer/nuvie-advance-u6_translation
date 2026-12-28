@@ -1,0 +1,257 @@
+[[image:t_76.jpg]]
+
+
+=='''Whitsaber'''<br><br>'''휘트세이버'''==
+
+
+
+===Introduction===
+
+a balding but distinguished man.
+
+머리가 벗어지고 있지만 기품 있는 남자다.
+
+
+
+===대화===
+
+'''If know identity''' : 
+
+'''정체를 알고 있다면''' :
+
+Recognizing you, fear fills the former <span style="color:red">pira</span>te's eyes.
+
+당신을 알아보자, 전직 <span style="color:blue">해적</span>의 눈에 두려움이 가득 찬다.
+
+"What do you want? I thought we had a deal!"
+
+"뭘 원하는 거요? 우리 사이에 약속이 된 줄 알았소만!"
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Welcome back, Avatar!"
+
+"다시 온 것을 환영하네, 아바타!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome, Avatar!"
+
+"어서 오게, 아바타!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Lord Whitsaber, mayor of this <span style="color:red">hono</span>rable <span style="color:red">town</span>!"
+
+"나는 이 <span style="color:blue">명예</span>로운 <span style="color:blue">마을</span>의 시장, 휘트세이버 경일세!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I am entrusted with an <span style="color:red">hono</span>r above all others-that of governing <span style="color:red">Trin</span>sic, the <span style="color:red">Town</span> of <span style="color:red">Hono</span>r!"
+
+"나는 그 무엇보다 큰 <span style="color:blue">명예</span>를 맡고 있네-바로 <span style="color:blue">명예</span>의 <span style="color:blue">마을</span> <span style="color:blue">트린식</span>을 다스리는 일일세!"
+
+
+'''trin,town,hono''' : 
+
+'''트린식,마을,명예''' :
+
+"Every citizen of this fine <span style="color:red">town</span> strives every day to be a living example of <span style="color:red">hono</span>r."
+
+"이 훌륭한 <span style="color:blue">마을</span>의 시민은 누구나 <span style="color:blue">명예</span>의 살아 있는 본보기가 되고자 날마다 힘쓴다네."
+
+"Of course, thy own example guides us all, Avatar!"
+
+"물론 우리 모두를 이끄는 것은 바로 자네가 보인 본보기일세, 아바타!"
+
+
+'''map,ship,hawk,capt,home''' : 
+
+'''지도,배,호킨스,선장,고향''' :
+
+'''If have map''' : 
+
+'''지도를 가지고 있다면''' :
+
+"I gave you the <span style="color:red">map</span>. What more do you want?"
+
+"<span style="color:blue">지도</span>는 줬잖소. 뭘 더 바라는 거요?"
+
+'''If don't have map''' : 
+
+'''지도가 없다면''' :
+
+"All right! If thou wouldst but promise to keep my secret, I'll give thee the <span style="color:red">map</span>!"
+
+"알겠소! 내 비밀을 지켜 주겠다고 약속만 해 준다면 <span style="color:blue">지도</span>를 주겠소!"
+
+"Agreed?"
+
+"약속하겠소?"
+
+'''yes'''-"Oh, thank you, Avatar."
+
+'''예'''-"아, 고맙소, 아바타."
+
+He hands over his piece of the <span style="color:red">map</span>.
+
+그가 자기 몫의 <span style="color:blue">지도</span> 조각을 건넨다.
+
+"I'll rely on thy <span style="color:red">hono</span>r to keep my secret."
+
+"비밀을 지켜 주리라고 그대의 <span style="color:blue">명예</span>를 믿겠소."
+
+'''no'''-But what more can I do? I cannot change the past!"
+
+'''아니오'''-하지만 내가 뭘 더 할 수 있겠소? 지난 일을 바꿀 수는 없잖소!"
+
+"By giving you the <span style="color:red">map</span>, do I not prove that I have changed my ways?"
+
+"그대에게 <span style="color:blue">지도</span>를 주는 것으로, 내가 달라졌다는 증명이 되지 않겠소?"
+
+"No <span style="color:red">pira</span>te would willingly give up the key to such a treasure!"
+
+"어떤 <span style="color:blue">해적</span>도 그런 보물로 가는 열쇠를 선선히 내놓지는 않을 것이오!"
+
+'''If don't know identity''' :
+
+'''정체를 모른다면''' :
+
+"What are you insinuating?"
+
+"무슨 뜻으로 하는 말인가?"
+
+
+'''pira''' : 
+
+'''해적''' :
+
+"Me, a <span style="color:red">pira</span>te? Absurd!"
+
+"내가, <span style="color:blue">해적</span>이라고? 터무니없는 소리!"
+
+He laughs out loud...but you sense a trace of fear in his voice!
+
+그가 큰 소리로 웃는다...하지만 당신은 그의 목소리에서 한 가닥 두려움을 느낀다!
+
+
+'''sand,alas,gord,firs,mate''' : 
+
+'''샌디,앨러스터,고든,일등,항해사''' :
+
+"Wh--what did <span style="color:red">Sand</span>y tell you?"
+
+"새--<span style="color:blue">샌디</span>가 그대에게 뭐라고 했소?"
+
+"Did he say I was once a <span style="color:red">pira</span>te?"
+
+"내가 한때 <span style="color:blue">해적</span>이었다고 했소?"
+
+'''yes'''-"Then all is lost!"
+
+'''예'''-"그렇다면 다 끝났군!"
+
+"Have pity, Avatar, and keep my secret!"
+
+"자비를 베풀어 내 비밀을 지켜 주시오, 아바타!"
+
+"I have changed since those dark days, truly I have!"
+
+"그 어두운 시절 이후로 나는 달라졌소, 정말이오!"
+
+'''no'''-He seems strangely relieved. "Oh. Well, good, because it isn't true!"
+
+'''아니오'''-그는 이상하게도 안도하는 듯하다. "아. 그래, 다행이군. 그건 사실이 아니니 말일세!"
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"The <span style="color:red">Rune</span> of <span style="color:red">Hono</span>r? Why, it is on a pedestal in the center of <span style="color:red">town</span>!"
+
+"<span style="color:blue">명예</span>의 <span style="color:blue">룬</span> 말인가? 그야 <span style="color:blue">마을</span> 한가운데 받침대 위에 있지!"
+
+"Even though the <span style="color:red">rune</span> is our most prized possession, we do not guard it!"
+
+"그 <span style="color:blue">룬</span>은 우리가 가장 아끼는 보물이지만, 우리는 지키는 사람을 두지 않는다네!"
+
+"And dost thou know why not?"
+
+"왜 그런지 아는가?"
+
+'''yes'''-"Oh." He seems disappointed somehow.
+
+'''예'''-"아." 그는 어쩐지 실망한 듯하다.
+
+'''no'''-"Because <span style="color:red">Trin</span>sic is the <span style="color:red">Town</span> of <span style="color:red">Hono</span>r!"
+
+'''아니오'''-"<span style="color:blue">트린식</span>은 <span style="color:blue">명예</span>의 <span style="color:blue">마을</span>이기 때문일세!"
+
+"None here would be dishonorable enough to steal it."
+
+"여기에는 그것을 훔칠 만큼 불명예스러운 자가 없다네."
+
+"And surely, if any took the <span style="color:red">rune</span>, they would do the <span style="color:red">hono</span>rable thing and return it afterwards!"
+
+"그리고 설령 누가 <span style="color:blue">룬</span>을 가져가더라도, 틀림없이 <span style="color:blue">명예</span>롭게 나중에 돌려놓을 걸세!"
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"The <span style="color:red">Mant</span>ra of <span style="color:red">Hono</span>r? Let me think..."
+
+"<span style="color:blue">명예</span>의 <span style="color:blue">만트라</span> 말인가? 어디 보자..."
+
+"Oh yes, I remember now. It's 'summ.'"
+
+"아 그래, 이제 생각났네. 'summ'일세."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+'''If know identity''' : 
+
+'''정체를 알고 있다면''' :
+
+"Goodbye, Avatar! Thou hast my thanks!"
+
+"잘 가시오, 아바타! 고맙소!"
+
+"Truly are thy compassion and <span style="color:red">hono</span>r an example to us all!"
+
+"참으로 그대의 동정과 <span style="color:blue">명예</span>는 우리 모두의 본보기요!"
+
+'''If don't know identity''' : 
+
+'''정체를 모른다면''' :
+
+"Good <Time of Day>, Avatar. Return again when thou hast more time to chat!"
+
+"좋은 <시간> 보내게, 아바타. 이야기 나눌 시간이 더 있을 때 다시 들르게나!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I beg thy pardon, Avatar?"
+
+"뭐라고 했나, 아바타?"
+
+
+[[Category:Ultima6Translation]]

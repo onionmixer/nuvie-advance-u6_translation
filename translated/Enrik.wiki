@@ -1,0 +1,285 @@
+[[image:t_120.jpg]]
+
+
+=='''Enrik'''<br><br>'''엔리크'''==
+
+
+
+===Introduction===
+
+a scarred man with a gap-toothed grin and large, calloused hands.
+
+흉터가 있고, 이 사이가 벌어진 웃음을 짓는, 손이 크고 굳은살이 박인 남자다.
+
+
+
+===대화===
+
+'''If fighting''' : 
+
+'''싸우는 중이라면''' :
+
+"Don't like talking when I'm fighting!"
+
+"싸울 때는 말하는 거 안 좋아한다!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello, hello."
+
+"왔나, 왔나."
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Right. You been here before." He studies you carefully.
+
+"그래. 니 전에도 왔었제." 그가 당신을 찬찬히 뜯어본다.
+
+"What'll it be?"
+
+"뭐 주꼬?"
+
+'''buy''' : 
+
+'''구입''' :
+
+Hey, what's it look like, I'm a mind reader?"
+
+어이, 내가 뭐 남의 속 들여다보는 사람으로 보이나?"
+
+"Do ya want <span style="color:red">arms</span> or <span style="color:red">armo</span>r?"
+
+"<span style="color:blue">무기</span> 살 끼가, <span style="color:blue">갑옷</span> 살 끼가?"
+
+
+'''armo''' : 
+
+'''갑옷''' :
+
+'''If shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게 열었을 때 온나!"
+
+'''If shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"누가 살 끼고?"
+
+"Which item?"
+
+"어느 물건이고?"
+
+"That <Item Name> costs # gold."
+
+"그 <Item Name>는 금화 #냥이다."
+
+"Interested, <Character Name>?"
+
+"살 끼가, <Character Name>?"
+
+'''no'''-"Changed your mind, eh?"
+
+'''아니오'''-"마음 바낐나, 응?"
+
+'''yes, but full'''-"But that'd make you o'erburdened, <Character Name>!"
+
+'''예, 그러나 소지품 여유가 없다면'''-"근데 그라모 짐이 너무 무거워진다 아이가, <Character Name>!"
+
+'''yes'''-After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+'''예'''-<Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, not enough gold'''-"But you don't got enough gold, <Character Name>!"
+
+'''예, 금화가 부족하다면'''-"근데 니 금화가 모자란다 아이가, <Character Name>!"
+
+
+'''arm,arms''' : 
+
+'''무기''' :
+
+'''If shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게 열었을 때 온나!"
+
+'''If shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"누가 살 끼고?"
+
+"Which item?"
+
+"어느 물건이고?"
+
+"That <Item Name> costs # gold."
+
+"그 <Item Name>는 금화 #냥이다."
+
+"Interested, <Character Name>?"
+
+"살 끼가, <Character Name>?"
+
+'''no'''-"Changed your mind, eh?"
+
+'''아니오'''-"마음 바낐나, 응?"
+
+'''yes, but full'''-"But that'd make you o'erburdened, <Character Name>!"
+
+'''예, 그러나 소지품 여유가 없다면'''-"근데 그라모 짐이 너무 무거워진다 아이가, <Character Name>!"
+
+'''yes'''-After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+'''예'''-<Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, not enough gold'''-"But you don't got enough gold, <Character Name>!"
+
+'''예, 금화가 부족하다면'''-"근데 니 금화가 모자란다 아이가, <Character Name>!"
+
+
+'''sell''' : 
+
+'''팔''' :
+
+'''If shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come by my shop when I'm open!"
+
+"가게 열었을 때 온나!"
+
+'''If shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''Nothing interesting''' : 
+
+'''관심 가는 물건이 없다면''' :
+
+"Sorry, none of you's got anything I need."
+
+"미안타, 느그 중에 내한테 필요한 거 가진 사람이 없네."
+
+'''Have something interesting''' : 
+
+'''관심 가는 물건이 있다면''' :
+
+"Aye, <Character Name> has somethin' interestin'..."
+
+"그래, <Character Name>가 쓸 만한 걸 갖고 있네..."
+
+"Which of you?"
+
+"누가 팔 끼고?"
+
+"Which item?"
+
+"어느 물건이고?"
+
+"Will you take # gold for that <Item Name>0, <Character Name>?"
+
+"그 <Item Name>, 금화 #냥에 팔 끼가, <Character Name>?"
+
+'''no, no other items'''-"Mebbe some other time."
+
+'''아니오, 다른 물건이 없다면'''-"그라모 다음에 보든가."
+
+'''no, have other items'''-"Mebbe somethin' else?"
+
+'''아니오, 다른 물건이 있다면'''-"그라모 딴 거는?"
+
+'''yes'''-"Done!"
+
+'''예'''-"됐다!"
+
+<NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>.
+
+<NPC Name>가 <Character Name>에게 금화 #냥을 건네고 <Item Name>를 받는다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"And my mutter said I was thick."
+
+"우리 어무이는 내보고 둔하다 캤는데 말이다."
+
+"You can <span style="color:red">buy</span>'s <span style="color:red">arms</span> from me or <span style="color:red">sell</span> me yer used stuff."
+
+"내한테서 <span style="color:blue">무기</span>를 <span style="color:blue">구입</span>하든가, 니 쓰던 물건을 내한테 <span style="color:blue">팔</span>든가 해라."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Enri</span>k. <span style="color:red">Enri</span>k the <span style="color:red">Hamm</span>er's what I'm known as 'round here."
+
+"<span style="color:blue">엔리크</span>다. 이 동네서는 '<span style="color:blue">망치</span>' <span style="color:blue">엔리크</span>로 통한다."
+
+
+'''enri''' : 
+
+'''엔리크''' :
+
+"I prefers <span style="color:red">Hamm</span>er."
+
+"내는 <span style="color:blue">망치</span>가 더 좋다."
+
+
+'''hamm''' : 
+
+'''망치''' :
+
+"They call me that 'cause I's got a <span style="color:red">good</span> <span style="color:red">left</span>."
+
+"내 <span style="color:blue">왼손</span> 주먹이 <span style="color:blue">일품</span>이라서 그래 부른다."
+
+
+'''good,left''' : 
+
+'''일품,왼손''' :
+
+"Keep it up and I'll show ya," he growls.
+
+"자꾸 그라모 보여 준다," 그가 으르렁거린다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Yeah, gotta get back ta work."
+
+"그래, 내는 일하러 가 봐야 된다."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+He gives you a blank stare.
+
+그가 당신을 멍하니 쳐다본다.
+
+
+[[Category:Ultima6Translation]]

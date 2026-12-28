@@ -1,0 +1,117 @@
+[[image:t_017.jpg]]
+
+
+=='''Peyton'''<br><br>'''페이턴'''==
+
+
+
+===Introduction===
+
+a well-dressed man with a very even temper.
+
+옷차림이 단정하고 성미가 아주 차분한 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Good <Time of Day>, friend, and welcome back to the Wayfarer's <span style="color:red">Inn</span>!"
+
+"좋은 <시간>입니다, 친구분. 나그네 <span style="color:blue">여관</span>에 다시 오신 것을 환영합니다!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Greetings, traveler, and welcome to the Wayfarer's <span style="color:red">Inn</span>!"
+
+"어서 오십시오, 여행자분. 나그네 <span style="color:blue">여관</span>에 오신 것을 환영합니다!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am <span style="color:red">Peyt</span>on, and this is my place." He gestures with his hands.
+
+"저는 <span style="color:blue">페이턴</span>이고, 여기가 제 가게입니다." 그가 두 손으로 주위를 가리킨다.
+
+
+'''peyt''' : 
+
+'''페이턴''' :
+
+"Did you need something?"
+
+"필요한 것이 있으셨습니까?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I can offer you a <span style="color:red">room</span> for the evening."
+
+"하룻밤 묵으실 <span style="color:blue">방</span>을 내어 드릴 수 있습니다."
+
+
+'''room,inn''' : 
+
+'''방,여관''' :
+
+"# gold for bed and breakfast. Interested?"
+
+"잠자리와 아침 식사에 금화 #냥입니다. 묵으시겠습니까?"
+
+'''no'''-"Well, perhaps next time you're in town."
+
+'''아니오'''-"그럼 다음에 마을에 오실 때 뵙지요."
+
+'''yes'''-You sleep in a comfortable bed...
+
+'''예'''-당신은 편안한 침대에서 잠든다...
+
+You wake rested and eat a large breakfast.
+
+당신은 푹 쉬고 일어나 푸짐한 아침을 먹는다.
+
+"Good morning, and have a good day."
+
+"좋은 아침입니다. 좋은 하루 보내십시오."
+
+'''yes, no gold'''-You don't have enough gold for that.
+
+'''예, 금화가 없다면'''-당신에게는 그만한 금화가 없다.
+
+"I'm sorry, cash in advance. That's our policy."
+
+"죄송합니다만 선불입니다. 그것이 저희 방침입니다."
+
+'''yes, group gold'''-Your party takes up a collection to pay for the <span style="color:red">room</span>s.
+
+'''예, 일행의 금화로'''-일행이 <span style="color:blue">방</span>값을 치르려고 돈을 모은다.
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbye. Take care of yourself."
+
+"안녕히 가십시오. 몸조심하십시오."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I'm sure you'll have to ask another."
+
+"그건 아무래도 다른 분께 물어보셔야 할 겁니다."
+
+
+[[Category:Ultima6Translation]]

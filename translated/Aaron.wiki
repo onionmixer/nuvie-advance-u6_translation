@@ -1,0 +1,157 @@
+[[image:t_69.jpg]]
+
+
+=='''Aaron'''<br><br>'''애런'''==
+
+
+
+===Introduction===
+
+a plump blond man with curly blond hair and a cheerful face.
+
+곱슬곱슬한 금발 머리에 얼굴이 쾌활한, 통통한 금발 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, Avatar!"
+
+"또 오셨네요, 아바타님!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello hello!"
+
+"안녕하세요, 안녕하세요!"
+
+"What can I do for you this <Time of Day>?"
+
+"이 <시간>에 뭘 도와 드릴까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+'''Subsequent times''' : 
+
+'''처음이 아니라면''' :
+
+"That's funny. I remember your name!"
+
+"거참 이상하네요. 저는 손님 이름을 기억하는데요!"
+
+'''Initial time''' : 
+
+'''첫 번째라면''' :
+
+"My name's Aaron."
+
+"제 이름은 애런이에요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I run the <span style="color:red">saw</span>mill! Is there anything I can do for thee?"
+
+"<span style="color:blue">제재소</span>를 하고 있어요! 제가 해 드릴 일이 있을까요?"
+
+
+'''saw''' : 
+
+'''제재소,켜,톱''' :
+
+"Yes, I <span style="color:red">saw</span> <span style="color:red">log</span>s into <span style="color:red">boar</span>ds."
+
+"네, <span style="color:blue">통나무</span>를 <span style="color:blue">켜</span>서 <span style="color:blue">판자</span>로 만들어요."
+
+
+'''boar,log''' : 
+
+'''판자,통나무''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게 문을 열었을 때 와 주세요!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"My mill makes smooth <span style="color:red">boar</span>ds and planks out of rough-cut <span style="color:red">log</span>s."
+
+"우리 제재소에서는 거칠게 잘라 낸 <span style="color:blue">통나무</span>로 매끈한 <span style="color:blue">판자</span>와 널빤지를 만들어요."
+
+'''If have log''' : 
+
+'''통나무가 있다면''' :
+
+"Aye, I see <Character Name> has a yew <span style="color:red">log</span>." He inspects the wood with a practiced eye.
+
+"네, <Character Name>에게 주목 <span style="color:blue">통나무</span>가 있군요." 그가 익숙한 눈길로 나무를 살핀다.
+
+"Good grain. Yes, I can make a fine <span style="color:red">boar</span>d out of this <span style="color:red">log</span>."
+
+"결이 좋네요. 네, 이 <span style="color:blue">통나무</span>라면 좋은 <span style="color:blue">판자</span>가 나오겠어요."
+
+"But it will cost thee 5 gold, <Character Name>!"
+
+"하지만 금화 5냥은 주셔야 해요, <Character Name>!"
+
+"Still interested?"
+
+"그래도 하시겠어요?"
+
+'''yes, no gold'''-"Sorry, but I can't work for free!"
+
+'''예, 금화가 없다면'''-"미안하지만 공짜로 일할 수는 없어요!"
+
+"Come back when you have the 5 gold!"
+
+"금화 5냥이 생기면 다시 오세요!"
+
+'''yes'''-Aaron goes to his <span style="color:red">saw</span> and turns the <span style="color:red">log</span> into a flat, sanded <span style="color:red">boar</span>d.
+
+'''예'''-애런이 <span style="color:blue">톱</span>으로 가서 <span style="color:blue">통나무</span>를 평평하고 매끈하게 다듬은 <span style="color:blue">판자</span>로 만든다.
+
+"There!" He hands <Character Name> the finished product.
+
+"다 됐어요!" 그가 완성된 물건을 <Character Name>에게 건넨다.
+
+'''no'''-"Oh. Well, perhaps some other time then."
+
+'''아니오'''-"아. 뭐, 그럼 다음 기회에요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell!"
+
+"안녕히 가세요!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beg pardon?"
+
+"뭐라고 하셨나요?"
+
+
+[[Category:Ultima6Translation]]

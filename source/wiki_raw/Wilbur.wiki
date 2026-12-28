@@ -1,0 +1,86 @@
+[[image:t_027.jpg]]
+
+
+==Wilbur==
+
+
+
+===Introduction===
+
+a thin, dark-haired man with a nervous smile.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+"Hello again, my friend/s! What can I do for you!"
+
+'''Initial visit''' : 
+
+"Greetings, traveler/s! What can I do for thee this <Time of Day>?"
+
+
+'''name''' : 
+
+"My name's Wilbur, <Gender>."
+
+
+'''job''' : 
+
+"I work here at the stables, taking care of the horses."
+
+"You can buy one if you'd like."
+
+
+'''ed,smit,talk''' : 
+
+"A talking horse? Ridiculous! Who told you that?"
+
+He seems more nervous than before.
+
+
+'''hors''' : 
+
+"Aye, if you wish to buy one, just say the word."
+
+
+'''buy''' : 
+
+'''Solo, already have a horse''' :
+
+"But thou already hast a horse!"
+
+'''In party, all have horses''' : 
+
+"But all of you are already on horses!"
+
+'''Character is horseless''' : 
+
+"Which of you?"
+
+"Aye, <Character Name>, thou hast need of a horse."
+
+'''No gold'''-"But thou canst not afford one!"
+
+'''Have gold'''-"My price is # gold pieces, no less. Interested?"
+
+'''yes'''-"Good!" <NPC Name> takes <Character Name>'s gold, and hands over the reins of a fine horse.
+
+'''no'''-"Perhaps some other time then."
+
+"How about one of thy friends/thy friend?"
+
+
+'''bye''' : 
+
+"Come back again!"
+
+
+'''other''' : 
+
+"Beg pardon, <Gender>?"
+
+
+[[Category:Ultima6Translation]]

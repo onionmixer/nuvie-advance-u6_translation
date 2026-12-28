@@ -1,0 +1,142 @@
+[[image:t_72.jpg]]
+
+
+==Trebor==
+
+
+
+===Introduction===
+
+a tall, muscled man with a wide grin.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+He squints at you. "We've met, haven't we?"
+
+'''Initial visit''' : 
+
+"Hello," he says, lumbering over to you and extending a large hand.
+
+"What can I do for ya?"
+
+
+'''name''' : 
+
+"Trebor."
+
+
+'''buy, job''' : 
+
+'''If bought all vessels''' : 
+
+"You bought my last craft!"
+
+'''If vessels remain''' : 
+
+"I sell ships and skiffs."
+
+'''If only ships remain''' : 
+
+"I sell ships''' : 
+
+'''If only skiffs remain''' : 
+
+"I sell skiffs''' : 
+
+
+'''ship''' : 
+
+'''If bought all ships''' : 
+
+"Sorry, I sold you my last ship."
+
+'''If ships available''' : 
+
+"Which of you?"
+
+<NPC Name> turns to <Character Name>. "It'll cost you # gold for the deed. Interested?"
+
+'''yes, full'''-"You look pretty full to me, <Character Name>."
+
+'''yes, avatar solo, no gold'''-"Thou hast not enough gold."
+
+'''yes, avatar in party, no gold'''-"Thy party hast not enough gold."
+
+'''yes, avatar in party, group gold'''-Your party takes up a collection to purchase the vessel.
+
+'''yes'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the deed.
+
+"Sail her straight."
+
+'''-or-''' : 
+
+"You'll ne'er find a better craft."
+
+
+'''skif''' : 
+
+'''If bought all skiffs''' : 
+
+"Sorry, I sold you my last skiff."
+
+'''If skiffs available''' : 
+
+"Which of you?"
+
+<NPC Name> turns to <Character Name>. "It'll cost you # gold for the deed. Interested?"
+
+'''yes, full'''-"You look pretty full to me, <Character Name>."
+
+'''yes, avatar solo, no gold'''-"Thou hast not enough gold."
+
+'''yes, avatar in party, no gold'''-"Thy party hast not enough gold."
+
+'''yes, avatar in party, group gold'''-Your party takes up a collection to purchase the vessel.
+
+'''yes'''-"Excellent!" After accepting the gold, <NPC Name> hands <Character Name> the deed.
+
+"Sail her straight."
+
+'''-or-''' :
+
+"You'll ne'er find a better craft."
+
+
+'''job''' : 
+
+'''If bought all vessels''' :
+
+"I used to sell ships and skiffs."
+
+"But you bought them all!"
+
+'''If vessels remain''' :
+
+"I sell ships and skiffs."
+
+'''If only ships remain''' : 
+
+"I sell ships''' : 
+
+'''If only skiffs remain''' : 
+
+"I sell skiffs''' : 
+
+
+'''bye''' : 
+
+"So long friend."
+
+He lumbers back to his work.
+
+
+'''other''' : 
+
+"That's a puzzler."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,326 @@
+[[image:t_83.jpg]]
+
+
+==Gideon==
+
+
+
+===Introduction===
+
+a man bent over with age. An old brown tunic hangs loosely on him.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+He looks at you, then looks over his shoulder and shouts to someone behind him.
+
+"There, I told you, Marta. New people, new food for our souls."
+
+He turns back to you. "Welcome to the Haunting Inn."
+
+"Come and sit, for you must have many tales."
+
+'''Subsequent visits''' : 
+
+"Is it you, <Avatar Name>?" he says, leaning close and staring you in the eyes.
+
+"Of course it is! Welcome back, traveler."
+
+
+'''name''' : 
+
+"Gideon, my friend, Gideon's what I'm called by one and all."
+
+
+'''tale''' : 
+
+"Yes, let us swap stories for a while..."
+
+
+'''Gide''' : 
+
+"Tis an old family name meaning 'one who spreads the word.'"
+
+"My wife tells me I spread too many of them around."
+
+
+'''lodg,room,inn''' : 
+
+"# gold for a room and a meal. Interested?"
+
+'''yes, no gold'''-I'm sorry, but we require cash in advance for our rooms.
+
+'''yes'''-You sleep in a comfortable bed...
+
+You wake rested and eat a large breakfast.
+
+"Good morning, my friend."
+
+'''no'''-Perhaps some other time, then.
+
+
+'''word''' : 
+
+"The word I spread is one of kindness to all souls!"
+
+
+'''stra,bedr,drin,well,skif,race,samp,ware,odd,empt''' : 
+
+"Yes."
+
+
+'''job''' : 
+
+"My wife would say it is to annoy the customers with idle banter. She's dear."
+
+"I have rooms for let."
+
+
+'''wife''' : 
+
+"When I was a young man I visited the shrine to contemplate an emptiness I felt inside."
+
+"Marta was there, so beautiful and shy."
+
+"We sat in silence together for hours."
+
+"Finally, she could take no more and turned and kissed me."
+
+A shout comes from the room behind him.
+
+He answers, "No, Marta, our guests are not asleep yet."
+
+
+'''haun''' : 
+
+"That name used to be just words."
+
+"But now, with what Marta saw..."
+
+
+'''shri''' : 
+
+"The shrine of Spirituality. It is where we go when we are troubled."
+
+"You should visit it sometime."
+
+
+'''shou,mart,what,saw''' : 
+
+"She hasn't come out of that room since she saw that darn ghost in the dining room a few nights ago."
+
+"She told me the lanterns went out and a spectre drifted in front of her."
+
+"She let out such a scream that I heard her from our bedroom."
+
+He shakes his head and glances at the room behind him.
+
+
+'''ghos,dini,lant,spec,scre''' : 
+
+"My Marta doesn't spook that easy. After all, she's woke up next to me all these years."
+
+"At first I thought maybe I should lock the cupboard where we keep the wine."
+
+"But I don't think my Marta's been nippin'. I wish I knew what she saw."
+
+
+'''cup,wine''' : 
+
+"If you've never had Stivius' wine, you're in for a treat."
+
+
+'''hora''' : 
+
+"He's the alchemist who lives on Iver's Rounding."
+
+"You'll need a boat to get there though."
+
+
+'''iver,roun''' : 
+
+"It was named after a famous pirate who beached his craft there during a storm."
+
+
+'''stiv,wine''' : 
+
+"He lives next door. Strange fellow..."
+
+"I think he's sampled too much of his own wares."
+
+
+'''idle,bant''' : 
+
+"I'm sure by now you've heard such banter about old Quenton."
+
+"He was a dear soul." Gideon looks past you into the distance.
+
+"I could not believe it was him by the well." His eyes become watery.
+
+"He lay so quiet, no sign of pain on his face, and just an amulet in his bloody hand."
+
+He looks at the floor and mumbles. "Quen, I miss you, old mate."
+
+
+'''quen,old,mate''' : 
+
+"We came to this island many years ago."
+
+"As children we'd take the boats and race around the point."
+
+"Marta and I took care of him when Mondain's henchmen killed his wife Elisabeth."
+
+"We care for his daughter, Marney, now. She's such a brave girl." He pauses a moment then continues.
+
+"Neither I nor the travelers staying here heard anything the night he was killed."
+
+
+'''kill''' : 
+
+He looks at you a moment, then leans closer. "They say that Quenton was killed by a Gargoyle."
+
+"I've heard these beasts eat their prey. Why did they leave Quenton alone then?"
+
+
+'''mond,henc''' : 
+
+"Yes, Quenton and Yorl were out fishing when a few of those evil ones landed here."
+
+"They were fleeing Lord British's men and apparently thought our hamlet was safe haven."
+
+"They went around asking for some person named Relthor, or Renthar... something like that."
+
+
+'''elis''' : 
+
+She was an angel to view. Blonde hair, green eyes, tall slender body. Marney could be her twin."
+
+"I can still see Elisa's brave face as the men led her to their boat."
+
+"They said that after she got them past their pursuers she would be freed." He hides his face in his hands.
+
+"Our beliefs held us still."
+
+"She turned and handed something to her crying little girl."
+
+"Then she boarded the skiff, and they were gone."
+
+
+'''marn,cryi,litt,brav,girl''' : 
+
+"She, like her mother, is strong in her beliefs."
+
+"When we buried her father, she sang a song she wrote for him." He softly sings.
+
+"'You put your love in my heart, and now it's fallen apart, but all alone in the dark, I will remove the pain.'"
+
+"'There is a sting in my eyes, and your name in my cries, but still I realize, that you are part of me.'"
+
+
+'''boar,skif''' : 
+
+"Elisabeth bowed her head as they sailed off." He looks absently at the floor and attempts to clear his throat.
+
+Speaking again, his voice is a whisper. "They found her body along the coast south of here."
+
+
+'''coas,sout''' : 
+
+He looks at you, his eyes red and his lip quivering. He simply nods.
+
+
+'''hand,some''' : 
+
+"I couldn't see what it was."
+
+
+'''relt,rent,pers''' : 
+
+"We had no such person in this town. Not by that name."
+
+
+'''beli,stil''' : 
+
+"We are a peaceful people."
+
+"We believe that all men have hearts that can possess either good or evil."
+
+"These evil ones believed that by tearing down others, they could become more powerful."
+
+"The truth is, when you tear down another's ladder you become no higher, they just become lower."
+
+"It is harder to build your ladder on your own, but you will see farther in the end."
+
+
+'''trav,murd''' : 
+
+"I questioned them about the night of the murder."
+
+"Still, of all of us, my Marta and I had the best vantage point from which to witness, or even hear, the murder."
+
+"Yet we saw and heard nothing."
+
+
+'''amul''' : 
+
+"We went and told Yorl what had happened."
+
+"When he returned with us to the well, he removed the amulet from Quenton's hand and took it to Marney."
+
+"It took courage to tell her the news."
+
+
+'''tren,bell''' : 
+
+"He means well, it's just his attitude is all wrong for the job."
+
+"He should spend some time in New Magincia."
+
+
+'''new,magi''' : 
+
+"You should sail there someday."
+
+
+'''yorl''' : 
+
+His eyes light up "He is one of the friendliest people in this hamlet."
+
+"You must go see him, down by the pier." He stares absently at your shirt pocket.
+
+"He's been like a father to Marney."
+
+
+'''deza''' : 
+
+"She's a dear soul. I sometimes feel sorry for her. I mean, her weight and all."
+
+"Still, she is one of the most interesting people I've ever met."
+
+
+'''mich''' : 
+
+"Now there's a sad soul. He was so young when he got tangled up with the wrong group of kids."
+
+"Had he been raised by someone with a good heart, he might have been one of Lord British's greatest knights."
+
+
+'''lord,brit''' : 
+
+"I'm just an innkeep. Ask Yorl: his father used to sail for our ruler."
+
+
+'''bye''' : 
+
+"Come back, dear souls."
+
+
+'''other''' : 
+
+"Ask someone else about that."
+
+
+[[Category:Ultima6Translation]]

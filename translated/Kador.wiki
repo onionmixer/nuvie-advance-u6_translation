@@ -1,0 +1,222 @@
+[[image:t_135.jpg]]
+
+
+=='''Kador'''<br><br>'''케이도'''==
+
+
+
+===Introduction===
+
+an amiable, shaggy mutt.
+
+붙임성 좋은 털북숭이 잡종 개다.
+
+
+
+===대화===
+
+"Arf!"
+
+"컹!"
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Bow wow."
+
+"멍멍."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+The dog jumps up and tries to lick your face."
+
+개가 펄쩍 뛰어올라 당신의 얼굴을 핥으려 한다."
+
+'''-or''' : 
+
+'''혹은''' :
+
+"Woof, woof!"
+
+"왈, 왈!"
+
+
+'''If owe Kador money''' : 
+
+'''케이도에게 돈을 빚졌다면''' :
+
+The dog gets up and brings you his bowl again, looking at you expectantly.
+
+개가 일어나 자기 그릇을 다시 당신에게 가져와서는 기대에 찬 눈으로 바라본다.
+
+
+'''name,job,capt,john,silv,tabl,sell''' : 
+
+'''이름,직업,선장,존,은,서판,판매''' :
+
+The dog looks at you with a puzzled expression on his face.
+
+개가 어리둥절한 표정으로 당신을 바라본다.
+
+
+'''tric''' : 
+
+'''재주''' :
+
+The dog looks at you expectantly.
+
+개가 기대에 찬 눈으로 당신을 바라본다.
+
+
+'''sit''' : 
+
+'''앉''' :
+
+The dog <span style="color:red">sit</span>s.
+
+개가 <span style="color:blue">앉</span>는다.
+
+
+'''fetc''' : 
+
+'''물어''' :
+
+The dog <span style="color:red">fetc</span>hes a stick and lays it at your feet.
+
+개가 막대기를 <span style="color:blue">물어</span> 와 당신 발치에 내려놓는다.
+
+
+'''shak''' : 
+
+'''악수''' :
+
+The dog <span style="color:red">shak</span>es paws with you.
+
+개가 앞발을 내밀어 당신과 <span style="color:blue">악수</span>한다.
+
+
+'''heel''' : 
+
+'''발뒤꿈치''' :
+
+The dog bites your <span style="color:red">heel</span>.
+
+개가 당신의 <span style="color:blue">발뒤꿈치</span>를 문다.
+
+
+'''beg''' : 
+
+'''애걸''' :
+
+The dog <span style="color:red">beg</span>s.
+
+개가 <span style="color:blue">애걸</span>한다.
+
+
+'''play,dead''' : 
+
+'''척,죽''' :
+
+The dog <span style="color:red">play</span>s <span style="color:red">dead</span>.
+
+개가 <span style="color:blue">죽</span>은 <span style="color:blue">척</span>한다.
+
+
+'''roll,over''' : 
+
+'''구르''' :
+
+The dog <span style="color:red">roll</span>s <span style="color:red">over</span>.
+
+개가 <span style="color:blue">구르</span>기를 한다.
+
+
+'''spea,advi'''
+
+'''말해,조언'''
+
+"I feel that the whole debate over 'free will' versus 'determinism' arises from an artificial semantic division. In light of the work of Godel and Heisenberg, it is evident that the two concepts are indistinguishable and thus, for all practical purposes, identical."
+
+"저는 '자유 의지' 대 '결정론'을 둘러싼 논쟁 전체가 인위적인 의미론적 구분에서 비롯된다고 봅니다. 괴델과 하이젠베르크의 업적에 비추어 보면 두 개념은 구별할 수 없으며, 따라서 실질적으로는 동일하다는 것이 명백합니다."
+
+
+'''artu,wand,andr''' : 
+
+'''아르투로스,완다,안드레아스''' :
+
+"Grrrrrrr..."
+
+"으르르르르르..."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Ruff."
+
+"웡."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Arf!"
+
+"컹!"
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"Bow wow."
+
+"멍멍."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+The dog jumps up and tries to lick your face."
+
+개가 펄쩍 뛰어올라 당신의 얼굴을 핥으려 한다."
+
+'''-or''' : 
+
+'''혹은''' :
+
+"Woof, woof!"
+
+"왈, 왈!"
+
+
+The dog picks up a bowl in his mouth and holds it up to you.
+
+개가 그릇을 입에 물고 당신에게 내민다.
+
+You see that it has several coins in it already. Do you give him any money?
+
+그릇 안에는 이미 동전이 몇 닢 들어 있는 것이 보인다. 그에게 돈을 주겠는가?
+
+'''no'''-After a while the dog sets down the bowl, lies down, and starts whimpering.
+
+'''아니오'''-잠시 뒤 개는 그릇을 내려놓고 엎드려 낑낑거리기 시작한다.
+
+'''yes'''-How much do you give?
+
+'''예'''-얼마를 주겠는가?
+
+'''have enough'''-You don't have that much.
+
+'''충분히 있다면'''-당신에게는 그만한 돈이 없다.
+
+'''don't have enough'''-The dog seems pleased.
+
+'''충분히 없다면'''-개가 기뻐하는 듯하다.
+
+
+[[Category:Ultima6Translation]]

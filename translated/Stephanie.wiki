@@ -1,0 +1,339 @@
+[[image:t_148.jpg]]
+
+
+=='''Stephanie'''<br><br>'''스테파니'''==
+
+
+
+===Introduction===
+
+a young woman who stares into the distance.
+
+먼 곳을 응시하는 젊은 여인이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"I recognize your voice." She smiles.
+
+"목소리를 알아보겠어요." 그녀가 미소 짓는다.
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello? Is someone there?"
+
+"여보세요? 거기 누구 계세요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Step</span>hanie, but you can call me '<span style="color:red">Step</span>h.'"
+
+"<span style="color:blue">스테파니</span>예요. 하지만 '<span style="color:blue">스테프</span>'라고 부르셔도 돼요."
+
+
+'''step''' : 
+
+'''스테파니,스테프''' :
+
+"That's better."
+
+"그게 더 좋네요."
+
+
+'''heal''' : 
+
+'''치료''' :
+
+'''If shop closed''' :
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게를 열었을 때 와 주세요!"
+
+'''If healthy''' : 
+
+'''건강하다면''' :
+
+After touching your brow she states, "You feel fine to me."
+
+당신의 이마를 만져 본 뒤 그녀가 말한다. "제가 느끼기엔 괜찮으신데요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+She feels each brow and holds her ear close to your mouths.
+
+그녀는 한 사람씩 이마를 짚어 보고 여러분의 입 가까이에 귀를 가져다 댄다.
+
+'''If unhealthy''' : 
+
+'''건강하지 않다면''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"I sense your injury, <Character Name>."
+
+"다치신 곳이 느껴져요, <Character Name>."
+
+"Will you make an offering of 25 gold?"
+
+"금화 25냥을 봉헌하시겠어요?"
+
+'''yes'''-She closes her eyes, puts a delicate hand on your brow and chants softly.
+
+'''예'''-그녀가 눈을 감고 가녀린 손을 당신의 이마에 얹은 채 나직이 읊조린다.
+
+You feel much better.
+
+당신은 몸이 한결 나아진다.
+
+'''no'''-"I cannot <span style="color:red">heal</span> you if you won't tithe."
+
+'''아니오'''-"헌금을 하지 않으시면 <span style="color:blue">치료</span>해 드릴 수 없어요."
+
+'''yes, but no gold''' : 
+
+'''예, 그러나 금화가 없다면''' :
+
+'''low karma''' : 
+
+'''카르마가 낮다면''' :
+
+"I'm sorry. Without an offering I cannot <span style="color:red">heal</span> you."
+
+"미안해요. 봉헌 없이는 <span style="color:blue">치료</span>해 드릴 수 없어요."
+
+'''high karma''' : 
+
+'''카르마가 높다면''' :
+
+"I sense your hesitation is based on your empty pockets."
+
+"망설이시는 까닭이 빈 주머니 때문이라는 게 느껴져요."
+
+"I also sense your cause is a just one."
+
+"품으신 대의가 정당하다는 것도 느껴져요."
+
+She closes her eyes, puts a delicate hand on your brow and chants softly.
+
+그녀가 눈을 감고 가녀린 손을 당신의 이마에 얹은 채 나직이 읊조린다.
+
+You feel much better.
+
+당신은 몸이 한결 나아진다.
+
+Her blue eyes pierce you. "What else can I do for you?"
+
+그녀의 푸른 눈이 당신을 꿰뚫는다. "달리 더 도와드릴 일이 있나요?"
+
+
+'''cure''' : 
+
+'''해독''' :
+
+'''If shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게를 열었을 때 와 주세요!"
+
+'''If not poisoned''' : 
+
+'''중독되지 않았다면''' :
+
+She lifts your hand against her lips. "You are not poisoned."
+
+그녀가 당신의 손을 들어 자기 입술에 댄다. "중독되지 않으셨어요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+Holding each hand against her lips she states "You are not poisoned."
+
+한 사람씩 손을 자기 입술에 대 보며 그녀가 말한다. "중독되지 않으셨어요."
+
+'''If poisoned''' : 
+
+'''중독되었다면''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"I sense that you are poisoned, <Character Name>."
+
+"중독되신 것이 느껴져요, <Character Name>."
+
+"Will you make an offering of 5 gold?"
+
+"금화 5냥을 봉헌하시겠어요?"
+
+'''yes'''-Placing your hand over her heart, she closes her eyes and whispers something.
+
+'''예'''-당신의 손을 자기 가슴 위에 얹고, 그녀가 눈을 감은 채 무언가를 속삭인다.
+
+The fever leaves your brow.
+
+당신의 이마에서 열이 가신다.
+
+'''no'''-"Without the offering I cannot <span style="color:red">cure</span> you."
+
+'''아니오'''-"봉헌 없이는 <span style="color:blue">해독</span>해 드릴 수 없어요."
+
+'''yes, but not enough gold''' : 
+
+'''예, 그러나 금화가 부족하다면''' :
+
+"I'm sorry. Without an offering I cannot <span style="color:red">cure</span> you."
+
+"미안해요. 봉헌 없이는 <span style="color:blue">해독</span>해 드릴 수 없어요."
+
+A tear comes to her eyes.
+
+그녀의 눈에 눈물이 맺힌다.
+
+"I should have known you would not ask unless you were in grave need."
+
+"절박한 처지가 아니고서는 부탁하실 리 없다는 걸 알았어야 했는데."
+
+"Come, put your hand on my heart."
+
+"자, 제 가슴에 손을 얹으세요."
+
+Placing your hand over her heart, she closes her eyes and whispers something.
+
+당신의 손을 자기 가슴 위에 얹고, 그녀가 눈을 감은 채 무언가를 속삭인다.
+
+The fever leaves your brow.
+
+당신의 이마에서 열이 가신다.
+
+
+'''resu''' : 
+
+'''부활''' :
+
+'''If all alive''' : 
+
+'''모두 살아 있다면''' :
+
+"But I sense none with you are dead."
+
+"하지만 함께 계신 분들 가운데 죽은 이는 없는 것으로 느껴지는데요."
+
+'''If shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when I'm open!"
+
+"가게를 열었을 때 와 주세요!"
+
+'''If shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"I sense that someone has met a terrible fate."
+
+"누군가 끔찍한 운명을 맞았다는 게 느껴져요."
+
+"Will you make an offering of 350 gold?"
+
+"금화 350냥을 봉헌하시겠어요?"
+
+'''no'''-"Then there is nothing I can do save grieve with you."
+
+'''아니오'''-"그렇다면 제가 할 수 있는 일은 함께 슬퍼해 드리는 것뿐이에요."
+
+'''yes, but not enough gold'''-"You haven't enough gold."
+
+'''예, 그러나 금화가 부족하다면'''-"금화가 모자라시네요."
+
+"I'm sorry, all I can do is grieve with you."
+
+"미안해요, 제가 할 수 있는 건 함께 슬퍼해 드리는 것뿐이에요."
+
+'''yes, have enough gold'''<-Your party takes up a collection for their fallen comrade.
+
+'''예, 금화가 충분하다면'''<-일행이 쓰러진 동료를 위해 돈을 모은다.
+
+<NPC Name> lays hands upon the corpse...
+
+<NPC Name>가 시신에 손을 얹는다...
+
+"Doman..."
+
+"Doman..."
+
+"thixus..."
+
+"thixus..."
+
+"anretu!"
+
+"anretu!"
+
+And the dead live again!
+
+그러자 죽은 자가 다시 살아난다!
+
+'''If more dead''' : 
+
+'''죽은 이가 더 있다면''' :
+
+"I sense that others have been lost as well..."
+
+"다른 분들도 목숨을 잃었다는 게 느껴져요..."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"We have no 'jobs' here as such."
+
+"이곳에는 딱히 '직업'이라 할 것이 없어요."
+
+"But I can <span style="color:red">heal</span>, <span style="color:red">cure</span> and <span style="color:red">resu</span>rrect."
+
+"하지만 <span style="color:blue">치료</span>와 <span style="color:blue">해독</span>, 그리고 <span style="color:blue">부활</span>은 해 드릴 수 있어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good <Time of Day>, my friend. Take care." Her long lashes flitter a moment.
+
+"좋은 <시간> 보내세요, 벗이여. 몸조심하세요." 그녀의 긴 속눈썹이 잠시 파르르 떨린다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I don't think I'm the one to ask that of."
+
+"그건 제게 물으실 일이 아닌 것 같아요."
+
+
+[[Category:Ultima6Translation]]

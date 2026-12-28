@@ -1,0 +1,126 @@
+[[image:t_161.jpg]]
+
+
+=='''Tessa'''<br><br>'''테사'''==
+
+
+
+===Introduction===
+
+a well dressed woman.
+
+잘 차려입은 여자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Welcome again to Serpent's Hold, Avatar!"
+
+"서펜트 홀드에 다시 오신 걸 환영해요, 아바타님!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Ah, <Gender> <Avatar Name>! A sailor from Britain said thou had returned to the land!"
+
+"아, <성별> <이름>! 브리튼에서 온 뱃사람이 당신이 이 땅에 돌아왔다고 하더군요!"
+
+"How glad I am to see that it is true!"
+
+"그 말이 사실인 걸 보니 얼마나 기쁜지 몰라요!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Tessa. We met during thy last quest, Avatar!"
+
+"테사예요. 지난번 탐험 때 만났잖아요, 아바타님!"
+
+"Strange that thou didst not recognize me."
+
+"저를 알아보지 못하시다니 이상하네요."
+
+"I would have hoped that the past <span style="color:red">year</span>s had not taken that much <span style="color:red">toll</span> on me!"
+
+"지난 <span style="color:blue">세월</span>이 제게 그렇게까지 큰 <span style="color:blue">흔적</span>을 남기지는 않았기를 바랐는데요!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm the keeper of the <span style="color:red">Flam</span>e of <span style="color:red">Cour</span>age."
+
+"<span style="color:blue">용기</span>의 <span style="color:blue">불꽃</span>을 지키는 사람이에요."
+
+"I also help my <span style="color:red">husb</span>and <span style="color:red">Simo</span>n run this town."
+
+"<span style="color:blue">남편</span> <span style="color:blue">사이먼</span>을 도와 이 마을을 꾸려 가기도 해요."
+
+"How fortunate we were to come here after the <span style="color:red">eart</span>hquake!"
+
+"<span style="color:blue">지진</span> 뒤에 이곳으로 오게 된 게 얼마나 다행이었는지 몰라요!"
+
+
+'''husb,simo''' : 
+
+'''남편,사이먼''' :
+
+"He is the lord of this hold."
+
+"이 요새의 영주예요."
+
+
+'''flam,cour''' : 
+
+'''불꽃,용기''' :
+
+"You'll find many <span style="color:red">cour</span>ageous fighters here!"
+
+"이곳에서는 <span style="color:blue">용기</span> 있는 전사를 많이 만나실 거예요!"
+
+
+'''eart,toll,year''' : 
+
+'''지진,흔적,세월''' :
+
+"After thy last quest, there were many great <span style="color:red">eart</span>hquakes."
+
+"당신의 지난번 탐험이 끝난 뒤, 큰 <span style="color:blue">지진</span>이 여러 번 일어났어요."
+
+"The island of Bordermarch sank into the sea, along with our keep!"
+
+"보더마치 섬이 우리 성채와 함께 바다 속으로 가라앉았답니다!"
+
+"Only through great fortune did <span style="color:red">Simo</span>n and I make it off the island alive!"
+
+"<span style="color:blue">사이먼</span>과 제가 살아서 섬을 빠져나온 건 그저 천운이었어요!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, Avatar! Be brave in thy quest!"
+
+"안녕히 가세요, 아바타님! 탐험 길에 용감하시기를!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Pardon?"
+
+"네?"
+
+
+[[Category:Ultima6Translation]]

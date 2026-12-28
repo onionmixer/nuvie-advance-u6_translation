@@ -1,0 +1,140 @@
+[[image:t_042.jpg]]
+
+
+=='''Derydlus'''<br><br>'''데리들러스'''==
+
+
+
+===Introduction===
+
+a man who looks very amused--whether with his surroundings or himself is hard to say.
+
+주위가 재미있는 건지 자기 자신이 재미있는 건지는 알기 어렵지만, 무척 즐거워 보이는 남자다.
+
+
+
+===대화===
+
+"Ah, welcome, <Gender>! Come have a <span style="color:red">drin</span>k with me!"
+
+"아, 어서 오시오, <성별>! 이리 와서 나랑 <span style="color:blue">술</span> 한잔합시다!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Have you had your fortune told yet?"
+
+"점은 벌써 봤소?"
+
+'''yes/no'''-"Some people think <span style="color:red">Penu</span>mbra's a hoax. But she knows her stuff. You should bear with her - she can truly be of great assistance to you."
+
+'''예/아니오'''-"<span style="color:blue">페넘브라</span>를 사기꾼으로 여기는 사람들도 있소. 하지만 그 여자는 제 일을 제대로 아는 사람이오. 좀 참고 들어 주시오 - 당신에게 정말 큰 도움이 될 수 있으니."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Derydlus. And what was yours again?"
+
+"데리들러스요. 그런데 당신 이름이 뭐라고 했더라?"
+
+"Oh, yes, of course. Come, have a seat."
+
+"아, 그렇지, 물론이오. 자, 앉으시오."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Trying to <span style="color:red">disc</span>over all the <span style="color:red">subt</span>leties of <span style="color:red">Fras</span>ier's <span style="color:red">Foll</span>y is almost a career in itself!"
+
+"'<span style="color:blue">프레이저</span>의 <span style="color:blue">객기</span>'의 <span style="color:blue">오묘</span>함을 남김없이 <span style="color:blue">발견</span>해 내려는 것만 해도 거의 직업이나 다름없소!"
+
+He smiles.
+
+그가 빙긋 웃는다.
+
+
+'''drin''' : 
+
+'''술''' :
+
+"Aye, this is the home of <span style="color:red">Fras</span>ier's <span style="color:red">Foll</span>y!"
+
+"암, 여기가 바로 '<span style="color:blue">프레이저</span>의 <span style="color:blue">객기</span>'의 본고장이오!"
+
+
+'''subt,disc,fras,foll''' : 
+
+'''오묘,발견,프레이저,객기''' :
+
+"In all the towns of Britannia, you'll find no better brew."
+
+"브리타니아의 어느 마을을 가도 이보다 나은 술은 못 찾을 거요."
+
+
+'''mand''' : 
+
+'''맨드레이크''' :
+
+"Here's to <span style="color:red">Mand</span>rake!"
+
+"<span style="color:blue">맨드레이크</span>를 위하여!"
+
+
+'''manr''' : 
+
+'''맨렐''' :
+
+"My <span style="color:red">drin</span>king buddy! Let's <span style="color:red">drin</span>k a toast to him, wherever he is."
+
+"내 <span style="color:blue">술</span>친구! 어디에 있든 그 친구를 위해 <span style="color:blue">술</span> 한잔 들고 건배합시다."
+
+'''If Manrel present''' : 
+
+'''맨렐이 함께 있다면''' :
+
+"I'll <span style="color:red">drin</span>k to that!"
+
+"거기에 나도 <span style="color:blue">술</span> 한잔 들겠소!"
+
+
+'''penu''' : 
+
+'''페넘브라''' :
+
+"She's a strange one, but she has the gift."
+
+"별난 여자지만, 재주는 타고났소."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Leaving already? And you're not even wobbling yet..."
+
+"벌써 가시오? 아직 비틀거리지도 않는데..."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I'll <span style="color:red">drin</span>k to that," he says, suiting action to words.
+
+"거기에 <span style="color:blue">술</span> 한잔 들겠소." 그가 말하고는 그 말대로 잔을 기울인다.
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"'<Last Input>? Aye, indeed! A toast to <Last Input>!"
+
+"'<입력>? 암, 그렇고말고! <입력>에 건배!"
+
+
+[[Category:Ultima6Translation]]

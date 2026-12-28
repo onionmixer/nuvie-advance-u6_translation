@@ -1,0 +1,323 @@
+[[image:t_102.jpg]]
+
+
+=='''Marissa'''<br><br>'''마리사'''==
+
+
+
+===Introduction===
+
+a finely adorned woman with a tight mouth and wide eyes.
+
+입을 꼭 다물고 눈을 크게 뜬, 곱게 치장한 여자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again."
+
+"또 뵙네요."
+
+'''Initial visit''' :
+
+'''첫 방문시''' :
+
+"Hello." She bows formally.
+
+"안녕하세요." 그녀가 격식을 차려 허리를 숙인다.
+
+'''At pub''' : 
+
+'''술집에 있다면''' :
+
+She bows stiffly. "I'm sorry, good madam/sir, but my shop is closed for now."
+
+그녀가 뻣뻣하게 허리를 숙인다. "죄송하지만 부인/나리, 지금은 가게를 닫았어요."
+
+"See me some other time, when I am available for business."
+
+"제가 영업할 수 있는 다른 때에 찾아오세요."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Marissa. You may call me '@<span style="color:red">Miss</span> <span style="color:red">Trih</span>une."
+
+"마리사예요. '@<span style="color:blue">미스</span> <span style="color:blue">트라이훈</span>이라고 부르셔도 돼요."
+
+
+'''miss,trih''' : 
+
+'''미스,트라이훈''' :
+
+"Yes, that is much better."
+
+"네, 그게 훨씬 낫군요."
+
+
+'''buy,tuni,dres,pant,clot''' : 
+
+'''구입,튜닉,드레스,바지,천,옷''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Suit yourself," she sniffs, offended.
+
+"마음대로 하세요." 그녀가 기분이 상해 콧방귀를 뀐다.
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+1. <span style="color:red">Tuni</span>c
+
+1. <span style="color:blue">튜닉</span>
+
+2. <span style="color:red">Dres</span>s
+
+2. <span style="color:blue">드레스</span>
+
+3. <span style="color:red">Pant</span>s
+
+3. <span style="color:blue">바지</span>
+
+"Which one?"
+
+"어느 것으로 하시겠어요?"
+
+"It'll cost you 1 gold for that <Item Name>. Interested?"
+
+"그 <Item Name> 값은 금화 1냥이에요. 사시겠어요?"
+
+'''yes, full'''-"You look pretty full to me."
+
+'''예, 소지품 여유가 없다면'''-"짐이 꽉 찬 것 같은데요."
+
+'''yes'''-"Excellent!" After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+'''예'''-"훌륭해요!" <Character Name>의 금화를 받은 뒤, <NPC Name>가 <Item Name>을 건넨다.
+
+'''yes, no gold'''-<NPC Name> looks at <Character Name>. "How rude! Don't ask for something you can't pay for!"
+
+'''예, 금화가 없다면'''-<NPC Name>가 <Character Name>를 본다. "무례하군요! 값을 치르지도 못할 물건을 달라고 하지 마세요!"
+
+'''no'''-"Suit yourself," she sniffs, offended.
+
+'''아니오'''-"마음대로 하세요." 그녀가 기분이 상해 콧방귀를 뀐다.
+
+
+'''sell''' : 
+
+'''판매''' :
+
+'''No cloth for sale''' : 
+
+'''팔 천이 없다면''' :
+
+"Sorry, none of you has anything of interest."
+
+"미안하지만 쓸 만한 걸 가진 분이 아무도 없네요."
+
+"Which of you?"
+
+"어느 분이세요?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Just as well. That <span style="color:red">clot</span>h is rather shabby..."
+
+"차라리 잘됐네요. 그 <span style="color:blue">천</span>은 좀 볼품없으니까요..."
+
+'''Character has no cloth''' : 
+
+'''인물에게 천이 없다면''' :
+
+"I don't see any <span style="color:red">clot</span>h, other than what you're wearing!"
+
+"<span style="color:blue">천</span>이라고는 입고 계신 것 말고는 안 보이는데요!"
+
+'''Have cloth''' :
+
+'''천이 있다면''' :
+
+<NPC Name> turns to <Character Name> and asks "Will you take 20 gold for that <span style="color:red">clot</span>h?"
+
+<NPC Name>가 <Character Name>를 돌아보며 묻는다. "그 <span style="color:blue">천</span>을 금화 20냥에 넘기시겠어요?"
+
+'''yes'''-"Done!" She hands <Character Name> 20 gold pieces and takes the <span style="color:red">clot</span>h.
+
+'''예'''-"좋아요!" 그녀가 <Character Name>에게 금화 20냥을 건네고 <span style="color:blue">천</span>을 받는다.
+
+'''no'''-"Just as well. That <span style="color:red">clot</span>h is rather shabby..."
+
+'''아니오'''-"차라리 잘됐네요. 그 <span style="color:blue">천</span>은 좀 볼품없으니까요..."
+
+
+'''silk''' : 
+
+'''비단''' :
+
+"Yes, I can work with <span style="color:red">silk</span>. But 'tis out of <span style="color:red">fash</span>ion..."
+
+"네, <span style="color:blue">비단</span>도 다룰 수 있어요. 하지만 <span style="color:blue">유행</span>이 지났지요..."
+
+"Nobody wears <span style="color:red">silk</span> <span style="color:red">clot</span>hes this season."
+
+"이번 철에는 아무도 <span style="color:blue">비단</span> <span style="color:blue">옷</span>을 입지 않아요."
+
+
+'''arbe''' : 
+
+'''아르베스''' :
+
+"Oh, he's a threadmaker who lives here in town."
+
+"아, 이 마을에 사는 실 만드는 사람이에요."
+
+"Silly little man, but a fine spinner."
+
+"우스꽝스러운 작은 양반이지만, 실 잣는 솜씨는 좋아요."
+
+"I get all my thread straight from him. No other source would do."
+
+"저는 실을 전부 그 사람한테서 바로 받아요. 다른 데 것은 쓸 수가 없거든요."
+
+
+'''bolt''' : 
+
+'''필''' :
+
+"Yes, that silly <span style="color:red">Arbe</span>th person can spin spidersilk into thread."
+
+"네, 그 우스꽝스러운 <span style="color:blue">아르베스</span>라는 사람이 거미줄을 자아 실로 만들 수 있어요."
+
+"Charlotte, from New Magincia, weaves thread into <span style="color:red">silk</span> <span style="color:red">clot</span>h."
+
+"뉴 마진시아의 샬럿은 실을 짜서 <span style="color:blue">비단</span> <span style="color:blue">천</span>으로 만들고요."
+
+"Bring me a <span style="color:red">bolt</span> of her finest <span style="color:red">silk</span> <span style="color:red">clot</span>h, and then I can sew you a <span style="color:red">silk</span> <span style="color:red">bag</span>."
+
+"그 사람의 가장 고운 <span style="color:blue">비단</span> <span style="color:blue">천</span> 한 <span style="color:blue">필</span>을 가져오세요. 그러면 <span style="color:blue">비단</span> <span style="color:blue">자루</span>를 지어 드릴 수 있어요."
+
+
+'''ball,mamm,bag,plan''' : 
+
+'''열기구,거대,자루,설계도''' :
+
+"Oh, I understand. A large <span style="color:red">silk</span> <span style="color:red">bag</span>."
+
+"아, 알겠어요. 커다란 <span style="color:blue">비단</span> <span style="color:blue">자루</span> 말이군요."
+
+"Well, 'tis hardly a challenge for one of my skills. But, since it is important, I'll do it."
+
+"글쎄요, 제 솜씨에는 일거리라고 할 것도 못 되지만요. 그래도 중요한 일이라니 해 드리지요."
+
+'''If no plans''' : 
+
+'''설계도가 없다면''' :
+
+"But I'll need to see the <span style="color:red">plan</span>s."
+
+"하지만 <span style="color:blue">설계도</span>를 봐야 해요."
+
+'''If no silk''' : 
+
+'''비단이 없다면''' :
+
+"But I'll need a <span style="color:red">bolt</span> of <span style="color:red">silk</span> to do it, of course."
+
+"하지만 물론, 그러려면 <span style="color:blue">비단</span> 한 <span style="color:blue">필</span>이 있어야 해요."
+
+'''If have silk and plans''' : 
+
+'''비단과 설계도가 있다면''' :
+
+"But it will cost you 75 gold. Alright?"
+
+"하지만 금화 75냥이 들어요. 괜찮으세요?"
+
+'''yes, but no gold'''-"Come back when you have the gold, <Character Name>."
+
+'''예, 그러나 금화가 없다면'''-"금화가 생기면 다시 오세요, <Character Name>."
+
+'''yes'''-She takes the <span style="color:red">silk</span> <span style="color:red">clot</span>h and begins to work, following the <span style="color:red">ball</span>oon <span style="color:red">plan</span>s.
+
+'''예'''-그녀가 <span style="color:blue">비단</span> <span style="color:blue">천</span>을 받아 들고 <span style="color:blue">열기구</span> <span style="color:blue">설계도</span>를 따라 일을 시작한다.
+
+She works in silence, intent on her sewing.
+
+그녀는 바느질에 몰두해 말없이 일한다.
+
+After a while, she completes the <span style="color:red">silk</span> <span style="color:red">bag</span>.
+
+얼마 뒤, 그녀가 <span style="color:blue">비단</span> <span style="color:blue">자루</span>를 완성한다.
+
+"There, 'tis done!" she cries, handing you the <span style="color:red">bag</span>.
+
+"자, 다 됐어요!" 그녀가 외치며 당신에게 <span style="color:blue">자루</span>를 건넨다.
+
+'''no'''-"Very well," she sniffs, offended.
+
+'''아니오'''-"알겠어요." 그녀가 기분이 상해 콧방귀를 뀐다.
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I create garments of the <span style="color:red">high</span>est <span style="color:red">fash</span>ion."
+
+"<span style="color:blue">최고</span>의 <span style="color:blue">유행</span>을 따르는 의복을 지어요."
+
+
+'''high,fash''' : 
+
+'''최고,유행''' :
+
+"<span style="color:red">Clot</span>hes fit to see the King in."
+
+"임금님을 뵈러 갈 때 입어도 손색없는 <span style="color:blue">옷</span>이지요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Yes, well, come see me again." She yawns widely.
+
+"네, 뭐, 또 찾아오세요." 그녀가 크게 하품한다.
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Hmph! I am not a gossip, <Gender>."
+
+"흥! 저는 남의 말이나 하고 다니는 사람이 아니에요, <성별>."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"'Tis not my place to speak of that..."
+
+"그건 제가 말할 처지가 아니에요..."
+
+
+[[Category:Ultima6Translation]]

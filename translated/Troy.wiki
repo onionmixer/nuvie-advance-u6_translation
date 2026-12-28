@@ -1,0 +1,170 @@
+[[image:t_73.jpg]]
+
+
+=='''Troy'''<br><br>'''트로이'''==
+
+
+
+===Introduction===
+
+a spidery looking man with delicate hands.
+
+섬세한 손을 지닌, 거미처럼 가늘고 길쭉해 보이는 남자다.
+
+
+
+===대화===
+
+"Hello."
+
+"안녕하십니까."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"My name is Troy."
+
+"제 이름은 트로이입니다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I make <span style="color:red">cloc</span>ks. The <span style="color:red">move</span>ments of the various
+
+"<span style="color:blue">시계</span>를 만듭니다. 그 <span style="color:blue">움직임</span>을 보면, 갖가지
+
+<span style="color:red">part</span>s are very <span style="color:red">compl</span>ex and <span style="color:red">inte</span>rconnected."
+
+<span style="color:blue">부품</span>이 아주 <span style="color:blue">복잡</span>하게 서로 <span style="color:blue">맞물려</span> 있지요."
+
+"Like the @<span style="color:red">moon</span>s and <span style="color:red">star</span>s, or the <span style="color:red">piec</span>es on a <span style="color:red">ches</span>s <span style="color:red">boar</span>d."
+
+"마치 @<span style="color:blue">달</span>과 <span style="color:blue">별</span>처럼, 또는 <span style="color:blue">체스</span><span style="color:blue">판</span> 위의 <span style="color:blue">말</span>처럼 말입니다."
+
+
+'''cloc,move,part,compl,inte''' : 
+
+'''시계,움직임,부품,복잡,맞물려''' :
+
+"The <span style="color:red">tick</span>ing of <span style="color:red">cloc</span>ks is the <span style="color:red">puls</span>e of <span style="color:red">civi</span>lization."
+
+"<span style="color:blue">시계</span>의 <span style="color:blue">똑</span>딱임은 <span style="color:blue">문명</span>의 <span style="color:blue">맥박</span>입니다."
+
+
+'''puls,civi''' : 
+
+'''맥박,문명''' :
+
+"Without <span style="color:red">cloc</span>ks, people would just sit around uselessly, with no idea what to do next!"
+
+"<span style="color:blue">시계</span>가 없다면 사람들은 다음에 무얼 해야 할지도 모른 채 하릴없이 앉아만 있을 겁니다!"
+
+
+'''tick,soun''' : 
+
+'''똑,소리''' :
+
+"Of course, the <span style="color:red">tick</span>s would be useless without the <span style="color:red">tock</span>s."
+
+"물론 <span style="color:blue">딱</span>이 없으면 <span style="color:blue">똑</span>도 쓸모가 없겠지요."
+
+
+'''tock''' : 
+
+'''딱''' :
+
+"They're much deeper <span style="color:red">soun</span>ding and more satisfying than <span style="color:red">tick</span>s."
+
+"<span style="color:blue">똑</span>보다 훨씬 깊은 <span style="color:blue">소리</span>가 나고 더 흡족하지요."
+
+
+'''moon,star''' : 
+
+'''달,별''' :
+
+"<span style="color:red">Ephe</span>merides is going to build a <span style="color:red">mode</span>l of the whole <span style="color:red">syst</span>em."
+
+"<span style="color:blue">에페메리데스</span>가 그 <span style="color:blue">계</span> 전체의 <span style="color:blue">모형</span>을 만들 겁니다."
+
+"I helped him <span style="color:red">desi</span>gn the <span style="color:red">gear</span>work that makes it go."
+
+"그것을 움직이는 <span style="color:blue">톱니바퀴</span> 장치의 <span style="color:blue">설계</span>를 제가 도왔지요."
+
+
+'''mode,syst,desi,gear''' : 
+
+'''모형,계,설계,톱니바퀴''' :
+
+"I know all about <span style="color:red">gear</span>s."
+
+"<span style="color:blue">톱니바퀴</span>라면 모르는 것이 없습니다."
+
+
+'''ephe''' : 
+
+'''에페메리데스''' :
+
+"He lives at the <span style="color:red">Lyca</span>eum."
+
+"그는 <span style="color:blue">리케움</span>에 삽니다."
+
+
+'''lyca''' : 
+
+'''리케움''' :
+
+"It's a great center of <span style="color:red">lear</span>ning."
+
+"<span style="color:blue">배움</span>의 큰 중심지입니다."
+
+
+'''lear''' : 
+
+'''배움''' :
+
+"If you didn't run around asking foolish questions all the time, you might <span style="color:red">lear</span>n something yourself!"
+
+"늘 어리석은 질문이나 하며 돌아다니지 않는다면, 당신도 뭔가 <span style="color:blue">배움</span>을 얻을 수 있을 겁니다!"
+
+
+'''piec,ches,boar''' : 
+
+'''말,체스,판''' :
+
+"I like to play <span style="color:red">ches</span>s. Keeps ones <span style="color:red">mind</span> fit."
+
+"<span style="color:blue">체스</span> 두는 것을 좋아합니다. <span style="color:blue">머리</span>를 튼튼하게 해 주거든요."
+
+
+'''mind''' : 
+
+'''머리''' :
+
+"Some people don't use theirs - but I do."
+
+"자기 머리를 쓰지 않는 사람들도 있지만 - 저는 씁니다."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Until we come into conjunction again."
+
+"우리가 다시 합(合)을 이룰 때까지."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"The <span style="color:red">soun</span>d of the <span style="color:red">cloc</span>ks is so soothing... Excuse me, did you say something?"
+
+"<span style="color:blue">시계</span> <span style="color:blue">소리</span>는 참으로 마음을 가라앉혀 주지요... 실례, 무슨 말씀을 하셨습니까?"
+
+
+[[Category:Ultima6Translation]]

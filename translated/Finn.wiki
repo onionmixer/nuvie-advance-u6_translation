@@ -1,0 +1,299 @@
+[[image:t_163.jpg]]
+
+
+=='''Finn'''<br><br>'''핀'''==
+
+
+
+===Introduction===
+
+a sly looking fellow, dressed in rags.
+
+누더기를 걸친, 교활해 보이는 사내다.
+
+
+
+===대화===
+
+"Hello my good man/woman!"
+
+"여어, 거기 선량한 양반/부인!"
+
+
+'''name,who,susp''' : 
+
+'''이름,누구,의심''' :
+
+"He glances around quickly, to see if anyone seems to be listening. "I'm <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish. But don't tell anyone."
+
+"그가 누가 엿듣고 있지는 않은지 재빨리 주위를 살핀다. "난 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>야. 하지만 아무한테도 말하지 마."
+
+"I'm in <span style="color:red">disg</span>uise so I can <span style="color:red">ming</span>le with the <span style="color:red">comm</span>oners."
+
+"<span style="color:blue">평민</span>들 틈에 <span style="color:blue">섞</span>여 보려고 <span style="color:blue">변장</span>한 거야."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'm pretending to be a <span style="color:red">beg</span>gar. That way nobody will <span style="color:red">susp</span>ect <span style="color:red">who</span> I really am. Here, give me a few coins to keep anyone from getting <span style="color:red">susp</span>icious."
+
+"<span style="color:blue">거지</span>인 척하고 있어. 그래야 내가 진짜 <span style="color:blue">누구</span>인지 아무도 <span style="color:blue">의심</span>하지 않거든. 자, 아무도 <span style="color:blue">의심</span>하지 않게 동전 몇 닢만 줘 봐."
+
+
+'''ming,comm''' : 
+
+'''섞,평민''' :
+
+"Of course, nobody would dare say anything bad about me to my face. Nobody except <span style="color:red">Chuc</span>kles, anyway."
+
+"물론 내 면전에서 감히 내 험담을 할 사람은 없지. <span style="color:blue">처클스</span>만 빼면 말이야."
+
+"But as a <span style="color:red">beg</span>gar, people will tell me just about anything!"
+
+"하지만 <span style="color:blue">거지</span>한테는 사람들이 별의별 얘기를 다 해 준다고!"
+
+
+'''chuc''' : 
+
+'''처클스''' :
+
+"He's in <span style="color:red">disg</span>uise too, you know. He's really <span style="color:red">Blac</span>kthorn."
+
+"그 녀석도 <span style="color:blue">변장</span>한 거야, 알아? 진짜 정체는 <span style="color:blue">블랙손</span>이라고."
+
+
+'''blac''' : 
+
+'''블랙손''' :
+
+"I decided <span style="color:red">bani</span>shment was too <span style="color:red">hars</span>h for him, so I brought him back and made him my <span style="color:red">jest</span>er."
+
+"<span style="color:blue">추방</span>은 그 녀석한테 너무 <span style="color:blue">가혹</span>한 것 같아서, 도로 데려다가 내 <span style="color:blue">광대</span>로 삼았지."
+
+"The real <span style="color:red">Chuc</span>kles is <span style="color:red">tied</span> up in my <span style="color:red">dung</span>eons. I got tired of him making fun of my nose."
+
+"진짜 <span style="color:blue">처클스</span>는 내 <span style="color:blue">지하 감옥</span>에 <span style="color:blue">묶</span>여 있어. 내 코를 놀려 대는 게 지겨워졌거든."
+
+
+'''bani,hars,jest,tied,dung''' : 
+
+'''추방,가혹,광대,묶,지하 감옥''' :
+
+"I'm <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish, and I can do whatever I want to!"
+
+"난 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>야. 내가 하고 싶은 건 뭐든 할 수 있다고!"
+
+
+'''disg''' : 
+
+'''변장''' :
+
+"Very convincing, don't you think? I made it myself."
+
+"감쪽같지, 안 그래? 내가 직접 만들었어."
+
+
+'''loan,roya,trea''' : 
+
+'''대출,왕실,금고''' :
+
+"I've got forty million crowns. Not to <span style="color:red">ment</span>ion my <span style="color:red">secr</span>et <span style="color:red">bank</span> <span style="color:red">acco</span>unts."
+
+"나한텐 금화가 사천만 냥이나 있어. <span style="color:blue">비밀</span> <span style="color:blue">은행</span> <span style="color:blue">계좌</span>는 <span style="color:blue">말</span>할 것도 없고."
+
+
+'''ment,secr,bank,acco''' : 
+
+'''말,비밀,은행,계좌''' :
+
+"I told you not to <span style="color:red">ment</span>ion that!"
+
+"그건 <span style="color:blue">말</span>하지 말랬잖아!"
+
+
+'''lord,brit,beg''' : 
+
+'''로드,영주,브리티시,거지''' :
+
+"I'm really <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish. I can prove it to you. I know all of the <span style="color:red">eigh</span>t <span style="color:red">mant</span>ras, and where the <span style="color:red">rune</span>s are, too!"
+
+"난 진짜 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>야. 증명할 수도 있어. <span style="color:blue">여덟</span> <span style="color:blue">만트라</span>를 전부 알고, <span style="color:blue">룬</span>이 어디 있는지도 알거든!"
+
+
+'''eigh''' : 
+
+'''여덟''' :
+
+"I <span style="color:red">kill</span>ed a <span style="color:red">drag</span>on when I was <span style="color:red">eigh</span>t, you know. With my <span style="color:red">bare</span> <span style="color:red">hand</span>s, too!"
+
+"난 <span style="color:blue">여덟</span> 살 때 <span style="color:blue">용</span>을 <span style="color:blue">죽</span>였어, 알아? 그것도 <span style="color:blue">맨</span><span style="color:blue">손</span>으로!"
+
+
+'''kill,drag,bare,hand''' : 
+
+'''죽,용,맨,손''' :
+
+"He was a big one - but he hadn't <span style="color:red">reck</span>oned with the likes of me. I was a <span style="color:red">toug</span>h <span style="color:red">kid</span>."
+
+"큰 놈이었지. 하지만 나 같은 상대는 놈의 <span style="color:blue">계산</span>에 없었던 거야. 난 <span style="color:blue">질기</span>디질긴 <span style="color:blue">꼬마</span>였거든."
+
+
+'''reck,toug,kid''' : 
+
+'''계산,질기,꼬마''' :
+
+"I was so <span style="color:red">toug</span>h he couldn't chew me, and he had to spit me out. That's when I <span style="color:red">kill</span>ed him."
+
+"내가 어찌나 <span style="color:blue">질기</span>던지 놈이 씹지를 못하고 뱉어 내야 했어. 그때 내가 놈을 <span style="color:blue">죽</span>였지."
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Ok, here are the <span style="color:red">mant</span>ras:
+
+"좋아, <span style="color:blue">만트라</span>는 이래:
+
+justice - do
+
+정의 - do
+
+compassion - re
+
+동정 - re
+
+honor - mi
+
+명예 - mi
+
+valour - fa
+
+용맹 - fa
+
+spirituality - so
+
+영성 - so
+
+humility - la
+
+겸양 - la
+
+sacrifice - ti
+
+희생 - ti
+
+Gosh, wouldn't you know it? The <span style="color:red">Mant</span>ra of Honesty slips my mind at the moment..."
+
+이런, 이럴 줄 누가 알았겠어? 정직의 <span style="color:blue">만트라</span>가 지금 당장은 생각이 안 나네..."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"I'll tell you this, because you look like someone who can keep a <span style="color:red">secr</span>et."
+
+"넌 <span style="color:blue">비밀</span>을 지킬 줄 아는 사람 같으니까 이건 말해 줄게."
+
+"I sent out <span style="color:red">eigh</span>t fake <span style="color:red">rune</span>s to all the <span style="color:red">lord</span>s, to <span style="color:red">fool</span> everybody."
+
+"모두를 <span style="color:blue">속</span>이려고 <span style="color:blue">영주</span>들한테 전부 가짜 <span style="color:blue">룬</span> <span style="color:blue">여덟</span> 개를 보냈어."
+
+"I put all the real ones in a little <span style="color:red">box</span>, and hid it under my <span style="color:red">thro</span>ne."
+
+"진짜는 전부 작은 <span style="color:blue">상자</span>에 넣어서 내 <span style="color:blue">왕좌</span> 밑에 숨겨 놨지."
+
+"You can't see it there, because I turned it <span style="color:red">invi</span>sible!"
+
+"거기 있어도 눈에 안 보여. 내가 <span style="color:blue">투명</span>하게 만들어 놨거든!"
+
+
+'''thro,box,invi,fool''' : 
+
+'''왕좌,상자,투명,속''' :
+
+"A clever trick, or my I'm not <span style="color:red">Finn</span>!"
+
+"기막힌 꾀지. 아니면 내가 <span style="color:blue">핀</span>이 아니게!"
+
+
+'''finn''' : 
+
+'''핀''' :
+
+"Oh, that's just the name I'm pretending to go by. Of course you know I'm really <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish."
+
+"아, 그건 그냥 내가 쓰는 척하는 이름이야. 물론 내가 진짜 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>라는 건 너도 알지."
+
+"I can see you're too smart to be <span style="color:red">fool</span>ed by this <span style="color:red">disg</span>uise."
+
+"넌 똑똑해서 이런 <span style="color:blue">변장</span>에 <span style="color:blue">속</span>지 않는다는 거, 내 눈에 다 보여."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"If you need me later, I'll be at the Blue Boar, <span style="color:red">disg</span>uised as the tavernkeeper."
+
+"나중에 내가 필요하면 푸른 멧돼지로 와. 선술집 주인으로 <span style="color:blue">변장</span>하고 있을 테니까."
+
+"But I won't admit to it there if you ask me... Too many people that might hear."
+
+"하지만 거기서 물어보면 난 아니라고 할 거야... 들을지도 모르는 사람이 너무 많거든."
+
+'''If Shamino in party''' : 
+
+'''샤미노가 일행에 있다면''' :
+
+You see Shamino smiling - an unusual sight.
+
+샤미노가 미소 짓는 것이 보인다. 좀처럼 보기 드문 광경이다.
+
+Noticing your attention, he says "Perhaps there's a little of <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish in us all."
+
+당신이 쳐다보는 것을 알아챈 그가 말한다. "어쩌면 우리 모두 안에 <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>가 조금씩은 있는지도 모르지."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Oh, I know all about that. But I think you'd be better off if you learned about it on your own."
+
+"아, 그거라면 내가 다 알지. 하지만 네 힘으로 알아보는 편이 너한테 더 좋을 것 같아."
+
+
+Do you give him any money?
+
+그에게 돈을 주겠는가?
+
+'''no'''-"Broke, are you? Well, come by after I'm done with this <span style="color:red">disg</span>uise,and I'll give you a <span style="color:red">loan</span> from the <span style="color:red">roya</span>l <span style="color:red">trea</span>sury."
+
+'''아니오'''-"빈털터리야? 뭐, 이 <span style="color:blue">변장</span>이 끝난 다음에 들러. <span style="color:blue">왕실</span> <span style="color:blue">금고</span>에서 <span style="color:blue">대출</span>해 줄게."
+
+'''yes'''-How much do you give?
+
+'''예'''-얼마를 주겠는가?
+
+'''Too much''' : 
+
+'''너무 많다면''' :
+
+You don't have that much.
+
+당신에게는 그만한 돈이 없다.
+
+'''Have enough''' : 
+
+'''돈이 충분하다면''' :
+
+He takes the money. "Good. I'll get this back to you later."
+
+그가 돈을 받는다. "좋아. 이건 나중에 돌려줄게."
+
+
+[[Category:Ultima6Translation]]

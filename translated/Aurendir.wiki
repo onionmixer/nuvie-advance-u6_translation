@@ -1,0 +1,244 @@
+[[image:t_98.jpg]]
+
+
+=='''Aurendir'''<br><br>'''오렌디르'''==
+
+
+
+===Introduction===
+
+a short man dressed in shepherds clothing.
+
+양치기 차림을 한 키 작은 남자다.
+
+
+
+===대화===
+
+"Hi there!"
+
+"안녕하세요!"
+
+"Is there anything I can do for you?"
+
+"뭐 도와 드릴 일이라도 있나요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Once</span> I was Aurendir the <span style="color:red">migh</span>ty - now I live a more <span style="color:red">mode</span>st <span style="color:red">life</span>."
+
+"<span style="color:blue">한때</span>는 <span style="color:blue">위대</span>한 오렌디르였지만, 지금은 좀 더 <span style="color:blue">소박</span>한 <span style="color:blue">삶</span>을 살고 있어요."
+
+
+'''job,life,shep''' : 
+
+'''직업,삶,양치기''' :
+
+"I came here to <span style="color:red">medi</span>tate, <span style="color:red">tend</span> <span style="color:red">shee</span>p and sell <span style="color:red">wool</span>."
+
+"<span style="color:blue">명상</span>하고, <span style="color:blue">양</span>을 <span style="color:blue">돌보</span>고, <span style="color:blue">양모</span>를 팔려고 여기 왔어요."
+
+
+'''tend,shee''' : 
+
+'''돌보,양''' :
+
+"So they can be <span style="color:red">shor</span>n."
+
+"털을 <span style="color:blue">깎</span>을 수 있게요."
+
+
+'''shor''' : 
+
+'''깎''' :
+
+"To make <span style="color:red">wool</span>. People <span style="color:red">buy</span> it from me."
+
+"<span style="color:blue">양모</span>를 얻으려고요. 사람들이 저한테서 <span style="color:blue">구입</span>해 가요."
+
+
+'''wool''' : 
+
+'''양모''' :
+
+"It's used to make <span style="color:red">thre</span>ad."
+
+"<span style="color:blue">실</span>을 만드는 데 써요."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+Would you like some <span style="color:red">wool</span>?"
+
+<span style="color:blue">양모</span> 좀 드릴까요?"
+
+'''no'''-
+
+'''아니오'''-
+
+'''yes'''-"Okay."
+
+'''예'''-"좋아요."
+
+"Which of you?"
+
+"어느 분이세요?"
+
+"I charge 5 gold for a bale of <span style="color:red">wool</span>. Would you like some?"
+
+"<span style="color:blue">양모</span> 한 꾸러미에 금화 5냥 받아요. 사시겠어요?"
+
+'''yes, but full'''-"You look pretty full to me."
+
+'''예, 그러나 소지품 여유가 없다면'''-"짐이 꽉 찬 것 같은데요."
+
+'''yes'''-"Very good." After accepting <Character Name>'s gold, <NPC Name> hands over the <span style="color:red">wool</span>.
+
+'''예'''-"아주 좋아요." <Character Name>의 금화를 받은 뒤, <NPC Name>가 <span style="color:blue">양모</span>를 건넨다.
+
+'''yes, but no gold'''-"I'm sorry, but you don't seem to have enough money."
+
+'''예, 그러나 금화가 없다면'''-"미안하지만 돈이 모자란 것 같네요."
+
+'''no'''-
+
+'''아니오'''-
+
+"It was a pleasure doing business with you."
+
+"거래해서 즐거웠어요."
+
+
+'''thre''' : 
+
+'''실''' :
+
+"To be <span style="color:red">wove</span>n into <span style="color:red">clot</span>h."
+
+"<span style="color:blue">짜</span>서 <span style="color:blue">천</span>으로 만들지요."
+
+
+'''wove,clot''' : 
+
+'''짜,천''' :
+
+"You can make <span style="color:red">robe</span>s from it."
+
+"그걸로 <span style="color:blue">로브</span>를 지을 수 있어요."
+
+
+'''robe''' : 
+
+'''로브''' :
+
+"I wear a <span style="color:red">robe</span> while I <span style="color:red">tend</span> <span style="color:red">shee</span>p. It's all part of <span style="color:red">life</span>'s great <span style="color:red">circ</span>le."
+
+"저는 <span style="color:blue">양</span>을 <span style="color:blue">돌보</span>는 동안 <span style="color:blue">로브</span>를 입어요. 이게 다 <span style="color:blue">삶</span>의 커다란 <span style="color:blue">순환</span>의 일부지요."
+
+
+'''life,circ''' : 
+
+'''삶,순환''' :
+
+"From <span style="color:red">eart</span>h, to <span style="color:red">gras</span>s, to <span style="color:red">shee</span>p, to me... when I <span style="color:red">die</span>, I'll return to the <span style="color:red">eart</span>h."
+
+"<span style="color:blue">흙</span>에서 <span style="color:blue">풀</span>로, <span style="color:blue">양</span>으로, 저에게로... 제가 <span style="color:blue">죽</span>으면 다시 <span style="color:blue">흙</span>으로 돌아가겠지요."
+
+
+'''die,buri,back,eart,gras''' : 
+
+'''죽,묻힘,돌아감,흙,풀''' :
+
+"That's right."
+
+"맞아요."
+
+
+'''once,migh,mode,humi,humb''' : 
+
+'''한때,위대,소박,겸양,겸손''' :
+
+"I used to be a <span style="color:red">powe</span>rful and <span style="color:red">weal</span>thy <span style="color:red">mage</span>. I wore <span style="color:red">silk</span> <span style="color:red">robe</span>s, and fine <span style="color:red">jewe</span>lry."
+
+"저는 <span style="color:blue">강력</span>하고 <span style="color:blue">부유</span>한 <span style="color:blue">마법사</span>였어요. <span style="color:blue">비단</span> <span style="color:blue">로브</span>를 입고 고급 <span style="color:blue">보석</span> 장신구를 걸쳤지요."
+
+"In fact, I even had my own <span style="color:red">cast</span>le."
+
+"사실 제 <span style="color:blue">성</span>까지 갖고 있었어요."
+
+"But one day in my travels I visited the <span style="color:red">Shri</span>ne of <span style="color:red">Humi</span>lity."
+
+"그런데 어느 날 여행 중에 <span style="color:blue">겸양</span>의 <span style="color:blue">성소</span>에 들렀어요."
+
+"<span style="color:red">Medi</span>tating there, I had an idea."
+
+"거기서 <span style="color:blue">명상</span>하다가 한 가지 생각이 떠올랐지요."
+
+"I would give up all my earthly possessions and quit the practice of <span style="color:red">magi</span>c."
+
+"세속의 재산을 모두 버리고 <span style="color:blue">마법</span>도 그만두자고요."
+
+"I would live as a <span style="color:red">shep</span>herd!"
+
+"<span style="color:blue">양치기</span>로 살자고요!"
+
+"Surely this would be the greatest act of <span style="color:red">humi</span>lity a man could perform."
+
+"분명 이것이야말로 사람이 할 수 있는 가장 위대한 <span style="color:blue">겸양</span>의 실천일 테니까요."
+
+"And so you see me here today."
+
+"그래서 오늘 이렇게 여기 있는 거예요."
+
+
+'''powe,weal,mage,silk,jewe,cast,magi''' : 
+
+'''강력,부유,마법사,비단,보석,성,마법''' :
+
+"Those days are no more."
+
+"그런 시절은 이제 지나갔어요."
+
+
+'''shri''' : 
+
+'''성소''' :
+
+"I should go there again soon... It changed my <span style="color:red">life</span>."
+
+"조만간 다시 가 봐야겠어요... 거기서 제 <span style="color:blue">삶</span>이 바뀌었거든요."
+
+
+'''medi,mant''' : 
+
+'''명상,만트라''' :
+
+"You should go <span style="color:red">medi</span>tate at the <span style="color:red">shri</span>ne yourself. I find 'lum' a most effective <span style="color:red">mant</span>ra."
+
+"당신도 <span style="color:blue">성소</span>에 가서 <span style="color:blue">명상</span>해 보세요. 제가 써 보니 'lum'이 아주 효험 있는 <span style="color:blue">만트라</span>예요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"See you later."
+
+"또 봐요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Beats me."
+
+"모르겠네요."
+
+
+[[Category:Ultima6Translation]]

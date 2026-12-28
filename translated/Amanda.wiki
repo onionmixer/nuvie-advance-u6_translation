@@ -1,0 +1,211 @@
+[[image:t_154.jpg]]
+
+
+=='''Amanda'''<br><br>'''어맨다'''==
+
+
+
+===Introduction===
+
+a large black woman with a loud laugh.
+
+웃음소리가 큰, 몸집 좋은 흑인 여성이다.
+
+
+
+===대화===
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello, hello!" she cries, clapping her hands together.*
+
+"어서 와요, 어서 와요!" 그녀가 손뼉을 치며 외친다.*
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"You're here again! Good." She smiles widely. "What can I get ya?"
+
+"또 왔네요! 좋아요." 그녀가 활짝 웃는다. "뭘 갖다줄까요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Amanda, but you can call me '<span style="color:red">Miss</span> <span style="color:red">Mand</span>y'."
+
+"어맨다예요. 하지만 '<span style="color:blue">미스</span> <span style="color:blue">맨디</span>'라고 불러도 돼요."
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Which, <span style="color:red">ale</span>, <span style="color:red">mead</span>, <span style="color:red">wine</span>, <span style="color:red">rati</span>ons or <span style="color:red">Wayb</span>read?"
+
+"어느 걸로 할래요? <span style="color:blue">맥주</span>, <span style="color:blue">벌꿀술</span>, <span style="color:blue">포도주</span>, <span style="color:blue">휴대식량</span>, 아니면 <span style="color:blue">여행빵</span>?"
+
+'''ale, mead, wine''' : 
+
+'''맥주,벌꿀술,포도주''' :
+
+"Which of you?"
+
+"누구한테 줄까요?"
+
+"That'll be #1 crowns, okay sugar?"
+
+"금화 #1냥이에요, 괜찮죠, 이쁜이?"
+
+'''If not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"Come back when you have some gold."
+
+"금화가 좀 생기면 다시 와요."
+
+'''If inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+"You don't have room to carry it."
+
+"그걸 들고 갈 자리가 없네요."
+
+'''If purchased''' : 
+
+'''구입했다면''' :
+
+"Here you are." Amanda gives <Character Name> the <Item Name>.
+
+"여기 있어요." 어맨다가 <Character Name>에게 <Item Name>를 건넨다.
+
+"Y'all enjoy it, now."
+
+"자, 다들 맛있게 들어요."
+
+
+'''wayb''' : 
+
+'''여행빵''' :
+
+"Some say I make the best <span style="color:red">Wayb</span>read in these parts. It costs just 2 gold. You want to try some?"
+
+"이 근방에선 내 <span style="color:blue">여행빵</span>이 제일이라는 사람들도 있어요. 금화 2냥밖에 안 해요. 좀 먹어 볼래요?"
+
+'''no'''-"Come back when you have some gold."
+
+'''아니오'''-"금화가 좀 생기면 다시 와요."
+
+'''yes, but inventory full'''-"You don't have room to carry it."
+
+'''예, 그러나 소지품 여유가 없다면'''-"그걸 들고 갈 자리가 없네요."
+
+'''yes'''-Amanda gives <Character Name> some <span style="color:red">Wayb</span>read.
+
+'''예'''-어맨다가 <Character Name>에게 <span style="color:blue">여행빵</span>을 조금 건넨다.
+
+"That'll put some meat on your bones."
+
+"그거 먹으면 뼈에 살이 좀 붙을 거예요."
+
+
+'''rati''' : 
+
+'''휴대식량''' :
+
+"Which of you?"
+
+"누구한테 줄까요?"
+
+"<span style="color:red">Rati</span>ons are 4 gold apiece. How many do you want?"
+
+"<span style="color:blue">휴대식량</span>은 하나에 금화 4냥이에요. 몇 개 줄까요?"
+
+'''If inventory full''' : 
+
+'''소지품 여유가 없다면''' :
+
+Amanda looks at <Character Name>. "You haven't got room to carry any!"
+
+어맨다가 <Character Name>를 쳐다본다. "하나도 들고 갈 자리가 없잖아요!"
+
+'''If not enough gold''' : 
+
+'''금화가 부족하다면''' :
+
+"Come back when you have some gold."
+
+"금화가 좀 생기면 다시 와요."
+
+'''If purchased''' : 
+
+'''구입했다면''' :
+
+Amanda hands the <span style="color:red">rati</span>ons to <Character Name>
+
+어맨다가 <Character Name>에게 <span style="color:blue">휴대식량</span>을 건넨다
+
+'''If inventory kind of full''' : 
+
+'''소지품 여유가 조금뿐이라면''' :
+
+She hands <Character Name> # mutton <span style="color:red">rati</span>on/s.
+
+그녀가 <Character Name>에게 양고기 <span style="color:blue">휴대식량</span> #인분을 건넨다.
+
+"That's all you can carry."
+
+"들고 갈 수 있는 건 그게 다예요."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"That's all you can afford."
+
+"살 수 있는 건 그게 다예요."
+
+
+'''miss,mand''' : 
+
+'''미스,맨디''' :
+
+"There, that's much better."
+
+"그래요, 그게 훨씬 낫네요."
+
+
+'''segg''' : 
+
+'''세갈리온''' :
+
+"He's been in here a few times. He has a homesick look, he does."
+
+"그 사람 여기 몇 번 왔었어요. 고향이 그리운 얼굴이더라고요, 정말."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Remember to tell your friends 'bout <span style="color:red">Miss</span> <span style="color:red">Mand</span>y."
+
+"친구들한테 <span style="color:blue">미스</span> <span style="color:blue">맨디</span> 얘기 꼭 해 줘요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That's one on me. 'Tain't never heard o' that."
+
+"그건 내가 졌네요. 그런 건 들어 본 적이 없어요."
+
+
+[[Category:Ultima6Translation]]

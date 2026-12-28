@@ -1,0 +1,130 @@
+[[image:t_038.jpg]]
+
+
+==Rob==
+
+
+
+===Introduction===
+
+a short, congenial fellow.
+
+
+
+===대화===
+
+"Welcome to the Blue Bottle Tavern."
+
+'''Subsequent visits''' : 
+
+"Anything else I can do for you?"
+
+
+'''name''' : 
+
+"I'm Rob Frasier."
+
+
+'''fras,foll''' : 
+
+"I brew Frasier's Folly myself."
+
+"'Tis a very popular ale hereabouts."
+
+
+'''buy''' : 
+
+"Which, mead, wine, bread, baked brie, or ale?"
+
+
+'''job''' : 
+
+"I sell mead, wine, bread, baked brie, and the house brew, Frasier's Folly."
+
+
+'''brie''' : 
+
+"Which of you?"
+
+'''No character selected''' : 
+
+"Suit yourself."
+
+'''Character selected''' : 
+
+"It's a fine cheese. We serve it warm with sliced almonds on top."
+
+"It costs 6 crowns. Would you like some?"
+
+'''yes, no gold'''-"You can't afford that right now."
+
+'''yes, no room'''-"You don't have room to carry it."
+
+'''yes'''-<NPC Name> serves <Character Name> a plate of brie.
+
+
+'''mead,ale,brew,wine''' : 
+
+"Which of you?"
+
+'''No character selected''' : 
+
+"Suit yourself."
+
+'''Character selected''' : 
+
+"That'll be # crowns, okay?"
+
+'''no'''-"Suit yourself."
+
+'''yes, no gold'''-"You can't afford that right now."
+
+'''yes, full'''-"You don't have room to carry it."
+
+'''yes'''-"Good!" <NPC Name> gives <Character Name> the <Item Name>.
+
+"Enjoy!"
+
+'''no'''-"Suit yourself."
+
+
+'''brea,rati''' : 
+
+"Which of you?"
+
+"I charge 3 gold per loaf. How many do you want?"
+
+'''No room''' : 
+
+"You haven't any room in your pack."
+
+'''No gold''' : 
+
+"You can't afford that right now."
+
+'''Purchased''' : 
+
+<NPC Name> gives the bread to <Character Name>.
+
+'''Can only afford/carry some''' : 
+
+He gives <Character Name> # loaf/loaves of bread.
+
+"That's all you can carry."
+
+'''-or-''' : 
+
+"That's all you can afford."
+
+
+'''bye''' : 
+
+"See you later."
+
+
+'''other''' : 
+
+"I can't help you with that."
+
+
+[[Category:Ultima6Translation]]

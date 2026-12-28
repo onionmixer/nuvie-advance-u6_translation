@@ -1,0 +1,218 @@
+[[image:t_143.jpg]]
+
+
+=='''Papa'''<br><br>'''아빠'''==
+
+
+
+===Introduction===
+
+a huge male cyclops.
+
+거대한 수컷 사이클롭스다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hoh, hoh. You back!"
+
+"호, 호. 너 돌아왔다!"
+
+'''If brought fish''' : 
+
+'''물고기를 가져다준 적이 있다면''' :
+
+"You bring good <span style="color:red">fish</span>."
+
+"너 좋은 <span style="color:blue">물고기</span> 가져왔다."
+
+"Bring more?"
+
+"더 가져왔나?"
+
+'''no'''-"No <span style="color:red">fish</span>?" The cyclops seems sad.
+
+'''아니오'''-"<span style="color:blue">물고기</span> 없나?" 사이클롭스가 슬퍼 보인다.
+
+'''yes'''-"Hoh! You bring <span style="color:red">fish</span>?"
+
+'''예'''-"호! 너 <span style="color:blue">물고기</span> 가져왔나?"
+
+'''yes, but no fish'''-"Get <span style="color:red">fish</span>!"
+
+'''예, 그러나 물고기가 없다면'''-"<span style="color:blue">물고기</span> 구해 와!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Who you?"
+
+"너 누구?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Me cyclops."
+
+"나 사이클롭스."
+
+"<span style="color:red">Tiny</span> <span style="color:red">one</span> say me 'Papa.'"
+
+"<span style="color:blue">꼬마</span> <span style="color:blue">아이</span> 나 '아빠' 부른다."
+
+
+'''tiny,one''' : 
+
+'''꼬마,아이,외눈''' :
+
+"Find him on shore."
+
+"바닷가에서 그 애 찾았다."
+
+"<span style="color:red">One</span>-eye little <span style="color:red">one</span> die long ago."
+
+"<span style="color:blue">외눈</span> 어린 <span style="color:blue">아이</span> 오래전 죽었다."
+
+"Female want little <span style="color:red">one</span>, so keep <span style="color:red">tiny</span> <span style="color:red">one</span>."
+
+"암컷 어린 <span style="color:blue">아이</span> 원한다. 그래서 <span style="color:blue">꼬마</span> <span style="color:blue">아이</span> 데리고 있다."
+
+"Not strong like <span style="color:red">one</span>-eye little <span style="color:red">one</span>."
+
+"<span style="color:blue">외눈</span> 어린 <span style="color:blue">아이</span>처럼 힘 안 세다."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Live here! Eat, hunt!"
+
+"여기 산다! 먹는다, 사냥한다!"
+
+
+'''cell''' : 
+
+'''지하실''' :
+
+"<span style="color:red">Cell</span>ar no go. <span style="color:red">Lock</span>ed."
+
+"<span style="color:blue">지하실</span> 못 간다. <span style="color:blue">자물쇠</span> 걸렸다."
+
+
+'''lock,key''' : 
+
+'''자물쇠,열쇠''' :
+
+'''If cyclops has key''' : 
+
+'''사이클롭스에게 열쇠가 있다면''' :
+
+"Got <span style="color:red">key</span>. Want <span style="color:red">key</span>?"
+
+"<span style="color:blue">열쇠</span> 있다. <span style="color:blue">열쇠</span> 원하나?"
+
+'''yes'''-"Want <span style="color:red">fish</span>!"
+
+'''예'''-"<span style="color:blue">물고기</span> 원한다!"
+
+"Use pole, get <span style="color:red">fish</span>."
+
+"낚싯대 써라, <span style="color:blue">물고기</span> 잡아라."
+
+"Want <span style="color:red">key</span>, bring <span style="color:red">fish</span>!"
+
+"<span style="color:blue">열쇠</span> 원하면, <span style="color:blue">물고기</span> 가져와!"
+
+'''no'''-"Why ask no want?"
+
+'''아니오'''-"안 원하면 왜 묻나?"
+
+
+'''Subsequent times, no fish''' : 
+
+'''처음이 아니고 물고기가 없다면''' :
+
+"Where <span style="color:red">fish</span>? No smell <span style="color:red">fish</span>."
+
+"<span style="color:blue">물고기</span> 어디? <span style="color:blue">물고기</span> 냄새 안 난다."
+
+'''Subsequent times, have fish''' :
+
+'''처음이 아니고 물고기가 있다면''' :
+
+"Good <span style="color:red">fish</span>! Good friend!"
+
+"좋은 <span style="color:blue">물고기</span>! 좋은 친구!"
+
+'''Subsequent times, no key, have fish''' : 
+
+'''처음이 아니고 열쇠는 없으며 물고기가 있다면''' :
+
+"Good <span style="color:red">fish</span>! Here, <span style="color:red">key</span>."
+
+"좋은 <span style="color:blue">물고기</span>! 여기, <span style="color:blue">열쇠</span>."
+
+The cyclops hands you a large, rusted <span style="color:red">key</span>.
+
+사이클롭스가 크고 녹슨 <span style="color:blue">열쇠</span>를 당신에게 건넨다.
+
+
+'''If cyclops doesn't have key''' : 
+
+'''사이클롭스에게 열쇠가 없다면''' :
+
+"No got <span style="color:red">key</span>."
+
+"<span style="color:blue">열쇠</span> 없다."
+
+
+'''big,bloc,blac,cube''' : 
+
+'''크,덩어리,검정,큐브''' :
+
+"Mine. In <span style="color:red">cell</span>ar. No get!"
+
+"내 것. <span style="color:blue">지하실</span>에 있다. 못 가져간다!"
+
+
+'''fish''' : 
+
+'''물고기''' :
+
+"<span style="color:red">Fish</span> good."
+
+"<span style="color:blue">물고기</span> 좋다."
+
+"Like eat much <span style="color:red">fish</span>!"
+
+"<span style="color:blue">물고기</span> 많이 먹기 좋아한다!"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come back, bring more <span style="color:red">fish</span>!"
+
+"또 와라, <span style="color:blue">물고기</span> 더 가져와!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"What mean <Last Input>?"
+
+"<입력> 무슨 뜻?"
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,222 @@
+[[image:t_043.jpg]]
+
+
+=='''Zellivan'''<br><br>'''젤리번'''==
+
+
+
+===Introduction===
+
+a man with a serpent-and-heart tabard covering his chainmail.
+
+사슬갑옷 위에 뱀과 심장 문양의 겉옷을 걸친 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Good <Time of Day>. We meet again."
+
+"좋은 <시간>일세. 또 만났군."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"I welcome thee to Jhelom."
+
+"젤롬에 온 것을 환영하네."
+
+"I am Zellivan, and I am <span style="color:red">lord</span> here."
+
+"나는 젤리번, 이곳의 <span style="color:blue">영주</span>일세."
+
+"Pray tell me thy name."
+
+"자네 이름을 들려주게."
+
+'''Give true name''' : 
+
+'''진짜 이름을 댔다면''' :
+
+"Ah, the Avatar! <span style="color:red">Lord</span> <span style="color:red">Brit</span>ish has spoken fondly of thee, <Gender>."
+
+"아, 아바타로군! <span style="color:blue">로드</span> <span style="color:blue">브리티시</span>께서 자네 이야기를 정답게 하시더군, <성별>."
+
+'''Give wrong name''' : 
+
+'''다른 이름을 댔다면''' :
+
+"Please feel at home in this town."
+
+"이 마을에서 내 집처럼 편히 지내게."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"Thou mayst call me Zellivan."
+
+"젤리번이라 부르게."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"The <span style="color:red">valo</span>rous are often boisterous. I watch over the <span style="color:red">figh</span>ters."
+
+"<span style="color:blue">용맹</span>한 이들은 떠들썩하기 마련이지. 나는 그 <span style="color:blue">전사</span>들을 보살피고 있네."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+"I held a <span style="color:red">tour</span>nament, to decide who would be entrusted with the <span style="color:red">rune</span>'s care."
+
+"<span style="color:blue">룬</span>을 누구에게 맡길지 정하려고 <span style="color:blue">대회</span>를 열었지."
+
+"You might say that 'no <span style="color:red">man</span>' was the <span style="color:red">vict</span>or..." He smiles.
+
+"<span style="color:blue">우승</span>한 <span style="color:blue">사내</span>는 '없었다(no man)'고나 할까..." 그가 미소 짓는다.
+
+
+'''mant''' : 
+
+'''만트라''' :
+
+"Hear it for thyself at the <span style="color:red">Swor</span>d and <span style="color:red">Keg</span> <span style="color:red">Pub</span>, <Gender>."
+
+"<span style="color:blue">검</span>과 <span style="color:blue">술통</span> <span style="color:blue">주점</span>에 가서 직접 들어 보게, <성별>."
+
+"The <span style="color:red">song</span>s and <span style="color:red">tale</span>s do the heart good, I say!"
+
+"거기 <span style="color:blue">노래</span>와 <span style="color:blue">이야기</span>는 마음을 푸근하게 해 준다네!"
+
+
+'''tour,vict,no,man,noma''' : 
+
+'''대회,우승,사내,노만''' :
+
+"Ask him yourself!"
+
+"본인에게 직접 물어보게!"
+
+
+'''song,tale,figh''' : 
+
+'''노래,이야기,전사''' :
+
+"Those who live the warriors' life like to sing, and to regale one another with fanciful accounts of their exploits."
+
+"전사의 삶을 사는 이들은 노래 부르기를 좋아하고, 저마다의 무용담을 그럴싸하게 꾸며 서로 들려주기를 즐기지."
+
+
+'''valo,vict''' : 
+
+'''용맹,우승''' :
+
+"Here in Jhelom we delight in the clash of <span style="color:red">arms</span> and the din of <span style="color:red">batt</span>le."
+
+"이곳 젤롬에서는 <span style="color:blue">무기</span> 부딪는 소리와 <span style="color:blue">전투</span>의 소란을 즐긴다네."
+
+
+'''arms,armo''' : 
+
+'''무기,갑옷''' :
+
+"Speak to <span style="color:red">Noma</span>an if thou hast need of <span style="color:red">arms</span>."
+
+"<span style="color:blue">무기</span>가 필요하거든 <span style="color:blue">노만</span>에게 말해 보게."
+
+
+'''swor,keg,pub''' : 
+
+'''검,술통,주점''' :
+
+"If thou hast <span style="color:red">tale</span>s of <span style="color:red">swor</span>dsmanship, then the <span style="color:red">Swor</span>d and <span style="color:red">Keg</span> is the place for thee."
+
+"<span style="color:blue">검</span>술에 얽힌 <span style="color:blue">이야기</span>가 있거든, <span style="color:blue">검</span>과 <span style="color:blue">술통</span>이 자네에게 딱 맞는 곳일세."
+
+"'Tis on the north side of town."
+
+"마을 북쪽에 있네."
+
+
+'''batt''' : 
+
+'''전투''' :
+
+"Ah, <span style="color:red">batt</span>le!" he sighs.
+
+"아, <span style="color:blue">전투</span>라!" 그가 한숨을 내쉰다.
+
+For a time he reminisces with you, trading stories about past exploits.
+
+한동안 그는 당신과 지난 무용담을 주고받으며 추억에 잠긴다.
+
+
+'''eart,quak''' : 
+
+'''지진''' :
+
+"Only an <span style="color:red">eart</span>hquake could make Jhelom tremble, I daresay."
+
+"젤롬을 떨게 할 수 있는 것은 <span style="color:blue">지진</span>뿐일 걸세."
+
+"We had one just last year."
+
+"바로 작년에도 한 번 있었지."
+
+"The <span style="color:red">pier</span>s were broken up, but the <span style="color:red">ship</span>wrights repaired them swiftly."
+
+"<span style="color:blue">부두</span>가 부서졌지만, <span style="color:blue">배</span> 목수들이 재빨리 고쳐 놓았네."
+
+
+'''pier,ship,harb''' : 
+
+'''부두,배,항구''' :
+
+"The <span style="color:red">ship</span>wrights of Jhelom are fastidious and frugal craftsmen."
+
+"젤롬의 <span style="color:blue">배</span> 목수들은 꼼꼼하고 검소한 장인들이지."
+
+
+'''lord,brit''' : 
+
+'''영주,로드,브리티시,브리타니아,브리타니''' :
+
+"I grew up near Castle <span style="color:red">Brit</span>annia."
+
+"나는 <span style="color:blue">브리타니아</span> 성 근처에서 자랐네."
+
+"'Twas the sunset o'er <span style="color:red">Brit</span>tany Bay and the <span style="color:red">ship</span>s at rest in the <span style="color:red">harb</span>or which drew me away to the sea."
+
+"<span style="color:blue">브리타니</span> 만 위로 지는 노을과 <span style="color:blue">항구</span>에서 쉬고 있던 <span style="color:blue">배</span>들이 나를 바다로 이끌었지."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, my friend."
+
+"잘 가게, 벗이여."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"I cannot help thee with that."
+
+"그건 도와줄 수 없네."
+
+
+[[Category:Ultima6Translation]]

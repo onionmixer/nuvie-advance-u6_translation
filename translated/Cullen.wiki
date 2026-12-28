@@ -1,0 +1,298 @@
+[[image:t_025.jpg]]
+
+
+=='''Cullen'''<br><br>'''컬렌'''==
+
+
+
+===Introduction===
+
+a short, dark man, covered in white flour.
+
+하얀 밀가루를 뒤집어쓴, 키 작고 가무잡잡한 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hello again, my friend!"
+
+"또 오셨군요, 친구분!"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello there, my friend!"
+
+"어서 오세요, 친구분!"
+
+As he shakes your hand enthusiastically, clouds of <span style="color:red">flou</span>r fly off his clothes.
+
+그가 당신의 손을 잡고 힘차게 흔들자 옷에서 <span style="color:blue">밀가루</span>가 구름처럼 피어오른다.
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'm Cullen, Cullen the <span style="color:red">Bake</span>r."
+
+"컬렌이에요, <span style="color:blue">빵</span> 굽는 컬렌!"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"I'd have thought that'd be obvious! I'm a <span style="color:red">bake</span>r!"
+
+"딱 보면 아실 줄 알았는데요! <span style="color:blue">빵</span> 굽는 사람이잖아요!"
+
+As he laughs heartily, more clouds of <span style="color:red">flou</span>r rise off his clothing.
+
+그가 호탕하게 웃자 옷에서 <span style="color:blue">밀가루</span>가 또 구름처럼 피어오른다.
+
+"You can <span style="color:red">buy</span> <span style="color:red">bake</span>ry goods from me or perhaps you have some <span style="color:red">flou</span>r to <span style="color:red">sell</span>, eh?"
+
+"저한테서 <span style="color:blue">빵</span>을 <span style="color:blue">구입</span>하셔도 되고, 아니면 혹시 <span style="color:blue">판매</span>하실 <span style="color:blue">밀가루</span>가 있으신가요, 네?"
+
+
+'''bake''' : 
+
+'''빵''' :
+
+"I <span style="color:red">bake</span> goods for Lord British himself!" the man says proudly.
+
+"로드 브리티시께서 드실 <span style="color:blue">빵</span>도 바로 제가 굽는답니다!" 남자가 자랑스럽게 말한다.
+
+"If you'd like to <span style="color:red">buy</span> some, just say the word!"
+
+"좀 <span style="color:blue">구입</span>하고 싶으시면 말씀만 하세요!"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when it's open!"
+
+"가게가 열려 있을 때 가게로 오세요!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+'''No character selected''' : 
+
+'''인물을 선택하지 않았다면''' :
+
+"Suit yourself."
+
+"좋으실 대로 하세요."
+
+'''Character selected''' : 
+
+'''인물을 선택했다면''' :
+
+"Which item?"
+
+"어느 물건이요?"
+
+'''No item selected''' : 
+
+'''물건을 선택하지 않았다면''' :
+
+"Suit thyself, <Character Name>, but thou'lt find no better!"
+
+"좋으실 대로 하세요, <Character Name>. 하지만 이보다 좋은 건 못 찾으실걸요!"
+
+'''Item selected''' : 
+
+'''물건을 선택했다면''' :
+
+"Those cost # gold each."
+
+"그건 하나에 금화 #냥이에요."
+
+"How many do you want, <Character Name>?"
+
+"몇 개나 드릴까요, <Character Name>?"
+
+'''none''' : 
+
+'''없음''' :
+
+"Suit thyself, but thou'lt find no better!"
+
+"좋으실 대로 하세요. 하지만 이보다 좋은 건 못 찾으실걸요!"
+
+'''Large number''' : 
+
+'''수량이 많다면''' :
+
+"Whoa! Don't <span style="color:red">buy</span> out my entire stock!"
+
+"워워! 제 물건을 몽땅 <span style="color:blue">구입</span>해 가시면 안 되죠!"
+
+'''Can't carry all''' : 
+
+'''전부 들 수 없다면''' :
+
+"Thou canst not carry that many!"
+
+"그렇게 많이는 못 들고 가세요!"
+
+"I will <span style="color:red">sell</span> thee just # <Item Name>(s)."
+
+"<Item Name> #개만 <span style="color:blue">판매</span>할게요."
+
+'''Can't carry any''' : 
+
+'''하나도 들 수 없다면''' :
+
+"But thou canst not carry any <Item Name>s!"
+
+"하지만 <Item Name>를 하나도 못 들고 가시잖아요!"
+
+'''Can't afford all''' : 
+
+'''전부 살 돈이 없다면''' :
+
+"Thou hast not enough gold for that many!"
+
+"그렇게 많이 사시기엔 금화가 모자라요!"
+
+"I will <span style="color:red">sell</span> thee just # <Item Name>(s)."
+
+"<Item Name> #개만 <span style="color:blue">판매</span>할게요."
+
+'''Can't afford any''' : 
+
+'''하나도 살 돈이 없다면''' :
+
+"But thou canst not afford any <Item Name>!"
+
+"하지만 <Item Name>를 하나도 살 돈이 없으시잖아요!"
+
+'''If bought item''' : 
+
+'''물건을 샀다면''' :
+
+"Here's thy <Item Name>‚ plus one for luck!"
+
+"여기 <Item Name> 드릴게요. 행운을 비는 뜻으로 하나 더 얹었어요!"
+
+"How about something else, <Character Name>?"
+
+"다른 것도 좀 보시겠어요, <Character Name>?"
+
+'''no, solo'''-"Perhaps some other time, then."
+
+'''아니오, 혼자라면'''-"그럼 다음 기회에요."
+
+'''no, group'''-"Perhaps one of thy friends, then?"
+
+'''아니오, 일행이 여럿이라면'''-"그럼 친구분들 중 한 분은 어떠세요?"
+
+'''no, one other member'''-"Perhaps thy friend, then?"
+
+'''아니오, 일행이 한 명 더 있다면'''-"그럼 친구분은 어떠세요?"
+
+
+'''sell,flou''' : 
+
+'''판매,밀가루''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"Come to my shop when it's open!"
+
+"가게가 열려 있을 때 가게로 오세요!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+'''No flour''' : 
+
+'''밀가루가 없다면''' :
+
+"Sorry, none of you has any <span style="color:red">flou</span>r."
+
+"미안하지만 <span style="color:blue">밀가루</span>를 가진 분이 아무도 없네요."
+
+'''Have flour''' : 
+
+'''밀가루가 있다면''' :
+
+"Which of you?"
+
+"어느 분이세요?"
+
+<NPC Name> turns to <Character Name>, and says "Will you take 5 gold for that sack of <span style="color:red">flou</span>r?"
+
+<NPC Name>가 <Character Name>를 돌아보며 말한다. "그 <span style="color:blue">밀가루</span> 한 자루, 금화 5냥에 파시겠어요?"
+
+'''yes'''-"Done!" He hands <Character Name> 5 gold pieces and takes the sack of <span style="color:red">flou</span>r.
+
+'''예'''-"좋아요!" 그가 <Character Name>에게 금화 5냥을 건네고 <span style="color:blue">밀가루</span> 자루를 받는다.
+
+'''Character has no flour'''-"Sorry, you haven't any <span style="color:red">flou</span>r."
+
+'''인물에게 밀가루가 없다면'''-"미안하지만 <span style="color:blue">밀가루</span>가 없으시네요."
+
+'''no'''-"Changed your mind, eh?" he folds his arms.
+
+'''아니오'''-"마음이 바뀌셨나요?" 그가 팔짱을 낀다.
+
+"Well, what else will it be then?"
+
+"그럼, 또 뭘 드릴까요?"
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Come again soon!"
+
+"조만간 또 오세요!"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Hmmm... <Last Input>..."
+
+"흐음... <입력>..."
+
+'''-or-''' : 
+
+'''혹은''' :
+
+"<Last Input>..."
+
+"<입력>..."
+
+"Nope, I don't know anything about that!"
+
+"아뇨, 그건 전혀 모르겠네요!"
+
+
+[[Category:Ultima6Translation]]

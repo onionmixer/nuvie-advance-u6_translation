@@ -1,0 +1,144 @@
+[[image:t_109.jpg]]
+
+
+=='''Timothy'''<br><br>'''티모시'''==
+
+
+
+===Introduction===
+
+a man with sea-blue eyes and a warm smile.
+
+바다처럼 푸른 눈에 따뜻한 미소를 띤 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Welcome back, my friend"
+
+"잘 돌아오셨어요, 친구"
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Welcome, welcome, friend"
+
+"어서 오세요, 어서 오세요, 친구"
+
+"Here for <span style="color:red">lodg</span>ing this fine <Time of Day>?"
+
+"이 좋은 <시간>에 <span style="color:blue">숙박</span>하러 오셨나요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"<span style="color:red">Timo</span>thy." He flashes a friendly smile and nods.
+
+"<span style="color:blue">티모시</span>예요." 그가 다정한 미소를 지어 보이며 고개를 끄덕인다.
+
+
+'''timo''' : 
+
+'''티모시''' :
+
+"I'm named after my <span style="color:red">uncl</span>e. He was a kind soul."
+
+"제 <span style="color:blue">삼촌</span>의 이름을 땄어요. 마음씨 고운 분이셨지요."
+
+
+'''uncl''' : 
+
+'''삼촌''' :
+
+"Sir <span style="color:red">Timo</span>thy Enders Daverstock. He was a <span style="color:red">famo</span>us <span style="color:red">knig</span>ht in these parts."
+
+"<span style="color:blue">티모시</span> 엔더스 대버스톡 경이에요. 이 일대에서 <span style="color:blue">유명</span>한 <span style="color:blue">기사</span>였지요."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"It is a busy one - this job, that is. I find it rewarding, though, meeting friendly faces."
+
+"바쁜 일이에요 - 그러니까 이 직업이요. 그래도 다정한 얼굴들을 만나니 보람이 있어요."
+
+"Maybe you want a <span style="color:red">room</span>, eh?"
+
+"혹시 <span style="color:blue">방</span>이 필요하신가요, 네?"
+
+
+'''yes,room,inn,lodg''' : 
+
+'''예,방,여관,숙박''' :
+
+"# gold for you to stay and have a meal, good?"
+
+"묵고 식사까지 하시는 데 금화 #냥인데, 괜찮으세요?"
+
+'''yes, no gold'''-"I'm sorry, but we require cash in advance for our <span style="color:red">room</span>s."
+
+'''예, 금화가 없다면'''-"죄송하지만 저희 <span style="color:blue">방</span>은 선불로 현금을 받아요."
+
+'''yes, have gold'''-You sleep in a comfortable bed...
+
+'''예, 금화가 있다면'''-당신은 편안한 침대에서 잠든다...
+
+You wake rested and eat a large breakfast.
+
+당신은 개운하게 깨어나 푸짐한 아침을 먹는다.
+
+"Good morning, have a good day."
+
+"좋은 아침이에요, 좋은 하루 보내세요."
+
+'''no'''-"Perhaps some other time, then."
+
+'''아니오'''-"그럼 다음 기회에요."
+
+
+'''famo,knig''' : 
+
+'''유명,기사''' :
+
+"He is perhaps best known for his <span style="color:red">cour</span>age in <span style="color:red">batt</span>le."
+
+"아마 <span style="color:blue">전투</span>에서 보인 <span style="color:blue">용기</span>로 가장 잘 알려져 있을 거예요."
+
+
+'''cour,batt''' : 
+
+'''용기,전투''' :
+
+"He once held off a score of men while his own fled to safety across a bridge."
+
+"한번은 부하들이 다리를 건너 안전한 곳으로 달아나는 동안 스무 명을 막아 내셨어요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Farewell, friend. Travel safely."
+
+"안녕히 가세요, 친구. 조심해서 다니세요."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Hmm... Nope, can't help you there."
+
+"흠... 아니요, 그건 도와 드릴 수가 없네요."
+
+
+[[Category:Ultima6Translation

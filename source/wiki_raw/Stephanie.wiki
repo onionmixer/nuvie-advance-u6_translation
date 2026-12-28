@@ -1,0 +1,181 @@
+[[image:t_148.jpg]]
+
+
+==Stephanie==
+
+
+
+===Introduction===
+
+a young woman who stares into the distance.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+"I recognize your voice." She smiles.
+
+'''Initial visit''' : 
+
+"Hello? Is someone there?"
+
+
+'''name''' : 
+
+"Stephanie, but you can call me 'Steph.'"
+
+
+'''step''' : 
+
+"That's better."
+
+
+'''heal''' : 
+
+'''If shop closed''' :
+
+"Come to my shop when I'm open!"
+
+'''If healthy''' : 
+
+After touching your brow she states, "You feel fine to me."
+
+'''-or-''' : 
+
+She feels each brow and holds her ear close to your mouths.
+
+'''If unhealthy''' : 
+
+"Which of you?"
+
+"I sense your injury, <Character Name>."
+
+"Will you make an offering of 25 gold?"
+
+'''yes'''-She closes her eyes, puts a delicate hand on your brow and chants softly.
+
+You feel much better.
+
+'''no'''-"I cannot heal you if you won't tithe."
+
+'''yes, but no gold''' : 
+
+'''low karma''' : 
+
+"I'm sorry. Without an offering I cannot heal you."
+
+'''high karma''' : 
+
+"I sense your hesitation is based on your empty pockets."
+
+"I also sense your cause is a just one."
+
+She closes her eyes, puts a delicate hand on your brow and chants softly.
+
+You feel much better.
+
+Her blue eyes pierce you. "What else can I do for you?"
+
+
+'''cure''' : 
+
+'''If shop closed''' : 
+
+"Come to my shop when I'm open!"
+
+'''If not poisoned''' : 
+
+She lifts your hand against her lips. "You are not poisoned."
+
+'''-or-''' : 
+
+Holding each hand against her lips she states "You are not poisoned."
+
+'''If poisoned''' : 
+
+"Which of you?"
+
+"I sense that you are poisoned, <Character Name>."
+
+"Will you make an offering of 5 gold?"
+
+'''yes'''-Placing your hand over her heart, she closes her eyes and whispers something.
+
+The fever leaves your brow.
+
+'''no'''-"Without the offering I cannot cure you."
+
+'''yes, but not enough gold''' : 
+
+"I'm sorry. Without an offering I cannot cure you."
+
+A tear comes to her eyes.
+
+"I should have known you would not ask unless you were in grave need."
+
+"Come, put your hand on my heart."
+
+Placing your hand over her heart, she closes her eyes and whispers something.
+
+The fever leaves your brow.
+
+
+'''resu''' : 
+
+'''If all alive''' : 
+
+"But I sense none with you are dead."
+
+'''If shop closed''' : 
+
+"Come to my shop when I'm open!"
+
+'''If shop open''' : 
+
+"I sense that someone has met a terrible fate."
+
+"Will you make an offering of 350 gold?"
+
+'''no'''-"Then there is nothing I can do save grieve with you."
+
+'''yes, but not enough gold'''-"You haven't enough gold."
+
+"I'm sorry, all I can do is grieve with you."
+
+'''yes, have enough gold'''<-Your party takes up a collection for their fallen comrade.
+
+<NPC Name> lays hands upon the corpse...
+
+"Doman..."
+
+"thixus..."
+
+"anretu!"
+
+And the dead live again!
+
+'''If more dead''' : 
+
+"I sense that others have been lost as well..."
+
+
+'''job''' : 
+
+"We have no 'jobs' here as such."
+
+"But I can heal, cure and resurrect."
+
+
+'''bye''' : 
+
+"Good <Time of Day>, my friend. Take care." Her long lashes flitter a moment.
+
+
+'''other''' : 
+
+"I don't think I'm the one to ask that of."
+
+
+[[Category:Ultima6Translation]]

@@ -1,0 +1,1857 @@
+{
+"page": "Dr_Cat",
+"lines": [
+{
+"n": 1,
+"kind": "image",
+"raw": "[[image:t_110.jpg]]"
+},
+{
+"n": 2,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 3,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 4,
+"kind": "title",
+"raw": "==Dr Cat=="
+},
+{
+"n": 5,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 6,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 7,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 8,
+"kind": "section",
+"raw": "===Introduction==="
+},
+{
+"n": 9,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 10,
+"kind": "narration",
+"raw": "an amused looking gentleman.",
+"lang": "en"
+},
+{
+"n": 11,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 12,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 13,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 14,
+"kind": "section",
+"raw": "===대화==="
+},
+{
+"n": 15,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 16,
+"kind": "cond_header",
+"raw": "'''Taynith visiting''' : ",
+"lang": "en"
+},
+{
+"n": 17,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 18,
+"kind": "dialogue",
+"raw": "\"You'll have to excuse me, but the bar's closed right now.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 19,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 20,
+"kind": "dialogue",
+"raw": "\"Taynith and I have a lot to talk about.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 21,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 22,
+"kind": "cond_header",
+"raw": "'''If closed''' : ",
+"lang": "en"
+},
+{
+"n": 23,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 24,
+"kind": "dialogue",
+"raw": "\"Come by the Cat's Lair when I'm open for business.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 25,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 26,
+"kind": "cond_header",
+"raw": "'''If Sherry in party''' : ",
+"lang": "en"
+},
+{
+"n": 27,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 28,
+"kind": "dialogue",
+"raw": "\"Ah, I see you've brought me a tasty little mouse to feed my pets...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 29,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 30,
+"kind": "dialogue",
+"raw": "\"Eeeeek!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 31,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 32,
+"kind": "dialogue",
+"raw": "\"Don't worry, I was just kidding... Any friend of Lord British is a friend of mine.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 33,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 34,
+"kind": "cond_header",
+"raw": "'''Initial visit''' : ",
+"lang": "en"
+},
+{
+"n": 35,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 36,
+"kind": "dialogue",
+"raw": "\"Welcome to the Cat's Lair.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 37,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 38,
+"kind": "cond_header",
+"raw": "'''Subsequent visits''' : ",
+"lang": "en"
+},
+{
+"n": 39,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 40,
+"kind": "dialogue",
+"raw": "\"Anything else I can do for you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 41,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 42,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 43,
+"kind": "kw_header",
+"raw": "'''name''' : ",
+"lang": "en",
+"keywords": [
+"name"
+]
+},
+{
+"n": 44,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 45,
+"kind": "dialogue",
+"raw": "\"My name's Dr. Cat.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 46,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 47,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 48,
+"kind": "kw_header",
+"raw": "'''pet,cat''' : ",
+"lang": "en",
+"keywords": [
+"pet",
+"cat"
+]
+},
+{
+"n": 49,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 50,
+"kind": "dialogue",
+"raw": "\"If you treat my cats well, they'll treat you the same.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 51,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 52,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 53,
+"kind": "kw_header",
+"raw": "'''buy,sell''' : ",
+"lang": "en",
+"keywords": [
+"buy",
+"sell"
+]
+},
+{
+"n": 54,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 55,
+"kind": "dialogue",
+"raw": "\"Which, ale, mead, wine, milk, or mutton?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 56,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 57,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 58,
+"kind": "kw_header",
+"raw": "'''mead,ale,wine''' : ",
+"lang": "en",
+"keywords": [
+"mead",
+"ale",
+"wine"
+]
+},
+{
+"n": 59,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 60,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 61,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 62,
+"kind": "dialogue",
+"raw": "\"That's # crowns. Want some?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 63,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 64,
+"kind": "choice",
+"raw": "'''no'''-",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 65,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 66,
+"kind": "choice",
+"raw": "'''yes, but full'''-\"You don't have room to carry it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 67,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 68,
+"kind": "choice",
+"raw": "'''yes, not enough gold'''-\"You're a bit short on gold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 69,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 70,
+"kind": "choice",
+"raw": "'''yes'''-\"Here you are.\" <NPC Name> gives <Character Name> the <Item Name>.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 71,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 72,
+"kind": "dialogue",
+"raw": "\"Drink up and enjoy, for who knows what tomorrow may bring?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 73,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 74,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 75,
+"kind": "kw_header",
+"raw": "'''milk''' : ",
+"lang": "en",
+"keywords": [
+"milk"
+]
+},
+{
+"n": 76,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 77,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 78,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 79,
+"kind": "dialogue",
+"raw": "\"Milk is very good for you, and only 5 crowns for a whole bucket. Want some?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 80,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 81,
+"kind": "choice",
+"raw": "'''no'''-If you aren't thirsty, you could always get some to give to the cats.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 82,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 83,
+"kind": "dialogue",
+"raw": "\"It's the quickest way to get on their good side.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 84,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 85,
+"kind": "choice",
+"raw": "'''yes, but full'''-\"You don't have room to carry it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 86,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 87,
+"kind": "choice",
+"raw": "'''yes'''-<NPC Name> gives <Character Name> the milk. \"You have good taste, my friend.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 88,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 89,
+"kind": "choice",
+"raw": "'''yes, not enough gold'''-\"You're a bit short on gold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 90,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 91,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 92,
+"kind": "kw_header",
+"raw": "'''rati, mutt''' : ",
+"lang": "en",
+"keywords": [
+"rati",
+"mutt"
+]
+},
+{
+"n": 93,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 94,
+"kind": "dialogue",
+"raw": "\"Which of you?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 95,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 96,
+"kind": "dialogue",
+"raw": "\"I sell the finest mutton, and for only 3 gold per serving. How many servings do you want?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 97,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 98,
+"kind": "cond_header",
+"raw": "'''Inventory full''' : ",
+"lang": "en"
+},
+{
+"n": 99,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 100,
+"kind": "dialogue",
+"raw": "<NPC Name> looks at <Character Name>. \"You haven't any room in your pack.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 101,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 102,
+"kind": "cond_header",
+"raw": "'''Not enough gold''' : ",
+"lang": "en"
+},
+{
+"n": 103,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 104,
+"kind": "dialogue",
+"raw": "\"You're a bit short on gold.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 105,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 106,
+"kind": "cond_header",
+"raw": "'''Bought items''' : ",
+"lang": "en"
+},
+{
+"n": 107,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 108,
+"kind": "narration",
+"raw": "<NPC Name> hands the rations to <Character Name>.",
+"lang": "en"
+},
+{
+"n": 109,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 110,
+"kind": "narration",
+"raw": "He hands <Character Name> # mutton ration(s).",
+"lang": "en"
+},
+{
+"n": 111,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 112,
+"kind": "cond_header",
+"raw": "'''If inventory partially full''' :",
+"lang": "en"
+},
+{
+"n": 113,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 114,
+"kind": "dialogue",
+"raw": "\"That's all you can carry.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 115,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 116,
+"kind": "cond_header",
+"raw": "'''If short on gold''' : ",
+"lang": "en"
+},
+{
+"n": 117,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 118,
+"kind": "dialogue",
+"raw": "\"That's all you can afford.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 119,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 120,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 121,
+"kind": "kw_header",
+"raw": "'''job''' : ",
+"lang": "en",
+"keywords": [
+"job"
+]
+},
+{
+"n": 122,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 123,
+"kind": "dialogue",
+"raw": "\"I sell ale, mead, wine, milk, and mutton. Of course I like to chat with my patrons, and indulge in a friendly game every now and then.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 124,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 125,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 126,
+"kind": "kw_header",
+"raw": "'''indu,game''' : ",
+"lang": "en",
+"keywords": [
+"indu",
+"game"
+]
+},
+{
+"n": 127,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 128,
+"kind": "dialogue",
+"raw": "\"Thindle and Mortude may not agree, but I like a game that provides a little intellectual challenge.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 129,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 130,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 131,
+"kind": "kw_header",
+"raw": "'''inte,chal''' : ",
+"lang": "en",
+"keywords": [
+"inte",
+"chal"
+]
+},
+{
+"n": 132,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 133,
+"kind": "dialogue",
+"raw": "\"I think I've got time for a quick game of Nim...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 134,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 135,
+"kind": "dialogue",
+"raw": "\"Would you care to wager on the outcome, just to keep things interesting?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 136,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 137,
+"kind": "choice",
+"raw": "'''no'''-\"Well, maybe after you've had a few practice games.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 138,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 139,
+"kind": "choice",
+"raw": "'''yes'''-\"Tell you what... I'm in a reckless mood. This time you can bet as much as you like.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 140,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 141,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en"
+},
+{
+"n": 142,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 143,
+"kind": "dialogue",
+"raw": "\"Excellent! How much would you like to bet?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 144,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 145,
+"kind": "cond_header",
+"raw": "'''If don't have enough''' : ",
+"lang": "en"
+},
+{
+"n": 146,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 147,
+"kind": "dialogue",
+"raw": "\"You don't have that much...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 148,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 149,
+"kind": "cond_header",
+"raw": "'''If bet more than 50 gold''' : ",
+"lang": "en"
+},
+{
+"n": 150,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 151,
+"kind": "dialogue",
+"raw": "\"That's a little steep for a friendly game. Let's just make it 50 crowns.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 152,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 153,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 154,
+"kind": "dialogue",
+"raw": "\"Let me just remind you of the rules, in case you don't remember.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 155,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 156,
+"kind": "dialogue",
+"raw": "\"We start with ten pieces.\" He takes some colorful glass beads out of his pocket.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 157,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 158,
+"kind": "dialogue",
+"raw": "\"Each player takes turns, taking one, two or three beads out of the pile.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 159,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 160,
+"kind": "dialogue",
+"raw": "\"Whoever gets the last one wins!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 161,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 162,
+"kind": "dialogue",
+"raw": "\"I'll play first this time.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 163,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 164,
+"kind": "cond_header",
+"raw": "'''-or-''' : ",
+"lang": "en"
+},
+{
+"n": 165,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 166,
+"kind": "dialogue",
+"raw": "\"I'll let you play first this time.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 167,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 168,
+"kind": "narration",
+"raw": "There are # beads left. How many do you take?",
+"lang": "en"
+},
+{
+"n": 169,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 170,
+"kind": "dialogue",
+"raw": "\"I'll take # bead(s).\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 171,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 172,
+"kind": "cond_header",
+"raw": "'''If Avatar loses''' : ",
+"lang": "en"
+},
+{
+"n": 173,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 174,
+"kind": "dialogue",
+"raw": "\"I won!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 175,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 176,
+"kind": "dialogue",
+"raw": "\"Don't take it too hard... I've had a lot of practice.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 177,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 178,
+"kind": "dialogue",
+"raw": "\"I'll put your money someplace safe, in case you want to come and win it back later.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 179,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 180,
+"kind": "cond_header",
+"raw": "'''If Avatar wins''' : ",
+"lang": "en"
+},
+{
+"n": 181,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 182,
+"kind": "dialogue",
+"raw": "\"Well done! You got the last bead.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 183,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 184,
+"kind": "narration",
+"raw": "He takes some money out of a pouch and pays off your wager.",
+"lang": "en"
+},
+{
+"n": 185,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 186,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 187,
+"kind": "dialogue",
+"raw": "\"Would you like to play again?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 188,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 189,
+"kind": "choice",
+"raw": "'''no'''-\"Purrrrhaps some other time, then.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 190,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 191,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 192,
+"kind": "kw_header",
+"raw": "'''thin,mort''' : ",
+"lang": "en",
+"keywords": [
+"thin",
+"mort"
+]
+},
+{
+"n": 193,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 194,
+"kind": "dialogue",
+"raw": "\"I'm sure he'd be glad to play a few rounds of flippits with you.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 195,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 196,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 197,
+"kind": "kw_header",
+"raw": "'''play,flip''' : ",
+"lang": "en",
+"keywords": [
+"play",
+"flip"
+]
+},
+{
+"n": 198,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 199,
+"kind": "dialogue",
+"raw": "\"If only I had a copy of Snilwit's Big Book of Boardgame Strategy...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 200,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 201,
+"kind": "dialogue",
+"raw": "\"Then I could find some really fine games to teach everyone.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 202,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 203,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 204,
+"kind": "kw_header",
+"raw": "'''snil,book,boar,stra,teac''' : ",
+"lang": "en",
+"keywords": [
+"snil",
+"book",
+"boar",
+"stra",
+"teac"
+]
+},
+{
+"n": 205,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 206,
+"kind": "dialogue",
+"raw": "\"Have you got a copy of Snilwit's that you'd be willing to sell?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 207,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 208,
+"kind": "choice",
+"raw": "'''no'''-\"That's too bad. I'd pay well for it.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 209,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 210,
+"kind": "choice",
+"raw": "'''yes, don't have book'''-\"You must be mistaken.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 211,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 212,
+"kind": "choice",
+"raw": "'''yes, inventory full'''-\"Put down some stuff, <Character Name>, so you can carry some gold!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 213,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 214,
+"kind": "choice",
+"raw": "'''yes, sell book'''-\"Great! This is the definitive reference on boardgames.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 215,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 216,
+"kind": "narration",
+"raw": "He takes the book and gives you/<Character Name> # gold crowns.",
+"lang": "en"
+},
+{
+"n": 217,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 218,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 219,
+"kind": "kw_header",
+"raw": "'''patr''' : ",
+"lang": "en",
+"keywords": [
+"patr"
+]
+},
+{
+"n": 220,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 221,
+"kind": "dialogue",
+"raw": "\"This is a nice friendly town. All the townsfolk know each other. We get a lot of visitors, too.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 222,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 223,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 224,
+"kind": "kw_header",
+"raw": "'''visi''' : ",
+"lang": "en",
+"keywords": [
+"visi"
+]
+},
+{
+"n": 225,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 226,
+"kind": "dialogue",
+"raw": "\"I chose Paws for my tavern because it's right on the King's Way, midway between Britain and Trinsic.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 227,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 228,
+"kind": "dialogue",
+"raw": "\"There's no better travelled spot in all Britannia, and that makes for good business.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 229,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 230,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 231,
+"kind": "kw_header",
+"raw": "'''paw''' : ",
+"lang": "en",
+"keywords": [
+"paw"
+]
+},
+{
+"n": 232,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 233,
+"kind": "dialogue",
+"raw": "\"I like the name of the town too, of course!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 234,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 235,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 236,
+"kind": "kw_header",
+"raw": "'''brit''' : ",
+"lang": "en",
+"keywords": [
+"brit"
+]
+},
+{
+"n": 237,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 238,
+"kind": "dialogue",
+"raw": "\"A nice place to visit, eh?\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 239,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 240,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 241,
+"kind": "kw_header",
+"raw": "'''trin''' : ",
+"lang": "en",
+"keywords": [
+"trin"
+]
+},
+{
+"n": 242,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 243,
+"kind": "dialogue",
+"raw": "\"A bit too honorable for my tastes, if you know what I mean...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 244,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 245,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 246,
+"kind": "kw_header",
+"raw": "'''tayn''' : ",
+"lang": "en",
+"keywords": [
+"tayn"
+]
+},
+{
+"n": 247,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 248,
+"kind": "dialogue",
+"raw": "\"Taynith is my dearest friend. Her gypsy band travels the King's Way.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 249,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 250,
+"kind": "dialogue",
+"raw": "\"Once a week, she stops in to say hello.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 251,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 252,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 253,
+"kind": "kw_header",
+"raw": "'''gyps,band,pass,week''' : ",
+"lang": "en",
+"keywords": [
+"gyps",
+"band",
+"pass",
+"week"
+]
+},
+{
+"n": 254,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 255,
+"kind": "dialogue",
+"raw": "\"Don't get the two gypsy bands mixed up... Taynith travels with Zoltan.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 256,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 257,
+"kind": "dialogue",
+"raw": "\"The other group are a bunch of pickpockets and scallawags...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 258,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 259,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 260,
+"kind": "kw_header",
+"raw": "'''zolt''' : ",
+"lang": "en",
+"keywords": [
+"zolt"
+]
+},
+{
+"n": 261,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 262,
+"kind": "dialogue",
+"raw": "\"Yes, Zoltan, king of the gypsies!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 263,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 264,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 265,
+"kind": "kw_header",
+"raw": "'''king''' : ",
+"lang": "en",
+"keywords": [
+"king"
+]
+},
+{
+"n": 266,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 267,
+"kind": "dialogue",
+"raw": "\"I guess you can call yourself king of anything, if nobody comes along to dispute it...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 268,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 269,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 270,
+"kind": "kw_header",
+"raw": "'''duck''' : ",
+"lang": "en",
+"keywords": [
+"duck"
+]
+},
+{
+"n": 271,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 272,
+"kind": "dialogue",
+"raw": "\"A friend of Taynith's, are you? Here, have one on the house.\" He hands you an ale.",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 273,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 274,
+"kind": "dialogue",
+"raw": "\"Taynith bet me one time I couldn't catch a duck with my bare hands.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 275,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 276,
+"kind": "dialogue",
+"raw": "\"So I did, and had a leash made for it, so I could give it to her as a pet.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 277,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 278,
+"kind": "dialogue",
+"raw": "\"I doubt she still has it, though. I saw Zoltan eyeing it hungrily...\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 279,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 280,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 281,
+"kind": "kw_header",
+"raw": "'''purr''' : ",
+"lang": "en",
+"keywords": [
+"purr"
+]
+},
+{
+"n": 282,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 283,
+"kind": "dialogue",
+"raw": "\"Very good! you purr almost as well as Kytyn.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 284,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 285,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 286,
+"kind": "kw_header",
+"raw": "'''kyty''' : ",
+"lang": "en",
+"keywords": [
+"kyty"
+]
+},
+{
+"n": 287,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 288,
+"kind": "dialogue",
+"raw": "\"She lives in Britain.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 289,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 290,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 291,
+"kind": "kw_header",
+"raw": "'''mand''' : ",
+"lang": "en",
+"keywords": [
+"mand"
+]
+},
+{
+"n": 292,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 293,
+"kind": "dialogue",
+"raw": "\"Are you friends of that deadbeat? He owes me for more drinks than I care to think about.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 294,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 295,
+"kind": "dialogue",
+"raw": "\"The only reason I give him food and drink is because he can't sing with his mouth full!\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 296,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 297,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 298,
+"kind": "kw_header",
+"raw": "'''bye''' : ",
+"lang": "en",
+"keywords": [
+"bye"
+]
+},
+{
+"n": 299,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 300,
+"kind": "dialogue",
+"raw": "\"Good night, sweet prince, and flights of angels tend thee to thy rest.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 301,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 302,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 303,
+"kind": "kw_header",
+"raw": "'''other''' : ",
+"lang": "en",
+"keywords": [
+"other"
+]
+},
+{
+"n": 304,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 305,
+"kind": "dialogue",
+"raw": "\"Meow.\"",
+"lang": "en",
+"speaker": null
+},
+{
+"n": 306,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 307,
+"kind": "blank",
+"raw": ""
+},
+{
+"n": 308,
+"kind": "category",
+"raw": "[[Category:Ultima6Translation]]"
+}
+]
+}

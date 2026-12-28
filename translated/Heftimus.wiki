@@ -1,0 +1,198 @@
+[[image:t_047.jpg]]
+
+
+=='''Heftimus'''<br><br>'''헤프티머스'''==
+
+
+
+===Introduction===
+
+a beggar, clad in the rags of a sailor, with a hook for a right hand.
+
+선원의 누더기를 걸친 거지로, 오른손 자리에 갈고리를 달고 있다.
+
+
+
+===대화===
+
+"Spare a doubloon fer an old seahand?" He holds out his <span style="color:red">hand</span>.
+
+"늙은 뱃놈한테 금화 한 닢 적선하지 않겠나?" 그가 <span style="color:blue">손</span>을 내민다.
+
+Do you give him any money?
+
+그에게 돈을 주겠는가?
+
+'''no'''-"Pah!" He spits on the ground.
+
+'''아니오'''-"퉤!" 그가 땅에 침을 뱉는다.
+
+'''yes'''-How much do you give?
+
+'''예'''-얼마를 주겠는가?
+
+'''No gold'''-You do not have that much.
+
+'''금화가 없다면'''-당신에게는 그만한 돈이 없다.
+
+'''Have gold'''-"Thank, ye kindly, matey."
+
+'''금화가 있다면'''-"참으로 고맙구먼, 친구."
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I be Heftimus McPry, matey."
+
+"나는 헤프티머스 맥프라이라네, 친구."
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Once <span style="color:red">Bucc</span>aneer's <span style="color:red">Den</span> quaked at the mention o' me name."
+
+"한때는 내 이름만 나와도 <span style="color:blue">버커니어스</span> <span style="color:blue">덴</span>이 벌벌 떨었지."
+
+"I was the greatest sabre fighter on all the high seas."
+
+"온 바다를 통틀어 내가 으뜸가는 사브르 검객이었다네."
+
+"Then one day..."
+
+"그러던 어느 날..."
+
+"I <span style="color:red">foug</span>ht <span style="color:red">Capt</span>ain <span style="color:red">Hawk</span>ins, that scurvy dog, an' he <span style="color:red">stru</span>ck off me <span style="color:red">hand</span> with his <span style="color:red">swor</span>d."
+
+"그 비열한 개 같은 <span style="color:blue">호킨스</span> <span style="color:blue">선장</span> 놈과 <span style="color:blue">싸움</span>이 붙었는데, 놈이 <span style="color:blue">칼</span>로 내 <span style="color:blue">손</span>을 <span style="color:blue">쳐</span>서 잘라 버렸지."
+
+
+'''hook,foug,stru,hand,swor''' : 
+
+'''갈고리,싸움,쳐,손,칼''' :
+
+"'Twas a bitter fight; I almost died o' the wound."
+
+"지독한 싸움이었네. 그 상처 때문에 죽을 뻔했다네."
+
+"<span style="color:red">Hawk</span>ins threw me <span style="color:red">hand</span> to the sharks."
+
+"<span style="color:blue">호킨스</span> 놈은 내 <span style="color:blue">손</span>을 상어들한테 던져 줬지."
+
+
+'''capt,hawk''' : 
+
+'''선장,호킨스''' :
+
+"He be long gone now, he an' his ship the Empire. A pox on his memory!"
+
+"이제는 사라진 지 오래라네, 놈도 놈의 배 엠파이어 호도. 그놈의 기억에 염병이나 내려라!"
+
+
+'''bucc,den''' : 
+
+'''버커니어스,덴''' :
+
+"That be an island, matey, and no place fer a decent soul like yerself."
+
+"거긴 섬이라네, 친구. 자네처럼 점잖은 사람이 갈 데가 못 되지."
+
+
+'''map''' : 
+
+'''지도''' :
+
+"That bit o' news will cost ye twenty coins. What say ye, matey? Aye or nay?"
+
+"그 소식은 금화 스무 닢은 받아야겠는데. 어쩌겠나, 친구? 주겠나, 말겠나?"
+
+'''no'''-"Then maybe ten? Aye or nay?"
+
+'''아니오'''-"그럼 열 닢은 어떤가? 주겠나, 말겠나?"
+
+'''no'''-"So be it, matey."
+
+'''아니오'''-"그럼 할 수 없지, 친구."
+
+'''yes'''-"I thank ye kindly, matey. The last I saw o' that bit o' parchment..."
+
+'''예'''-"참으로 고맙구먼, 친구. 내가 그 양피지 쪼가리를 마지막으로 본 건..."
+
+"I needed it to start a fire in a <span style="color:red">dung</span>eon."
+
+"어느 <span style="color:blue">던전</span>에서 불을 피우려고 그게 필요했다네."
+
+"But afore I could apply sparks to the tinder, a huge swarm o' rats drove me away."
+
+"한데 부싯깃에 불똥을 튀기기도 전에, 엄청난 쥐 떼가 몰려와 나를 쫓아냈지."
+
+"The scrap o' <span style="color:red">map</span> lies in the <span style="color:red">dung</span>eon <span style="color:red">Wron</span>g, matey."
+
+"그 <span style="color:blue">지도</span> 조각은 <span style="color:blue">롱</span> <span style="color:blue">던전</span>에 있다네, 친구."
+
+
+'''dung''' : 
+
+'''던전''' :
+
+"I've been into the <span style="color:red">dung</span>eon <span style="color:red">Wron</span>g."
+
+"<span style="color:blue">롱</span> <span style="color:blue">던전</span>에는 들어가 봤지."
+
+"There's a <span style="color:red">cave</span> on this island that looks a lot safer."
+
+"이 섬에는 훨씬 안전해 보이는 <span style="color:blue">동굴</span>이 하나 있다네."
+
+
+'''cave''' : 
+
+'''동굴''' :
+
+"I sleep in front of it every night."
+
+"나는 밤마다 그 앞에서 잠을 자지."
+
+"Soon as I've saved up a stake, I'm going in there to dig for gold."
+
+"밑천이 좀 모이는 대로 그 안에 들어가 금을 캘 작정이라네."
+
+
+'''wron''' : 
+
+'''롱''' :
+
+"'Twas certainly the <span style="color:red">wron</span>g place for an old seadog to be!"
+
+"늙은 뱃놈한테는 이름 그대로 <span style="color:blue">롱</span>, 'Wrong'이었지. 영 잘못 찾아간 곳이었어!"
+
+He laughs, chokes, and coughs for a while.
+
+그는 웃다가 사레가 들려 한동안 기침을 한다.
+
+"I'll be allright, matey."
+
+"괜찮을 걸세, 친구."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Good journey."
+
+"좋은 여행 되게."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Sorry, don't really know that."
+
+"미안하네만 그건 잘 모르겠구먼."
+
+
+[[Category:Ultima6Translation]]

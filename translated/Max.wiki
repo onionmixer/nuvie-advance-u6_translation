@@ -1,0 +1,205 @@
+[[image:t_018.jpg]]
+
+
+=='''Max'''<br><br>'''맥스'''==
+
+
+
+===Introduction===
+
+a swarthy blacksmith.
+
+가무잡잡한 대장장이다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"Hey, it'sa the Avatar. Hello again."
+
+"어이, 아바타네요. 또 안녕이요."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hey, and a good <Time of Day> to you."
+
+"어이, 좋은 <시간>이요."
+
+"What'sa you wanta nexta?"
+
+"다음엔 뭐 원해요?"
+
+
+'''buy''' : 
+
+'''구입''' :
+
+"Do you wanta <span style="color:red">weap</span>ons or <span style="color:red">armo</span>r?"
+
+"<span style="color:blue">무기</span> 원해요, <span style="color:blue">갑옷</span> 원해요?"
+
+'''weap,armo''' : 
+
+'''무기,갑옷''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"You to my shopa when shesa open!"
+
+"내 가게, 그 녀석 열려 있을 때 와요!"
+
+'''Shop open''' : 
+
+'''가게가 열려 있다면''' :
+
+"Awhich a you?"
+
+"당신들 중 누구요?"
+
+"Awhicha one adese?"
+
+"이것들 중 어느 거요?"
+
+"That <Item Name>, she'sa costa # agold."
+
+"그 <Item Name>, 그 녀석 금화 #냥 해요."
+
+"Interested, <Character Name>?"
+
+"관심 있어요, <Character Name>?"
+
+'''yes, full'''-"But she'sa be making thee too heavy, <Character Name>!"
+
+'''예, 소지품 여유가 없다면'''-"하지만 그 녀석 들면 당신 짐 너무 무거워져요, <Character Name>!"
+
+'''yes'''-"Hey, at'sa good!"
+
+'''예'''-"어이, 그거 좋아요!"
+
+After accepting <Character Name>'s gold, <NPC Name> hands over the <Item Name>.
+
+<Character Name>의 금화를 받고 나서 <NPC Name>가 <Item Name>를 건넨다.
+
+'''yes, no gold'''-"But she'sa costing too much for you, <Character Name>!"
+
+'''예, 금화가 없다면'''-"하지만 그 녀석 당신한테 너무 비싸요, <Character Name>!"
+
+'''no'''-
+
+'''아니오'''-
+
+
+'''sell''' : 
+
+'''판매''' :
+
+'''Shop closed''' : 
+
+'''가게가 닫혀 있다면''' :
+
+"You to my shopa when shesa open!"
+
+"내 가게, 그 녀석 열려 있을 때 와요!"
+
+'''Have nothing to sell''' : 
+
+'''팔 물건이 없다면''' :
+
+"Hey, atsa real shame, but anone of you hasa anything I'ma needing."
+
+"어이, 그거 참 아쉬워요. 근데 당신들 아무도 나 필요한 거 안 갖고 있어요."
+
+'''Have something to sell''' : 
+
+'''팔 물건이 있다면''' :
+
+"Aye, <Character Name> has asomething ofa interesta..."
+
+"그래요, <Character Name>, 뭐 관심 가는 거 갖고 있네요..."
+
+"Awhich of you?"
+
+"당신들 중 누구요?"
+
+"Awhicha one adese?"
+
+"이것들 중 어느 거요?"
+
+"Will you take # gold for that <Item Name>, <Character Name>?"
+
+"그 <Item Name>, 금화 #냥에 팔래요, <Character Name>?"
+
+'''no, Avatar'''-"Perhapsa some other atime athen."
+
+'''아니오, 아바타라면'''-"그럼 다음 기회에 해요."
+
+'''no, party member'''-"Perhaps asomethinga else athen?"
+
+'''아니오, 일행이라면'''-"그럼 다른 거는요?"
+
+'''yes'''-"She'sa done!" <NPC Name> hands <Character Name> # gold pieces and takes the <Item Name>.
+
+'''예'''-"다 됐어요!" <NPC Name>가 <Character Name>에게 금화 #냥을 건네고 <Item Name>를 받는다.
+
+'''No character/Item selected''' : 
+
+'''인물/물건을 선택하지 않았다면''' :
+
+"Achanged your aminda, eh?"
+
+"마음 바뀌었어요, 응?"
+
+
+'''job''' : 
+
+'''직업''' :
+
+"Whassamattayu, you blind or somethin'?"
+
+"당신 왜 그래요, 눈이라도 멀었어요?"
+
+"I makea de swords and stuff, what's it alook like I'ma doin' here?"
+
+"나 칼이랑 이것저것 만들어요. 내가 여기서 뭐 하는 걸로 보여요?"
+
+"You gotta somethin' to <span style="color:red">sell</span> oda somethin' you wanna <span style="color:red">buy</span>?"
+
+"뭐 <span style="color:blue">판매</span>할 거 있어요, 아니면 뭐 <span style="color:blue">구입</span>하고 싶어요?"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I'ma nameda Max."
+
+"나 이름 맥스요."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Goodbyea to you. Come abacka soon, ah?"
+
+"잘 가요. 금방 또 와요, 응?"
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"Hey, my hearing, she's notsa so good. What you say?"
+
+"어이, 내 귀, 그 녀석 별로 안 좋아요. 뭐라고 했어요?"
+
+
+[[Category:Ultima6Translation]]

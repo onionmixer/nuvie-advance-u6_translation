@@ -1,0 +1,294 @@
+[[image:t_159.jpg]]
+
+
+=='''Koranada'''<br><br>'''코라나다'''==
+
+
+
+===Introduction===
+
+a dignified man wearing a loose jacket decorated with a serpent.
+
+뱀 무늬로 장식한 헐렁한 웃옷을 입은, 위엄 있는 남자다.
+
+
+
+===대화===
+
+'''Subsequent visits''' : 
+
+'''이후 방문시''' :
+
+"It is good to see thee again, <Avatar Name>."
+
+"다시 보니 반갑네, <이름>."
+
+'''Initial visit''' : 
+
+'''첫 방문시''' :
+
+"Hello, adventurer"
+
+"어서 오게, 모험가여"
+
+"As <span style="color:red">guil</span>dmaster, I welcome thee in the name of the <span style="color:red">Orde</span>r of the Silver Serpent."
+
+"<span style="color:blue">조합</span>장으로서, 은빛 뱀 <span style="color:blue">기사단</span>의 이름으로 자네를 환영하네."
+
+"What is thy name?"
+
+"자네의 이름은 무엇인가?"
+
+"Well met, <Gender> <span style="color:red">Avat</span>ar!"
+
+"잘 만났네, <성별> <span style="color:blue">아바타</span>!"
+
+
+'''name''' : 
+
+'''이름''' :
+
+"I am Koranada, son of Kulebra."
+
+"나는 쿨레브라의 아들 코라나다일세."
+
+"My father was a <span style="color:red">brav</span>e <span style="color:red">ligh</span>thouse keeper."
+
+"아버지는 <span style="color:blue">용감</span>한 <span style="color:blue">등대</span>지기셨네."
+
+
+'''job,ligh''' : 
+
+'''직업,등대''' :
+
+"An earthquake destroyed the <span style="color:red">ligh</span>thouse, else I would have inherited the position of keeper in Greyhaven."
+
+"지진으로 <span style="color:blue">등대</span>가 무너지지만 않았다면, 내가 그레이헤이븐의 등대지기 자리를 물려받았을 걸세."
+
+"I traveled to Serpent's <span style="color:red">Hold</span> to <span style="color:red">join</span> the <span style="color:red">Orde</span>r instead."
+
+"그 대신 <span style="color:blue">기사단</span>에 <span style="color:blue">가입</span>하러 서펜트 <span style="color:blue">홀드</span>로 왔다네."
+
+
+'''orde,hold,guil''' : 
+
+'''기사단,홀드,조합''' :
+
+"We stand for the principle of <span style="color:red">Cour</span>age."
+
+"우리는 <span style="color:blue">용기</span>의 원리를 받든다네."
+
+'''If a member''' : 
+
+'''단원이라면''' :
+
+"We are honored by thy membership, worthy <span style="color:red">Avat</span>ar!"
+
+"자네가 단원이 되어 주어 우리의 영광일세, 훌륭한 <span style="color:blue">아바타</span>여!"
+
+'''If asked to join''' : 
+
+'''가입을 청했다면''' :
+
+"Acquire a Silver Serpent <span style="color:red">shie</span>ld and thou wilt be admitted to the <span style="color:red">orde</span>r, <Gender> <Avatar Name>."
+
+"은빛 뱀 <span style="color:blue">방패</span>를 얻게. 그러면 <span style="color:blue">기사단</span>에 받아들여질 걸세, <성별> <이름>."
+
+'''If not a member''' : 
+
+'''단원이 아니라면''' :
+
+"Dost thou wish to <span style="color:red">join</span> the <span style="color:red">Orde</span>r of the Silver Serpent?"
+
+"은빛 뱀 <span style="color:blue">기사단</span>에 <span style="color:blue">가입</span>하고 싶은가?"
+
+
+'''cour,brav''' : 
+
+'''용기,용감''' :
+
+"Go and speak to de Hugh. Observe what he believes to be <span style="color:red">cour</span>age."
+
+"가서 드 휴와 이야기해 보게. 그가 무엇을 <span style="color:blue">용기</span>라 믿는지 잘 보게나."
+
+"Though he is a fine fighter, he has yet to prove himself worthy of our <span style="color:red">orde</span>r."
+
+"훌륭한 전사이긴 하나, 그는 아직 우리 <span style="color:blue">기사단</span>에 걸맞은 자임을 증명하지 못했네."
+
+
+'''shie''' : 
+
+'''방패''' :
+
+"The Serpent <span style="color:red">Shie</span>ld of our <span style="color:red">orde</span>r is a sacred symbol of our brotherhood of <span style="color:red">brav</span>ery."
+
+"우리 <span style="color:blue">기사단</span>의 뱀 <span style="color:blue">방패</span>는 <span style="color:blue">용감</span>한 자들의 형제애를 나타내는 신성한 상징일세."
+
+'''If have shield''' : 
+
+'''방패가 있다면''' :
+
+"Carry it with pride!"
+
+"자랑스럽게 들고 다니게!"
+
+'''If don't have shield''' : 
+
+'''방패가 없다면''' :
+
+"Its making is a <span style="color:red">magi</span>cal <span style="color:red">proc</span>ess."
+
+"그것을 만드는 일은 <span style="color:blue">마법</span>의 <span style="color:blue">공정</span>일세."
+
+"<span style="color:red">Gher</span>ick the Smithy will help thee make one."
+
+"대장장이 <span style="color:blue">게릭</span>이 자네가 방패 만드는 것을 도와줄 걸세."
+
+
+'''magi,proc''' : 
+
+'''마법,공정''' :
+
+"'Tis secret, as well."
+
+"게다가 비밀이기도 하네."
+
+
+'''gher''' : 
+
+'''게릭''' :
+
+"You will most likely find him at Siege Crafters."
+
+"아마 공성 공방에 가면 그를 만날 수 있을 걸세."
+
+
+'''join''' : 
+
+'''합류,가입''' :
+
+"I have responsibilities here,<Gender>. But I am honored by the offer. 
+
+"나는 이곳에 맡은 책임이 있네,<성별>. 하지만 그 제안은 영광으로 여기겠네.
+
+'''If not a member''' : 
+
+'''단원이 아니라면''' :
+
+"However..."
+
+"하지만..."
+
+"Dost thou wish to <span style="color:red">join</span> the <span style="color:red">Orde</span>r of the Silver Serpent?"
+
+"은빛 뱀 <span style="color:blue">기사단</span>에 <span style="color:blue">가입</span>하고 싶은가?"
+
+'''no'''-"There will always be a place here for thee, <Gender>."
+
+'''아니오'''-"자네를 위한 자리는 이곳에 언제나 있을 걸세, <성별>."
+
+'''yes'''-"We would be greatly honored if thou wouldst <span style="color:red">join</span> us, <span style="color:red">Avat</span>ar."
+
+'''예'''-"자네가 <span style="color:blue">가입</span>해 준다면 우리에게 더없는 영광이겠네, <span style="color:blue">아바타</span>."
+
+"Thy deeds speak well of thee, <Avatar Name>."
+
+"자네의 공적이 자네의 훌륭함을 말해 주네, <이름>."
+
+"I shall waive the usual requirements since thy adventures are more than sufficient proof of thy <span style="color:red">cour</span>age."
+
+"자네의 모험이 <span style="color:blue">용기</span>의 증거로 충분하고도 남으니, 통상의 요건은 면제하겠네."
+
+"However, thou must still create thine own <span style="color:red">shie</span>ld."
+
+"하지만 자네의 <span style="color:blue">방패</span>만은 여전히 손수 만들어야 하네."
+
+
+'''rune''' : 
+
+'''룬''' :
+
+Without the <span style="color:red">mean</span>ing, such a symbol is just a <span style="color:red">mean</span>ingless scratching."
+
+<span style="color:blue">의미</span>를 모른다면, 그런 상징은 그저 <span style="color:blue">의미</span> 없는 긁힌 자국일 뿐이네."
+
+"We <span style="color:red">medi</span>tate on valour here."
+
+"우리는 이곳에서 용맹을 두고 <span style="color:blue">명상</span>한다네."
+
+
+'''mant,medi''' : 
+
+'''만트라,명상''' :
+
+"A <span style="color:red">mant</span>ra is a concept, a special word to be turned over and over in the mind."
+
+"<span style="color:blue">만트라</span>란 하나의 개념, 마음속으로 거듭거듭 되새기는 특별한 낱말일세."
+
+"When we <span style="color:red">medi</span>tate on a <span style="color:red">mant</span>ra, we do so in order to find the <span style="color:red">mean</span>ing of that <span style="color:red">virt</span>ue."
+
+"우리가 <span style="color:blue">만트라</span>를 두고 <span style="color:blue">명상</span>하는 것은 그 <span style="color:blue">미덕</span>의 <span style="color:blue">의미</span>를 찾기 위해서라네."
+
+
+'''mean''' : 
+
+'''의미''' :
+
+"It is not enough just to know a <span style="color:red">mant</span>ra or possess a <span style="color:red">rune</span>."
+
+"<span style="color:blue">만트라</span>를 알거나 <span style="color:blue">룬</span>을 지니는 것만으로는 충분치 않네."
+
+"In order to be <span style="color:red">virt</span>uous, one must act <span style="color:red">virt</span>uously."
+
+"<span style="color:blue">미덕</span>을 갖춘 사람이 되려면 <span style="color:blue">미덕</span>에 맞게 행동해야 하네."
+
+
+'''virt,avat''' : 
+
+'''미덕,아바타''' :
+
+"Sometimes one <span style="color:red">virt</span>ue conflicts with another, though both be numbered amongst the <span style="color:red">virt</span>ues of the <span style="color:red">Avat</span>ar."
+
+"때로는 한 <span style="color:blue">미덕</span>이 다른 미덕과 부딪치기도 하네. 둘 다 <span style="color:blue">아바타</span>의 <span style="color:blue">미덕</span>에 드는데도 말일세."
+
+"The hero seeks to act with an awareness of these conflicts instead of merely following instinct."
+
+"영웅은 그저 본능을 따르는 대신, 이런 충돌을 헤아리며 행동하려 애쓰는 법이네."
+
+"My teacher <span style="color:red">Cono</span>r taught me this."
+
+"내 스승 <span style="color:blue">코너</span>께서 이것을 가르쳐 주셨네."
+
+
+'''cono''' : 
+
+'''코너''' :
+
+"A dear friend. He was <span style="color:red">guil</span>dmaster here when I was in training."
+
+"소중한 벗일세. 내가 수련하던 시절 이곳의 <span style="color:blue">조합</span>장이었네."
+
+"He lives humbly in New Magincia now."
+
+"지금은 뉴 마진시아에서 검소하게 살고 있다네."
+
+
+'''bye''' : 
+
+'''작별''' :
+
+"Fare thee well."
+
+"잘 가게."
+
+
+'''other''' : 
+
+'''그 외''' :
+
+"That I cannot help thee with."
+
+"그건 내가 도울 수 없네."
+
+
+[[Category:Ultima6Translation]]

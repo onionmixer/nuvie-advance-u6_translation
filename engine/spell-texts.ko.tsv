@@ -1,0 +1,95 @@
+# The spells (plan 137): tools/lang/story_texts.py
+# kind	english	where	note
+C	Create Food	magic.lua	12 cells	음식 만들기
+C	Detect Magic	magic.lua	12 cells	마법 감지
+C	Detect Trap	magic.lua	12 cells	함정 감지
+C	Dispel Magic	magic.lua	12 cells	마법 해제
+C	Douse	magic.lua	12 cells	불 끄기
+C	Harm	magic.lua	12 cells	상처 입히기
+C	Heal	magic.lua	12 cells	치료
+C	Help	magic.lua	12 cells	구원
+C	Ignite	magic.lua	12 cells	불붙이기
+C	Light	magic.lua	12 cells	빛
+C	Infravision	magic.lua	12 cells	적외선 시야
+C	Magic Arrow	magic.lua	12 cells	마법 화살
+C	Poison	magic.lua	12 cells	중독
+C	Reappear	magic.lua	12 cells	다시 나타내기
+C	Sleep	magic.lua	12 cells	수면
+C	Telekinesis	magic.lua	12 cells	염력
+C	Trap	magic.lua	12 cells	함정
+C	Unlock Magic	magic.lua	12 cells	마법 잠금 풀기
+C	Untrap	magic.lua	12 cells	함정 해제
+C	Vanish	magic.lua	12 cells	사라지게 하기
+C	Curse	magic.lua	12 cells	저주
+C	Dispel Field	magic.lua	12 cells	마법장 해제
+C	Fireball	magic.lua	12 cells	화염구
+C	Great Light	magic.lua	12 cells	강한 빛
+C	Lock	magic.lua	12 cells	마법 잠금
+C	Mass Awaken	magic.lua	12 cells	집단 깨우기
+C	Mass Sleep	magic.lua	12 cells	집단 수면
+C	Peer	magic.lua	12 cells	굽어보기
+C	Protection	magic.lua	12 cells	보호
+C	Repel Undead	magic.lua	12 cells	언데드 쫓기
+C	Animate	magic.lua	12 cells	생명 부여
+C	Conjure	magic.lua	12 cells	생물 소환
+C	Disable	magic.lua	12 cells	무력화
+C	Fire Field	magic.lua	12 cells	불의 장
+C	Great Heal	magic.lua	12 cells	완전 치료
+C	Locate	magic.lua	12 cells	위치 확인
+C	Mass Dispel	magic.lua	12 cells	집단 마법 해제
+C	Poison Field	magic.lua	12 cells	독의 장
+C	Sleep Field	magic.lua	12 cells	수면의 장
+C	Wind Change	magic.lua	12 cells	바람 바꾸기
+C	Energy Field	magic.lua	12 cells	에너지 역장
+C	Explosion	magic.lua	12 cells	폭발
+C	Insect Swarm	magic.lua	12 cells	벌레 떼
+C	Invisibility	magic.lua	12 cells	투명
+C	Lightning	magic.lua	12 cells	번개
+C	Paralyze	magic.lua	12 cells	마비
+C	Pickpocket	magic.lua	12 cells	소매치기
+C	Reveal	magic.lua	12 cells	드러내기
+C	Seance	magic.lua	12 cells	강령술
+C	X-ray	magic.lua	12 cells	투시
+C	Charm	magic.lua	12 cells	매혹
+C	Clone	magic.lua	12 cells	생물 복제
+C	Confuse	magic.lua	12 cells	혼란
+C	Flame Wind	magic.lua	12 cells	화염 바람
+C	Hail Storm	magic.lua	12 cells	우박 폭풍
+C	Mass Protect	magic.lua	12 cells	집단 보호
+C	Negate Magic	magic.lua	12 cells	마법 무효화
+C	Poison Wind	magic.lua	12 cells	독 바람
+C	Replicate	magic.lua	12 cells	물건 복제
+C	Web	magic.lua	12 cells	거미줄
+C	Chain Bolt	magic.lua	12 cells	연쇄 번개
+C	Enchant	magic.lua	12 cells	마법 부여
+C	Energy Wind	magic.lua	12 cells	에너지 바람
+C	Fear	magic.lua	12 cells	공포
+C	Gate Travel	magic.lua	12 cells	문게이트 이동
+C	Kill	magic.lua	12 cells	살해
+C	Mass Curse	magic.lua	12 cells	집단 저주
+C	Mass Invis	magic.lua	12 cells	집단 투명
+C	Wing Strike	magic.lua	12 cells	날개 타격
+C	Wizard Eye	magic.lua	12 cells	마법사의 눈
+C	Armageddon	magic.lua	12 cells	아마겟돈
+C	Death Wind	magic.lua	12 cells	죽음의 바람
+C	Eclipse	magic.lua	12 cells	일식
+C	Mass Charm	magic.lua	12 cells	집단 매혹
+C	Mass Kill	magic.lua	12 cells	집단 살해
+C	Resurrect	magic.lua	12 cells	부활
+C	Slime	magic.lua	12 cells	슬라임 만들기
+C	Summon	magic.lua	12 cells	악마 소환
+C	Time Stop	magic.lua	12 cells	시간 정지
+C	Tremor	magic.lua	12 cells	지진
+C	Monster Invisible	magic.lua		괴물 투명
+P	({p})		the spell of the words typed	({p})
+E	{p}-{i}		a spell looked at in the book	{p}-{i}
+E	{p}\n"{i}"		a spell chosen from the list	{p}\n"{i}"
+W	1ST		7 cells; the circle, over "level"	제1
+W	2ND		7 cells; the circle, over "level"	제2
+W	3RD		7 cells; the circle, over "level"	제3
+W	4TH		7 cells; the circle, over "level"	제4
+W	5TH		7 cells; the circle, over "level"	제5
+W	6TH		7 cells; the circle, over "level"	제6
+W	7TH		7 cells; the circle, over "level"	제7
+W	8TH		7 cells; the circle, over "level"	제8
+W	level		8 cells; under the circle	서클
