@@ -6,7 +6,7 @@
 |---|---|---|
 | `runtime/work/137/books.ko.tsv` | 책과 표지판 102/102 | 원본 자료라 넣지 않음 |
 | `u6_translation/engine/spell-texts.ko.tsv` | 주문 93/93 | 넣어도 됨 |
-| `u6_translation/engine/scene-texts.ko.tsv` | 시작과 끝 장면, 그림 속 글자 145/145 | 넣어도 됨 |
+| `u6_translation/engine/scene-texts.ko.tsv` | 시작과 끝 장면, 그림 속 글자 140/140(메인 메뉴 5줄은 2026-12-29에 뺌: 원본 영문 그대로) | 넣어도 됨 |
 
 엔진 파일 만들기: `python3 -B tools/lang/story_texts.py build ko runtime/work/137/books.ko.tsv u6_translation/engine/spell-texts.ko.tsv u6_translation/engine/scene-texts.ko.tsv`
 (언어 폴더의 사본에서만 돌려 봄: 틀린 줄 0. 게임 화면으로는 보지 않음.)

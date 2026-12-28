@@ -134,11 +134,6 @@ I	{n} days	ending play		{n}일
 I	Prophet, in {s}.	ending play	the line after it: {s} is the time, "2 years 3 months 1 day" from the rows above	{s} 만에 완수하였소.
 I	Report thy feat unto Lord British at Origin	ending play	one sentence over two lines, with the next one	그대의 위업을 오리진 시스템즈의
 I	Systems!	ending play		로드 브리티시에게 알리시오!
-G mainmenu.shp 0 0	Introduction	picture: key I, 12 cells		도입부(I)
-G mainmenu.shp 0 1	Create a Character	picture: key C, 12 cells		캐릭터 만들기(C)
-G mainmenu.shp 0 2	Transfer a Character	picture: key T, 12 cells		캐릭터 옮겨 오기(T)
-G mainmenu.shp 0 3	Acknowledgements	picture: key A, 12 cells		제작진(A)
-G mainmenu.shp 0 4	Journey Onward	picture: key J, 12 cells		여정 계속(J)
 G vellum1.shp 1 0	Transfer	picture: key T, 7 cells		옮기기(T)
 G vellum1.shp 2 0	New Name	picture: key N, 7 cells		새 이름(N)
 G vellum1.shp 3 0	New Sex	picture: key S, 6 cells		성별(S)
